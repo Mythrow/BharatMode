@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "updatedAt": "2026-11-29",
-  "nextSequence": 17,
+  "nextSequence": 20,
   "items": [
     {
       "id": "ID-001",
@@ -834,6 +834,132 @@
           "from": null,
           "to": "idea",
           "note": "Award presented 26 Nov and announced 27 Nov. CSIR-CRRI recognized for existing technologies converting steelmaking waste into road aggregates and pothole repair mix. Not a new invention or nationwide rollout; previous official releases establish earlier demonstrations and implementation. Relatable visual story with weaker freshness than actual delivery/launch. Proposed title: Steel Waste Becomes Roads and Repairs."
+        }
+      ]
+    },
+    {
+      "id": "ID-017",
+      "productionCode": null,
+      "slug": "sivok-rangpo-all-tunnels-excavated",
+      "title": "Indian Railways completes excavation of all 14 Sivok–Rangpo railway tunnels",
+      "stage": "idea",
+      "priority": "high",
+      "category": "infrastructure",
+      "storyKey": "sivok-rangpo-final-excavation-2026-11-27",
+      "topicKey": "sikkim-first-rail-connectivity",
+      "aliases": [
+        "Sivok Rangpo",
+        "Sevoke Rangpo",
+        "Sikkim railway",
+        "Tunnel 10",
+        "Indian Railways"
+      ],
+      "eventDate": "2026-11-27",
+      "sourceDate": "2026-11-28",
+      "discoveredAt": "2026-11-29",
+      "updatedAt": "2026-11-29",
+      "sourceUrls": [
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343068&lang=1&reg=3",
+        "https://ipr.sikkim.gov.in/Home/News?slug=dc-pakyong-attends-breakthrough-ceremony-of-tunnel-no-10-at-mamkhola",
+        "https://economictimes.indiatimes.com/industry/transportation/railways/sikkim-railway-connectivity-indian-railways-completes-excavation-of-longest-tunnel-on-sivok-rangpo-line/articleshow/136248603.cms"
+      ],
+      "researchPath": "content/research/ID-017.md",
+      "storyPath": null,
+      "relatedIds": [],
+      "distinguishingUpdate": null,
+      "publishedAt": null,
+      "youtubeUrl": null,
+      "publishApprovedByOwner": false,
+      "stageHistory": [
+        {
+          "at": "2026-11-29",
+          "from": null,
+          "to": "idea",
+          "note": "Recommended BM-008, not selected. Event 27 Nov, Ministry of Railways release 28 Nov, state IPR corroboration. All 14 excavations complete with final 5.3 km tunnel breakthrough; 45 km broad-gauge line, about 86% underground, 23 bridges, four stations and underground Teesta Bazaar halt. Excavation not finished railway or operational service; lining, tracks and safety systems remain. Proposed title: Sikkim's First Railway Link Takes Shape. Strong engineering narrative and new infrastructure category."
+        }
+      ]
+    },
+    {
+      "id": "ID-018",
+      "productionCode": null,
+      "slug": "alpex-solar-cell-commercial-production",
+      "title": "Alpex Solar begins commercial production at 2.2 GW TOPCon solar-cell factory",
+      "stage": "idea",
+      "priority": "high",
+      "category": "manufacturing",
+      "storyKey": "alpex-solar-cell-production-2026-11-28",
+      "topicKey": "alpex-domestic-solar-cell-manufacturing",
+      "aliases": [
+        "Alpex Solar",
+        "G12R",
+        "TOPCon",
+        "Kosi Kotwan",
+        "solar cells"
+      ],
+      "eventDate": "2026-11-28",
+      "sourceDate": "2026-11-28",
+      "discoveredAt": "2026-11-29",
+      "updatedAt": "2026-11-29",
+      "sourceUrls": [
+        "https://nsearchives.nseindia.com/corporate/ALPEXSOLAR_28112026185345_Solar_Cell.pdf",
+        "https://alpexsolar.com/investors/corporate_announcements",
+        "https://news.alfafinder.com/news/alpex-solar-starts-commercial-production-2-2-gw-topcon-solar-cell-plant/"
+      ],
+      "researchPath": "content/research/ID-018.md",
+      "storyPath": null,
+      "relatedIds": [],
+      "distinguishingUpdate": null,
+      "publishedAt": null,
+      "youtubeUrl": null,
+      "publishApprovedByOwner": false,
+      "stageHistory": [
+        {
+          "at": "2026-11-29",
+          "from": null,
+          "to": "idea",
+          "note": "NSE filing dated 28 Nov, page visually verified: commercial production commenced that day; 2.2 GW in-house solar cell manufacturing capacity. Kosi Kotwan facility listed in filing footer. Capacity is manufacturing capacity, not power generation or actual output. Wafer/ingot projects are future plans; ALMM List-II inspection and approval pending per filing. No numerical efficiency or national first claim. Proposed title: Alpex Starts 2.2 GW Solar Cell Production."
+        }
+      ]
+    },
+    {
+      "id": "ID-019",
+      "productionCode": null,
+      "slug": "bpcl-ramayapatnam-refinery-board-approval",
+      "title": "BPCL board approves major Ramayapatnam refinery and petrochemical project",
+      "stage": "idea",
+      "priority": "high",
+      "category": "energy",
+      "storyKey": "bpcl-ramayapatnam-board-approval-2026-11-28",
+      "topicKey": "bpcl-andhra-refinery-petrochemical-complex",
+      "aliases": [
+        "BPCL",
+        "Bharat Petroleum",
+        "Ramayapatnam",
+        "Andhra refinery",
+        "petrochemical complex"
+      ],
+      "eventDate": "2026-11-28",
+      "sourceDate": "2026-11-28",
+      "discoveredAt": "2026-11-29",
+      "updatedAt": "2026-11-29",
+      "sourceUrls": [
+        "https://nsearchives.nseindia.com/corporate/BPCL22_28112026131021_SEintimationAPrefienryV6sd.pdf",
+        "https://www.financialexpress.com/business/industry/bpcl-clears-rs-1-27-lakh-crore-andhra-refinery-targets-july-2032-start/4396239/",
+        "https://www.rbi.org.in/?id=10395"
+      ],
+      "researchPath": "content/research/ID-019.md",
+      "storyPath": null,
+      "relatedIds": [],
+      "distinguishingUpdate": null,
+      "publishedAt": null,
+      "youtubeUrl": null,
+      "publishApprovedByOwner": false,
+      "stageHistory": [
+        {
+          "at": "2026-11-29",
+          "from": null,
+          "to": "idea",
+          "note": "Board approval 28 Nov, reported 29 Nov. Primary NSE filing and annexure visually checked. Estimated gross capex ₹1,26,656 crore (±20%), conditional on government/statutory/regulatory approvals; financing being finalized. Proposed 9 million tonnes/year crude refinery and 1.5 million tonnes/year ethylene cracker, July 2032 estimated operations. Not money already spent, not construction start. FX evidence: RBI published FBIL ₹92.9139/USD at 1 PM IST 27 Nov (latest business day as of screening); original INR 1,266,560,000,000 divided by 92.9139 = 13631544903.399815 USD; rounded ≈ US$13.6 billion, same ±20% estimate. Rate source URL recorded; reverify at script gate. Proposed title: BPCL Approves $13.6B Refinery Project. Energy security and petrochemical capacity angle; do not imply environmental benefits without evidence."
         }
       ]
     }
