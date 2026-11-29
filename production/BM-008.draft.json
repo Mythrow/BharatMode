@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-008",
   "ideaId": "ID-017",
-  "status": "storyboard_v2_review_pending_owner",
+  "status": "storyboard_v3_motion_review_pending_owner",
   "script": {
     "path": "production/source/BM-008/script-v1.json",
     "revision": "V1",
@@ -10,9 +10,9 @@
     "evidence": "Owner: I approve the BM-008 V1 narration script. Proceed to the visual storyboard."
   },
   "storyboard": {
-    "revision": "V2",
+    "revision": "V3",
     "approved": false,
-    "sourcePath": "production/source/BM-008/storyboard-v2/",
+    "sourcePath": "production/source/BM-008/storyboard-v3/",
     "nativeSize": [
       1080,
       1920
@@ -21,24 +21,27 @@
     "quarterSecondStatesChecked": 212,
     "provisionalDuration": 53,
     "actualAudio": false,
-    "fullMotionRender": false,
+    "fullMotionRender": true,
+    "allSourceTextBoundsChecked": 3180,
+    "mapStatesChecked": 480,
+    "decodedFrames": 3180,
+    "fps": 60,
+    "consecutivePTS": true,
+    "video": {
+      "libraryId": "libfile_d6371a9ab8c881918382ab0c2aefed9c",
+      "filename": "BM-008-V3-silent-preview.mp4",
+      "sha256": "88361f3aff49b24f4800ab6b00ed4c41f8abb5dc90a13e48804f5d090b36d50c"
+    },
     "sourceZip": {
-      "libraryId": "libfile_d13f9ace6bdc8191b05ea96575196576",
-      "sha256": "7c15df0771bd421859021b2c1550c2711434910a7289accdefd2c8a260b32a70"
+      "libraryId": "libfile_f42f789444c0819197ff33194b3ea6cf",
+      "sha256": "798779b03df068ed558bda13cfce6d4775b8ce12e121f96a6b57243311f8839e"
     },
-    "gallery": {
-      "libraryId": "libfile_92442eb611508191ba1043e0bfe90e78",
-      "sha256": "e707ff20fbb714aaa00f063fd45ad19de9e9583f4e41efcff105305fefefa333"
+    "mapCheck": {
+      "libraryId": "libfile_3233cb3f04708191824953890f36f666",
+      "sha256": "a732158cbb7ac5884a39c4f1d4063a27e98c7e296474001cff17d668038ec982"
     },
-    "overview": {
-      "libraryId": "libfile_3616477575b0819180aeee9271d4d69d",
-      "sha256": "d3e25858bf05227b54b8ce5a2cf0ad456ea413a9398c1b6d6da45f3836df0c8e"
-    },
-    "timeline": {
-      "libraryId": "libfile_ef9b2af678188191b4e4b75df8e10e44",
-      "sha256": "24648e030db125b79a2bcc3d5ed531c2d56bfdf95c1d818a5696380257879f7a"
-    },
-    "sourceTransferLibraryId": "libfile_e02413f6c99081918f7fb3c24896d260"
+    "sourceTransferLibraryId": "libfile_8112eb5271208191825c108de5c2ccaf",
+    "limitations": "Provisional hard cuts and estimated captions, no audio or final cue timing; map generalized with station-to-station links, exact surveyed alignment and official PDF image unavailable; map rights and Teesta Bazaar station coordinate pending. Text bounds checked all frames, representative map visually inspected, not exhaustive graphic overlap QA."
   },
   "qa": {
     "pending": [
@@ -83,6 +86,38 @@
       },
       "sourceTransferLibraryId": "libfile_18073425949c8191a34302fc46c4bb66",
       "ownerFeedback": "Tunnel visuals too basic; show connection in a map; improve bright water and basic train."
+    },
+    {
+      "revision": "V2",
+      "approved": false,
+      "sourcePath": "production/source/BM-008/storyboard-v2/",
+      "nativeSize": [
+        1080,
+        1920
+      ],
+      "sampleCount": 24,
+      "quarterSecondStatesChecked": 212,
+      "provisionalDuration": 53,
+      "actualAudio": false,
+      "fullMotionRender": false,
+      "sourceZip": {
+        "libraryId": "libfile_d13f9ace6bdc8191b05ea96575196576",
+        "sha256": "7c15df0771bd421859021b2c1550c2711434910a7289accdefd2c8a260b32a70"
+      },
+      "gallery": {
+        "libraryId": "libfile_92442eb611508191ba1043e0bfe90e78",
+        "sha256": "e707ff20fbb714aaa00f063fd45ad19de9e9583f4e41efcff105305fefefa333"
+      },
+      "overview": {
+        "libraryId": "libfile_3616477575b0819180aeee9271d4d69d",
+        "sha256": "d3e25858bf05227b54b8ce5a2cf0ad456ea413a9398c1b6d6da45f3836df0c8e"
+      },
+      "timeline": {
+        "libraryId": "libfile_ef9b2af678188191b4e4b75df8e10e44",
+        "sha256": "24648e030db125b79a2bcc3d5ed531c2d56bfdf95c1d818a5696380257879f7a"
+      },
+      "sourceTransferLibraryId": "libfile_e02413f6c99081918f7fb3c24896d260",
+      "ownerFeedback": "Map still not accurate; needs more detail. Requested updated video preview."
     }
   ]
 }

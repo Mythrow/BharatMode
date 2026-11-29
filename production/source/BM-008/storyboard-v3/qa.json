@@ -1,0 +1,1832 @@
+{
+  "nativeSize": [
+    1080,
+    1920
+  ],
+  "sampleCount": 24,
+  "provisionalDuration": 53,
+  "sampledTextBoundsPassed": true,
+  "quarterSecondStatesChecked": 212,
+  "actualAudio": false,
+  "fullMotionRender": true,
+  "route": "wide-to-corridor geographic projection; sourced boundaries and generalized river; approximate station links, not surveyed alignment",
+  "font": "Inter fallback",
+  "frames": [
+    {
+      "scene": 1,
+      "localSeconds": 0.0,
+      "absoluteSeconds": 0.0,
+      "file": "s01-01.png",
+      "textBounds": [
+        [
+          "INFRASTRUCTURE",
+          [
+            758,
+            136,
+            958,
+            152
+          ]
+        ],
+        [
+          "RAILWAY MILESTONE",
+          [
+            84,
+            306,
+            367,
+            328
+          ]
+        ],
+        [
+          "Sikkim\u2019s first",
+          [
+            82,
+            404,
+            623,
+            472
+          ]
+        ]
+      ]
+    },
+    {
+      "scene": 1,
+      "localSeconds": 2.5,
+      "absoluteSeconds": 2.5,
+      "file": "s01-02.png",
+      "textBounds": [
+        [
+          "INFRASTRUCTURE",
+          [
+            758,
+            124,
+            958,
+            140
+          ]
+        ],
+        [
+          "RAILWAY MILESTONE",
+          [
+            84,
+            294,
+            367,
+            316
+          ]
+        ],
+        [
+          "Sikkim\u2019s first",
+          [
+            82,
+            392,
+            623,
+            460
+          ]
+        ],
+        [
+          "railway link",
+          [
+            82,
+            489,
+            556,
+            573
+          ]
+        ]
+      ]
+    },
+    {
+      "scene": 1,
+      "localSeconds": 5.0,
+      "absoluteSeconds": 5.0,
+      "file": "s01-03.png",
+      "textBounds": [
+        [
+          "13/14",
+          [
+            364,
+            1195,
+            716,
+            1315
+          ]
+        ],
+        [
+          "Tunnel excavations complete",
+          [
+            268,
+            1361,
+            812,
+            1399
+          ]
+        ],
+        [
+          "INFRASTRUCTURE",
+          [
+            758,
+            124,
+            958,
+            140
+          ]
+        ],
+        [
+          "RAILWAY MILESTONE",
+          [
+            84,
+            294,
+            367,
+            316
+          ]
+        ],
+        [
+          "Sikkim\u2019s first",
+          [
+            82,
+            392,
+            623,
+            460
+          ]
+        ],
+        [
+          "railway link",
+          [
+            82,
+            489,
+            556,
+            573
+          ]
+        ]
+      ]
+    },
+    {
+      "scene": 1,
+      "localSeconds": 9.85,
+      "absoluteSeconds": 9.85,
+      "file": "s01-04.png",
+      "textBounds": [
+        [
+          "14/14",
+          [
+            362,
+            1195,
+            718,
+            1315
+          ]
+        ],
+        [
+          "Tunnel excavations complete",
+          [
+            268,
+            1361,
+            812,
+            1399
+          ]
+        ],
+        [
+          "INFRASTRUCTURE",
+          [
+            758,
+            124,
+            958,
+            140
+          ]
+        ],
+        [
+          "RAILWAY MILESTONE",
+          [
+            84,
+            294,
+            367,
+            316
+          ]
+        ],
+        [
+          "Sikkim\u2019s first",
+          [
+            82,
+            392,
+            623,
+            460
+          ]
+        ],
+        [
+          "railway link",
+          [
+            82,
+            489,
+            556,
+            573
+          ]
+        ]
+      ]
+    },
+    {
+      "scene": 2,
+      "localSeconds": 0.0,
+      "absoluteSeconds": 10.0,
+      "file": "s02-01.png",
+      "textBounds": [
+        [
+          "45 km",
+          [
+            388,
+            662,
+            692,
+            736
+          ]
+        ],
+        [
+          "INFRASTRUCTURE",
+          [
+            758,
+            136,
+            958,
+            152
+          ]
+        ],
+        [
+          "HIMALAYAN ENGINEERING",
+          [
+            84,
+            307,
+            434,
+            327
+          ]
+        ],
+        [
+          "Through the",
+          [
+            82,
+            397,
+            597,
+            479
+          ]
+        ]
+      ]
+    },
+    {
+      "scene": 2,
+      "localSeconds": 2.5,
+      "absoluteSeconds": 12.5,
+      "file": "s02-02.png",
+      "textBounds": [
+        [
+          "45 km",
+          [
+            388,
+            650,
+            692,
+            724
+          ]
+        ],
+        [
+          "74%",
+          [
+            176,
+            1187,
+            394,
+            1261
+          ]
+        ],
+        [
+          "Underground",
+          [
+            174,
+            1305,
+            396,
+            1339
+          ]
+        ],
+        [
+          "INFRASTRUCTURE",
+          [
+            758,
+            124,
+            958,
+            140
+          ]
+        ],
+        [
+          "HIMALAYAN ENGINEERING",
+          [
+            84,
+            295,
+            434,
+            315
+          ]
+        ],
+        [
+          "Through the",
+          [
+            82,
+            385,
+            597,
+            467
+          ]
+        ],
+        [
+          "mountains",
+          [
+            82,
+            498,
+            527,
+            564
+          ]
+        ]
+      ]
+    },
+    {
+      "scene": 2,
+      "localSeconds": 5.0,
+      "absoluteSeconds": 15.0,
+      "file": "s02-03.png",
+      "textBounds": [
+        [
+          "45 km",
+          [
+            388,
+            650,
+            692,
+            724
+          ]
+        ],
+        [
+          "86%",
+          [
+            170,
+            1187,
+            400,
+            1261
+          ]
+        ],
+        [
+          "Underground",
+          [
+            174,
+            1303,
+            396,
+            1337
+          ]
+        ],
+        [
+          "12",
+          [
+            742,
+            1188,
+            848,
+            1261
+          ]
+        ],
+        [
+          "Bridges",
+          [
+            731,
+            1314,
+            859,
+            1350
+          ]
+        ],
+        [
+          "INFRASTRUCTURE",
+          [
+            758,
+            124,
+            958,
+            140
+          ]
+        ],
+        [
+          "HIMALAYAN ENGINEERING",
+          [
+            84,
+            295,
+            434,
+            315
+          ]
+        ],
+        [
+          "Through the",
+          [
+            82,
+            385,
+            597,
+            467
+          ]
+        ],
+        [
+          "mountains",
+          [
+            82,
+            498,
+            527,
+            564
+          ]
+        ]
+      ]
+    },
+    {
+      "scene": 2,
+      "localSeconds": 7.85,
+      "absoluteSeconds": 17.85,
+      "file": "s02-04.png",
+      "textBounds": [
+        [
+          "45 km",
+          [
+            388,
+            650,
+            692,
+            724
+          ]
+        ],
+        [
+          "86%",
+          [
+            170,
+            1187,
+            400,
+            1261
+          ]
+        ],
+        [
+          "Underground",
+          [
+            174,
+            1303,
+            396,
+            1337
+          ]
+        ],
+        [
+          "23",
+          [
+            732,
+            1187,
+            858,
+            1261
+          ]
+        ],
+        [
+          "Bridges",
+          [
+            731,
+            1302,
+            859,
+            1338
+          ]
+        ],
+        [
+          "INFRASTRUCTURE",
+          [
+            758,
+            124,
+            958,
+            140
+          ]
+        ],
+        [
+          "HIMALAYAN ENGINEERING",
+          [
+            84,
+            295,
+            434,
+            315
+          ]
+        ],
+        [
+          "Through the",
+          [
+            82,
+            385,
+            597,
+            467
+          ]
+        ],
+        [
+          "mountains",
+          [
+            82,
+            498,
+            527,
+            564
+          ]
+        ]
+      ]
+    },
+    {
+      "scene": 3,
+      "localSeconds": 0.0,
+      "absoluteSeconds": 18.0,
+      "file": "s03-01.png",
+      "textBounds": [
+        [
+          "INFRASTRUCTURE",
+          [
+            758,
+            136,
+            958,
+            152
+          ]
+        ],
+        [
+          "FINAL BREAKTHROUGH",
+          [
+            84,
+            307,
+            395,
+            327
+          ]
+        ],
+        [
+          "The longest",
+          [
+            82,
+            397,
+            579,
+            479
+          ]
+        ]
+      ]
+    },
+    {
+      "scene": 3,
+      "localSeconds": 2.5,
+      "absoluteSeconds": 20.5,
+      "file": "s03-02.png",
+      "textBounds": [
+        [
+          "5.3 km",
+          [
+            356,
+            655,
+            724,
+            739
+          ]
+        ],
+        [
+          "Tunnel No. 10",
+          [
+            427,
+            777,
+            653,
+            803
+          ]
+        ],
+        [
+          "INFRASTRUCTURE",
+          [
+            758,
+            124,
+            958,
+            140
+          ]
+        ],
+        [
+          "FINAL BREAKTHROUGH",
+          [
+            84,
+            295,
+            395,
+            315
+          ]
+        ],
+        [
+          "The longest",
+          [
+            82,
+            385,
+            579,
+            467
+          ]
+        ],
+        [
+          "tunnel",
+          [
+            82,
+            499,
+            349,
+            563
+          ]
+        ]
+      ]
+    },
+    {
+      "scene": 3,
+      "localSeconds": 5.0,
+      "absoluteSeconds": 23.0,
+      "file": "s03-03.png",
+      "textBounds": [
+        [
+          "5.3 km",
+          [
+            356,
+            655,
+            724,
+            739
+          ]
+        ],
+        [
+          "Tunnel No. 10",
+          [
+            427,
+            777,
+            653,
+            803
+          ]
+        ],
+        [
+          "Both ends",
+          [
+            174,
+            1250,
+            366,
+            1280
+          ]
+        ],
+        [
+          "2 access tunnels",
+          [
+            611,
+            1251,
+            909,
+            1279
+          ]
+        ],
+        [
+          "INFRASTRUCTURE",
+          [
+            758,
+            124,
+            958,
+            140
+          ]
+        ],
+        [
+          "FINAL BREAKTHROUGH",
+          [
+            84,
+            295,
+            395,
+            315
+          ]
+        ],
+        [
+          "The longest",
+          [
+            82,
+            385,
+            579,
+            467
+          ]
+        ],
+        [
+          "tunnel",
+          [
+            82,
+            499,
+            349,
+            563
+          ]
+        ]
+      ]
+    },
+    {
+      "scene": 3,
+      "localSeconds": 8.85,
+      "absoluteSeconds": 26.85,
+      "file": "s03-04.png",
+      "textBounds": [
+        [
+          "5.3 km",
+          [
+            356,
+            655,
+            724,
+            739
+          ]
+        ],
+        [
+          "Tunnel No. 10",
+          [
+            427,
+            777,
+            653,
+            803
+          ]
+        ],
+        [
+          "Both ends",
+          [
+            174,
+            1250,
+            366,
+            1280
+          ]
+        ],
+        [
+          "2 access tunnels",
+          [
+            611,
+            1251,
+            909,
+            1279
+          ]
+        ],
+        [
+          "Excavation breakthrough",
+          [
+            284,
+            1359,
+            796,
+            1401
+          ]
+        ],
+        [
+          "INFRASTRUCTURE",
+          [
+            758,
+            124,
+            958,
+            140
+          ]
+        ],
+        [
+          "FINAL BREAKTHROUGH",
+          [
+            84,
+            295,
+            395,
+            315
+          ]
+        ],
+        [
+          "The longest",
+          [
+            82,
+            385,
+            579,
+            467
+          ]
+        ],
+        [
+          "tunnel",
+          [
+            82,
+            499,
+            349,
+            563
+          ]
+        ]
+      ]
+    },
+    {
+      "scene": 4,
+      "localSeconds": 0.0,
+      "absoluteSeconds": 27.0,
+      "file": "s04-01.png",
+      "textBounds": [
+        [
+          "INFRASTRUCTURE",
+          [
+            758,
+            136,
+            958,
+            152
+          ]
+        ],
+        [
+          "PROJECT INVESTMENT",
+          [
+            84,
+            306,
+            393,
+            328
+          ]
+        ],
+        [
+          "Building at",
+          [
+            82,
+            396,
+            526,
+            480
+          ]
+        ]
+      ]
+    },
+    {
+      "scene": 4,
+      "localSeconds": 2.5,
+      "absoluteSeconds": 29.5,
+      "file": "s04-02.png",
+      "textBounds": [
+        [
+          "Estimated project cost",
+          [
+            348,
+            664,
+            732,
+            700
+          ]
+        ],
+        [
+          "\u20b910,703",
+          [
+            282,
+            792,
+            798,
+            918
+          ]
+        ],
+        [
+          "crore",
+          [
+            471,
+            960,
+            609,
+            988
+          ]
+        ],
+        [
+          "INFRASTRUCTURE",
+          [
+            758,
+            124,
+            958,
+            140
+          ]
+        ],
+        [
+          "PROJECT INVESTMENT",
+          [
+            84,
+            294,
+            393,
+            316
+          ]
+        ],
+        [
+          "Building at",
+          [
+            82,
+            384,
+            526,
+            468
+          ]
+        ],
+        [
+          "a massive scale",
+          [
+            82,
+            498,
+            746,
+            564
+          ]
+        ]
+      ]
+    },
+    {
+      "scene": 4,
+      "localSeconds": 5.0,
+      "absoluteSeconds": 32.0,
+      "file": "s04-03.png",
+      "textBounds": [
+        [
+          "Estimated project cost",
+          [
+            348,
+            664,
+            732,
+            700
+          ]
+        ],
+        [
+          "\u20b911,000+",
+          [
+            242,
+            792,
+            838,
+            918
+          ]
+        ],
+        [
+          "crore",
+          [
+            471,
+            960,
+            609,
+            988
+          ]
+        ],
+        [
+          "\u2248 US$1.3 billion",
+          [
+            254,
+            1134,
+            826,
+            1206
+          ]
+        ],
+        [
+          "INFRASTRUCTURE",
+          [
+            758,
+            124,
+            958,
+            140
+          ]
+        ],
+        [
+          "PROJECT INVESTMENT",
+          [
+            84,
+            294,
+            393,
+            316
+          ]
+        ],
+        [
+          "Building at",
+          [
+            82,
+            384,
+            526,
+            468
+          ]
+        ],
+        [
+          "a massive scale",
+          [
+            82,
+            498,
+            746,
+            564
+          ]
+        ]
+      ]
+    },
+    {
+      "scene": 4,
+      "localSeconds": 7.85,
+      "absoluteSeconds": 34.85,
+      "file": "s04-04.png",
+      "textBounds": [
+        [
+          "Estimated project cost",
+          [
+            348,
+            664,
+            732,
+            700
+          ]
+        ],
+        [
+          "\u20b911,000+",
+          [
+            242,
+            792,
+            838,
+            918
+          ]
+        ],
+        [
+          "crore",
+          [
+            471,
+            960,
+            609,
+            988
+          ]
+        ],
+        [
+          "\u2248 US$1.3 billion",
+          [
+            254,
+            1134,
+            826,
+            1206
+          ]
+        ],
+        [
+          "INFRASTRUCTURE",
+          [
+            758,
+            124,
+            958,
+            140
+          ]
+        ],
+        [
+          "PROJECT INVESTMENT",
+          [
+            84,
+            294,
+            393,
+            316
+          ]
+        ],
+        [
+          "Building at",
+          [
+            82,
+            384,
+            526,
+            468
+          ]
+        ],
+        [
+          "a massive scale",
+          [
+            82,
+            498,
+            746,
+            564
+          ]
+        ]
+      ]
+    },
+    {
+      "scene": 5,
+      "localSeconds": 0.0,
+      "absoluteSeconds": 35.0,
+      "file": "s05-01.png",
+      "textBounds": [
+        [
+          "N",
+          [
+            970,
+            600,
+            986,
+            616
+          ]
+        ],
+        [
+          "INFRASTRUCTURE",
+          [
+            758,
+            136,
+            958,
+            152
+          ]
+        ],
+        [
+          "CONNECTING SIKKIM",
+          [
+            84,
+            306,
+            368,
+            328
+          ]
+        ],
+        [
+          "From Sivok",
+          [
+            82,
+            404,
+            548,
+            472
+          ]
+        ]
+      ]
+    },
+    {
+      "scene": 5,
+      "localSeconds": 2.5,
+      "absoluteSeconds": 37.5,
+      "file": "s05-02.png",
+      "textBounds": [
+        [
+          "SIKKIM",
+          [
+            158,
+            674,
+            282,
+            700
+          ]
+        ],
+        [
+          "WEST BENGAL",
+          [
+            128,
+            1468,
+            352,
+            1492
+          ]
+        ],
+        [
+          "Sivok",
+          [
+            710,
+            1366,
+            802,
+            1394
+          ]
+        ],
+        [
+          "Existing rail junction",
+          [
+            710,
+            1412,
+            930,
+            1435
+          ]
+        ],
+        [
+          "Approximate rail connection",
+          [
+            309,
+            1556,
+            671,
+            1584
+          ]
+        ],
+        [
+          "N",
+          [
+            970,
+            588,
+            986,
+            604
+          ]
+        ],
+        [
+          "10 km",
+          [
+            852,
+            1444,
+            913,
+            1460
+          ]
+        ],
+        [
+          "Teesta River",
+          [
+            140,
+            1528,
+            264,
+            1546
+          ]
+        ],
+        [
+          "INFRASTRUCTURE",
+          [
+            758,
+            124,
+            958,
+            140
+          ]
+        ],
+        [
+          "CONNECTING SIKKIM",
+          [
+            84,
+            294,
+            368,
+            316
+          ]
+        ],
+        [
+          "From Sivok",
+          [
+            82,
+            392,
+            548,
+            460
+          ]
+        ],
+        [
+          "to Rangpo",
+          [
+            82,
+            490,
+            507,
+            572
+          ]
+        ]
+      ]
+    },
+    {
+      "scene": 5,
+      "localSeconds": 5.0,
+      "absoluteSeconds": 40.0,
+      "file": "s05-03.png",
+      "textBounds": [
+        [
+          "SIKKIM",
+          [
+            158,
+            674,
+            282,
+            700
+          ]
+        ],
+        [
+          "WEST BENGAL",
+          [
+            128,
+            1468,
+            352,
+            1492
+          ]
+        ],
+        [
+          "Sivok",
+          [
+            710,
+            1366,
+            802,
+            1394
+          ]
+        ],
+        [
+          "Existing rail junction",
+          [
+            710,
+            1408,
+            930,
+            1432
+          ]
+        ],
+        [
+          "Riyang",
+          [
+            84,
+            1172,
+            198,
+            1208
+          ]
+        ],
+        [
+          "14.4 km",
+          [
+            84,
+            1222,
+            169,
+            1238
+          ]
+        ],
+        [
+          "Teesta Bazaar",
+          [
+            710,
+            1088,
+            945,
+            1112
+          ]
+        ],
+        [
+          "21.0 km \u00b7 underground halt",
+          [
+            710,
+            1129,
+            1003,
+            1151
+          ]
+        ],
+        [
+          "Melli",
+          [
+            84,
+            936,
+            164,
+            964
+          ]
+        ],
+        [
+          "26.8 km",
+          [
+            84,
+            982,
+            172,
+            998
+          ]
+        ],
+        [
+          "Approximate rail connection",
+          [
+            309,
+            1556,
+            671,
+            1584
+          ]
+        ],
+        [
+          "N",
+          [
+            970,
+            588,
+            986,
+            604
+          ]
+        ],
+        [
+          "10 km",
+          [
+            852,
+            1444,
+            913,
+            1460
+          ]
+        ],
+        [
+          "Teesta River",
+          [
+            140,
+            1528,
+            264,
+            1546
+          ]
+        ],
+        [
+          "INFRASTRUCTURE",
+          [
+            758,
+            124,
+            958,
+            140
+          ]
+        ],
+        [
+          "CONNECTING SIKKIM",
+          [
+            84,
+            294,
+            368,
+            316
+          ]
+        ],
+        [
+          "From Sivok",
+          [
+            82,
+            392,
+            548,
+            460
+          ]
+        ],
+        [
+          "to Rangpo",
+          [
+            82,
+            490,
+            507,
+            572
+          ]
+        ]
+      ]
+    },
+    {
+      "scene": 5,
+      "localSeconds": 7.85,
+      "absoluteSeconds": 42.85,
+      "file": "s05-04.png",
+      "textBounds": [
+        [
+          "SIKKIM",
+          [
+            158,
+            674,
+            282,
+            700
+          ]
+        ],
+        [
+          "WEST BENGAL",
+          [
+            128,
+            1468,
+            352,
+            1492
+          ]
+        ],
+        [
+          "Sivok",
+          [
+            710,
+            1366,
+            802,
+            1394
+          ]
+        ],
+        [
+          "Existing rail junction",
+          [
+            710,
+            1408,
+            930,
+            1432
+          ]
+        ],
+        [
+          "Riyang",
+          [
+            84,
+            1172,
+            198,
+            1208
+          ]
+        ],
+        [
+          "14.4 km",
+          [
+            84,
+            1222,
+            169,
+            1238
+          ]
+        ],
+        [
+          "Teesta Bazaar",
+          [
+            710,
+            1088,
+            945,
+            1112
+          ]
+        ],
+        [
+          "21.0 km \u00b7 underground halt",
+          [
+            710,
+            1129,
+            1003,
+            1151
+          ]
+        ],
+        [
+          "Melli",
+          [
+            84,
+            936,
+            164,
+            964
+          ]
+        ],
+        [
+          "26.8 km",
+          [
+            84,
+            982,
+            172,
+            998
+          ]
+        ],
+        [
+          "Rangpo",
+          [
+            710,
+            708,
+            837,
+            742
+          ]
+        ],
+        [
+          "44.4 km",
+          [
+            710,
+            756,
+            801,
+            774
+          ]
+        ],
+        [
+          "Approximate rail connection",
+          [
+            309,
+            1556,
+            671,
+            1584
+          ]
+        ],
+        [
+          "N",
+          [
+            970,
+            588,
+            986,
+            604
+          ]
+        ],
+        [
+          "10 km",
+          [
+            852,
+            1444,
+            913,
+            1460
+          ]
+        ],
+        [
+          "Teesta River",
+          [
+            140,
+            1528,
+            264,
+            1546
+          ]
+        ],
+        [
+          "INFRASTRUCTURE",
+          [
+            758,
+            124,
+            958,
+            140
+          ]
+        ],
+        [
+          "CONNECTING SIKKIM",
+          [
+            84,
+            294,
+            368,
+            316
+          ]
+        ],
+        [
+          "From Sivok",
+          [
+            82,
+            392,
+            548,
+            460
+          ]
+        ],
+        [
+          "to Rangpo",
+          [
+            82,
+            490,
+            507,
+            572
+          ]
+        ]
+      ]
+    },
+    {
+      "scene": 6,
+      "localSeconds": 0.0,
+      "absoluteSeconds": 43.0,
+      "file": "s06-01.png",
+      "textBounds": [
+        [
+          "INFRASTRUCTURE",
+          [
+            758,
+            136,
+            958,
+            152
+          ]
+        ],
+        [
+          "THE ROAD AHEAD",
+          [
+            84,
+            307,
+            322,
+            327
+          ]
+        ],
+        [
+          "Closer to",
+          [
+            82,
+            406,
+            460,
+            470
+          ]
+        ]
+      ]
+    },
+    {
+      "scene": 6,
+      "localSeconds": 2.5,
+      "absoluteSeconds": 45.5,
+      "file": "s06-02.png",
+      "textBounds": [
+        [
+          "Tunnel lining",
+          [
+            103,
+            777,
+            285,
+            807
+          ]
+        ],
+        [
+          "Track laying",
+          [
+            453,
+            777,
+            627,
+            807
+          ]
+        ],
+        [
+          "Safety systems",
+          [
+            776,
+            777,
+            996,
+            807
+          ]
+        ],
+        [
+          "INFRASTRUCTURE",
+          [
+            758,
+            124,
+            958,
+            140
+          ]
+        ],
+        [
+          "THE ROAD AHEAD",
+          [
+            84,
+            295,
+            322,
+            315
+          ]
+        ],
+        [
+          "Closer to",
+          [
+            82,
+            394,
+            460,
+            458
+          ]
+        ],
+        [
+          "connection",
+          [
+            82,
+            498,
+            555,
+            564
+          ]
+        ]
+      ]
+    },
+    {
+      "scene": 6,
+      "localSeconds": 5.0,
+      "absoluteSeconds": 48.0,
+      "file": "s06-03.png",
+      "textBounds": [
+        [
+          "Tunnel lining",
+          [
+            103,
+            777,
+            285,
+            807
+          ]
+        ],
+        [
+          "Track laying",
+          [
+            453,
+            777,
+            627,
+            807
+          ]
+        ],
+        [
+          "Safety systems",
+          [
+            776,
+            777,
+            996,
+            807
+          ]
+        ],
+        [
+          "INFRASTRUCTURE",
+          [
+            758,
+            124,
+            958,
+            140
+          ]
+        ],
+        [
+          "THE ROAD AHEAD",
+          [
+            84,
+            295,
+            322,
+            315
+          ]
+        ],
+        [
+          "Closer to",
+          [
+            82,
+            394,
+            460,
+            458
+          ]
+        ],
+        [
+          "connection",
+          [
+            82,
+            498,
+            555,
+            564
+          ]
+        ]
+      ]
+    },
+    {
+      "scene": 6,
+      "localSeconds": 9.85,
+      "absoluteSeconds": 52.85,
+      "file": "s06-04.png",
+      "textBounds": [
+        [
+          "Tunnel lining",
+          [
+            103,
+            777,
+            285,
+            807
+          ]
+        ],
+        [
+          "Track laying",
+          [
+            453,
+            777,
+            627,
+            807
+          ]
+        ],
+        [
+          "Safety systems",
+          [
+            776,
+            777,
+            996,
+            807
+          ]
+        ],
+        [
+          "People \u00b7 Goods \u00b7 Tourism",
+          [
+            284,
+            1429,
+            796,
+            1471
+          ]
+        ],
+        [
+          "INFRASTRUCTURE",
+          [
+            758,
+            124,
+            958,
+            140
+          ]
+        ],
+        [
+          "THE ROAD AHEAD",
+          [
+            84,
+            295,
+            322,
+            315
+          ]
+        ],
+        [
+          "Closer to",
+          [
+            82,
+            394,
+            460,
+            458
+          ]
+        ],
+        [
+          "connection",
+          [
+            82,
+            498,
+            555,
+            564
+          ]
+        ]
+      ]
+    }
+  ],
+  "revision": "V3",
+  "allSourceTextBoundsChecked": 3180,
+  "mapStatesChecked": 480,
+  "decodedFrames": 3180,
+  "fps": 60,
+  "duration": 53,
+  "consecutivePTS": true,
+  "ptsStep": 256,
+  "timeBase": "1/15360",
+  "audio": false,
+  "videoSHA256": "88361f3aff49b24f4800ab6b00ed4c41f8abb5dc90a13e48804f5d090b36d50c",
+  "mapCheckSHA256": "a732158cbb7ac5884a39c4f1d4063a27e98c7e296474001cff17d668038ec982",
+  "limitations": "Provisional hard cuts and estimated captions, no audio or final cue timing; map generalized with station-to-station links, exact surveyed alignment and official PDF image unavailable; map rights and Teesta Bazaar station coordinate pending. Text bounds checked all frames, representative map visually inspected, not exhaustive graphic overlap QA."
+}

@@ -1,0 +1,5 @@
+# BM-008 storyboard V3 motion review
+
+V2 renderer and approved narration retained, map scene replaced at source. Full Sikkim outline, local equirectangular camera zoom, north arrow, scale, Teesta river and station chainages. Generalized WDBII river geometry from Basemap intermediate-resolution dataset; simplified regional boundaries and Mapcarta/OSM points retained from documented sources. Teesta Bazaar point is town proxy. Station links are approximate, not the exact track geometry. Official system map text retrieved, screenshot attempts failed. No invented precise alignment or terrain relief. Verify map rights and official geographic comparison before publication.
+
+Run `python render.py` for storyboard gallery and `python render_video.py` for native 60fps silent preview (FFmpeg required, Inter fallback fonts, Pillow and CairoSVG). All 3180 source states checked for text bounds and mutual text overlaps; 3180 decoded frames and continuous PTS verified. Representative map frames inspected. No actual narration/audio or acoustic timing yet; scene cuts and captions provisional. Do not treat this review as a final render.
