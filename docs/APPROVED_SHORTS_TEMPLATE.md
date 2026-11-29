@@ -2,6 +2,8 @@
 
 Owner approved V6 on 23 Nov and BM-003 Revision 5 open-canvas direction on 24 Nov. Later owner instructions through 27 Nov take precedence. This page is the current visual authority; [brand](BRAND.md) defines protected artwork/colors/fonts; [thumbnail/export](THUMBNAIL_AND_EXPORT_DIRECTION.md) defines covers. All pre-V6 studies and old episode revisions remain historical, not current defaults.
 
+**International currency and number presentation (owner approved 29 November 2026; BM-008 onward):** Follow [the canonical currency and number standard](CURRENCY_AND_NUMBER_STANDARD.md). For monetary-led scenes show dominant original INR and secondary approximate USD in separate clear lanes. Numeric captions retain actual spoken acoustic spans. Verify animated figure endpoints and text clearance; non-monetary counts default to international units.
+
 ## Fixed chrome and captions
 
 - Exact approved BM avatar, unchanged SVG; upper right topic-only contrasting pill, uppercase Manrope Medium. Sora display and Manrope SemiBold reading; fallback must be disclosed, not a new brand approval.

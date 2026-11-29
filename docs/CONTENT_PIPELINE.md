@@ -6,6 +6,8 @@
 
 Every candidate receives one permanent sequential ID-###, a distinct storyKey, topicKey, actual event date, source date, primary source, aliases and dedicated research sheet. Assign lowest unused BM-### only when the owner selects it; legacy BM-#### aliases are read-only. Never reuse IDs or delete old items. For a related but distinct event link relatedIds and explain distinguishingUpdate. Check all stages, canonical source URLs, title/aliases and actual research, not just matching words.
 
+**International currency and number presentation (owner approved 29 November 2026; BM-008 onward):** Follow [the canonical currency and number standard](CURRENCY_AND_NUMBER_STANDARD.md). Preserve original amounts, verify dated FX evidence before scripting, and use internationally familiar non-monetary numbers. Review conversion and qualifiers in the claim ledger; do not alter previous releases.
+
 ## Freshness-first research
 
 Start at the current IST calendar date. Check actual event date separately from reporting date; a republication is not a new event. If today's verified candidates are insufficiently compelling widen to yesterday, then earlier dates (seven days by default; older only with explicit justification). Prefer verified substantive achievement, measurable stakes, original primary sources, meaningful visual potential and clear planned/deployed distinctions. Register only distinct verified ideas; explain the widened search. Present the actual evidence and news hook, not a rendering plan.

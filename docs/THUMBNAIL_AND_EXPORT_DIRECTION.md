@@ -31,6 +31,8 @@
 
 **Owner approved, 24 November 2026.** Final thumbnails are purpose-built editorial composites, not a randomly selected still or a single scene statistic. The owner subsequently accepted the actual BM-0003 custom cover and agreed to programmatic composition as the default. Future individual covers remain reviewable.
 
+**International currency and number presentation (owner approved 29 November 2026; BM-008 onward):** Follow [the canonical currency and number standard](CURRENCY_AND_NUMBER_STANDARD.md). Use a single concise rounded USD figure for monetary-led thumbnails by default; retain INR for domestic-price stories and do not crowd the cover with dual denominations.
+
 ## Thumbnail design rules
 
 **Default implementation:** programmatically compose typography, verified logos, maps and brand assets (e.g. Python/Pillow or vector/Remotion rendering). Generated imagery is optional for suitable story subjects, never a substitute for accurate text, geography or authentic marks. Store reproducible source; deliver final PNG.

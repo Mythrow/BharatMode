@@ -2,6 +2,8 @@
 
 Follow [editorial gates](CONTENT_PIPELINE.md), [approved visual rules](APPROVED_SHORTS_TEMPLATE.md), [recovery contract](PRODUCTION_REPRODUCIBILITY.md), [media rights](MEDIA_RIGHTS_PIPELINE.md), [thumbnail/export](THUMBNAIL_AND_EXPORT_DIRECTION.md), [publishing](PUBLISHING_PAGE.md).
 
+**International currency and number presentation (owner approved 29 November 2026; BM-008 onward):** Follow [the canonical currency and number standard](CURRENCY_AND_NUMBER_STANDARD.md). Verify FX evidence before approving narration. Speak original INR plus approximate USD when pacing allows; otherwise narrate INR and show the USD equivalent visually. Work Mode must follow the exact approved script and may not add conversions.
+
 ## Responsibilities
 
 Work Mode is audio-only: pinned Qwen3-TTS 1.7B Base, approved original reference WAV with SHA-256 validation, exact script per scene, offline ASR/pronunciation QA and real WhisperX word alignment. Never task Work with video/graphics/mix placement/encoding. Main ChatGPT conversation owns actual story-specific visuals, approved V6 compositing, music placement and mix, captions, encoding, review and direct media delivery. Do not ask the owner to run code locally.
