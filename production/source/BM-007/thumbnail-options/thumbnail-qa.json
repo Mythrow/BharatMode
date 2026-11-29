@@ -1,0 +1,214 @@
+{
+  "options": [
+    {
+      "option": "A",
+      "filename": "BM-007-thumbnail-A.png",
+      "sha256": "cf15cb5adc64e6543183e5337705df4cfb37665ef9c9802b2dfe2b8de460ff91",
+      "resolution": [
+        1080,
+        1920
+      ],
+      "headerCenterY": 153,
+      "textBounds": [
+        [
+          "BHARAT MODE",
+          [
+            229,
+            141,
+            466,
+            165
+          ]
+        ],
+        [
+          "INDIAN NAVY",
+          [
+            80,
+            302,
+            328,
+            329
+          ]
+        ],
+        [
+          "7 Homegrown",
+          [
+            80,
+            406,
+            934,
+            525
+          ]
+        ],
+        [
+          "Stealth",
+          [
+            80,
+            562,
+            615,
+            678
+          ]
+        ],
+        [
+          "Warships",
+          [
+            80,
+            710,
+            790,
+            861
+          ]
+        ],
+        [
+          "All 7 delivered",
+          [
+            247,
+            1517,
+            833,
+            1583
+          ]
+        ],
+        [
+          "PROJECT 17A",
+          [
+            425,
+            1657,
+            655,
+            1683
+          ]
+        ]
+      ]
+    },
+    {
+      "option": "B",
+      "filename": "BM-007-thumbnail-B.png",
+      "sha256": "fbe6078ec3fe25880bb8f0b63bc7de1481e704805a6f132fc052985d66b2cd4a",
+      "resolution": [
+        1080,
+        1920
+      ],
+      "headerCenterY": 153,
+      "textBounds": [
+        [
+          "BHARAT MODE",
+          [
+            229,
+            141,
+            466,
+            165
+          ]
+        ],
+        [
+          "India\u2019s",
+          [
+            310,
+            368,
+            769,
+            481
+          ]
+        ],
+        [
+          "Stealth Fleet",
+          [
+            151,
+            548,
+            929,
+            643
+          ]
+        ],
+        [
+          "7 of 7 delivered",
+          [
+            205,
+            1530,
+            875,
+            1600
+          ]
+        ],
+        [
+          "INDIAN NAVY",
+          [
+            420,
+            1677,
+            661,
+            1703
+          ]
+        ]
+      ]
+    },
+    {
+      "option": "C",
+      "filename": "BM-007-thumbnail-C.png",
+      "sha256": "9969b7c44712a4ae4ec136e693df9bbe1cdf4c9c067f3d07f5e2cb2ac151aa98",
+      "resolution": [
+        1080,
+        1920
+      ],
+      "headerCenterY": 153,
+      "textBounds": [
+        [
+          "BHARAT MODE",
+          [
+            229,
+            141,
+            466,
+            165
+          ]
+        ],
+        [
+          "INDIAN NAVY",
+          [
+            80,
+            302,
+            328,
+            329
+          ]
+        ],
+        [
+          "Built in",
+          [
+            80,
+            405,
+            594,
+            525
+          ]
+        ],
+        [
+          "India",
+          [
+            80,
+            567,
+            507,
+            707
+          ]
+        ],
+        [
+          "7 stealth frigates delivered",
+          [
+            80,
+            771,
+            810,
+            827
+          ]
+        ],
+        [
+          "75%",
+          [
+            352,
+            1446,
+            728,
+            1575
+          ]
+        ],
+        [
+          "Indigenous content",
+          [
+            256,
+            1637,
+            823,
+            1697
+          ]
+        ]
+      ]
+    }
+  ],
+  "fonts": "Inter fallback",
+  "artwork": "Existing V8 conceptual frigate renderer; not authentic photograph",
+  "videoSha256": "e28a16243b4d9c377b02f7231bd34de362a6a1672f0bfecae202b46667ed7137"
+}

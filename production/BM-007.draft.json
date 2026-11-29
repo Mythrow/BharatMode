@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "status": "narrated_preview_v8_review_pending_owner",
+  "status": "video_v8_owner_approved_thumbnail_selection_pending",
   "ideaId": "ID-013",
   "productionCode": "BM-007",
   "storyPath": "stories/vindhyagiri-project-17a-delivery.json",
@@ -77,7 +77,9 @@
       "production/source/BM-007/narrated-v8/src/v8-qa.json",
       "production/source/BM-007/narrated-v8/src/render_storyboard.py",
       "production/source/BM-007/narrated-v8/README.md",
-      "production/source/BM-007/narrated-v8/render-v8.sh"
+      "production/source/BM-007/narrated-v8/render-v8.sh",
+      "production/source/BM-007/thumbnail-options/thumbnail.py",
+      "production/source/BM-007/thumbnail-options/thumbnail-qa.json"
     ],
     "privateBundle": {
       "filename": "BM-007-storyboard-source-v5.zip",
@@ -365,6 +367,12 @@
         "gate": "script",
         "date": "2026-11-28",
         "evidence": "Owner approved Scene 2 full-load plain language version and requested visual storyboard"
+      },
+      {
+        "gate": "narrated video V8 creative approval",
+        "date": "2026-11-29",
+        "evidence": "Owner: Yes it looks good now, its approved. Show my thumbnail options now",
+        "sha256": "e28a16243b4d9c377b02f7231bd34de362a6a1672f0bfecae202b46667ed7137"
       }
     ],
     "storyboardChecks": {
@@ -384,11 +392,11 @@
       "limitations": "Only scene 3 rerendered as silent motion review. Map source/rights pending; provisional captions."
     },
     "pending": [
-      "Owner narrated-preview review and listening QA; Scene 3 replacement independent ASR and Scene 6 low-confidence word alignment review",
+      "Independent listening QA; Scene 3 replacement independent ASR and Scene 6 low-confidence word alignment review",
       "Map upstream provenance/rights verification and official map comparison",
       "Music and font rights; device/phone playback QA",
       "Final manifest and repository validation",
-      "Final video and thumbnail approval and publication authorization"
+      "Thumbnail approval and publication authorization"
     ]
   },
   "output": null,
@@ -1051,7 +1059,9 @@
     "sceneCheckLibraryId": "libfile_953d63d1afc881919cb9a0e149c35b5d",
     "transitionCheckLibraryId": "libfile_9624629990c481919d10bac4e521116b",
     "sourcePath": "production/source/BM-007/narrated-v8/",
-    "approved": false
+    "approved": true,
+    "approvalEvidence": "Owner: Yes it looks good now, its approved. Show my thumbnail options now",
+    "approvedOn": "2026-11-29"
   },
   "narratedPreviewHistory": [
     {
@@ -1408,5 +1418,227 @@
       "approved": false,
       "ownerFeedback": "Rejected: glitchy MSME icons, boxed background designs, disappearing map headline, peach caption highlight."
     }
-  ]
+  ],
+  "thumbnailReview": {
+    "status": "owner_selection_pending",
+    "recommended": "A",
+    "options": [
+      {
+        "option": "A",
+        "filename": "BM-007-thumbnail-A.png",
+        "sha256": "cf15cb5adc64e6543183e5337705df4cfb37665ef9c9802b2dfe2b8de460ff91",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "headerCenterY": 153,
+        "textBounds": [
+          [
+            "BHARAT MODE",
+            [
+              229,
+              141,
+              466,
+              165
+            ]
+          ],
+          [
+            "INDIAN NAVY",
+            [
+              80,
+              302,
+              328,
+              329
+            ]
+          ],
+          [
+            "7 Homegrown",
+            [
+              80,
+              406,
+              934,
+              525
+            ]
+          ],
+          [
+            "Stealth",
+            [
+              80,
+              562,
+              615,
+              678
+            ]
+          ],
+          [
+            "Warships",
+            [
+              80,
+              710,
+              790,
+              861
+            ]
+          ],
+          [
+            "All 7 delivered",
+            [
+              247,
+              1517,
+              833,
+              1583
+            ]
+          ],
+          [
+            "PROJECT 17A",
+            [
+              425,
+              1657,
+              655,
+              1683
+            ]
+          ]
+        ],
+        "libraryId": "libfile_cc5fe4a06b1c8191a0664b05a9d09926",
+        "approved": false
+      },
+      {
+        "option": "B",
+        "filename": "BM-007-thumbnail-B.png",
+        "sha256": "fbe6078ec3fe25880bb8f0b63bc7de1481e704805a6f132fc052985d66b2cd4a",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "headerCenterY": 153,
+        "textBounds": [
+          [
+            "BHARAT MODE",
+            [
+              229,
+              141,
+              466,
+              165
+            ]
+          ],
+          [
+            "India’s",
+            [
+              310,
+              368,
+              769,
+              481
+            ]
+          ],
+          [
+            "Stealth Fleet",
+            [
+              151,
+              548,
+              929,
+              643
+            ]
+          ],
+          [
+            "7 of 7 delivered",
+            [
+              205,
+              1530,
+              875,
+              1600
+            ]
+          ],
+          [
+            "INDIAN NAVY",
+            [
+              420,
+              1677,
+              661,
+              1703
+            ]
+          ]
+        ],
+        "libraryId": "libfile_c5a7c4ceb73c819197d6d9002632dba3",
+        "approved": false
+      },
+      {
+        "option": "C",
+        "filename": "BM-007-thumbnail-C.png",
+        "sha256": "9969b7c44712a4ae4ec136e693df9bbe1cdf4c9c067f3d07f5e2cb2ac151aa98",
+        "resolution": [
+          1080,
+          1920
+        ],
+        "headerCenterY": 153,
+        "textBounds": [
+          [
+            "BHARAT MODE",
+            [
+              229,
+              141,
+              466,
+              165
+            ]
+          ],
+          [
+            "INDIAN NAVY",
+            [
+              80,
+              302,
+              328,
+              329
+            ]
+          ],
+          [
+            "Built in",
+            [
+              80,
+              405,
+              594,
+              525
+            ]
+          ],
+          [
+            "India",
+            [
+              80,
+              567,
+              507,
+              707
+            ]
+          ],
+          [
+            "7 stealth frigates delivered",
+            [
+              80,
+              771,
+              810,
+              827
+            ]
+          ],
+          [
+            "75%",
+            [
+              352,
+              1446,
+              728,
+              1575
+            ]
+          ],
+          [
+            "Indigenous content",
+            [
+              256,
+              1637,
+              823,
+              1697
+            ]
+          ]
+        ],
+        "libraryId": "libfile_168559359fa48191af4c9c4ad3fb6513",
+        "approved": false
+      }
+    ],
+    "sourcePath": "production/source/BM-007/thumbnail-options/",
+    "fonts": "Inter fallback",
+    "artwork": "Existing V8 conceptual frigate renderer; not authentic photograph"
+  }
 }
