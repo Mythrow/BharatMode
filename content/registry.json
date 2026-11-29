@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-11-29",
   "nextSequence": 17,
   "items": [
     {
@@ -473,10 +473,10 @@
         "https://thegenaimagazine.com/chariot-1-ai-indicshift-tokenizer-training-speech-guide",
         "https://www.business-standard.com/technology/artificial-intelligence/sarvam-hosting-china-ai-models-doesn-t-violate-india-ai-mission-meity-secy-126112501187_1.html"
       ],
-      "stage": "scheduled",
+      "stage": "published_owner_reported",
       "storyKey": "chariot-one-indigenous-ai-models-2026-11-25",
       "discoveredAt": "2026-11-26",
-      "updatedAt": "2026-11-27",
+      "updatedAt": "2026-11-29",
       "researchPath": "content/research/ID-009.md",
       "storyPath": "stories/chariot-one-indigenous-ai-models.json",
       "relatedIds": [],
@@ -503,6 +503,12 @@
           "from": "in_progress",
           "to": "scheduled",
           "note": "Owner confirmed BM-006 uploaded on 27 November and scheduled for 29 November 2026 at 10:00 AM IST. Record actual owner-reported state without inferring separate media/rights QA or manifest completion."
+        },
+        {
+          "at": "2026-11-29",
+          "from": "scheduled",
+          "to": "published_owner_reported",
+          "note": "Owner confirmed today's BM-006 Chariot-1 video went live on 29 November 2026. Actual public URL and independently verified publication date pending."
         }
       ],
       "productionSelectedAt": "2026-11-27",
@@ -511,7 +517,9 @@
       "scheduledAt": "2026-11-29",
       "scheduledReportedOn": "2026-11-27",
       "scheduleTime": "10:00",
-      "scheduleTimezone": "Asia/Kolkata"
+      "scheduleTimezone": "Asia/Kolkata",
+      "ownerConfirmedPublic": true,
+      "publicationReportedOn": "2026-11-29"
     },
     {
       "id": "ID-010",
@@ -642,7 +650,7 @@
       "productionCode": "BM-007",
       "slug": "vindhyagiri-project-17a-delivery",
       "title": "Indian Navy receives final Project 17A frigate Vindhyagiri",
-      "stage": "in_progress",
+      "stage": "scheduled",
       "priority": "high",
       "category": "defence",
       "storyKey": "project-17a-final-frigate-delivery-2026-11-27",
@@ -657,7 +665,7 @@
       "eventDate": "2026-11-27",
       "sourceDate": "2026-11-27",
       "discoveredAt": "2026-11-28",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "sourceUrls": [
         "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2342700&lang=2&reg=48",
         "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2342521&lang=1&reg=48",
@@ -688,9 +696,21 @@
           "from": "idea",
           "to": "in_progress",
           "note": "Owner selected first proposal on 28 November and requested a clearer, more exciting title understandable without knowing Project 17A. Proposed YouTube title: Indian Navy Gets 7th Homegrown Stealth Warship. Proceed to detailed story review; narration approval pending."
+        },
+        {
+          "at": "2026-11-29",
+          "from": "in_progress",
+          "to": "scheduled",
+          "note": "Owner confirmed BM-007 uploaded and scheduled for tomorrow, 30 November 2026 at 10 AM IST. Preserve remaining independent QA flags."
         }
       ],
-      "productionSelectedAt": "2026-11-28"
+      "productionSelectedAt": "2026-11-28",
+      "uploadConfirmedByOwner": true,
+      "uploadedAt": "2026-11-29",
+      "scheduledAt": "2026-11-30",
+      "scheduledReportedOn": "2026-11-29",
+      "scheduleTime": "10:00",
+      "scheduleTimezone": "Asia/Kolkata"
     },
     {
       "id": "ID-014",

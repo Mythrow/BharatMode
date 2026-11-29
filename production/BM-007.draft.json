@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "status": "owner_approved_media_upload_draft_pending_release_QA",
+  "status": "scheduled_owner_reported_remaining_QA_not_certified",
   "ideaId": "ID-013",
   "productionCode": "BM-007",
   "storyPath": "stories/vindhyagiri-project-17a-delivery.json",
@@ -1679,5 +1679,13 @@
     "proposedTimeIST": "10:00",
     "mediaByteIdentical": true,
     "publicationAuthorized": false
+  },
+  "ownerReleaseReport": {
+    "reportedOn": "2026-11-29",
+    "uploadedAt": "2026-11-29",
+    "scheduledAt": "2026-11-30",
+    "scheduleTime": "10:00",
+    "scheduleTimezone": "Asia/Kolkata",
+    "evidence": "Owner confirmed uploaded and scheduled for tomorrow 10 AM IST; independent release checks not inferred."
   }
 }
