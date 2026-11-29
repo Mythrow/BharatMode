@@ -839,10 +839,10 @@
     },
     {
       "id": "ID-017",
-      "productionCode": null,
+      "productionCode": "BM-008",
       "slug": "sivok-rangpo-all-tunnels-excavated",
       "title": "Indian Railways completes excavation of all 14 Sivok–Rangpo railway tunnels",
-      "stage": "idea",
+      "stage": "in_progress",
       "priority": "high",
       "category": "infrastructure",
       "storyKey": "sivok-rangpo-final-excavation-2026-11-27",
@@ -861,7 +861,11 @@
       "sourceUrls": [
         "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343068&lang=1&reg=3",
         "https://ipr.sikkim.gov.in/Home/News?slug=dc-pakyong-attends-breakthrough-ceremony-of-tunnel-no-10-at-mamkhola",
-        "https://economictimes.indiatimes.com/industry/transportation/railways/sikkim-railway-connectivity-indian-railways-completes-excavation-of-longest-tunnel-on-sivok-rangpo-line/articleshow/136248603.cms"
+        "https://economictimes.indiatimes.com/industry/transportation/railways/sikkim-railway-connectivity-indian-railways-completes-excavation-of-longest-tunnel-on-sivok-rangpo-line/articleshow/136248603.cms",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2231092&lang=2&reg=48",
+        "https://sansad.in/getFile/loksabhaquestions/annex/187/AU3059_BeUaft.pdf?source=pqals",
+        "https://nfrlyconstruction.org/Uploads/File/project-details/ProjectDetails_June-26.pdf",
+        "https://indianexpress.com/article/india/sivok-rangpo-railway-project-14-tunnels-excavation-completed-10982552/lite/"
       ],
       "researchPath": "content/research/ID-017.md",
       "storyPath": null,
@@ -876,8 +880,15 @@
           "from": null,
           "to": "idea",
           "note": "Recommended BM-008, not selected. Event 27 Nov, Ministry of Railways release 28 Nov, state IPR corroboration. All 14 excavations complete with final 5.3 km tunnel breakthrough; 45 km broad-gauge line, about 86% underground, 23 bridges, four stations and underground Teesta Bazaar halt. Excavation not finished railway or operational service; lining, tracks and safety systems remain. Proposed title: Sikkim's First Railway Link Takes Shape. Strong engineering narrative and new infrastructure category."
+        },
+        {
+          "at": "2026-11-29",
+          "from": "idea",
+          "to": "in_progress",
+          "note": "Owner explicitly selected ID-017 — Sikkim's First Railway Link Takes Shape for BM-008 on 29 November 2026 and requested detailed story research."
         }
-      ]
+      ],
+      "productionSelectedAt": "2026-11-29"
     },
     {
       "id": "ID-018",
