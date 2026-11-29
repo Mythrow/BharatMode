@@ -1,0 +1,3 @@
+# BM-007 narrated V8
+
+Full native re-render of V7, with full-canvas contextual background layers, independent map headline, constrained geographic camera, fixed sequential MSME icons, brand-consistent caption highlights. All story/script, cue timings, gauge, fleet, progress positions and transition policies retained except specified visual refinements. Use the private narration archive extracted into `audio/`. Run `bash render-v8.sh /path/to/BM-007-narrated-preview-V7.mp4 /path/to/output.mp4` to reuse exact AAC stream. Run `python -m unittest test_v5 test_v7 test_patch test_v8` in `src/`. No audio or font files committed. `src/v8-qa.json` records QA and outstanding limitations.

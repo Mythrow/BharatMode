@@ -1,0 +1,39 @@
+{
+  "revision": "V8",
+  "filename": "BM-007-narrated-preview-V8.mp4",
+  "sha256": "e28a16243b4d9c377b02f7231bd34de362a6a1672f0bfecae202b46667ed7137",
+  "audioBase": "BM-007-narrated-preview-V7.mp4",
+  "audioBaseSha256": "eae4f9929dab519485e515f26917a97d57375e58415eb8afb41d09724d18e1f6",
+  "aacPayloadSha256": "6069f6738e2efcfcecb37d8443d9d6931ecd1fe6cf7e75bcda20009f45c8ce5a",
+  "audioIdenticalToV7": true,
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "decodedFrames": 2960,
+  "durationSeconds": 49.333333333333336,
+  "maxPtsErrorTicks": 0,
+  "fullDecode": true,
+  "sourceStatesChecked": 2960,
+  "mapStates": 365,
+  "mapHoldFrames": 40,
+  "mapLandYBounds": [
+    622.7152,
+    1480.82952
+  ],
+  "minMapClearancePx": 23.00609,
+  "msmeUnits": 24,
+  "regressionTestsPassed": 9,
+  "decodedSamplesExtracted": 43,
+  "decodedSamplesInspected": 29,
+  "renderedRanges": [
+    [
+      0,
+      2960
+    ]
+  ],
+  "captionHighlight": {
+    "darkAndSaffron": "#E8752E",
+    "ivory": "#A63F17"
+  },
+  "limitations": "Automated glyph intersection, targeted geometry and representative decoded frame inspection; not full human playback or device QA. Map rights, independent audio QA and final release checks remain pending."
+}
