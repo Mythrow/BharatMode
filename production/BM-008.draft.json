@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-008",
   "ideaId": "ID-017",
-  "status": "storyboard_v3_motion_review_pending_owner",
+  "status": "storyboard_v4_motion_review_pending_owner",
   "script": {
     "path": "production/source/BM-008/script-v1.json",
     "revision": "V1",
@@ -10,15 +10,13 @@
     "evidence": "Owner: I approve the BM-008 V1 narration script. Proceed to the visual storyboard."
   },
   "storyboard": {
-    "revision": "V3",
+    "revision": "V4",
     "approved": false,
-    "sourcePath": "production/source/BM-008/storyboard-v3/",
+    "sourcePath": "production/source/BM-008/storyboard-v4/",
     "nativeSize": [
       1080,
       1920
     ],
-    "sampleCount": 24,
-    "quarterSecondStatesChecked": 212,
     "provisionalDuration": 53,
     "actualAudio": false,
     "fullMotionRender": true,
@@ -27,21 +25,23 @@
     "decodedFrames": 3180,
     "fps": 60,
     "consecutivePTS": true,
+    "unchangedVideoPackets": 2700,
+    "rerenderedFrames": 480,
     "video": {
-      "libraryId": "libfile_d6371a9ab8c881918382ab0c2aefed9c",
-      "filename": "BM-008-V3-silent-preview.mp4",
-      "sha256": "88361f3aff49b24f4800ab6b00ed4c41f8abb5dc90a13e48804f5d090b36d50c"
+      "libraryId": "libfile_6f2e2ef614cc8191b555e9b75534a45d",
+      "filename": "BM-008-V4-silent-preview.mp4",
+      "sha256": "15417a7e27f22546677eda3f00d913076b04ee44271274fbbf6f276818c063c7"
     },
     "sourceZip": {
-      "libraryId": "libfile_f42f789444c0819197ff33194b3ea6cf",
-      "sha256": "798779b03df068ed558bda13cfce6d4775b8ce12e121f96a6b57243311f8839e"
+      "libraryId": "libfile_9478a83cdef881918e03654a41d8974f",
+      "sha256": "c22a0a8d2c92d6d0cbf1cac427081c4e1e170c86e8aa5267ff468a87a2422bc1"
     },
     "mapCheck": {
-      "libraryId": "libfile_3233cb3f04708191824953890f36f666",
-      "sha256": "a732158cbb7ac5884a39c4f1d4063a27e98c7e296474001cff17d668038ec982"
+      "libraryId": "libfile_894a712aefcc8191825961d05e23184b",
+      "sha256": "e0641b11e760d277f3ac0fdd83cc68e7f3caba2f6219cb042dd1c2c86001b95c"
     },
-    "sourceTransferLibraryId": "libfile_8112eb5271208191825c108de5c2ccaf",
-    "limitations": "Provisional hard cuts and estimated captions, no audio or final cue timing; map generalized with station-to-station links, exact surveyed alignment and official PDF image unavailable; map rights and Teesta Bazaar station coordinate pending. Text bounds checked all frames, representative map visually inspected, not exhaustive graphic overlap QA."
+    "sourceTransferLibraryId": "libfile_6622951ca65881919977c5966e48c159",
+    "limitations": "480 updated source frame text-bound checks; unchanged 2700 V3 packets retain prior QA. Full decode and PTS verified. Geographic data unchanged, approximate station links not surveyed alignment; no audio, final transitions or rights verification."
   },
   "qa": {
     "pending": [
@@ -118,6 +118,41 @@
       },
       "sourceTransferLibraryId": "libfile_e02413f6c99081918f7fb3c24896d260",
       "ownerFeedback": "Map still not accurate; needs more detail. Requested updated video preview."
+    },
+    {
+      "revision": "V3",
+      "approved": false,
+      "sourcePath": "production/source/BM-008/storyboard-v3/",
+      "nativeSize": [
+        1080,
+        1920
+      ],
+      "sampleCount": 24,
+      "quarterSecondStatesChecked": 212,
+      "provisionalDuration": 53,
+      "actualAudio": false,
+      "fullMotionRender": true,
+      "allSourceTextBoundsChecked": 3180,
+      "mapStatesChecked": 480,
+      "decodedFrames": 3180,
+      "fps": 60,
+      "consecutivePTS": true,
+      "video": {
+        "libraryId": "libfile_d6371a9ab8c881918382ab0c2aefed9c",
+        "filename": "BM-008-V3-silent-preview.mp4",
+        "sha256": "88361f3aff49b24f4800ab6b00ed4c41f8abb5dc90a13e48804f5d090b36d50c"
+      },
+      "sourceZip": {
+        "libraryId": "libfile_f42f789444c0819197ff33194b3ea6cf",
+        "sha256": "798779b03df068ed558bda13cfce6d4775b8ce12e121f96a6b57243311f8839e"
+      },
+      "mapCheck": {
+        "libraryId": "libfile_3233cb3f04708191824953890f36f666",
+        "sha256": "a732158cbb7ac5884a39c4f1d4063a27e98c7e296474001cff17d668038ec982"
+      },
+      "sourceTransferLibraryId": "libfile_8112eb5271208191825c108de5c2ccaf",
+      "limitations": "Provisional hard cuts and estimated captions, no audio or final cue timing; map generalized with station-to-station links, exact surveyed alignment and official PDF image unavailable; map rights and Teesta Bazaar station coordinate pending. Text bounds checked all frames, representative map visually inspected, not exhaustive graphic overlap QA.",
+      "ownerFeedback": "Map should be zoomed in and shown; requested video preview."
     }
   ]
 }

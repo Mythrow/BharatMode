@@ -1,0 +1,29 @@
+{
+  "nativeSize": [
+    1080,
+    1920
+  ],
+  "sampleCount": 24,
+  "provisionalDuration": 53,
+  "sampledTextBoundsPassed": true,
+  "quarterSecondStatesChecked": 212,
+  "actualAudio": false,
+  "fullMotionRender": true,
+  "route": "close corridor from first frame; scale 2180 to 2450 by 0.70 seconds; station reveal .75 to 4.4 seconds, settled hold; same geographic source data",
+  "font": "Inter fallback",
+  "revision": "V4",
+  "allSourceTextBoundsChecked": 3180,
+  "mapStatesChecked": 480,
+  "decodedFrames": 3180,
+  "fps": 60,
+  "duration": 53,
+  "consecutivePTS": true,
+  "ptsStep": 256,
+  "timeBase": "1/15360",
+  "audio": false,
+  "videoSHA256": "15417a7e27f22546677eda3f00d913076b04ee44271274fbbf6f276818c063c7",
+  "mapCheckSHA256": "e0641b11e760d277f3ac0fdd83cc68e7f3caba2f6219cb042dd1c2c86001b95c",
+  "limitations": "480 updated source frame text-bound checks; unchanged 2700 V3 packets retain prior QA. Full decode and PTS verified. Geographic data unchanged, approximate station links not surveyed alignment; no audio, final transitions or rights verification.",
+  "unchangedVideoPackets": 2700,
+  "rerenderedFrames": 480
+}
