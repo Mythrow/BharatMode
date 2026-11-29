@@ -3,9 +3,9 @@
   "ideaId": "ID-017",
   "revision": "V1",
   "title": "Sikkim's First Railway Link Takes Shape",
-  "status": "narration_review_pending_owner",
+  "status": "script_approved_storyboard_v1_review_pending_owner",
   "storyTreatmentApprovedOn": "2026-11-29",
-  "scriptApproved": false,
+  "scriptApproved": true,
   "wordCount": 126,
   "estimatedDurationSeconds": [
     50,
@@ -51,5 +51,7 @@
     "displayUSD": "≈ US$1.3 billion",
     "lowerBoundUSD": 1183891753.5481775,
     "qualification": "Rounded USD equivalent of the March parliamentary estimate, not a conversion of the ₹11,000 crore lower bound; both are descriptions of estimated project cost, not expenditure. Exact latest cost not reconciled."
-  }
+  },
+  "approvedOn": "2026-11-29",
+  "approvalEvidence": "Owner: I approve the BM-008 V1 narration script. Proceed to the visual storyboard."
 }

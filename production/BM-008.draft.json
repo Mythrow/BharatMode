@@ -1,0 +1,54 @@
+{
+  "productionCode": "BM-008",
+  "ideaId": "ID-017",
+  "status": "storyboard_v1_review_pending_owner",
+  "script": {
+    "path": "production/source/BM-008/script-v1.json",
+    "revision": "V1",
+    "approved": true,
+    "approvedOn": "2026-11-29",
+    "evidence": "Owner: I approve the BM-008 V1 narration script. Proceed to the visual storyboard."
+  },
+  "storyboard": {
+    "revision": "V1",
+    "approved": false,
+    "sourcePath": "production/source/BM-008/storyboard-v1/",
+    "nativeSize": [
+      1080,
+      1920
+    ],
+    "sampleCount": 24,
+    "quarterSecondStatesChecked": 212,
+    "provisionalDuration": 53,
+    "actualAudio": false,
+    "fullMotionRender": false,
+    "sourceZip": {
+      "libraryId": "libfile_a7f683c5152c81919ddfdf4e2fc02519",
+      "sha256": "5d058f6122d9e2284c72ab0abd39891a2ad025c60371362a5b8a6cf193cd0437"
+    },
+    "gallery": {
+      "libraryId": "libfile_4004125489508191b332ec25e3373124",
+      "sha256": "2fc5ffb454c51119b3d8a8debd39e453a53a05ee9d49cbf5197582315859e809"
+    },
+    "overview": {
+      "libraryId": "libfile_e68cad4cc9ac8191a966fe1dfb53e405",
+      "sha256": "c3ab156bc0c6e0358b6561c6d4e3a778fe80a56b5cc57f0a0d1690eaaba4f287"
+    },
+    "timeline": {
+      "libraryId": "libfile_29310757e01481919a636eaa0905733f",
+      "sha256": "d5985238c87a6dcda4d77b2d081d1eac56b5ef9c01e5edc2da3da64522cca7d8"
+    },
+    "sourceTransferLibraryId": "libfile_18073425949c8191a34302fc46c4bb66"
+  },
+  "qa": {
+    "pending": [
+      "Owner storyboard review",
+      "Schematic route approval; geographic alignment and rights verification if actual map requested",
+      "Reconcile latest project cost before final release; approved March estimate retained as dated basis",
+      "Approved narrator and pronunciation, actual acoustic alignment",
+      "Full motion/transition/caption pop and all-frame geometry QA",
+      "Music/font rights, phone/platform and final manifest/validation",
+      "Thumbnail and publication authorization"
+    ]
+  }
+}
