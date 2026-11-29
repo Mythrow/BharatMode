@@ -1,0 +1,121 @@
+{
+  "id": "BM-007",
+  "ideaId": "ID-013",
+  "productionCode": "BM-007",
+  "name": "Indian Navy Gets 7th Homegrown Stealth Warship",
+  "releaseReadiness": "owner_approved_media_upload_draft_pending_release_QA",
+  "fields": {
+    "YouTube title": "Indian Navy Gets 7th Homegrown Stealth Warship",
+    "YouTube description (includes hashtags)": "The Indian Navy received Vindhyagiri on 27 November 2026, completing the delivery of all seven Nilgiri-class stealth frigates under Project 17A.\n\nDesigned by the Indian Navy, the frigates measure approximately 149 metres in length and have a full-load displacement of around 6,670 tonnes. Four were built by Mazagon Dock in Mumbai and three by Garden Reach Shipbuilders & Engineers in Kolkata.\n\nThe seven ships were delivered over approximately 23 months. Construction time decreased from 84 months for the first frigate to 68 months for the final one. According to the Ministry of Defence, the programme achieved 75% indigenous content and involved more than 200 MSMEs.\n\nThe milestone marks the completion of deliveries, not the commissioning of the final ship.\n\nSources:\nMinistry of Defence / PIB — 27 November 2026:\nhttps://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2342700&lang=2&reg=48\n\nGRSE delivery announcement — 27 November 2026:\nhttps://www.pib.gov.in/PressReleasePage.aspx?PRID=2342521&lang=2&reg=48\n\nGRSE frigate specifications:\nhttps://grse.in/frigate/index\n\n#BharatMode #IndianNavy #Vindhyagiri #MakeInIndia #IndianDefence #Shorts",
+    "Hashtags": "#BharatMode #IndianNavy #Vindhyagiri #MakeInIndia #IndianDefence #Shorts",
+    "Tags": "Bharat Mode, Indian Navy, Vindhyagiri, Project 17A, Nilgiri class, stealth frigate, Indian warships, Indian defence, indigenous shipbuilding, GRSE, Mazagon Dock, Garden Reach Shipbuilders, Make in India, naval engineering, defence manufacturing, Indian MSMEs",
+    "Playlist": "Defence & Aerospace",
+    "Category": "Science & Technology",
+    "Video language": "English",
+    "Title and description language": "English",
+    "Audience": "No, it is not made for kids",
+    "Altered or synthetic content disclosure": "Yes (conservative proposed setting; confirm applicability in Studio)",
+    "License": "Standard YouTube License",
+    "Visibility": "Private draft; proposed 30 November 2026 at 10:00 AM IST, not scheduled",
+    "Comments": "Enabled; Basic moderation",
+    "Sources and factual caveats": "Seventh and final of this class, not seventh warship overall. Delivery is not commissioning. 23 months is the first-to-last delivery interval, not construction duration. 75% indigenous content at programme level. Map attribution/licensing unresolved; verify required credits before publication."
+  },
+  "media": {
+    "video": {
+      "filename": "BM-007-vindhyagiri-project-17a-delivery.mp4",
+      "libraryId": "libfile_dd5d1341834c8191b11a94e48128ec4d",
+      "sha256": "e28a16243b4d9c377b02f7231bd34de362a6a1672f0bfecae202b46667ed7137",
+      "ownerApproved": true,
+      "approvalDate": "2026-11-29",
+      "duration": 49.333333333333336,
+      "frames": 2960,
+      "revision": "V8",
+      "width": 1080,
+      "height": 1920,
+      "fps": 60
+    },
+    "thumbnail": {
+      "filename": "BM-007-vindhyagiri-project-17a-delivery-thumbnail.png",
+      "libraryId": "libfile_7db88ee8d23081919dd88dec7934f2f8",
+      "sha256": "cf15cb5adc64e6543183e5337705df4cfb37665ef9c9802b2dfe2b8de460ff91",
+      "ownerApproved": true,
+      "approvalDate": "2026-11-29",
+      "option": "A",
+      "width": 1080,
+      "height": 1920
+    }
+  },
+  "source": {
+    "videoPath": "production/source/BM-007/narrated-v8/",
+    "thumbnailPath": "production/source/BM-007/thumbnail-options/"
+  },
+  "checklist": [
+    {
+      "label": "Story and script approved",
+      "done": true
+    },
+    {
+      "label": "V8 video creatively approved",
+      "done": true
+    },
+    {
+      "label": "Thumbnail A approved",
+      "done": true
+    },
+    {
+      "label": "Canonical video and thumbnail bytes match approved checksums",
+      "done": true
+    },
+    {
+      "label": "Native video validation and source checks recorded",
+      "done": true
+    },
+    {
+      "label": "Upload metadata prepared",
+      "done": true
+    },
+    {
+      "label": "Independent pronunciation/listening QA; Scene 3 replacement ASR and Scene 6 low-confidence alignment review",
+      "done": false
+    },
+    {
+      "label": "Map upstream provenance/licensing and official map comparison; required attribution if applicable",
+      "done": false
+    },
+    {
+      "label": "Music licensing and font rights evidence",
+      "done": false
+    },
+    {
+      "label": "Phone playback, thumbnail crop and YouTube copyright/overlay checks",
+      "done": false
+    },
+    {
+      "label": "Final production manifest and full repository validation",
+      "done": false
+    },
+    {
+      "label": "Explicit publication authorization",
+      "done": false
+    },
+    {
+      "label": "Owner confirms upload and schedule",
+      "done": false
+    },
+    {
+      "label": "Record public URL and publication date",
+      "done": false
+    }
+  ],
+  "publication": {
+    "ownerConfirmedPublic": false,
+    "youtubeUrl": null,
+    "publishedAt": null,
+    "uploadConfirmedByOwner": false,
+    "uploadedAt": null,
+    "scheduledAt": null,
+    "proposedReleaseDate": "2026-11-30",
+    "proposedTimeIST": "10:00",
+    "publishApprovedByOwner": false
+  }
+}

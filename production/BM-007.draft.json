@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "status": "video_v8_owner_approved_thumbnail_selection_pending",
+  "status": "owner_approved_media_upload_draft_pending_release_QA",
   "ideaId": "ID-013",
   "productionCode": "BM-007",
   "storyPath": "stories/vindhyagiri-project-17a-delivery.json",
@@ -373,6 +373,12 @@
         "date": "2026-11-29",
         "evidence": "Owner: Yes it looks good now, its approved. Show my thumbnail options now",
         "sha256": "e28a16243b4d9c377b02f7231bd34de362a6a1672f0bfecae202b46667ed7137"
+      },
+      {
+        "gate": "thumbnail A creative approval",
+        "date": "2026-11-29",
+        "evidence": "Owner: I approve thumbnail option A for BM-007. Prepare the final upload draft.",
+        "sha256": "cf15cb5adc64e6543183e5337705df4cfb37665ef9c9802b2dfe2b8de460ff91"
       }
     ],
     "storyboardChecks": {
@@ -392,11 +398,12 @@
       "limitations": "Only scene 3 rerendered as silent motion review. Map source/rights pending; provisional captions."
     },
     "pending": [
-      "Independent listening QA; Scene 3 replacement independent ASR and Scene 6 low-confidence word alignment review",
-      "Map upstream provenance/rights verification and official map comparison",
-      "Music and font rights; device/phone playback QA",
-      "Final manifest and repository validation",
-      "Thumbnail approval and publication authorization"
+      "Independent pronunciation/listening QA; Scene 3 replacement ASR and Scene 6 low-confidence alignment review",
+      "Map upstream provenance/licensing and official map comparison; required attribution if applicable",
+      "Music licensing and font rights evidence",
+      "Phone playback, thumbnail crop and YouTube copyright/overlay checks",
+      "Final production manifest and full repository validation",
+      "Explicit publication authorization"
     ]
   },
   "output": null,
@@ -1420,7 +1427,7 @@
     }
   ],
   "thumbnailReview": {
-    "status": "owner_selection_pending",
+    "status": "owner_approved",
     "recommended": "A",
     "options": [
       {
@@ -1498,7 +1505,8 @@
           ]
         ],
         "libraryId": "libfile_cc5fe4a06b1c8191a0664b05a9d09926",
-        "approved": false
+        "approved": true,
+        "approvedOn": "2026-11-29"
       },
       {
         "option": "B",
@@ -1639,6 +1647,37 @@
     ],
     "sourcePath": "production/source/BM-007/thumbnail-options/",
     "fonts": "Inter fallback",
-    "artwork": "Existing V8 conceptual frigate renderer; not authentic photograph"
+    "artwork": "Existing V8 conceptual frigate renderer; not authentic photograph",
+    "selected": "A"
+  },
+  "uploadDraft": {
+    "video": {
+      "filename": "BM-007-vindhyagiri-project-17a-delivery.mp4",
+      "libraryId": "libfile_dd5d1341834c8191b11a94e48128ec4d",
+      "sha256": "e28a16243b4d9c377b02f7231bd34de362a6a1672f0bfecae202b46667ed7137",
+      "ownerApproved": true,
+      "approvalDate": "2026-11-29",
+      "duration": 49.333333333333336,
+      "frames": 2960,
+      "revision": "V8",
+      "width": 1080,
+      "height": 1920,
+      "fps": 60
+    },
+    "thumbnail": {
+      "filename": "BM-007-vindhyagiri-project-17a-delivery-thumbnail.png",
+      "libraryId": "libfile_7db88ee8d23081919dd88dec7934f2f8",
+      "sha256": "cf15cb5adc64e6543183e5337705df4cfb37665ef9c9802b2dfe2b8de460ff91",
+      "ownerApproved": true,
+      "approvalDate": "2026-11-29",
+      "option": "A",
+      "width": 1080,
+      "height": 1920
+    },
+    "releasePage": "publishing/BM-007-release-page.json",
+    "proposedReleaseDate": "2026-11-30",
+    "proposedTimeIST": "10:00",
+    "mediaByteIdentical": true,
+    "publicationAuthorized": false
   }
 }
