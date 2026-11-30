@@ -1,0 +1,17 @@
+import assert from 'node:assert/strict';
+import {captionPop,layoutCaption} from '../src/caption-layout.js';
+import {FONT_ROLES,CAPTION_LAYOUT as C} from '../src/visual-roles.js';
+const measure=(s,size)=>({advance:s.length*size*.5,left:0,right:s.length*size*.5});
+assert.equal(captionPop(0),.6);assert.ok(Math.abs(captionPop(.11)-1.12)<1e-9);assert.equal(captionPop(.2),1);
+const words=[{text:'goods'},{text:'and'}];
+const visible=words.map(w=>({...w,ageSeconds:.3}));
+const settled=layoutCaption(words,visible,measure);
+assert.equal(settled.runs[1].x-settled.runs[0].x,measure('goods',settled.size).advance+measure(' ',settled.size).advance);
+assert.equal(settled.runs[0].size,settled.runs[1].size);
+const entering=layoutCaption(words,[visible[0],{...visible[1],ageSeconds:.11}],measure);
+assert.equal(entering.baseline,settled.baseline);
+assert.equal(entering.runs[1].x-entering.runs[0].x,settled.runs[1].x-settled.runs[0].x);
+assert.ok(entering.width<=800);
+assert.throws(()=>layoutCaption([{text:'W'.repeat(100)}],[{text:'W'.repeat(100),ageSeconds:.2}],measure),/cannot fit/);
+assert.equal(FONT_ROLES.headline.weight,800);assert.equal(FONT_ROLES.statistic.weight,800);assert.equal(FONT_ROLES.caption.weight,600);assert.equal(C.gutter,140);
+console.log('Caption layout: measured natural spacing, stable baseline, pop and overflow tests passed.');

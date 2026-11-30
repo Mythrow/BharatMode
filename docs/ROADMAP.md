@@ -8,6 +8,7 @@ Release state is maintained exclusively in the [registry](../content/registry.js
 | Narrator and MUSIC-06 B | Approved identity and reference mix; story-specific QA and private rights proof remain separate. |
 | Editorial gates and permanent ID registry | In use; release-state reconciliation and validation hardening in audit PR #6. |
 | Reusable native renderer | Incomplete until actual 60fps production render with verified acoustic alignment, independent story motion, exact timeline, visual and audio QA. See [issue #5](https://github.com/Mythrow/BharatMode/issues/5). |
+| Cross-renderer visual gate | Mandatory BM-008 rules documented; canonical token export and shared caption layout tests added. Validate native font load/glyph coverage, custom-runtime parity, object-contact/occlusion, and full-video regression evidence on each actual production; automate further where feasible. |
 | Recoverable production packages | Require source, structured script, cue maps, alignment, assets/checksums, render environment and QA for each new Short. Recover prior bundles without regenerating releases. |
 | Publishing | Chat-first dashboard; owner controls YouTube; record factual release evidence. |
 | Analytics and cadence | First 24h/7d comparable windows, retention when available, one editorial variable per test. Review after ~10 published Shorts; Home tab remains deferred. |

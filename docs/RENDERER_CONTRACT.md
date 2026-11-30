@@ -10,6 +10,8 @@ Main conversation creates pre-mixed approved music/narrator master with actual W
 npm run render:production -- private/BM-XXX-props.json out/BM-XXX-slug.mp4
 ```
 
+All renderers must follow [mandatory production gates](PRODUCTION.md#mandatory-production-gates--bm-008-lessons-30-november-2026). Custom renderers use the canonical JSON from `npm run --silent visual:tokens`, retain the snapshot and demonstrate caption-layout parity. The shared production caption layout uses real measured glyph advances and a common baseline. Native font/geometry/occlusion/motion checks, regression evidence and post-export full-video inspection are mandatory; automated assertions alone are not certification.
+
 The renderer composes the approved shared frame, captions with measured word timestamps, themed story-specific layer motion, eased typewriter/anticipatory cues, quiet dissolve, exact scene audio frame offsets and final hold. It does not yet replace custom story-specific illustration engineering, music-mix authoring, thumbnail generation, or decoded-frame/phone QA. Unit tests are not native render validation. No prior episode may be rendered again. Before certification: run real active story, verify exact decoded timing/frame count, continuous motion/collision/font contrast, music/audio quality, phone playback and owner review. Current generic thumbnail is explicitly legacy.
 
 The actual approved MUSIC-06 source must be in the asset manifest at `production.musicPath` with the canonical digest, not merely a claimed hash. The preflight checks the file bytes. Mix construction and listening QA remain production responsibilities.

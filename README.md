@@ -10,6 +10,7 @@
 | Permanent content IDs and release stages | [Registry](content/registry.json); generated [content log](content/CONTENT_LOG.md) |
 | Editorial approval and dedupe workflow | [Content pipeline](docs/CONTENT_PIPELINE.md) |
 | Brand and approved visual rules | [Brand](docs/BRAND.md), [approved template](docs/APPROVED_SHORTS_TEMPLATE.md) |
+| Mandatory production and delivery gates | [Production guide](docs/PRODUCTION.md#mandatory-production-gates--bm-008-lessons-30-november-2026); `npm run --silent visual:tokens` |
 | Production and private asset recovery | [Production guide](docs/PRODUCTION.md), [recovery standard](docs/PRODUCTION_REPRODUCIBILITY.md) |
 | Audio configuration | [Voice](config/voice.json), [narrator reference](config/narrator-reference.json), [music](config/music.json) |
 | Publishing fields and release-specific QA | [Publishing](docs/PUBLISHING_PAGE.md), per-release JSON in [publishing/](publishing/) |

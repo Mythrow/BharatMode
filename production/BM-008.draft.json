@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-008",
   "ideaId": "ID-017",
-  "status": "storyboard_v4_motion_review_pending_owner",
+  "status": "storyboard_v17_visual_approved_audio_pending",
   "script": {
     "path": "production/source/BM-008/script-v1.json",
     "revision": "V1",
@@ -10,48 +10,39 @@
     "evidence": "Owner: I approve the BM-008 V1 narration script. Proceed to the visual storyboard."
   },
   "storyboard": {
-    "revision": "V4",
-    "approved": false,
-    "sourcePath": "production/source/BM-008/storyboard-v4/",
+    "revision": "V17",
+    "approved": true,
+    "approvedOn": "2026-11-30",
+    "evidence": "Owner: Okay its fixed now before giving me the final draft, lets make the production rules update",
     "nativeSize": [
       1080,
       1920
     ],
+    "fps": 60,
     "provisionalDuration": 53,
     "actualAudio": false,
     "fullMotionRender": true,
-    "allSourceTextBoundsChecked": 3180,
-    "mapStatesChecked": 480,
-    "decodedFrames": 3180,
-    "fps": 60,
-    "consecutivePTS": true,
-    "unchangedVideoPackets": 2700,
-    "rerenderedFrames": 480,
     "video": {
-      "libraryId": "libfile_6f2e2ef614cc8191b555e9b75534a45d",
-      "filename": "BM-008-V4-silent-preview.mp4",
-      "sha256": "15417a7e27f22546677eda3f00d913076b04ee44271274fbbf6f276818c063c7"
+      "libraryId": "libfile_bd84d67416e481918910b22097913c89",
+      "filename": "BM-008-V17-silent-preview.mp4",
+      "sha256": "2975c8e371ca3f82f4a60b319dc0b7e3d7860bd7362c6238a84f305a27637a2c"
     },
     "sourceZip": {
-      "libraryId": "libfile_9478a83cdef881918e03654a41d8974f",
-      "sha256": "c22a0a8d2c92d6d0cbf1cac427081c4e1e170c86e8aa5267ff468a87a2422bc1"
+      "libraryId": "libfile_b8b934aeea6081918f8e1fe543b43f4a",
+      "filename": "BM-008-V17-private-source.zip",
+      "sha256": "3f2ff0582bce85ab76a7fe6a06112ded307957fa53fe6fef63e8fa5e0bca970c"
     },
-    "mapCheck": {
-      "libraryId": "libfile_894a712aefcc8191825961d05e23184b",
-      "sha256": "e0641b11e760d277f3ac0fdd83cc68e7f3caba2f6219cb042dd1c2c86001b95c"
-    },
-    "sourceTransferLibraryId": "libfile_6622951ca65881919977c5966e48c159",
-    "limitations": "480 updated source frame text-bound checks; unchanged 2700 V3 packets retain prior QA. Full decode and PTS verified. Geographic data unchanged, approximate station links not surveyed alignment; no audio, final transitions or rights verification."
+    "limitations": "Exact exported video probe confirms 3180 frames; no final audio or release approval. Source ZIP integrity checked locally; Library upload succeeded, recovery rerender not executed. Exact font dependencies separately required; recovered landscape assets and generalized/approximate map rights still pending. V17 episode-specific caption/progress position and approved accents must not silently become global defaults."
   },
   "qa": {
     "pending": [
-      "Owner storyboard review",
       "Regional map rights, official boundary comparison, exact track alignment and Teesta Bazaar station coordinate pending",
       "Reconcile latest project cost before final release; approved March estimate retained as dated basis",
       "Approved narrator and pronunciation, actual acoustic alignment",
       "Full motion/transition/caption pop and all-frame geometry QA",
       "Music/font rights, phone/platform and final manifest/validation",
-      "Thumbnail and publication authorization"
+      "Thumbnail and publication authorization",
+      "Verify private bundle recovery and exact font files; verify V17 parity and full final narrated export against mandatory gates."
     ]
   },
   "storyboardHistory": [
@@ -153,6 +144,40 @@
       "sourceTransferLibraryId": "libfile_8112eb5271208191825c108de5c2ccaf",
       "limitations": "Provisional hard cuts and estimated captions, no audio or final cue timing; map generalized with station-to-station links, exact surveyed alignment and official PDF image unavailable; map rights and Teesta Bazaar station coordinate pending. Text bounds checked all frames, representative map visually inspected, not exhaustive graphic overlap QA.",
       "ownerFeedback": "Map should be zoomed in and shown; requested video preview."
+    },
+    {
+      "revision": "V4",
+      "approved": false,
+      "sourcePath": "production/source/BM-008/storyboard-v4/",
+      "nativeSize": [
+        1080,
+        1920
+      ],
+      "provisionalDuration": 53,
+      "actualAudio": false,
+      "fullMotionRender": true,
+      "allSourceTextBoundsChecked": 3180,
+      "mapStatesChecked": 480,
+      "decodedFrames": 3180,
+      "fps": 60,
+      "consecutivePTS": true,
+      "unchangedVideoPackets": 2700,
+      "rerenderedFrames": 480,
+      "video": {
+        "libraryId": "libfile_6f2e2ef614cc8191b555e9b75534a45d",
+        "filename": "BM-008-V4-silent-preview.mp4",
+        "sha256": "15417a7e27f22546677eda3f00d913076b04ee44271274fbbf6f276818c063c7"
+      },
+      "sourceZip": {
+        "libraryId": "libfile_9478a83cdef881918e03654a41d8974f",
+        "sha256": "c22a0a8d2c92d6d0cbf1cac427081c4e1e170c86e8aa5267ff468a87a2422bc1"
+      },
+      "mapCheck": {
+        "libraryId": "libfile_894a712aefcc8191825961d05e23184b",
+        "sha256": "e0641b11e760d277f3ac0fdd83cc68e7f3caba2f6219cb042dd1c2c86001b95c"
+      },
+      "sourceTransferLibraryId": "libfile_6622951ca65881919977c5966e48c159",
+      "limitations": "480 updated source frame text-bound checks; unchanged 2700 V3 packets retain prior QA. Full decode and PTS verified. Geographic data unchanged, approximate station links not surveyed alignment; no audio, final transitions or rights verification."
     }
   ]
 }

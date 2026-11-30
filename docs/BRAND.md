@@ -33,7 +33,7 @@ Only the five above are official primaries. Derived supporting tones may be used
 ### Color rules
 1. Saffron is the **primary highlight** — Ocean Teal is a supporting accent only.
 2. Use Graphite Navy for readable type on Warm Ivory; use Warm Ivory for readable type on Deep Charcoal.
-3. **Do not** set small Classic Saffron text directly on ivory: its 2.82:1 contrast is too low for normal text. Use `#A63F17` (~5.91:1) instead.
+3. Classic Saffron `#E8752E` is the primary for major figures, markers, icons and visual highlights; never replace it with a darker brown. For small normal text on ivory, use Graphite Navy or the approved contrast-support `#A63F17` when needed. Classic Saffron directly on ivory has low contrast; any specific owner-approved exception (such as BM-008 V17) stays episode-specific. Do not recolor an approved video.
 4. Ocean Teal on Warm Ivory is ~4.83:1. Graphite Navy on Warm Ivory is ~12.57:1.
 5. Deep Charcoal on Warm Ivory is ~17.93:1; Classic Saffron on Deep Charcoal is ~6.37:1.
 6. Do not fill the screen with literal flag stripes. Convey Indian character through saffron's warmth, deliberate details and editorial content.
@@ -49,14 +49,14 @@ Targets across scenes over multiple videos:
 Targets guide rotation, not a rigid quota; include at least one saffron feature per video where appropriate. Story form, imagery, hook and narrative must vary independently from color. See [Variety Rules](VARIETY_RULES.md).
 
 ## Typography
-- **Sora**: confirmed display font for headlines, title cards, brand wordmark and large stats. The custom italic BM icon uses vector paths, not generic typed Sora glyphs.
+- **Sora ExtraBold (800)**: confirmed production headline and large-stat font; Sora also supports title cards and the brand wordmark. The custom italic BM icon uses vector paths, not generic typed Sora glyphs.
 - **Manrope SemiBold (600)**: confirmed reading font for explanations, graphic labels, scene kickers and captions; fixed topic pill uses Manrope Medium (500). Lighter weights are available for sources.
-- Headline ink: Graphite Navy on ivory, Warm Ivory on charcoal, Deep Charcoal on saffron. Caption appearance is governed by [the current approved visual template](APPROVED_SHORTS_TEMPLATE.md): consistent dark translucent backing, Warm Ivory inactive text and Classic Saffron active text, independent of scene theme. Small Classic Saffron directly on ivory remains prohibited.
+- Headline ink: Graphite Navy on ivory, Warm Ivory on charcoal, Deep Charcoal on saffron. Caption appearance is governed by [the current approved visual template](APPROVED_SHORTS_TEMPLATE.md): consistent dark translucent backing, Warm Ivory inactive text and Classic Saffron active text, independent of scene theme. Use the contrast rule above for small text on ivory.
 - Both loaded via `@remotion/google-fonts`; font binaries should **never** be checked into this repo.
 - Prefer sentence case in narrative; do not use all-caps in entire scripts.
 
 ## Video treatment
-- 9:16, 1080×1920, 30 fps; safe margins for YouTube overlays and subtitles.
+- 9:16, 1080×1920, native 60 fps for new productions; safe margins for YouTube overlays and subtitles.
 - No mandatory intro; surprise and meaning in the first 1–3 seconds.
 - Evidence-specific visuals: diagram for how-it-works, credible photo for person-led, validated chart for numbers.
 - Reuse a quiet identity dot and understated **Mode: ON** outro without making scenes interchangeable.
@@ -71,10 +71,10 @@ Targets guide rotation, not a rigid quota; include at least one saffron feature 
 ## Current implementation
 - Color tokens: `src/brand.js`
 - Three treatments: `getTheme('ivory'|'midnight'|'saffron')`
-- Video scenes: `src/short.jsx`
+- Production scenes: `src/production-short.jsx`; `src/short.jsx` is legacy.
 - Cover composition: `src/thumbnail.jsx`
 - Fonts: `src/fonts.js`
-- Brand contract check: `npm run brand:check`
+- Brand contract check: `npm run brand:check`; cross-renderer token export: `npm run --silent visual:tokens`.
 
 Palette is confirmed, but **a rendered Remotion QA pass remains outstanding**. The original **BM + Underline** icon and horizontal wordmark direction is selected; final exact-shape vector work and visual QA are still outstanding.
 
