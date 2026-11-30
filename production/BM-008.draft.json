@@ -270,7 +270,7 @@
     "ownerApprovalEvidence": "Alright the video looks good now, it can be approved, show me the thumbnail next so I can approve that before we go ahead with the final draft"
   },
   "thumbnailReview": {
-    "revision": "A",
+    "revision": "V7",
     "ownerApproved": false,
     "format": "PNG",
     "nativeSize": [
@@ -282,17 +282,45 @@
       "seconds": 8,
       "videoSha256": "a4d1e5e4a91ee9174cba1302e4f5a1b0de23131570c682056182429d0b1c3dd7"
     },
-    "design": "Programmatic cover composition using approved frame artwork and rendered typography, exact avatar, previous approved wordmark, topic pill; no captions/progress or AI image generation.",
+    "design": "Logo-only header, open-canvas two-row footer: ₹11,000+ crore and 38 km Tunnels separated by thin divider; combined tunnel length rounded, cost uses approved estimate. No AI-generated imagery.",
     "thumbnail": {
-      "filename": "BM-008-sikkim-railway-link-thumbnail.png",
-      "libraryId": "libfile_f91a580d1e0c81918ed23c81166c7085",
-      "sha256": "dde87b0ad40228fa684f65dfb65ef46456bf8136556c83168db10c596ecd7177"
+      "filename": "BM-008-sikkim-railway-link-thumbnail-v7.png",
+      "libraryId": "libfile_56a6f34fe5448191983092a86a712675",
+      "sha256": "c19e0091d855706315a65d0ddbdb1d0ebcb60923795fb547ead09be38a32f61d"
     },
     "sourceZip": {
-      "filename": "BM-008-thumbnail-source.zip",
-      "libraryId": "libfile_1e5c0c9d08608191a2b9b27e91966e0e",
-      "sha256": "6f2af33521998ffa80999b3bb9287dbc8e65ee10778b7bd8bd6ecbdf769ece4d"
+      "filename": "BM-008-thumbnail-v7-source.zip",
+      "libraryId": "libfile_8f4dc4fefea48191b47997d0cc594a58",
+      "sha256": "237aea3be62f7df028320d954de790ee6aeb8fb799040c5ebedd2d05c79c856f"
     },
-    "qa": "Native PNG dimensions, text bounds, header centers and visual inspection passed. Existing frame-derived typography reused (not new font rendering); actual platform crop/device review pending."
-  }
+    "qa": "Native dimensions, text bounds, non-overlap and native footer visual inspection passed; zero pixel differences outside authorized header/footer against source-rendered thumbnail A. Existing approved glyph masks used, not newly loaded exact font binaries. Device/platform crop pending."
+  },
+  "thumbnailHistory": [
+    {
+      "revision": "A",
+      "ownerApproved": false,
+      "format": "PNG",
+      "nativeSize": [
+        1080,
+        1920
+      ],
+      "sourceFrame": {
+        "revision": "V18",
+        "seconds": 8,
+        "videoSha256": "a4d1e5e4a91ee9174cba1302e4f5a1b0de23131570c682056182429d0b1c3dd7"
+      },
+      "design": "Programmatic cover composition using approved frame artwork and rendered typography, exact avatar, previous approved wordmark, topic pill; no captions/progress or AI image generation.",
+      "thumbnail": {
+        "filename": "BM-008-sikkim-railway-link-thumbnail.png",
+        "libraryId": "libfile_f91a580d1e0c81918ed23c81166c7085",
+        "sha256": "dde87b0ad40228fa684f65dfb65ef46456bf8136556c83168db10c596ecd7177"
+      },
+      "sourceZip": {
+        "filename": "BM-008-thumbnail-source.zip",
+        "libraryId": "libfile_1e5c0c9d08608191a2b9b27e91966e0e",
+        "sha256": "6f2af33521998ffa80999b3bb9287dbc8e65ee10778b7bd8bd6ecbdf769ece4d"
+      },
+      "qa": "Native PNG dimensions, text bounds, header centers and visual inspection passed. Existing frame-derived typography reused (not new font rendering); actual platform crop/device review pending."
+    }
+  ]
 }
