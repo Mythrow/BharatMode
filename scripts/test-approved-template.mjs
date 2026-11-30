@@ -12,7 +12,7 @@ import {
 import {captionBacking,captionSurfaceStyle,CAPTION_INK,CAPTION_ACTIVE,CAPTION_FONT_WEIGHT,CAPTION_RADIUS} from '../src/caption-style.js';
 import {BRAND,THEME_NAMES,getTheme} from '../src/brand.js';
 for (const theme of THEME_NAMES) {
-  assert.equal(captionBacking(theme),'rgba(11,16,24,.94)');
+  assert.equal(captionBacking(theme),'rgba(11,16,24,.75)');
   assert.equal(captionSurfaceStyle(theme).background,captionBacking(theme));
   assert.equal(captionSurfaceStyle(theme).borderRadius,24);
   assert.equal(captionSurfaceStyle(theme).boxShadow,'none');
