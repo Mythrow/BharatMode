@@ -3,7 +3,7 @@
   "ideaId": "ID-013",
   "productionCode": "BM-007",
   "name": "Indian Navy Gets 7th Homegrown Stealth Warship",
-  "releaseReadiness": "scheduled_owner_reported_remaining_QA_not_certified",
+  "releaseReadiness": "published_owner_reported_remaining_QA_not_certified",
   "fields": {
     "YouTube title": "Indian Navy Gets 7th Homegrown Stealth Warship",
     "YouTube description (includes hashtags)": "The Indian Navy received Vindhyagiri on 27 November 2026, completing the delivery of all seven Nilgiri-class stealth frigates under Project 17A.\n\nDesigned by the Indian Navy, the frigates measure approximately 149 metres in length and have a full-load displacement of around 6,670 tonnes. Four were built by Mazagon Dock in Mumbai and three by Garden Reach Shipbuilders & Engineers in Kolkata.\n\nThe seven ships were delivered over approximately 23 months. Construction time decreased from 84 months for the first frigate to 68 months for the final one. According to the Ministry of Defence, the programme achieved 75% indigenous content and involved more than 200 MSMEs.\n\nThe milestone marks the completion of deliveries, not the commissioning of the final ship.\n\nSources:\nMinistry of Defence / PIB — 27 November 2026:\nhttps://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2342700&lang=2&reg=48\n\nGRSE delivery announcement — 27 November 2026:\nhttps://www.pib.gov.in/PressReleasePage.aspx?PRID=2342521&lang=2&reg=48\n\nGRSE frigate specifications:\nhttps://grse.in/frigate/index\n\n#BharatMode #IndianNavy #Vindhyagiri #MakeInIndia #IndianDefence #Shorts",
@@ -16,7 +16,7 @@
     "Audience": "No, it is not made for kids",
     "Altered or synthetic content disclosure": "Yes (conservative proposed setting; confirm applicability in Studio)",
     "License": "Standard YouTube License",
-    "Visibility": "Scheduled for 30 November 2026 at 10:00 AM IST (owner confirmed)",
+    "Visibility": "Public — owner confirmed 30 November 2026; actual URL/date unverified",
     "Comments": "Enabled; Basic moderation",
     "Sources and factual caveats": "Seventh and final of this class, not seventh warship overall. Delivery is not commissioning. 23 months is the first-to-last delivery interval, not construction duration. 75% indigenous content at programme level. Map attribution/licensing unresolved; verify required credits before publication."
   },
@@ -108,7 +108,7 @@
     }
   ],
   "publication": {
-    "ownerConfirmedPublic": false,
+    "ownerConfirmedPublic": true,
     "youtubeUrl": null,
     "publishedAt": null,
     "uploadConfirmedByOwner": true,
@@ -119,6 +119,7 @@
     "publishApprovedByOwner": false,
     "scheduleTime": "10:00",
     "scheduleTimezone": "Asia/Kolkata",
-    "scheduledReportedOn": "2026-11-29"
+    "scheduledReportedOn": "2026-11-29",
+    "publicationReportedOn": "2026-11-30"
   }
 }

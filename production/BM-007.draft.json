@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "status": "scheduled_owner_reported_remaining_QA_not_certified",
+  "status": "published_owner_reported_remaining_QA_not_certified",
   "ideaId": "ID-013",
   "productionCode": "BM-007",
   "storyPath": "stories/vindhyagiri-project-17a-delivery.json",
@@ -1686,6 +1686,8 @@
     "scheduledAt": "2026-11-30",
     "scheduleTime": "10:00",
     "scheduleTimezone": "Asia/Kolkata",
-    "evidence": "Owner confirmed uploaded and scheduled for tomorrow 10 AM IST; independent release checks not inferred."
+    "evidence": "Owner: today's video had gone live",
+    "ownerConfirmedPublic": true,
+    "publicationReportedOn": "2026-11-30"
   }
 }

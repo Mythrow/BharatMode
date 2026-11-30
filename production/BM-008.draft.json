@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-008",
   "ideaId": "ID-017",
-  "status": "owner_approved_final_media_package_release_gates_pending",
+  "status": "scheduled_owner_reported_remaining_QA_not_certified",
   "script": {
     "path": "production/source/BM-008/script-v1.json",
     "revision": "V1",
@@ -355,5 +355,15 @@
     "ownerCreativeApprovalComplete": true,
     "releaseClearance": false,
     "publicationAuthorized": false
+  },
+  "ownerReleaseReport": {
+    "uploadConfirmedByOwner": true,
+    "uploadedAt": "2026-11-30",
+    "scheduledAt": "2026-12-01",
+    "scheduleTime": "10:00",
+    "scheduleTimezone": "Asia/Kolkata",
+    "scheduledReportedOn": "2026-11-30",
+    "ownerConfirmedPublic": false,
+    "evidence": "Owner: this video is scheduled for tomorrow 10am."
   }
 }
