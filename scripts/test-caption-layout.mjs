@@ -10,7 +10,7 @@ assert.equal(settled.runs[1].x-settled.runs[0].x,measure('goods',settled.size).a
 assert.equal(settled.runs[0].size,settled.runs[1].size);
 const entering=layoutCaption(words,[visible[0],{...visible[1],ageSeconds:.11}],measure);
 assert.equal(entering.baseline,settled.baseline);
-assert.equal(entering.runs[1].x-entering.runs[0].x,settled.runs[1].x-settled.runs[0].x);
+assert.ok(Math.abs((entering.runs[1].x-entering.runs[0].x)-(settled.runs[1].x-settled.runs[0].x))<1e-9);
 assert.ok(entering.width<=800);
 assert.throws(()=>layoutCaption([{text:'W'.repeat(100)}],[{text:'W'.repeat(100),ageSeconds:.2}],measure),/cannot fit/);
 assert.equal(FONT_ROLES.headline.weight,800);assert.equal(FONT_ROLES.statistic.weight,800);assert.equal(FONT_ROLES.caption.weight,600);assert.equal(C.gutter,140);

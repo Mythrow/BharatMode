@@ -11,6 +11,7 @@ import {AbsoluteFill} from 'remotion';
 import {BRAND as B} from './brand.js';
 import {BrandAvatar} from './brand-assets.jsx';
 import {BODY_FONT} from './fonts.js';
+import {FONT_ROLES} from './visual-roles.js';
 import {ChapterProgress} from './motion-system.jsx';
 import {
   APPROVED_PROGRESS_GUTTER,
@@ -46,7 +47,7 @@ export const ApprovedShortsFrame=({
       <BrandAvatar size={88}/>
       <div style={{padding:'17px 26px',borderRadius:50,
         background:pillBg,color:pillInk,
-        fontFamily:BODY_FONT,fontWeight:500,fontSize:27,
+        fontFamily:BODY_FONT,fontWeight:FONT_ROLES.topic.weight,fontSize:27,
         letterSpacing:1.4}}>{String(topic).toUpperCase()}</div>
     </div>
     {caption}

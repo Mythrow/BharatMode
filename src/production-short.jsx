@@ -1,9 +1,9 @@
-import React from 'react';
-import {AbsoluteFill, Audio, staticFile, useCurrentFrame} from 'remotion';
+import React,{useEffect,useState} from 'react';
+import {AbsoluteFill, Audio, staticFile, useCurrentFrame, delayRender, continueRender, cancelRender} from 'remotion';
 import {ApprovedShortsFrame} from './approved-shorts-template.jsx';
 import {AlignedNarrationCaptions} from './aligned-captions.jsx';
 import {getTheme} from './brand.js';
-import {DISPLAY_FONT,BODY_FONT} from './fonts.js';
+import {DISPLAY_FONT,BODY_FONT,verifyProductionFonts} from './fonts.js';
 import {FONT_ROLES} from './visual-roles.js';
 import {validateProduction,frameState,ease,typed,FPS} from './production-contract.js';
 
@@ -46,7 +46,7 @@ function StoryScene({spec,scene,sec}){
     </div>
   </AbsoluteFill>;
 }
-export const BharatShort=({story,production})=>{
+const ProductionComposition=({story,production})=>{
   const frame=useCurrentFrame();
   if(!production)return <AbsoluteFill style={{background:'#0B1018',color:'#FFF7EB',justifyContent:'center',alignItems:'center',fontSize:36}}>Production props required — use validated render command.</AbsoluteFill>;
   const plan=validateProduction({story,production}),state=frameState(plan,frame);
@@ -62,3 +62,21 @@ export const BharatShort=({story,production})=>{
     <Audio src={staticFile(production.master.path)}/>
   </ApprovedShortsFrame>;
 };
+
+export const BharatShort=({story,production})=>production
+ ? <ProductionFontGate story={story} production={production}/>
+ : <ProductionComposition story={story} production={production}/>;
+
+// Gate composition/measurement on actual registered production font faces.
+// Do not release the Remotion delay handle until the ready render is committed.
+function ProductionFontGate(props){
+ const [handle]=useState(()=>delayRender('Verify Sora and Manrope production faces'));
+ const [ready,setReady]=useState(false);
+ useEffect(()=>{
+  let active=true;
+  verifyProductionFonts().then(()=>{if(active)setReady(true);}).catch(error=>{if(active)cancelRender(error);});
+  return ()=>{active=false;};
+ },[]);
+ useEffect(()=>{if(ready)continueRender(handle);},[ready,handle]);
+ return ready?<ProductionComposition {...props}/>:null;
+}

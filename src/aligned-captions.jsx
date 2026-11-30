@@ -23,7 +23,7 @@ export function AlignedNarrationCaptions({alignment,timeSec,theme='ivory'}) {
   return <div style={{position:'absolute',zIndex:60,top:C.top,left:C.gutter,right:C.gutter,
     height:C.height,display:'flex',justifyContent:'center',alignItems:'center',pointerEvents:'none'}}>
     <div style={{width:l.width,height:C.backingHeight,...captionSurfaceStyle(theme)}}>
-      <svg width={l.width} height={C.backingHeight} style={{display:'block',fontFamily:BODY_FONT,fontWeight:CAPTION_FONT_WEIGHT,...captionInkStyle}}>
+      <svg width={l.width} height={C.backingHeight} style={{display:'block',fontFamily:BODY_FONT,fontWeight:CAPTION_FONT_WEIGHT,fontSynthesis:'none',...captionInkStyle}}>
         {l.runs.map((w,i)=><text key={w.start+'-'+i} x={w.x} y={l.baseline} fontSize={w.size} fill={w.isActive?highlight:ink} opacity={clamp(w.ageSeconds/.08)}>{w.text}</text>)}
       </svg>
     </div>
