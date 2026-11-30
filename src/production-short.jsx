@@ -27,7 +27,7 @@ function Layer({layer:l,sec,cues,theme,background=false}){
     case 'orbit': {const a=2*Math.PI*age/l.period+(l.phase||0);art=<><ellipse cx={x+w/2} cy={y+h/2} rx={w/2} ry={h/2} {...strokeProps(l)}/><circle cx={x+w/2+w/2*Math.cos(a)} cy={y+h/2+h/2*Math.sin(a)} r={l.markerRadius||8} fill={ink}/></>;break;}
     case 'image':art=<image href={staticFile(l.path)} x={x} y={y} width={w} height={h} preserveAspectRatio="xMidYMid meet"/>;break;
     case 'text':
-    case 'counter': {const label=l.type==='counter'?Math.round(l.value*progress).toLocaleString('en-IN')+(l.suffix||''):typed(l.text,age);art=<text x={x} y={y} dominantBaseline="hanging" fontFamily={l.type==='counter'?DISPLAY_FONT:BODY_FONT} fontSize={l.fontSize||42} fontWeight={700} fill={ink}>{label}</text>;break;}
+    case 'counter': {const label=l.type==='counter'?Math.round(l.value*progress).toLocaleString('en-IN')+(l.suffix||''):typed(l.text,age);art=<text x={x} y={y} dominantBaseline="hanging" fontFamily={l.type==='counter'?DISPLAY_FONT:BODY_FONT} fontSize={l.fontSize||42} fontWeight={l.type==='counter'?700:600} fill={ink}>{label}</text>;break;}
     default:return null;
   }
   return <g opacity={background?1:Math.max(.15,ease(age/.18))} transform={`translate(${dx} ${dy+shift})`}>{art}</g>;
@@ -39,7 +39,7 @@ function StoryScene({spec,scene,sec}){
       {spec.background.map(l=><Layer key={l.id} layer={l} sec={sec} cues={spec.cueMap} theme={theme} background/>)}
       {spec.artwork.map(l=><Layer key={l.id} layer={l} sec={sec} cues={spec.cueMap} theme={theme}/>)}
     </svg>
-    <div style={{position:'absolute',left:84,right:84,top:230,color:theme.text,transform:`translateY(${16*(1-ease(sec/.48))}px)`,fontFamily:BODY_FONT,fontSize:29,fontWeight:700}}>{typed(scene.kicker,sec)}</div>
+    <div style={{position:'absolute',left:84,right:84,top:230,color:theme.text,transform:`translateY(${16*(1-ease(sec/.48))}px)`,fontFamily:BODY_FONT,fontSize:29,fontWeight:600}}>{typed(scene.kicker,sec)}</div>
     <div style={{position:'absolute',top:290,left:84,right:84,fontFamily:DISPLAY_FONT,fontSize:spec.headlineSize||76,fontWeight:800,lineHeight:1.12,color:theme.text,transform:`translateY(${16*(1-ease(sec/.48))}px)`}}>
       {headlines.map((line,i)=><div key={i}>{sec>=i*.18?typed(line,sec-i*.18):''}</div>)}
     </div>
