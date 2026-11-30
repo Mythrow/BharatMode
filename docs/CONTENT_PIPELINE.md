@@ -10,7 +10,7 @@ Every candidate receives one permanent sequential ID-###, a distinct storyKey, t
 
 Apply [editorial standards](EDITORIAL.md) for sourcing, story scoring, originality and rotation.
 
-Cadence and story-pick volume follow the [owner-approved calendar policy](CONTENT_CALENDAR.md); never bypass research, approval, QA or rights gates to meet a target.
+Publishing cadence follows the [owner-approved calendar policy](CONTENT_CALENDAR.md). Research and recommend fresh topics only at the start of an owner-requested production session; no automated story-pick runs or advance topic assignments. Re-evaluate existing ideas against current news rather than treating the queue as a predetermined release sequence. Never bypass research, approval, QA or rights gates to meet a target.
 
 ## Freshness-first research
 

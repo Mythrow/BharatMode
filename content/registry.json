@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "updatedAt": "2026-11-30",
-  "nextSequence": 21,
+  "nextSequence": 22,
   "items": [
     {
       "id": "ID-001",
@@ -1032,6 +1032,45 @@
           "from": null,
           "to": "idea",
           "note": "Freshness-first search 30 November 2026; MoSPI Quick Estimates released 30 Nov at 4 PM IST for October 2026. IIP +13.2% YoY, manufacturing +14.3%, electricity and gas +21.0%, all 23 manufacturing groups positive; mining -0.6%. Primary PIB release and Reuters/Business Standard corroboration. Distinct data story, not GDP or full-year growth. Proposed BM-009 candidate only; title: India's Industrial Output Jumps 13.2%."
+        }
+      ]
+    },
+    {
+      "id": "ID-021",
+      "productionCode": null,
+      "slug": "india-gdp-q2-fy2026-27",
+      "title": "India records 7.9% real GDP growth in July–September 2026",
+      "stage": "idea",
+      "priority": "high",
+      "category": "economy",
+      "storyKey": "india-gdp-q2-fy2026-27-release-2026-11-30",
+      "topicKey": "india-quarterly-gdp-growth",
+      "aliases": [
+        "GDP growth",
+        "Q2 FY27",
+        "July September 2026 GDP",
+        "MoSPI national accounts"
+      ],
+      "eventDate": "2026-11-30",
+      "sourceDate": "2026-11-30",
+      "discoveredAt": "2026-11-30",
+      "updatedAt": "2026-11-30",
+      "sourceUrls": [
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343758&lang=2&reg=48"
+      ],
+      "researchPath": "content/research/ID-021.md",
+      "storyPath": null,
+      "relatedIds": [],
+      "distinguishingUpdate": null,
+      "publishedAt": null,
+      "youtubeUrl": null,
+      "publishApprovedByOwner": false,
+      "stageHistory": [
+        {
+          "at": "2026-11-30",
+          "from": null,
+          "to": "idea",
+          "note": "Candidate surfaced during current BM-009 story review after owner pointed out GDP release. MoSPI released Q2 FY2026–27 estimates on 30 Nov at 4 PM IST; real GDP growth 7.9% YoY, nominal GDP 12.5%, distinct from ID-020 October IIP. Recommended for owner consideration only; no production code assigned."
         }
       ]
     }
