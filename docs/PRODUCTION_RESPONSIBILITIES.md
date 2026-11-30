@@ -1,3 +1,5 @@
-# Production responsibilities
+# Historical reference — PRODUCTION RESPONSIBILITIES
 
-The current responsibility boundary is authoritative in [PRODUCTION.md](PRODUCTION.md#responsibilities). Work is **audio-only**. Main ChatGPT production conversation handles all video, imagery, music placement/mix, render, QA and delivery. Owner controls approvals and publication. Historical Work-made video was a scope mistake, not a repeatable workflow. [Prior decisions](archive/README.md).
+**Archived; not a current production standard.** Current authority: [PRODUCTION.md](PRODUCTION.md). See the [documentation index](../README.md) and [archive](archive/README.md).
+
+The complete original document, including approvals, historical examples, technical evidence and superseded instructions, is preserved unchanged at [the 30 November 2026 pre-consolidation revision](https://github.com/Mythrow/BharatMode/blob/316bb2dccf1f31e6a667efc3c21ff0a797b0cfbb/docs/PRODUCTION_RESPONSIBILITIES.md). Do not apply old settings or infer current release status from historical evidence.

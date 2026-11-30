@@ -4,7 +4,7 @@
 
 ## Canonical story identity and duplicate control
 
-Before registering a new Short, **search every stage** of the permanent [Bharat Mode Content Log](../content/CONTENT_LOG.md) and its [registry](../content/registry.json), including Published. Every credible, distinct candidate gets exactly one `BM-####` ID, research sheet and unique event/story key; completed videos keep the same ID forever. Use [Content Pipeline](CONTENT_PIPELINE.md) for intake, cross-linked follow-up events and status gates. Same news from a different article is **not** a new Short. A draft script must declare its `story.contentId`. Update existing content IDs instead of creating near-duplicates.
+Follow [CONTENT_PIPELINE.md](CONTENT_PIPELINE.md) for permanent `ID-###` idea identity, `BM-###` production assignment, freshness, dedupe and owner gates. Search every registry stage, including published; a new article about the same event is not a new story. Legacy `BM-####` aliases are read-only.
 
 ## Required per-story record
 1. Canonical primary URL, issuing institution and publication date.
@@ -30,6 +30,15 @@ Prefer papers, university labs, ISRO, CSIR, ICMR, DST, ICAR, MoSPI, RBI, indepen
 - No photorealistic generated event footage passed off as documentary evidence.
 - Disclose meaningful AI-generated or altered media, as YouTube requires.
 - Attribute primary evidence in the description; attribution is **not** permission to reuse footage.
+
+## Editorial variety and originality
+
+Inform rather than advertise. Cover substantive science, technology, defence, economy, infrastructure, manufacturing, health, agriculture, energy and other verifiable Indian progress. The topic mix is flexible; do not use quotas as evidence of quality. Score potential stories 0–5 each for surprise, sourcing, significance, explanatory potential and visual evidence; aim for 18/25 or higher, with factual/rights red flags blocking regardless of score. Normally aim for 35–55 seconds when the story supports it. No filler, no forced daily volume, no generic spoken tagline or unrelated end card. The actual schedule is the [calendar](CONTENT_CALENDAR.md), not the original channel blueprint.
+
+- Rotate evidence families (data, explainer, field report, people-first, timeline); avoid the same visualFamily on consecutive uploads. Flag three identical hook or thumbnail-layout types and four same-topic items in a seven-video window. Avoid repeated thumbnail text. These are internal quality heuristics, not platform requirements. See [brand](BRAND.md) for theme mix and [visual template](APPROVED_SHORTS_TEMPLATE.md) for native motion.
+- Use distinct narrative angles: surprising number, mechanism, builder, before/after with matching units/periods, or substantive follow-up. Vary hook, pacing, composition and source-grounded evidence. Each Short should teach a verifiable fact, add original explanation/context, state the actual achievement stage and limitations, and differ from recent uploads.
+- Titles normally 40–70 characters, specific achievement/organization/benefit; never invent superlatives or equate planning/licensing/testing with delivery. Rotate title structures; follow [number standard](CURRENCY_AND_NUMBER_STANDARD.md) for amounts. No generic article reading, promotional-only disputed impacts, stock slides or vague praise. At most one subscription request, preferably none.
+- Run story and variety validation; compare last 7–10 published episodes, thumbnail grid and five videos muted and with audio where available. Redesign interchangeable content even if lint passes. Review equal-age analytics per [ANALYTICS_TRACKING.md](ANALYTICS_TRACKING.md). These heuristics are not guarantees of monetization.
 
 ## Research notes: examples
 ### PARAM Rudra

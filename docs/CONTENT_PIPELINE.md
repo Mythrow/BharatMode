@@ -8,6 +8,8 @@ Every candidate receives one permanent sequential ID-###, a distinct storyKey, t
 
 **International currency and number presentation (owner approved 29 November 2026; BM-008 onward):** Follow [the canonical currency and number standard](CURRENCY_AND_NUMBER_STANDARD.md). Preserve original amounts, verify dated FX evidence before scripting, and use internationally familiar non-monetary numbers. Review conversion and qualifiers in the claim ledger; do not alter previous releases.
 
+Apply [editorial standards](EDITORIAL.md) for sourcing, story scoring, originality and rotation.
+
 ## Freshness-first research
 
 Start at the current IST calendar date. Check actual event date separately from reporting date; a republication is not a new event. If today's verified candidates are insufficiently compelling widen to yesterday, then earlier dates (seven days by default; older only with explicit justification). Prefer verified substantive achievement, measurable stakes, original primary sources, meaningful visual potential and clear planned/deployed distinctions. Register only distinct verified ideas; explain the widened search. Present the actual evidence and news hook, not a rendering plan.
@@ -16,7 +18,7 @@ Start at the current IST calendar date. Check actual event date separately from 
 
 1. Actual verified news, primary sources, claim ledger, caveats and editorial angle → owner selection/review.
 2. Complete narration script (no spoken Bharat Mode tagline) → explicit owner approval.
-3. Actual native 1080×1920 source-rendered visual storyboard (roughly five-second chronological frames plus all meaningful states, clickable viewer or HTML/PNG fallback, provisional timing/fallbacks disclosed) → owner approval. No image-generated imitation or text-only substitute.
+3. Actual native 1080×1920 source-rendered visual storyboard (roughly five-second chronological frames plus all meaningful states, clickable viewer or HTML/PNG fallback, provisional timing explicitly disclosed; missing approved fonts or fallback glyphs block delivery) → owner approval. No image-generated imitation or text-only substitute.
 4. Work generates audio only; main conversation renders approved source with actual aligned captions, cue-led story motion and approved music. Deliver actual draft MP4 for feedback. Final render and thumbnail approval, QA, rights, publishing package and explicit publication authorization remain separate.
 
 Do not skip or combine gates without owner direction. See [production](PRODUCTION.md), [template](APPROVED_SHORTS_TEMPLATE.md), [recovery](PRODUCTION_REPRODUCIBILITY.md) and [publishing](PUBLISHING_PAGE.md). Never reopen existing published videos.

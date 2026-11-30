@@ -87,19 +87,37 @@
   },
   "reviewDeliveryPreference": "Use one browser-playable self-contained HTML audio player embedded with all audition takes, ideally with understandable moving 0-100 channel fader meters instead of raw negative dB readouts. No separate MP3/WAV downloads or local installs.",
   "approvedMix": {
-    "status": "owner_approved_reference_balance_in_production_per_story_QA_required",
+    "status": "owner_approved_reference_balance_reduced_under_speech_per_story_QA_required",
     "preset": "B",
     "voice": 88,
     "musicBetweenSpeech": 55,
-    "musicDuringSpeech": 32,
-    "musicDuckMultiplier": 0.5818181818181818,
-    "musicDuckingSignalReductionPct": 41.81818181818182,
+    "musicDuringSpeech": 24,
+    "musicDuckMultiplier": 0.43636363636363634,
+    "musicDuckingSignalReductionPct": 56.363636363636374,
     "envelopeAttackMs": 24,
     "envelopeReleaseMs": 280,
-    "previewVoiceMusicRmsGapDbApprox": 13.8,
-    "measurementScope": "The 20-second historical Qwen reference audition plus MUSIC-06; final BM-0003 voice and mobile/video master not evaluated",
+    "previewVoiceMusicRmsGapDbApprox": null,
+    "measurementScope": "Updated 88/55/24 source gains; no new mix measurement inferred. Historical 88/55/32 audition measurements retained in mixPreview and approvedMixHistory.",
     "units": "0-100 = linear source-stem gain control, not subjective loudness; volume decreases in speech and rises in gaps",
-    "ownerApprovedOn": "2026-11-23",
-    "ownerWords": "yes lets go with B option"
-  }
+    "ownerApprovedOn": "2026-11-30",
+    "ownerWords": "Prior B approval; owner later instructed '32 is too much make it 24'; consolidation approved 30 November 2026."
+  },
+  "approvedMixHistory": [
+    {
+      "status": "owner_approved_reference_balance_in_production_per_story_QA_required",
+      "preset": "B",
+      "voice": 88,
+      "musicBetweenSpeech": 55,
+      "musicDuringSpeech": 32,
+      "musicDuckMultiplier": 0.5818181818181818,
+      "musicDuckingSignalReductionPct": 41.81818181818182,
+      "envelopeAttackMs": 24,
+      "envelopeReleaseMs": 280,
+      "previewVoiceMusicRmsGapDbApprox": 13.8,
+      "measurementScope": "The 20-second historical Qwen reference audition plus MUSIC-06; final BM-0003 voice and mobile/video master not evaluated",
+      "units": "0-100 = linear source-stem gain control, not subjective loudness; volume decreases in speech and rises in gaps",
+      "ownerApprovedOn": "2026-11-23",
+      "ownerWords": "yes lets go with B option"
+    }
+  ]
 }

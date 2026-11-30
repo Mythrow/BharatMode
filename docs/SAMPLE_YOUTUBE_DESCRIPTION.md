@@ -1,12 +1,5 @@
-# Example — PARAM Rudra
+# Historical reference — SAMPLE YOUTUBE DESCRIPTION
 
-India deployed 6,000 Indian-designed Rudra servers by September 2026, according to a government briefing. Another 1,500 were under manufacturing at that time.
+**Archived; not a current production standard.** Current authority: [PUBLISHING_PAGE.md](PUBLISHING_PAGE.md). See the [documentation index](../README.md) and [archive](archive/README.md).
 
-Separately, systems across the broader National Supercomputing Mission reported more than 15 million computing jobs completed. The 15 million figure does **not** describe only Rudra servers.
-
-An original Bharat Mode explainer with illustrative motion graphics. If a synthetic narrator is used, disclose it in the video description.
-
-Source: PIB, 'India's Rising Supercomputing Ecosystem' (government-reported):
-https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=160306&lang=1&reg=48
-
-#BharatMode #IndianScience #Supercomputing #Shorts
+The complete original document, including approvals, historical examples, technical evidence and superseded instructions, is preserved unchanged at [the 30 November 2026 pre-consolidation revision](https://github.com/Mythrow/BharatMode/blob/316bb2dccf1f31e6a667efc3c21ff0a797b0cfbb/docs/SAMPLE_YOUTUBE_DESCRIPTION.md). Do not apply old settings or infer current release status from historical evidence.
