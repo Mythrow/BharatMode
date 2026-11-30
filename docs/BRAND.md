@@ -46,7 +46,7 @@ Targets across scenes over multiple videos:
 - **30% Deep Charcoal cinematic:** technology and cinematic environments.
 - **20% Saffron feature:** key announcements and major reveals.
 
-Targets guide rotation, not a rigid quota; include at least one saffron feature per video where appropriate. Story form, imagery, hook and narrative must vary independently from color. See [Variety Rules](VARIETY_RULES.md).
+Targets guide rotation, not a rigid quota; include at least one saffron feature per video where appropriate. Story form, imagery, hook and narrative must vary independently from color. See [editorial variety rules](EDITORIAL.md).
 
 ## Typography
 - **Sora ExtraBold (800)**: confirmed production headline and large-stat font; Sora also supports title cards and the brand wordmark. The custom italic BM icon uses vector paths, not generic typed Sora glyphs.
@@ -59,7 +59,7 @@ Targets guide rotation, not a rigid quota; include at least one saffron feature 
 - 9:16, 1080×1920, native 60 fps for new productions; safe margins for YouTube overlays and subtitles.
 - No mandatory intro; surprise and meaning in the first 1–3 seconds.
 - Evidence-specific visuals: diagram for how-it-works, credible photo for person-led, validated chart for numbers.
-- Reuse a quiet identity dot and understated **Mode: ON** outro without making scenes interchangeable.
+- Preserve the fixed approved brand chrome; end on the completed story composition per the [visual template](APPROVED_SHORTS_TEMPLATE.md), without a spoken tagline or unrelated end card. The brand signature is not an obligatory video outro.
 - No generated technical event footage passed off as a real recording.
 - Sound: original source and SFX stored in repo; generated narration and exported video excluded.
 
@@ -76,7 +76,7 @@ Targets guide rotation, not a rigid quota; include at least one saffron feature 
 - Fonts: `src/fonts.js`
 - Brand contract check: `npm run brand:check`; cross-renderer token export: `npm run --silent visual:tokens`.
 
-Palette is confirmed, but **a rendered Remotion QA pass remains outstanding**. The original **BM + Underline** icon and horizontal wordmark direction is selected; final exact-shape vector work and visual QA are still outstanding.
+The palette and exact owner-approved vector marks are locked. Native renderer certification and per-episode visual QA are separate; see [current handoff](PROJECT_STATUS.md) and [production gates](PRODUCTION.md).
 
 ## Approved SVG brand marks (owner originals)
 The approved badge and avatar are `public/brand/bharat-mode-badge.svg` and `public/brand/bharat-mode-avatar.svg`. Their internal saffron `#EE7B29`, ivory `#FDF5EA`, teal `#0A8B8C` and charcoal `#0C141B` are **intentional logo-specific values**, distinct from the five existing channel video UI tokens above. Preserve the owner's artwork exactly, with no attempts to restyle its letters or replace it with typed text. The actual badge contains fully outlined wordmark paths and does not depend on Sora being installed.

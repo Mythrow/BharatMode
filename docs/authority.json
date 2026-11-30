@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "active": [
+    "docs/ANALYTICS_TRACKING.md",
+    "docs/APPROVED_SHORTS_TEMPLATE.md",
+    "docs/AUDIO_ALIGNMENT.md",
+    "docs/BRAND.md",
+    "docs/CHANNEL_BANNER.md",
+    "docs/CHANNEL_SETUP.md",
+    "docs/CONTENT_CALENDAR.md",
+    "docs/CONTENT_PIPELINE.md",
+    "docs/CURRENCY_AND_NUMBER_STANDARD.md",
+    "docs/EDITORIAL.md",
+    "docs/MAP_DIRECTION.md",
+    "docs/MEDIA_RIGHTS_PIPELINE.md",
+    "docs/MUSIC_DIRECTION.md",
+    "docs/PRODUCTION.md",
+    "docs/PRODUCTION_REPRODUCIBILITY.md",
+    "docs/PROJECT_STATUS.md",
+    "docs/PUBLISHING_PAGE.md",
+    "docs/RENDERER_CONTRACT.md",
+    "docs/ROADMAP.md",
+    "docs/THUMBNAIL_AND_EXPORT_DIRECTION.md",
+    "docs/VOICE_DIRECTION.md",
+    "docs/WORK_MODE_AUDIO_RUNBOOK.md"
+  ],
+  "archiveIndex": "docs/archive/README.md",
+  "entryPoints": [
+    "README.md",
+    "AGENTS.md"
+  ],
+  "historicalPolicy": "All other top-level docs Markdown files are historical navigation stubs; original content pinned to pre-consolidation commit.",
+  "authorities": {
+    "palette": "src/brand.js",
+    "fontRoles": "src/visual-roles.js",
+    "captionStyle": "src/caption-style.js",
+    "captionLayout": "src/caption-layout.js",
+    "frame": "src/approved-layout.js",
+    "narrator": "config/voice.json",
+    "reference": "config/narrator-reference.json",
+    "music": "config/music.json",
+    "production": "docs/PRODUCTION.md",
+    "registry": "content/registry.json",
+    "handoff": "docs/PROJECT_STATUS.md"
+  }
+}

@@ -33,5 +33,5 @@ Before final publication, inspect the device crop preview inside YouTube Studio.
 - Keep both covers, source, documentation and checksums in Git; continue excluding rendered videos and regenerated narration.
 - `npm run cover:check` validates dimensions and SHA-256 of both PNG files, preventing an accidental replacement.
 
-## Next milestone
-Review actual YouTube mobile crop, then finish Remotion on-screen typography, narration/caption timing, motion components and three visually distinct pilot Shorts. See [ROADMAP.md](ROADMAP.md).
+## Outstanding channel-specific check
+Review actual YouTube mobile, desktop and TV crop; retain the exact original and do not mark correction drafts approved without owner confirmation. Current production milestones are in [PROJECT_STATUS.md](PROJECT_STATUS.md), not this banner record.
