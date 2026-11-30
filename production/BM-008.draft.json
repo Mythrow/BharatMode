@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-008",
   "ideaId": "ID-017",
-  "status": "storyboard_v17_visual_approved_audio_review_pending_owner",
+  "status": "v18_narrated_draft_pending_owner_review",
   "script": {
     "path": "production/source/BM-008/script-v1.json",
     "revision": "V1",
@@ -38,11 +38,10 @@
     "pending": [
       "Regional map rights, official boundary comparison, exact track alignment and Teesta Bazaar station coordinate pending",
       "Reconcile latest project cost before final release; approved March estimate retained as dated basis",
-      "Owner listening review of pronunciation and delivery for the generated, acoustically aligned audio",
-      "Full motion/transition/caption pop and all-frame geometry QA",
       "Music/font rights, phone/platform and final manifest/validation",
       "Thumbnail and publication authorization",
-      "Verify private bundle recovery and exact font files; verify V17 parity and full final narrated export against mandatory gates."
+      "Owner review of V18 integrated video and mix; continuous playback and device QA remain pending.",
+      "Verify exact font subset rebuild from upstream provenance and private source recovery on future runtime; prior font binaries not recovered byte-for-byte."
     ]
   },
   "storyboardHistory": [
@@ -181,9 +180,9 @@
     }
   ],
   "audioReview": {
-    "status": "generated_aligned_pending_owner_review",
+    "status": "owner_approved_aligned_narration",
     "scriptRevision": "V1",
-    "ownerApproved": false,
+    "ownerApproved": true,
     "totalSeconds": 50.08,
     "sceneDurationsSeconds": [
       8.96,
@@ -196,7 +195,7 @@
     "referenceChecksumVerified": true,
     "whisperXAligned": true,
     "offlineAsrCompleted": true,
-    "listeningVerification": "pending; direct listening unavailable in Work Mode",
+    "listeningVerification": "Owner accepted narration; independent direct listening unavailable in Work Mode.",
     "player": {
       "libraryId": "libfile_cac827f11d008191b056e618f8adbe0e",
       "sha256": "d81efb66733e86579bcc6806264142baf2cda57c183c64315dd8d3dcf3c858d3"
@@ -205,6 +204,67 @@
       "libraryId": "libfile_19e9b400ce1c8191ba14c0080e4d34cc",
       "sha256": "a42191ef50fcb8d144a198fdae76f78bd4831b365c89b1999e0d55a3f6d4be45"
     },
-    "nextStep": "Owner listening review of the six scenes before final audio packaging and narrated draft."
+    "nextStep": "Narrated V18 draft integrated; owner review of integrated mix/video pending.",
+    "ownerApprovedOn": "2026-11-30",
+    "ownerApprovalEvidence": "The audio is approved i sent it to add it to the video"
+  },
+  "narratedDraft": {
+    "revision": "V18",
+    "visualBaseline": "V17",
+    "scriptRevision": "V1",
+    "ownerApproved": false,
+    "actualAudio": true,
+    "nativeSize": [
+      1080,
+      1920
+    ],
+    "fps": 60,
+    "frames": 3116,
+    "durationSeconds": 51.93333333333333,
+    "sceneFrames": [
+      538,
+      476,
+      500,
+      461,
+      447,
+      694
+    ],
+    "narrationSeconds": 50.08,
+    "alignmentVerified": true,
+    "tokenCommit": "40d3f2277c7b69aef726a39cb032efdddd426d6f",
+    "mix": {
+      "music": "MUSIC-06",
+      "voice": 88,
+      "betweenSpeech": 55,
+      "underSpeech": 24,
+      "attackMs": 24,
+      "releaseMs": 280,
+      "musicResolveSeconds": 0.8,
+      "silentHoldSeconds": 1,
+      "decodedPeak": 0.7482014894485474
+    },
+    "video": {
+      "filename": "BM-008-V18-narrated-draft.mp4",
+      "libraryId": "libfile_7b2cee702a5481919620bf3433d6ef07",
+      "sha256": "a4d1e5e4a91ee9174cba1302e4f5a1b0de23131570c682056182429d0b1c3dd7"
+    },
+    "sourceZip": {
+      "filename": "BM-008-V18-private-source.zip",
+      "libraryId": "libfile_ef14f6cf95b08191af49889123f2a89d",
+      "sha256": "69ace673d94e717f6484bef8474c222e8751b13f3f4754240ca974f41faf30c8",
+      "qaFile": "qa.json",
+      "qaSha256": "2ff98e9c450e17a848532fa0d9b43947b9053244538a440a40ac8f11560d5b2c"
+    },
+    "verification": {
+      "allFrameTextBounds": true,
+      "fullDecode": true,
+      "consecutivePTS": true,
+      "unintendedFreezeDetected": false,
+      "captionWordSpansFromActualAlignment": true,
+      "visualInspection": "54 exported samples across all six scenes plus targeted recheck of revised cue timing in scenes 2 and 3; not continuous human playback",
+      "approvedSourceHashesPreserved": true,
+      "fonts": "Approved upstream Sora/Manrope outlines and weights reconstructed, sampled comparison close; rupee/approximation from approved Manrope glyphs, original Sora slash restored. Exact prior V17 font binary hash not recovered; provenance recorded, no font binaries committed.",
+      "listening": "Owner approved dry narration; mixed-output direct listening and phone checks not performed."
+    }
   }
 }
