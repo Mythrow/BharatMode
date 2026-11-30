@@ -1,0 +1,61 @@
+{
+  "revision": "V1",
+  "scriptRevision": "V2",
+  "approved": false,
+  "sourceCommit": "19ce476039696c771dd87167bc1a1be5f02d0734",
+  "dimensions": {
+    "width": 1080,
+    "height": 1920
+  },
+  "provisionalSeconds": 53.5,
+  "planningFps": 60,
+  "sceneDurations": [
+    9,
+    10,
+    9,
+    9,
+    6,
+    10.5
+  ],
+  "sceneThemes": [
+    "midnight",
+    "midnight",
+    "midnight",
+    "midnight",
+    "ivory",
+    "midnight"
+  ],
+  "sceneCount": 6,
+  "nativeSampleCount": 64,
+  "geometryStatesChecked": 3210,
+  "renderMethod": "Editable Python/Pillow + original SVG illustrations, 4x supersampled hero vectors, exact avatar, actual upstream font outline/advance subsets (no fallback).",
+  "qaReportSha256": "b92a2b31cfafeffe34d99caf10c025b44f3ead20715833601f31f63b8734d4de",
+  "files": [
+    {
+      "path": "/BharatMode/BM-009/BM-009-storyboard-v1-source.zip",
+      "libraryFileId": "libfile_5ec080209a588191b7e5b72f0e12aba9",
+      "sha256": "1c91e2311a97a0db3fb3f7d11cf9d3cd7b61c0b8d858fb881b7df21136859319"
+    },
+    {
+      "path": "/BharatMode/BM-009/BM-009-storyboard-v1-gallery.html",
+      "libraryFileId": "libfile_f7053ef316b481919cab3643beb53d55",
+      "sha256": "1386b597d3bbdb74d132414f90305c85e30fce7cc0c7e253d931e9163f1b0e15"
+    },
+    {
+      "path": "/BharatMode/BM-009/BM-009-storyboard-v1-overview.png",
+      "libraryFileId": "libfile_c6d863370d2c8191b030b1bb9a8db293",
+      "sha256": "e0f05a7b55cc42820272ab418a862a6ac863b7e836b583afe63d038349856760"
+    },
+    {
+      "path": "/BharatMode/BM-009/BM-009-storyboard-v1-timeline.png",
+      "libraryFileId": "libfile_012110ca1be48191be1cb60b816188e0",
+      "sha256": "cc57af7a838dca80d2a488cf7529386244abfa35c0c776f659b5c9d4b80658e7"
+    }
+  ],
+  "limitations": [
+    "Provisional caption and cue timing, not acoustic alignment.",
+    "Contact-sheet visual review and measured text/caption geometry, not full video or device QA.",
+    "Original font binaries not locally available; actual outline subsets have no full upstream hinting/kerning. Full-font comparison and end-to-end recovery recipe replay pending.",
+    "Repository-wide CI validation not performed."
+  ]
+}
