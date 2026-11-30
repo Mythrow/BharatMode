@@ -14,6 +14,10 @@ Read [voice direction](VOICE_DIRECTION.md), [music direction](MUSIC_DIRECTION.md
 
 Paid voice subscriptions/APIs/expiring credits are not authorized. OpenAI TTS and Kokoro are historical experiments/fallback only, not the approved voice. MUSIC-01–05 and public ambient.wav/SFX belong to historical demos. Existing paid ElevenLabs Music generation reported by owner is not authorization for new spending; exact tier/receipt and asset rights remain to be verified privately. Never redistribute the track.
 
+## AI imagery authorization
+
+AI image generation is prohibited by default. Use source-based renderers and approved assets for thumbnails, storyboard, graphics, maps and video. A request to create, design, preview, show, fix or render is not authorization for AI imagery. Only explicit authorization for the specific task permits it; never recreate protected brand assets with image generation or substitute a generated image for an editable production artifact. Report blockers instead.
+
 ## Rendering and QA
 
 Use editable story-specific native source and measured timings; approved frame/caption primitives are reusable, but generic historical renderer/sample and prototype V6 timings are not publishable. Each scene must have unique contextual background and separately animated evidence. Verify actual frame samples before/at/after cues, bounds, safe margins, fonts, captions, chart geometry, continuous motion, scene transitions, progress completion and silent hold. Decode every segment and final video; require exact frame count and consecutive PTS, A/V durations, audio payload/peak/loudness/fade and no unintentional freeze or cutoff. Verify phone/Shorts overlays and audible pronunciation. No upscaled/crop-copy bridge for new production.

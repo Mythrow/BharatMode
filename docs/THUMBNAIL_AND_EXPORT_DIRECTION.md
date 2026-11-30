@@ -1,6 +1,8 @@
 # Thumbnail design and export — current standard
 
-Owner approved programmatic cover composition on 24 November 2026, with subsequent header and no-progress corrections. Generate native 1080×1920 PNG from editable source, using exact brand assets, approved fonts and verified story facts. A thumbnail is a standalone editorial cover, not a random video still; optional rights-cleared/generated subject imagery must not masquerade as documentary evidence or replace source-controlled typography and authentic marks.
+Owner approved programmatic cover composition on 24 November 2026, with subsequent header and no-progress corrections. Generate native 1080×1920 PNG from editable source, using exact brand assets, approved fonts and verified story facts. A thumbnail is a standalone editorial cover, not a random video still; optional rights-cleared subject imagery (AI-generated imagery only with explicit task-specific authorization) must not masquerade as documentary evidence or replace source-controlled typography and authentic marks.
+
+AI image generation is prohibited unless explicitly authorized for this particular task. Programmatic source-based composition with approved artwork is the default, including frame-derived covers; retain editable layout and provenance. Never use generated branding or type.
 
 ## Thumbnail design rules
 

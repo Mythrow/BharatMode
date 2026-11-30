@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-008",
   "ideaId": "ID-017",
-  "status": "v18_narrated_draft_pending_owner_review",
+  "status": "v18_narrated_draft_owner_approved_thumbnail_pending_review",
   "script": {
     "path": "production/source/BM-008/script-v1.json",
     "revision": "V1",
@@ -40,7 +40,7 @@
       "Reconcile latest project cost before final release; approved March estimate retained as dated basis",
       "Music/font rights, phone/platform and final manifest/validation",
       "Thumbnail and publication authorization",
-      "Owner review of V18 integrated video and mix; continuous playback and device QA remain pending.",
+      "Owner approved V18 video; independent continuous playback/mixed-audio and device QA remain pending.",
       "Verify exact font subset rebuild from upstream provenance and private source recovery on future runtime; prior font binaries not recovered byte-for-byte."
     ]
   },
@@ -212,7 +212,7 @@
     "revision": "V18",
     "visualBaseline": "V17",
     "scriptRevision": "V1",
-    "ownerApproved": false,
+    "ownerApproved": true,
     "actualAudio": true,
     "nativeSize": [
       1080,
@@ -265,6 +265,34 @@
       "approvedSourceHashesPreserved": true,
       "fonts": "Approved upstream Sora/Manrope outlines and weights reconstructed, sampled comparison close; rupee/approximation from approved Manrope glyphs, original Sora slash restored. Exact prior V17 font binary hash not recovered; provenance recorded, no font binaries committed.",
       "listening": "Owner approved dry narration; mixed-output direct listening and phone checks not performed."
-    }
+    },
+    "ownerApprovedOn": "2026-11-30",
+    "ownerApprovalEvidence": "Alright the video looks good now, it can be approved, show me the thumbnail next so I can approve that before we go ahead with the final draft"
+  },
+  "thumbnailReview": {
+    "revision": "A",
+    "ownerApproved": false,
+    "format": "PNG",
+    "nativeSize": [
+      1080,
+      1920
+    ],
+    "sourceFrame": {
+      "revision": "V18",
+      "seconds": 8,
+      "videoSha256": "a4d1e5e4a91ee9174cba1302e4f5a1b0de23131570c682056182429d0b1c3dd7"
+    },
+    "design": "Programmatic cover composition using approved frame artwork and rendered typography, exact avatar, previous approved wordmark, topic pill; no captions/progress or AI image generation.",
+    "thumbnail": {
+      "filename": "BM-008-sikkim-railway-link-thumbnail.png",
+      "libraryId": "libfile_f91a580d1e0c81918ed23c81166c7085",
+      "sha256": "dde87b0ad40228fa684f65dfb65ef46456bf8136556c83168db10c596ecd7177"
+    },
+    "sourceZip": {
+      "filename": "BM-008-thumbnail-source.zip",
+      "libraryId": "libfile_1e5c0c9d08608191a2b9b27e91966e0e",
+      "sha256": "6f2af33521998ffa80999b3bb9287dbc8e65ee10778b7bd8bd6ecbdf769ece4d"
+    },
+    "qa": "Native PNG dimensions, text bounds, header centers and visual inspection passed. Existing frame-derived typography reused (not new font rendering); actual platform crop/device review pending."
   }
 }
