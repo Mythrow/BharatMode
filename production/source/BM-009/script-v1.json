@@ -1,0 +1,48 @@
+{
+  "productionCode": "BM-009",
+  "ideaId": "ID-021",
+  "revision": "V1",
+  "title": "India's GDP Growth Hits 7.9%, Beating RBI Forecast",
+  "status": "script_v1_pending_owner_approval",
+  "storyTreatmentApprovedOn": "2026-12-01",
+  "storyTreatmentApprovalEvidence": "Owner: I approve the BM-009 story treatment and title: India's GDP Growth Hits 7.9%, Beating RBI Forecast. Proceed to narration script V1.",
+  "scriptApproved": false,
+  "wordCount": 127,
+  "estimatedDurationSeconds": [
+    50,
+    58
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "narration": "India’s economy grew by seven point nine percent from July to September twenty twenty-six, compared with the same period last year, after adjusting for inflation."
+    },
+    {
+      "scene": 2,
+      "narration": "That beat the Reserve Bank of India’s October forecast of seven point two percent."
+    },
+    {
+      "scene": 3,
+      "narration": "Real value added grew nine point three percent in manufacturing, nine point eight percent in construction, and eight point eight percent in services."
+    },
+    {
+      "scene": 4,
+      "narration": "Fixed investment grew ten point four percent, exports fifteen point three percent, and private consumption seven point one percent."
+    },
+    {
+      "scene": 5,
+      "narration": "But growth was uneven. Agriculture and allied activities grew two point one percent, while mining and quarrying contracted five point two percent."
+    },
+    {
+      "scene": 6,
+      "narration": "Across the first half of the financial year, real GDP grew seven point nine percent, up from seven point five percent a year earlier."
+    }
+  ],
+  "notes": {
+    "claimLedger": "content/research/ID-021.md",
+    "period": "July–September 2026 (Q2 FY2026–27)",
+    "figures": "All figures are real year-on-year rates. Scene 3 and 5 real GVA; scene 4 constant-price expenditure components, not contributions to GDP. Scene 6 H1 Apr–Sep FY2026–27 vs FY2025–26.",
+    "currency": "Percentage-only narrative; no currency conversion.",
+    "pronunciation": "GDP as individual letters; use approved narrator. RBI is spoken in full. Preserve exact wording; no tagline. Actual duration and timings require approved audio and acoustic alignment."
+  }
+}

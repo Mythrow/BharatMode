@@ -1,0 +1,35 @@
+{
+  "productionCode": "BM-009",
+  "ideaId": "ID-021",
+  "status": "script_v1_pending_owner_approval",
+  "storyTreatment": {
+    "approved": true,
+    "approvedOn": "2026-12-01",
+    "title": "India's GDP Growth Hits 7.9%, Beating RBI Forecast",
+    "evidence": "Owner: I approve the BM-009 story treatment and title: India's GDP Growth Hits 7.9%, Beating RBI Forecast. Proceed to narration script V1.",
+    "researchPath": "content/research/ID-021.md"
+  },
+  "script": {
+    "path": "production/source/BM-009/script-v1.json",
+    "revision": "V1",
+    "approved": false,
+    "wordCount": 127,
+    "estimatedDurationSeconds": [
+      50,
+      58
+    ]
+  },
+  "qa": {
+    "pending": [
+      "Owner approval of exact narration V1",
+      "Source-rendered storyboard and owner approval",
+      "Approved narrator generation and acoustic alignment",
+      "Native rendering, audio/visual QA, thumbnail and release gates"
+    ]
+  },
+  "publication": {
+    "targetDate": "2026-12-01",
+    "targetTimeIST": "19:00",
+    "scheduled": false
+  }
+}
