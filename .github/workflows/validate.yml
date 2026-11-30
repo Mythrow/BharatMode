@@ -16,6 +16,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - run: node scripts/check-docs.mjs
       - run: node scripts/content-registry.mjs check
       - run: node scripts/test-content-registry.mjs
       - run: node scripts/validate-stories.mjs
@@ -31,6 +32,7 @@ jobs:
       - run: node scripts/test-motion-v5-timing.mjs
       - run: node scripts/test-motion-v6-timing.mjs
       - run: node scripts/test-approved-template.mjs
+      - run: node scripts/test-caption-layout.mjs
       - run: node scripts/check-channel-cover.mjs
 
       - run: node scripts/test-aligned-caption-timing.mjs

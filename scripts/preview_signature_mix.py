@@ -84,7 +84,7 @@ def render(music,voice,outdir):
     envelope=smooth_duck(activity)
     ramp=np.minimum(1,np.arange(count,dtype=np.float32)/(SR*.36))
     fade=np.minimum(1,(count-np.arange(count,dtype=np.float32))/(SR*.8))
-    # Dynamically interpolate from approved normal music 55/100 to speech 32/100.
+    # Dynamically interpolate between the current approved gains from config.
     # The music remains audible beneath the approved 88/100 narrator level.
     music_gain=(base_gain+(ducked_gain-base_gain)*envelope)*ramp*np.clip(fade,0,1)
     mixed=bed*music_gain[:,None]+voice_track
@@ -95,7 +95,7 @@ def render(music,voice,outdir):
     mp3=outdir/'BM-MUSIC-06-voice-mix-test.mp3'
     sf.write(wav,mixed,SR,subtype='PCM_16')
     subprocess.run(['ffmpeg','-y','-hide_banner','-loglevel','error','-i',str(wav),'-codec:a','libmp3lame','-b:a','192k',str(mp3)],check=True)
-    summary={'status':'technical_music_voice_demo_NOT_BM0003_narration','purpose':'check selected music and approved narrator coexist before full story production','musicSha256':MUSIC_SHA,'voiceSha256':VOICE_SHA,'durationSeconds':DEMO_DURATION,'voiceStartSeconds':VOICE_START,'sampleRateHz':SR,'peakFloatBeforeEncode':peak,'ducking':'owner-approved option B: voice 88/100, music 55/100 between speech and 32/100 during active speech; 24ms attack/280ms release', 'approvedMixPreset':'B', 'stemGains':{'voice':v_gain,'musicNormal':base_gain,'musicDuringSpeech':ducked_gain},'wavSha256':digest(wav),'mp3Sha256':digest(mp3),'fullNarrationGenerated':False,'v6Rendered':False,'publicationApproved':False}
+    summary={'status':'technical_music_voice_demo_NOT_BM0003_narration','purpose':'check selected music and approved narrator coexist before full story production','musicSha256':MUSIC_SHA,'voiceSha256':VOICE_SHA,'durationSeconds':DEMO_DURATION,'voiceStartSeconds':VOICE_START,'sampleRateHz':SR,'peakFloatBeforeEncode':peak,'ducking':f"approved {settings['preset']}: voice {settings['voice']}/100, music {settings['musicBetweenSpeech']}/100 between speech and {settings['musicDuringSpeech']}/100 during active speech; {settings['envelopeAttackMs']}ms attack/{settings['envelopeReleaseMs']}ms release", 'approvedMixPreset':'B', 'stemGains':{'voice':v_gain,'musicNormal':base_gain,'musicDuringSpeech':ducked_gain},'wavSha256':digest(wav),'mp3Sha256':digest(mp3),'fullNarrationGenerated':False,'v6Rendered':False,'publicationApproved':False}
     (outdir/'preview-manifest.json').write_text(json.dumps(summary,indent=2)+'\n')
     return summary
 

@@ -1,0 +1,74 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import assert from 'node:assert/strict';
+import {BRAND} from '../src/brand.js';
+import {CAPTION_RADIUS,CAPTION_FONT_WEIGHT,CAPTION_ACTIVE,CAPTION_INK,captionBacking} from '../src/caption-style.js';
+import {FONT_ROLES} from '../src/visual-roles.js';
+import {SHORTS_WIDTH,SHORTS_HEIGHT,SHORTS_FPS} from '../src/approved-layout.js';
+
+// Dependency-free, targeted documentation consistency gate. This is not a
+// general semantic linter and does not verify external URLs or native media.
+const read=p=>fs.readFileSync(p,'utf8');
+const json=p=>JSON.parse(read(p));
+const inv=json('docs/authority.json');
+const active=new Set(inv.active);
+const docs=[...inv.entryPoints,...active,inv.archiveIndex];
+assert.equal(active.size,inv.active.length,'Duplicate active guide');
+for(const p of [...docs,...Object.values(inv.authorities)])assert.ok(fs.existsSync(p),'Missing canonical path: '+p);
+const index=read('README.md');
+for(const p of active)assert.ok(index.includes('('+p+')'),'Active guide absent from README: '+p);
+const archived=fs.readdirSync('docs').filter(p=>p.endsWith('.md')).map(p=>'docs/'+p).filter(p=>!active.has(p));
+for(const p of archived){
+ const s=read(p);
+ assert.match(s,/Archived; not a current production standard/,'Unclassified historical guide: '+p);
+ assert.match(s,/https:\/\/github\.com\/Mythrow\/BharatMode\/blob\/[a-f0-9]{40}\//,'Missing pinned history: '+p);
+}
+for(const p of [...docs,...archived]){
+ const s=read(p);
+ for(const m of s.matchAll(/\]\(([^)\s]+)\)/g)){
+  const q=m[1].split('#')[0];
+  if(!q||/^[a-z]+:/i.test(q))continue;
+  const dest=path.posix.normalize(path.posix.join(path.posix.dirname(p),decodeURIComponent(q))).replace(/\/$/,'');
+  assert.ok(fs.existsSync(dest),'Broken relative link: '+p+' → '+dest);
+  if(active.has(p)||inv.entryPoints.includes(p))
+   assert.ok(!archived.includes(dest),'Current guide links to a historical stub rather than canonical/pinned evidence: '+p+' → '+dest);
+ }
+}
+const production=read(inv.authorities.production),visual=read('docs/APPROVED_SHORTS_TEMPLATE.md'),brand=read('docs/BRAND.md');
+const pipeline=read('docs/CONTENT_PIPELINE.md'),editorial=read('docs/EDITORIAL.md');
+const thumb=read('docs/THUMBNAIL_AND_EXPORT_DIRECTION.md'),music=json(inv.authorities.music).approvedMix;
+assert.match(production,/## Mandatory production gates/);
+assert.ok(production.includes('config/music.json'));
+assert.doesNotMatch(production,/32\s+under speech|fallbacks? permitted/i);
+assert.match(read('AGENTS.md'),/Mandatory delivery gate/);
+assert.match(pipeline,/fallback glyphs block delivery/);
+assert.match(editorial,/ID-###/);assert.match(editorial,/BM-###/);
+assert.doesNotMatch(thumb,/BM-####|four-digit permanent/);
+assert.ok(thumb.includes('BM-###-<slug>.mp4'));
+assert.ok(brand.includes(SHORTS_WIDTH+'×'+SHORTS_HEIGHT));assert.ok(brand.includes(SHORTS_FPS+' fps'));
+assert.ok(visual.includes(BRAND.primary));assert.ok(visual.includes(BRAND.charcoal));assert.ok(visual.includes(CAPTION_INK));assert.equal(CAPTION_ACTIVE,BRAND.primary);
+assert.ok(visual.includes(captionBacking()));assert.ok(visual.includes(CAPTION_RADIUS+'px'));assert.ok(visual.includes('Manrope SemiBold ('+CAPTION_FONT_WEIGHT+')'));
+assert.ok(visual.includes('Sora ExtraBold ('+FONT_ROLES.headline.weight+')'));
+assert.doesNotMatch(visual,/light caption backing is required|two-line captions are required/i);
+assert.ok(music.voice>=0&&music.voice<=100&&music.musicDuringSpeech>=0&&music.musicDuringSpeech<music.musicBetweenSpeech&&music.musicBetweenSpeech<=100);
+assert.ok(Math.abs(music.musicDuckMultiplier-music.musicDuringSpeech/music.musicBetweenSpeech)<1e-10);
+assert.ok(Math.abs(music.musicDuckingSignalReductionPct-(1-music.musicDuckMultiplier)*100)<1e-8);
+const musicDoc=read('docs/MUSIC_DIRECTION.md');
+assert.ok(musicDoc.includes('voice '+music.voice+', music between speech '+music.musicBetweenSpeech+', music during speech '+music.musicDuringSpeech),'Current mix summary disagrees with config');
+assert.ok(musicDoc.includes('attack/release '+music.envelopeAttackMs+'/'+music.envelopeReleaseMs+'ms'),'Envelope summary disagrees with config');
+const handoff=read(inv.authorities.handoff);
+const next=handoff.split('\n').find(l=>l.includes('Next owner-facing step:'));
+assert.ok(next,'Missing next action');
+const match=next.match(/\b(BM-\d{3})\b/);
+if(match){
+ const draftPath='production/'+match[1]+'.draft.json';
+ if(fs.existsSync(draftPath)){
+  const draft=json(draftPath);
+  if(draft.storyboard?.revision)assert.ok(next.includes(draft.storyboard.revision),'Handoff does not match current storyboard revision');
+  if(draft.storyboard?.approved)assert.doesNotMatch(next,/awaiting (?:visual|storyboard) approval/i,'Stale approval in handoff');
+ }
+ const row=json(inv.authorities.registry).items.find(x=>x.productionCode===match[1]);
+ assert.ok(row,'Handoff episode absent from registry');
+ assert.equal(row.stage,'in_progress','Next production must reference an active episode, not a release');
+}
+console.log('Documentation gate passed: '+active.size+' active guides, '+archived.length+' historical pointers; relative paths and selected canonical values verified.');
