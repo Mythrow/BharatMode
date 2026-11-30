@@ -17,7 +17,8 @@ for(const [change,error] of [
  [x=>x.production.assets[1].sha256='c'.repeat(64),/Narration WAV/],
  [x=>x.production.musicPath='production-private/wrong.mp3',/source asset/],
  [x=>x.production.musicSourceSha256='c'.repeat(64),/MUSIC-06/],
- [x=>x.production.scenes[0].theme='ivory',/Saffron/],
+ [x=>x.production.scenes[0].theme='unknown',/Explicit approved scene theme/],
  [x=>x.production.scenes[0].artwork[0].cue='missing',/actual acoustic cue/],
 ]){const x=structuredClone(make());change(x);assert.throws(()=>validateProduction(x),error);}
+for(const theme of ['midnight','ivory','saffron']){const x=structuredClone(make());x.production.scenes[0].theme=theme;delete x.production.saffronException;assert.equal(validateProduction(x).scenes[0].theme,theme);}
 console.log('Production contract checks passed (synthetic fixtures; no real media rendered).');

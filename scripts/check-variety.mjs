@@ -30,7 +30,7 @@ for(const slug of queue){
   if(count('hookType',item.hookType)>=2)flag('FAIL',slug+': hook pattern would appear 3 times in 7 uploads');
   if(count('thumbnailStyle',item.thumbnailStyle)>=2)flag('WARN',slug+': thumbnail layout would appear 3 times in 7 uploads');
   if(count('topic',item.topic)>=3)flag('WARN',slug+': topic would appear 4 times in 7 uploads');
-  // Scene-level theme distribution is reviewed across actual production manifests, not upload-dominant colors.
+  // Theme selection is story-led, dark preferred; no theme distribution quotas. Review actual composition variety.
   const title=normalize(item.youtubeTitle);
   if(records.some(r=>normalize(r.youtubeTitle)===title))flag('FAIL',slug+': duplicate title');
   const words=new Set(title.split(' ').filter(Boolean));

@@ -1,70 +1,62 @@
-import React from 'react';
-import {AbsoluteFill} from 'remotion';
-import {BRAND as B, getTheme} from './brand.js';
-import {DISPLAY_FONT, BODY_FONT} from './fonts.js';
+// Current still, not the legacy thumbnail sample. Per-story assets remain editable.
+import React,{useEffect,useState} from 'react';
+import {AbsoluteFill,Img,staticFile,delayRender,continueRender,cancelRender} from 'remotion';
+import {DISPLAY_FONT,BODY_FONT,verifyProductionFonts} from './fonts.js';
 import {BrandAvatar} from './brand-assets.jsx';
+import {BRAND} from './brand.js';
+import {FONT_ROLES} from './visual-roles.js';
+import {THUMBNAIL_LAYOUT as L,validateCover} from './thumbnail-policy.js';
 
-const format=(n)=>Number(n).toLocaleString('en-IN');
-export const BharatThumbnail = ({story})=>{
-  const theme=getTheme(story.visualTheme);
-  const style=story.thumbnailStyle || 'statement';
-  const metric=story.scenes?.find(s=>s.kind==='metric'||s.kind==='impact');
-  const isStat=style==='stat'&&metric;
-  const words=story.thumbnailText || story.title || 'BHARAT MODE';
-  return <AbsoluteFill style={{
-    background:theme.bg,color:theme.text,overflow:'hidden',
-    fontFamily:BODY_FONT
-  }}>
-    <div style={{position:'absolute',right:-270,top:350,width:750,height:750,borderRadius:750,
-      background:theme.glow,opacity:.8}}/>
-    <div style={{position:'absolute',left:-330,bottom:180,width:760,height:760,borderRadius:760,
-      border:'90px solid '+theme.soft,opacity:.75}}/>
-    <div style={{position:'absolute',left:85,right:85,top:124,display:'flex',alignItems:'center',gap:18}}>
-      <BrandAvatar size={88}/>
-    </div>
-    <div style={{position:'absolute',left:85,right:85,top:430}}>
-      <div style={{
-        display:'inline-block',background:theme.soft,color:theme.accentText,
-        borderRadius:50,padding:'15px 22px',fontSize:27,fontWeight:800,
-        marginBottom:58,textTransform:'uppercase'
-      }}>{story.category}</div>
-      {isStat&&<div style={{
-        fontFamily:DISPLAY_FONT,fontSize:172,fontWeight:800,
-        letterSpacing:-8,lineHeight:1,color:theme.dataColor,
-        marginBottom:15
-      }}>{format(metric.number)}{metric.suffix||''}</div>}
-      <div style={{
-        fontFamily:DISPLAY_FONT,fontWeight:800,lineHeight:1.04,
-        fontSize:isStat?102:120,letterSpacing:-2.6,
-        maxWidth:920,overflowWrap:'break-word'
-      }}>{words}</div>
-      <div style={{marginTop:62,width:150,height:12,background:theme.accent,borderRadius:12}}/>
-      {style==='diagram'&&<div style={{marginTop:95,display:'flex',gap:25,alignItems:'center'}}>
-        {[0,1,2].map((n)=><React.Fragment key={n}>
-          <div style={{height:190,width:190,borderRadius:99,
-            background:n===1?theme.accent:theme.surface,border:'5px solid '+theme.border}}/>
-          {n<2&&<div style={{width:30,height:8,background:theme.teal,borderRadius:5}}/>}
-        </React.Fragment>)}
-      </div>}
-      {style==='split'&&<div style={{marginTop:95,display:'grid',gridTemplateColumns:'1fr 1fr',gap:28}}>
-        {[0,1].map((n)=><div key={n} style={{
-          background:n===0?theme.soft:theme.surface,border:'4px solid '+theme.border,
-          borderRadius:30,height:285,display:'flex',justifyContent:'center',alignItems:'center',
-          fontFamily:DISPLAY_FONT,fontSize:46,color:theme.text,fontWeight:800
-        }}>{n===0?'BEFORE':'AFTER'}</div>)}
-      </div>}
-      {style==='portrait'&&story.thumbnailImage&&<div style={{
-        marginTop:70,width:630,height:490,borderRadius:36,
-        background:'url('+story.thumbnailImage+') center/cover no-repeat',
-        border:'6px solid '+theme.border
-      }}/>}
-      {style==='portrait'&&!story.thumbnailImage&&<div style={{
-        marginTop:85,fontSize:29,color:theme.muted,lineHeight:1.3
-      }}>Portrait requires a rights-cleared photo.</div>}
-    </div>
-    <div style={{position:'absolute',left:85,right:85,bottom:260,fontSize:30,color:theme.muted}}>
-      {story.sourceShort} · {story.sourcePublished}
-    </div>
-    <div style={{position:'absolute',left:85,right:85,bottom:205,height:6,borderRadius:10,background:theme.accent}}/>
-  </AbsoluteFill>;
-};
+function fit(text,family,weight,maxSize,minSize,width,maxLines=1){
+ const ctx=document.createElement('canvas').getContext('2d');
+ if(!ctx)throw Error('Cover text measurement unavailable');
+ for(let size=maxSize;size>=minSize;size--){
+  ctx.font=weight+' '+size+'px "'+family+'"';
+  const lines=[];let line='';
+  for(const word of text.trim().split(/\s+/)){
+   const next=line?line+' '+word:word;
+   if(ctx.measureText(next).width>width&&line){lines.push(line);line=word;}else line=next;
+  }
+  if(line)lines.push(line);
+  if(lines.length<=maxLines&&lines.every(s=>ctx.measureText(s).width<=width))return {lines,size};
+ }
+ throw Error('Cover text does not fit safe lane: '+text);
+}
+function Cover({cover}){
+ const c=validateCover(cover),t=c.colors,w=L.width-2*L.gutter;
+ const topic=fit(c.topic.toUpperCase(),BODY_FONT,FONT_ROLES.topic.weight,28,21,w-L.avatarSize-110);
+ const headline=fit(c.headline,DISPLAY_FONT,FONT_ROLES.headline.weight,112,70,w,3);
+ const headHeight=Math.ceil(headline.lines.length*headline.size*1.12);
+ const artTop=L.contentTop+headHeight+35;
+ const footerHeight=c.stats.length===2?380:c.stats.length===1?185:0;
+ const footerTop=L.contentBottom-footerHeight;
+ if(c.art&&footerTop-artTop<320)throw Error('Insufficient subject artwork lane; author custom cover');
+ return <AbsoluteFill style={{background:t.bg,color:t.text,fontFamily:BODY_FONT,fontSynthesis:'none',overflow:'hidden'}}>
+  {c.backgroundArt&&<Img src={staticFile(c.backgroundArt.path)} style={{position:'absolute',inset:0,width:L.width,height:L.height,objectFit:'cover'}}/>}
+  <div style={{position:'absolute',left:L.gutter,right:L.gutter,top:L.headerTop,height:L.avatarSize,display:'flex',alignItems:'center',justifyContent:'space-between'}}>
+   <BrandAvatar size={L.avatarSize}/>
+   <div style={{height:L.pillHeight,display:'flex',alignItems:'center',padding:'0 24px',borderRadius:L.pillHeight/2,background:t.pillBg,color:t.pillInk,fontSize:topic.size,fontWeight:FONT_ROLES.topic.weight,whiteSpace:'nowrap'}}>{topic.lines[0]}</div>
+  </div>
+  <div style={{position:'absolute',left:L.gutter,right:L.gutter,top:L.contentTop,fontFamily:DISPLAY_FONT,fontSize:headline.size,fontWeight:FONT_ROLES.headline.weight,lineHeight:1.12}}>{headline.lines.map((s,i)=><div key={i}>{s}</div>)}</div>
+  {c.art&&<Img src={staticFile(c.art.path)} style={{position:'absolute',left:L.gutter,top:artTop,width:w,height:footerTop-artTop-20,objectFit:'contain'}}/>}
+  {c.stats.length>0&&<div style={{position:'absolute',left:L.gutter,right:L.gutter,top:footerTop,bottom:L.height-L.contentBottom,display:'flex',flexDirection:'column',alignItems:'center',justifyContent:'space-evenly',textAlign:'center'}}>
+   {c.stats.map((s,i)=>{
+    const value=fit(s.value,DISPLAY_FONT,FONT_ROLES.statistic.weight,110,56,w);
+    const label=s.label?fit(s.label,BODY_FONT,FONT_ROLES.support.weight,44,28,w,1):null;
+    return <React.Fragment key={i}>
+     {i>0&&<div style={{height:2,width:L.dividerWidth,background:t.text,opacity:.24,flexShrink:0}}/>}
+     <div style={{fontFamily:DISPLAY_FONT,fontWeight:FONT_ROLES.statistic.weight,fontSize:value.size,lineHeight:1.05,color:t.stat}}>{value.lines[0]}</div>
+     {label&&<div style={{fontFamily:BODY_FONT,fontWeight:FONT_ROLES.support.weight,fontSize:label.size,lineHeight:1.15}}>{label.lines[0]}</div>}
+    </React.Fragment>;
+   })}
+  </div>}
+ </AbsoluteFill>;
+}
+function CoverFontGate({cover}){
+ const [handle]=useState(()=>delayRender('Verify approved cover font faces'));
+ const [ready,setReady]=useState(false);
+ useEffect(()=>{let active=true;verifyProductionFonts().then(()=>{if(active)setReady(true)}).catch(e=>{if(active)cancelRender(e)});return()=>{active=false}},[]);
+ useEffect(()=>{if(ready)continueRender(handle)},[ready,handle]);
+ return ready?<Cover cover={cover}/>:null;
+}
+export const BharatThumbnail=({cover})=>cover?<CoverFontGate cover={cover}/>:<AbsoluteFill style={{background:BRAND.charcoal,color:BRAND.ivory,justifyContent:'center',alignItems:'center'}}>Explicit cover props required — not a production cover</AbsoluteFill>;

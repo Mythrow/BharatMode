@@ -41,6 +41,7 @@
     "music": "config/music.json",
     "production": "docs/PRODUCTION.md",
     "registry": "content/registry.json",
-    "handoff": "docs/PROJECT_STATUS.md"
+    "handoff": "docs/PROJECT_STATUS.md",
+    "thumbnailPolicy": "src/thumbnail-policy.js"
   }
 }

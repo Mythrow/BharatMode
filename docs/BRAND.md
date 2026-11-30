@@ -1,10 +1,6 @@
 # Bharat Mode — Official Brand Kit v1
 
-> **Owner clarification — 26 November 2026:** Mixed-theme proportions are flexible editorial targets, not quotas. Do not force a saffron background where the subject or contrast is better served by charcoal or ivory. BM-005 uses charcoal for its machinery opening at owner direction; reserve the full saffron feature for a suitable beat in the next video if appropriate. Saffron accents remain part of the brand.
-
-
-> **MANDATORY — scene-level mixed themes (owner approved 26 November 2026):** Plan themes by narrative purpose, not just dominant upload color. Aim approximately 50% Warm Ivory, 30% Deep Charcoal, 20% Classic Saffron across scenes over multiple videos; these are editorial targets, not rigid quotas. Include at least one full saffron feature scene per video where visually appropriate; document a reason if omitted. Prefer saffron for major announcements, landmark figures or a strong closing reveal; ivory for facts, comparisons and instructional diagrams; charcoal for cinematic machinery, space, technology and contrast-rich environments. Technical mechanisms can use ivory or charcoal. Vary sequence with story and avoid forced predictable alternation. All scenes still need unique contextual backgrounds and meaningful motion; changing only color is insufficient. Check actual rendered contrast of all text, labels, captions and progress tracks. Saffron uses dark readable editorial ink and ivory progress fill. All scene themes use the universal dark-caption appearance defined in [APPROVED_SHORTS_TEMPLATE.md](APPROVED_SHORTS_TEMPLATE.md). This supersedes the old 65/25/10 upload-dominant mix. Do not re-render previously approved releases solely for rotation.
-
+> **Current theme direction — 30 November 2026:** See [Theme selection](#theme-selection). Earlier scene-mix targets no longer apply.
 
 > Channel description, ten created playlists and deferred channel growth configuration: [CHANNEL_SETUP.md](CHANNEL_SETUP.md). Banner crop corrections: [CHANNEL_BANNER.md](CHANNEL_BANNER.md). Approved palette and logo assets unchanged.
 
@@ -40,13 +36,11 @@ Only the five above are official primaries. Derived supporting tones may be used
 7. Reserve full-screen saffron for brief feature moments; use strong neutral contrast.
 8. All examples require a real-phone export review; contrast numbers are computed against color tokens, not guaranteed against photographic backgrounds.
 
-## Mixed-theme system
-Targets across scenes over multiple videos:
-- **50% Ivory editorial:** clear factual and explanatory scenes.
-- **30% Deep Charcoal cinematic:** technology and cinematic environments.
-- **20% Saffron feature:** key announcements and major reveals.
+## Theme selection
 
-Targets guide rotation, not a rigid quota; include at least one saffron feature per video where appropriate. Story form, imagery, hook and narrative must vary independently from color. See [editorial variety rules](EDITORIAL.md).
+**Current theme direction — 30 November 2026:** Deep Charcoal is the preferred/default video-scene canvas. Use Warm Ivory for content that benefits from a lighter editorial surface and Classic Saffron selectively for meaningful emphasis. No fixed percentage distribution, required alternation, minimum saffron scene count or omission exception. Choose every scene by narrative purpose and actual contrast; preserve distinct story-specific full-bleed background compositions and all approved foreground/chrome rules. Multiple consecutive dark scenes are allowed; color changes alone are not visual variety. Do not recolor approved or published episodes. Thumbnail selection is independent; see [thumbnail standard](THUMBNAIL_AND_EXPORT_DIRECTION.md).
+
+The earlier 50/30/20 targets and saffron-feature requirement are superseded; original evidence remains in [the preceding revision](https://github.com/Mythrow/BharatMode/blob/8c52ccdf5b5e49468159affe4016a65117812486/docs/BRAND.md). Vary subject-specific art and narrative composition, not colors for their own sake. See [editorial variety rules](EDITORIAL.md).
 
 ## Typography
 - **Sora ExtraBold (800)**: confirmed production headline and large-stat font; Sora also supports title cards and the brand wordmark. The custom italic BM icon uses vector paths, not generic typed Sora glyphs.
@@ -70,9 +64,9 @@ Targets guide rotation, not a rigid quota; include at least one saffron feature 
 
 ## Current implementation
 - Color tokens: `src/brand.js`
-- Three treatments: `getTheme('ivory'|'midnight'|'saffron')`
+- Three treatments: `getTheme('ivory'|'midnight'|'saffron')`; production scene selection is explicit, with charcoal preferred.
 - Production scenes: `src/production-short.jsx`; `src/short.jsx` is legacy.
-- Cover composition: `src/thumbnail.jsx`
+- Current cover composition: `src/thumbnail.jsx`, with [cover policy](../src/thumbnail-policy.js); previous generic sample is `src/thumbnail-legacy.jsx`.
 - Fonts: `src/fonts.js`
 - Brand contract check: `npm run brand:check`; cross-renderer token export: `npm run --silent visual:tokens`.
 

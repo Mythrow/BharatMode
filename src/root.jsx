@@ -4,6 +4,7 @@ import {BharatShort as BharatShortLegacy} from './short.jsx';
 import {BharatShort} from './production-short.jsx';
 import {validateProduction,FPS as PRODUCTION_FPS} from './production-contract.js';
 import {BharatThumbnail} from './thumbnail.jsx';
+import {BharatThumbnail as BharatThumbnailLegacy} from './thumbnail-legacy.jsx';
 import {BharatMotionPreview} from './motion-preview.jsx';
 import {BharatMotionPreviewV2} from './motion-v2.jsx';
 import {BharatMotionPreviewV3} from './motion-v3.jsx';
@@ -47,9 +48,10 @@ export const Root = () => <>
   <Composition id="BharatShort" component={BharatShort} fps={PRODUCTION_FPS} width={1080} height={1920} durationInFrames={60} defaultProps={{}} calculateMetadata={({props})=>props.production?{durationInFrames:validateProduction(props).durationInFrames}:{durationInFrames:60}}/>
   <Still
     id="BharatThumbnailLegacy"
-    component={BharatThumbnail}
+    component={BharatThumbnailLegacy}
     width={1080}
     height={1920}
     defaultProps={example}
   />
+  <Still id="BharatThumbnail" component={BharatThumbnail} width={1080} height={1920} defaultProps={{}}/>
 </>;

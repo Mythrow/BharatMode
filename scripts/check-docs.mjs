@@ -38,6 +38,13 @@ const production=read(inv.authorities.production),visual=read('docs/APPROVED_SHO
 const pipeline=read('docs/CONTENT_PIPELINE.md'),editorial=read('docs/EDITORIAL.md');
 const thumb=read('docs/THUMBNAIL_AND_EXPORT_DIRECTION.md'),music=json(inv.authorities.music).approvedMix;
 assert.match(production,/## Mandatory production gates/);
+assert.match(brand,/Deep Charcoal is the preferred\/default video-scene canvas/);
+assert.match(brand,/No fixed percentage distribution/);
+assert.match(thumb,/Deep Charcoal is the default cover canvas/);
+assert.match(thumb,/No fixed theme percentages/);
+assert.match(thumb,/avatar \*\*alone\*\*/);
+assert.doesNotMatch(visual,/Aim approximately 50%|Include at least one full saffron feature/);
+assert.equal(inv.authorities.thumbnailPolicy,'src/thumbnail-policy.js');
 assert.ok(production.includes('config/music.json'));
 assert.doesNotMatch(production,/32\s+under speech|fallbacks? permitted/i);
 assert.match(read('AGENTS.md'),/Mandatory delivery gate/);

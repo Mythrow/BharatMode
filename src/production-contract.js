@@ -65,7 +65,7 @@ export function validateProduction({story,production}={}){
     const frames=Math.ceil(alignment.audio.durationSeconds*FPS);
     const out={...p,startFrame:cursor,narrationFrames:frames,endFrame:cursor+frames,cueMap};cursor+=frames;return out;
   });
-  require(production.scenes.some(x=>x.theme==='saffron')||typeof production.saffronException==='string'&&production.saffronException.trim(),'Saffron feature scene or documented editorial exception required');
+  // Explicit approved themes remain required; no color quota or mandatory saffron feature.
   require(finite(production.musicResolveSeconds)&&production.musicResolveSeconds>0&&production.musicResolveSeconds<=2,'Short resolved music tail required');
   const resolveFrames=Math.ceil(production.musicResolveSeconds*FPS);
   const audibleFrames=cursor+resolveFrames,durationInFrames=audibleFrames+HOLD_FRAMES;
