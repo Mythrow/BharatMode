@@ -9,7 +9,7 @@ import React from 'react';
 import {AbsoluteFill,useCurrentFrame} from 'remotion';
 import {ApprovedShortsFrame} from './approved-shorts-template.jsx';
 import {BRAND as B} from './brand.js';
-import {captionSurfaceStyle,captionInkStyle} from './caption-style.js';
+import {captionSurfaceStyle,captionInkStyle,CAPTION_INK,CAPTION_ACTIVE,CAPTION_FONT_WEIGHT} from './caption-style.js';
 import {DISPLAY_FONT,BODY_FONT} from './fonts.js';
 import {demoWordTimings,groupWordRanges,groupedVisibleWords,clamp01} from './motion-v4-timing.js';
 import {easeOut,DEMO_BEATS,currentBeatAt,scenePoseAt,headlineCharsAt} from './motion-v6-timing.js';
@@ -110,11 +110,8 @@ const MovingScene=({scene,index,timeSec})=>{
 const CenteredCaptions=({timeSec,index,theme})=>{
   const result=groupedVisibleWords(WORDS[index],GROUPS[index],timeSec);
   if(!result.words.length)return null;
-  const words=WORDS[index],range=GROUPS[index][result.group];
-  const first=words[range.start];
-  const entered=clamp01((timeSec-first.start)/.12);
-  const ink=theme==='ivory'?B.graphite:B.ivory;
-  const active=theme==='ivory'?B.saffronText:'#FFBE91';
+  const ink=CAPTION_INK;
+  const active=CAPTION_ACTIVE;
   // Conservative fit estimate for a single-line phrase inside symmetric 140px margins.
   const length=result.words.reduce((sum,w)=>sum+w.text.length,0);
   const fontSize=Math.max(44,Math.min(57,Math.floor(730/(Math.max(1,length)*.59+result.words.length*.25))));
@@ -123,9 +120,9 @@ const CenteredCaptions=({timeSec,index,theme})=>{
     <div style={{display:'inline-flex',alignItems:'center',justifyContent:'center',
       width:'max-content',maxWidth:'100%',minHeight:112,
       padding:'18px 24px',...captionSurfaceStyle(theme),
-      opacity:entered,gap:14,whiteSpace:'nowrap'}}>
+      gap:14,whiteSpace:'nowrap'}}>
       {result.words.map(w=><span key={w.start} style={{fontFamily:BODY_FONT,
-        fontSize,fontWeight:700,lineHeight:1.25,whiteSpace:'nowrap',
+        fontSize,fontWeight:CAPTION_FONT_WEIGHT,lineHeight:1.25,whiteSpace:'nowrap',
         color:w.isActive?active:ink,opacity:w.opacity,
         ...captionInkStyle,
         transform:'scale('+w.scale+')',transformOrigin:'center 65%'}}>{w.text}</span>)}
