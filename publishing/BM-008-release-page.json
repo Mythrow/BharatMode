@@ -1,0 +1,129 @@
+{
+  "id": "BM-008",
+  "ideaId": "ID-017",
+  "productionCode": "BM-008",
+  "name": "Sikkim's First Railway Link Takes Shape",
+  "releaseReadiness": "owner_approved_media_final_draft_pending_release_gates",
+  "fields": {
+    "YouTube title": "Sikkim's First Railway Link Takes Shape",
+    "YouTube description (includes hashtags)": "Indian Railways completed excavation of the 5.3 km Tunnel No. 10 on 27 November 2026, marking the completion of excavation across all 14 tunnels of the Sivok–Rangpo railway project.\n\nThe approximately 45 km Himalayan railway will link West Bengal with Sikkim. Around 86% of its route is underground, with 23 bridges and an underground halt at Teesta Bazaar.\n\nThe video's estimated project cost is based on the Ministry of Railways' 11 March 2026 parliamentary answer: ₹11,973 crore (approximately US$1.3 billion using the 27 November 2026 reference rate of ₹92.9139 per USD). A newer report dated 30 November cites a revised cost of ₹17,124 crore; this has not yet been reconciled with an updated primary cost statement.\n\nThe excavation milestone is not the opening of the railway. Tunnel lining, track laying and safety installations remain. Once operational, the link is expected to improve connectivity for residents, goods and tourism.\n\nSources:\nMinistry of Railways / PIB — 28 November 2026:\nhttps://www.pib.gov.in/PressReleasePage.aspx?PRID=2343068&lang=1&reg=3\n\nLok Sabha answer 3059 — 11 March 2026:\nhttps://sansad.in/getFile/loksabhaquestions/annex/187/AU3059_BeUaft.pdf?source=pqals\n\nRBI reference rate:\nhttps://www.rbi.org.in/?id=10395\n\nIndian Infrastructure — 30 November 2026 (newer reported cost):\nhttps://indianinfrastructure.com/news/breakthrough-achieved-in-tunnel-no-10-of-sevoke-rangpo-new-rail-line-project-12852951\n\n#BharatMode #Sikkim #IndianRailways #RailwayEngineering #IndianInfrastructure #Shorts",
+    "Hashtags": "#BharatMode #Sikkim #IndianRailways #RailwayEngineering #IndianInfrastructure #Shorts",
+    "Tags": "Bharat Mode, Sikkim railway, Sivok Rangpo railway, Sevoke Rangpo railway, Indian Railways, Sikkim, Himalayan railway, railway tunnels, Tunnel No 10, Teesta Bazaar, Indian infrastructure, railway engineering, Northeast India, India development",
+    "Playlist": "Infrastructure & Development",
+    "Category": "Science & Technology",
+    "Video language": "English",
+    "Title and description language": "English",
+    "Audience": "No, it is not made for kids",
+    "Altered or synthetic content disclosure": "Yes (conservative proposed setting; confirm applicability in Studio)",
+    "License": "Standard YouTube License",
+    "Visibility": "Private initially; proposed 1 December 2026 at 10:00 AM IST, subject to release clearance and owner confirmation",
+    "Comments": "Enabled; Basic moderation",
+    "Sources and factual caveats": "All 14 tunnel excavations, not operational service. 38 km thumbnail figure is a conservative approximate combined tunnel length, not one tunnel; March parliamentary answer gives 39 km and November PIB gives about 86% of 45 km. Cost/FX based on dated evidence; newer secondary reports cite ₹17,124 crore, latest official estimate unreconciled. Map is approximate; asset rights and attribution pending."
+  },
+  "media": {
+    "video": {
+      "filename": "BM-008-sikkim-railway-link.mp4",
+      "libraryId": "libfile_faa465a3bf648191a739dc044eb9997d",
+      "sha256": "a4d1e5e4a91ee9174cba1302e4f5a1b0de23131570c682056182429d0b1c3dd7",
+      "ownerApproved": true,
+      "approvalDate": "2026-11-30",
+      "revision": "V18",
+      "duration": 51.93333333333333,
+      "frames": 3116,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60
+    },
+    "thumbnail": {
+      "filename": "BM-008-sikkim-railway-link-thumbnail.png",
+      "libraryFilename": "BM-008-sikkim-railway-link-thumbnail(1).png",
+      "libraryId": "libfile_38a45e6f0f2c8191b023c2c119ede056",
+      "sha256": "c19e0091d855706315a65d0ddbdb1d0ebcb60923795fb547ead09be38a32f61d",
+      "ownerApproved": true,
+      "approvalDate": "2026-11-30",
+      "revision": "V7",
+      "width": 1080,
+      "height": 1920
+    }
+  },
+  "source": {
+    "videoBundle": {
+      "filename": "BM-008-V18-private-source.zip",
+      "libraryId": "libfile_ef14f6cf95b08191af49889123f2a89d",
+      "sha256": "69ace673d94e717f6484bef8474c222e8751b13f3f4754240ca974f41faf30c8",
+      "qaFile": "qa.json",
+      "qaSha256": "2ff98e9c450e17a848532fa0d9b43947b9053244538a440a40ac8f11560d5b2c"
+    },
+    "thumbnailBundle": {
+      "filename": "BM-008-thumbnail-v7-source.zip",
+      "libraryId": "libfile_8f4dc4fefea48191b47997d0cc594a58",
+      "sha256": "237aea3be62f7df028320d954de790ee6aeb8fb799040c5ebedd2d05c79c856f"
+    }
+  },
+  "checklist": [
+    {
+      "label": "Story and script approved",
+      "done": true
+    },
+    {
+      "label": "V18 video owner-approved",
+      "done": true
+    },
+    {
+      "label": "V7 thumbnail owner-approved",
+      "done": true
+    },
+    {
+      "label": "Canonical media checksums match approved versions",
+      "done": true
+    },
+    {
+      "label": "Publishing metadata prepared",
+      "done": true
+    },
+    {
+      "label": "Latest project cost reconciled with primary source",
+      "done": false
+    },
+    {
+      "label": "Map provenance, geographic accuracy and applicable rights",
+      "done": false
+    },
+    {
+      "label": "Music/font rights evidence",
+      "done": false
+    },
+    {
+      "label": "Independent listening and phone/platform crop review",
+      "done": false
+    },
+    {
+      "label": "Complete production manifest and repository validation",
+      "done": false
+    },
+    {
+      "label": "Explicit publication authorization",
+      "done": false
+    },
+    {
+      "label": "Upload and scheduling confirmed",
+      "done": false
+    },
+    {
+      "label": "Public URL and publication date confirmed",
+      "done": false
+    }
+  ],
+  "publication": {
+    "ownerConfirmedPublic": false,
+    "youtubeUrl": null,
+    "publishedAt": null,
+    "uploadConfirmedByOwner": false,
+    "uploadedAt": null,
+    "scheduledAt": null,
+    "proposedReleaseDate": "2026-12-01",
+    "proposedTimeIST": "10:00",
+    "publishApprovedByOwner": false,
+    "scheduleTimezone": "Asia/Kolkata"
+  }
+}

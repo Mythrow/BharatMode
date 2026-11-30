@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-008",
   "ideaId": "ID-017",
-  "status": "v18_narrated_draft_owner_approved_thumbnail_pending_review",
+  "status": "owner_approved_final_media_package_release_gates_pending",
   "script": {
     "path": "production/source/BM-008/script-v1.json",
     "revision": "V1",
@@ -37,9 +37,9 @@
   "qa": {
     "pending": [
       "Regional map rights, official boundary comparison, exact track alignment and Teesta Bazaar station coordinate pending",
-      "Reconcile latest project cost before final release; approved March estimate retained as dated basis",
+      "March 11 estimate ₹11,973 crore reverified against parliamentary PDF; 30 Nov Indian Infrastructure reports revised ₹17,124 crore. Dated basis and newer report included in description; latest primary cost reconciliation pending.",
       "Music/font rights, phone/platform and final manifest/validation",
-      "Thumbnail and publication authorization",
+      "Thumbnail approved; explicit publication authorization pending.",
       "Owner approved V18 video; independent continuous playback/mixed-audio and device QA remain pending.",
       "Verify exact font subset rebuild from upstream provenance and private source recovery on future runtime; prior font binaries not recovered byte-for-byte."
     ]
@@ -204,7 +204,7 @@
       "libraryId": "libfile_19e9b400ce1c8191ba14c0080e4d34cc",
       "sha256": "a42191ef50fcb8d144a198fdae76f78bd4831b365c89b1999e0d55a3f6d4be45"
     },
-    "nextStep": "Narrated V18 draft integrated; owner review of integrated mix/video pending.",
+    "nextStep": "Integrated V18 video accepted by owner.",
     "ownerApprovedOn": "2026-11-30",
     "ownerApprovalEvidence": "The audio is approved i sent it to add it to the video"
   },
@@ -271,7 +271,7 @@
   },
   "thumbnailReview": {
     "revision": "V7",
-    "ownerApproved": false,
+    "ownerApproved": true,
     "format": "PNG",
     "nativeSize": [
       1080,
@@ -293,7 +293,9 @@
       "libraryId": "libfile_8f4dc4fefea48191b47997d0cc594a58",
       "sha256": "237aea3be62f7df028320d954de790ee6aeb8fb799040c5ebedd2d05c79c856f"
     },
-    "qa": "Native dimensions, text bounds, non-overlap and native footer visual inspection passed; zero pixel differences outside authorized header/footer against source-rendered thumbnail A. Existing approved glyph masks used, not newly loaded exact font binaries. Device/platform crop pending."
+    "qa": "Native dimensions, text bounds, non-overlap and native footer visual inspection passed; zero pixel differences outside authorized header/footer against source-rendered thumbnail A. Existing approved glyph masks used, not newly loaded exact font binaries. Device/platform crop pending.",
+    "ownerApprovedOn": "2026-11-30",
+    "ownerApprovalEvidence": "okay Approved, prepare the final draft now"
   },
   "thumbnailHistory": [
     {
@@ -322,5 +324,36 @@
       },
       "qa": "Native PNG dimensions, text bounds, header centers and visual inspection passed. Existing frame-derived typography reused (not new font rendering); actual platform crop/device review pending."
     }
-  ]
+  ],
+  "finalDraft": {
+    "video": {
+      "filename": "BM-008-sikkim-railway-link.mp4",
+      "libraryId": "libfile_faa465a3bf648191a739dc044eb9997d",
+      "sha256": "a4d1e5e4a91ee9174cba1302e4f5a1b0de23131570c682056182429d0b1c3dd7",
+      "ownerApproved": true,
+      "approvalDate": "2026-11-30",
+      "revision": "V18",
+      "duration": 51.93333333333333,
+      "frames": 3116,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60
+    },
+    "thumbnail": {
+      "filename": "BM-008-sikkim-railway-link-thumbnail.png",
+      "libraryFilename": "BM-008-sikkim-railway-link-thumbnail(1).png",
+      "libraryId": "libfile_38a45e6f0f2c8191b023c2c119ede056",
+      "sha256": "c19e0091d855706315a65d0ddbdb1d0ebcb60923795fb547ead09be38a32f61d",
+      "ownerApproved": true,
+      "approvalDate": "2026-11-30",
+      "revision": "V7",
+      "width": 1080,
+      "height": 1920
+    },
+    "releasePage": "publishing/BM-008-release-page.json",
+    "byteIdenticalToApproved": true,
+    "ownerCreativeApprovalComplete": true,
+    "releaseClearance": false,
+    "publicationAuthorized": false
+  }
 }
