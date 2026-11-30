@@ -1,0 +1,83 @@
+{
+  "productionCode": "BM-009",
+  "ideaId": "ID-021",
+  "revision": "V2",
+  "title": "India's GDP Growth Hits 7.9%, Beating RBI Forecast",
+  "status": "script_v2_pending_owner_approval",
+  "storyTreatmentApprovedOn": "2026-12-01",
+  "storyTreatmentApprovalEvidence": "Owner: I approve the BM-009 story treatment and title: India's GDP Growth Hits 7.9%, Beating RBI Forecast. Proceed to narration script V1.",
+  "scriptApproved": false,
+  "wordCount": 123,
+  "estimatedDurationSeconds": [
+    50,
+    57
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "narration": "India’s economy grew by seven point nine percent between July and September twenty twenty-six, compared with the same period last year."
+    },
+    {
+      "scene": 2,
+      "narration": "The Reserve Bank of India had forecast seven point two percent. The latest figure measures growth in economic output after accounting for inflation."
+    },
+    {
+      "scene": 3,
+      "narration": "Factories, construction and services were among the strongest performers, with manufacturing and construction both growing by more than nine percent."
+    },
+    {
+      "scene": 4,
+      "narration": "Investment in buildings, machinery and other fixed assets rose by more than ten percent, while household spending and exports also expanded."
+    },
+    {
+      "scene": 5,
+      "narration": "But growth was uneven. Agriculture grew more slowly, while mining and quarrying contracted."
+    },
+    {
+      "scene": 6,
+      "narration": "Growth in the first half of the financial year has now outpaced the same period last year, reflecting strong momentum across much of India’s economy."
+    }
+  ],
+  "notes": {
+    "claimLedger": "content/research/ID-021.md",
+    "period": "July–September 2026 (Q2 FY2026–27)",
+    "figures": "All spoken rates are year-on-year and inflation-adjusted. Manufacturing and construction refer to real GVA (9.3%, 9.8%). Fixed investment refers to real GFCF (+10.4%). H1 growth is 7.9% vs 7.5% year earlier. Supporting exact sector and expenditure figures may appear as separately labeled visual evidence, never as captions for words not spoken. No inference of recovery from downturn, annual forecast or uniformly shared gains.",
+    "currency": "Percentage-only narrative; no currency conversion.",
+    "pronunciation": "GDP as individual letters; use approved narrator. RBI is spoken in full. Preserve exact wording; no tagline. Actual duration and timings require approved audio and acoustic alignment.",
+    "visualEvidence": [
+      {
+        "scene": 3,
+        "figures": [
+          "Manufacturing +9.3%",
+          "Construction +9.8%",
+          "Services +8.8%"
+        ]
+      },
+      {
+        "scene": 4,
+        "figures": [
+          "Fixed investment +10.4%",
+          "Exports +15.3%",
+          "Private consumption +7.1%"
+        ]
+      },
+      {
+        "scene": 5,
+        "figures": [
+          "Agriculture & allied +2.1%",
+          "Mining & quarrying −5.2%"
+        ]
+      },
+      {
+        "scene": 6,
+        "figures": [
+          "H1 FY25–26 +7.5%",
+          "H1 FY26–27 +7.9%"
+        ]
+      }
+    ],
+    "visualEvidenceStatus": "Proposed optional visual details; avoid crowded screens; actual storyboard subject to separate owner review."
+  },
+  "supersedes": "production/source/BM-009/script-v1.json",
+  "revisionReason": "Owner feedback: The entire video is just about numbers, doesnt seem to fit the script method we were following. Revise to story-first narration, use selective numerical evidence and explain meaning."
+}
