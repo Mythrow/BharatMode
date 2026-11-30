@@ -9,6 +9,28 @@ import {
   SHORTS_WIDTH, SHORTS_HEIGHT, SHORTS_FPS,
   APPROVED_PROGRESS_GUTTER, approvedProgressBounds,
 } from '../src/approved-layout.js';
+import {captionBacking,captionSurfaceStyle,CAPTION_INK,CAPTION_ACTIVE,CAPTION_FONT_WEIGHT,CAPTION_RADIUS} from '../src/caption-style.js';
+import {BRAND,THEME_NAMES,getTheme} from '../src/brand.js';
+for (const theme of THEME_NAMES) {
+  assert.equal(captionBacking(theme),'rgba(11,16,24,.94)');
+  assert.equal(captionSurfaceStyle(theme).background,captionBacking(theme));
+  assert.equal(captionSurfaceStyle(theme).borderRadius,24);
+  assert.equal(captionSurfaceStyle(theme).boxShadow,'none');
+  assert.equal(captionSurfaceStyle(theme).backdropFilter,'none');
+}
+assert.equal(CAPTION_RADIUS,24);
+assert.equal(CAPTION_FONT_WEIGHT,600);
+assert.equal(CAPTION_INK,BRAND.ivory);
+assert.equal(CAPTION_ACTIVE,BRAND.primary);
+assert.equal(getTheme('ivory').text,BRAND.graphite);
+assert.equal(getTheme('midnight').text,BRAND.ivory);
+assert.equal(getTheme('saffron').text,BRAND.charcoal);
+const captions=readFileSync('src/aligned-captions.jsx','utf8');
+assert.match(captions,/fontFamily:BODY_FONT/);
+assert.match(captions,/fontWeight:CAPTION_FONT_WEIGHT/);
+assert.match(captions,/const ink = CAPTION_INK/);
+assert.match(captions,/const highlight = CAPTION_ACTIVE/);
+assert.doesNotMatch(captions,/opacity:entered/);
 assert.equal(SHORTS_WIDTH,1080);
 assert.equal(SHORTS_HEIGHT,1920);
 assert.equal(SHORTS_FPS,60);
