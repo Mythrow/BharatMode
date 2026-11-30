@@ -10,6 +10,8 @@ Every candidate receives one permanent sequential ID-###, a distinct storyKey, t
 
 Apply [editorial standards](EDITORIAL.md) for sourcing, story scoring, originality and rotation.
 
+Cadence and story-pick volume follow the [owner-approved calendar policy](CONTENT_CALENDAR.md); never bypass research, approval, QA or rights gates to meet a target.
+
 ## Freshness-first research
 
 Start at the current IST calendar date. Check actual event date separately from reporting date; a republication is not a new event. If today's verified candidates are insufficiently compelling widen to yesterday, then earlier dates (seven days by default; older only with explicit justification). Prefer verified substantive achievement, measurable stakes, original primary sources, meaningful visual potential and clear planned/deployed distinctions. Register only distinct verified ideas; explain the widened search. Present the actual evidence and news hook, not a rendering plan.

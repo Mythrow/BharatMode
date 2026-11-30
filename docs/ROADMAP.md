@@ -11,7 +11,7 @@ Release state is maintained exclusively in the [registry](../content/registry.js
 | Cross-renderer visual gate | Mandatory BM-008 rules documented; canonical token export and shared caption layout tests added. Validate native font load/glyph coverage, custom-runtime parity, object-contact/occlusion, and full-video regression evidence on each actual production; automate further where feasible. |
 | Recoverable production packages | Require source, structured script, cue maps, alignment, assets/checksums, render environment and QA for each new Short. Recover prior bundles without regenerating releases. |
 | Publishing | Chat-first dashboard; owner controls YouTube; record factual release evidence. |
-| Analytics and cadence | First 24h/7d comparable windows, retention when available, one editorial variable per test. Review after ~10 published Shorts; Home tab remains deferred. |
+| Analytics and cadence | First 24h/7d comparable windows, retention when available, one editorial variable per test. Follow the [calendar trial and review](CONTENT_CALENDAR.md); Home tab remains deferred until ~10 published Shorts. |
 | Dependency reproducibility | Generate/verify dependency lock in an authorized networked environment; no fake lockfile. Run full test suite and renderer integration checks. |
 
 Documentation consolidation completed; maintain canonical references and run the documentation validator on changes. Native visual and full CI validation remain separate.

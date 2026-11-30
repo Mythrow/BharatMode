@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "updatedAt": "2026-11-30",
-  "nextSequence": 20,
+  "nextSequence": 21,
   "items": [
     {
       "id": "ID-001",
@@ -991,6 +991,47 @@
           "from": null,
           "to": "idea",
           "note": "Board approval 28 Nov, reported 29 Nov. Primary NSE filing and annexure visually checked. Estimated gross capex ₹1,26,656 crore (±20%), conditional on government/statutory/regulatory approvals; financing being finalized. Proposed 9 million tonnes/year crude refinery and 1.5 million tonnes/year ethylene cracker, July 2032 estimated operations. Not money already spent, not construction start. FX evidence: RBI published FBIL ₹92.9139/USD at 1 PM IST 27 Nov (latest business day as of screening); original INR 1,266,560,000,000 divided by 92.9139 = 13631544903.399815 USD; rounded ≈ US$13.6 billion, same ±20% estimate. Rate source URL recorded; reverify at script gate. Proposed title: BPCL Approves $13.6B Refinery Project. Energy security and petrochemical capacity angle; do not imply environmental benefits without evidence."
+        }
+      ]
+    },
+    {
+      "id": "ID-020",
+      "productionCode": null,
+      "slug": "india-industrial-output-october-2026",
+      "title": "India's industrial production rises 13.2% in October 2026",
+      "stage": "idea",
+      "priority": "high",
+      "category": "economy",
+      "storyKey": "india-iip-october-2026-release-2026-11-30",
+      "topicKey": "india-industrial-production-iip",
+      "aliases": [
+        "India industrial production",
+        "IIP October 2026",
+        "MoSPI manufacturing growth",
+        "all 23 manufacturing industries"
+      ],
+      "eventDate": "2026-11-30",
+      "sourceDate": "2026-11-30",
+      "discoveredAt": "2026-11-30",
+      "updatedAt": "2026-11-30",
+      "sourceUrls": [
+        "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2343772&lang=2&reg=48",
+        "https://www.reuters.com/world/india/indias-october-industrial-output-grows-132-yy-2026-11-30/",
+        "https://www.business-standard.com/economy/news/india-s-industrial-output-grows-13-2-in-october-manufacturing-up-14-3-126113000726_1.html"
+      ],
+      "researchPath": "content/research/ID-020.md",
+      "storyPath": null,
+      "relatedIds": [],
+      "distinguishingUpdate": null,
+      "publishedAt": null,
+      "youtubeUrl": null,
+      "publishApprovedByOwner": false,
+      "stageHistory": [
+        {
+          "at": "2026-11-30",
+          "from": null,
+          "to": "idea",
+          "note": "Freshness-first search 30 November 2026; MoSPI Quick Estimates released 30 Nov at 4 PM IST for October 2026. IIP +13.2% YoY, manufacturing +14.3%, electricity and gas +21.0%, all 23 manufacturing groups positive; mining -0.6%. Primary PIB release and Reuters/Business Standard corroboration. Distinct data story, not GDP or full-year growth. Proposed BM-009 candidate only; title: India's Industrial Output Jumps 13.2%."
         }
       ]
     }
