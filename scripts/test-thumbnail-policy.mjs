@@ -10,6 +10,8 @@ assert.equal(coverTheme().bg,BRAND.charcoal);
 assert.equal(coverTheme('ivory').bg,BRAND.ivory);
 assert.equal(coverTheme('saffron').bg,BRAND.primary);
 assert.equal(coverTheme().stat,BRAND.primary);
+assert.equal(coverTheme('ivory').stat,BRAND.graphite);
+assert.equal(coverTheme('saffron').stat,BRAND.charcoal);
 assert.equal(L.gutter,72);
 assert.ok(L.contentBottom<L.height);
 assert.throws(()=>validateCover({...c,theme:'ivory'}),/non-dark/);

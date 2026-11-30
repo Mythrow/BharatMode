@@ -13,7 +13,7 @@ function validateAsset(a){
 export function coverTheme(name=THUMBNAIL_LAYOUT.defaultTheme){
  require(THEME_NAMES.includes(name),'Unknown thumbnail theme');
  const t=THEMES[name];
- return {...t,stat:name==='saffron'?BRAND.charcoal:BRAND.primary,pillBg:name==='midnight'?BRAND.ivory:BRAND.charcoal,pillInk:name==='midnight'?BRAND.charcoal:BRAND.ivory};
+ return {...t,stat:name==='midnight'?BRAND.primary:t.text,pillBg:name==='midnight'?BRAND.ivory:BRAND.charcoal,pillInk:name==='midnight'?BRAND.charcoal:BRAND.ivory};
 }
 export function validateCover(cover){
  require(cover&&nonempty(cover.headline)&&nonempty(cover.topic),'Cover headline and topic required');
