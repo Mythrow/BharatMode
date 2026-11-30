@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-008",
   "ideaId": "ID-017",
-  "status": "storyboard_v17_visual_approved_audio_pending",
+  "status": "storyboard_v17_visual_approved_audio_review_pending_owner",
   "script": {
     "path": "production/source/BM-008/script-v1.json",
     "revision": "V1",
@@ -38,7 +38,7 @@
     "pending": [
       "Regional map rights, official boundary comparison, exact track alignment and Teesta Bazaar station coordinate pending",
       "Reconcile latest project cost before final release; approved March estimate retained as dated basis",
-      "Approved narrator and pronunciation, actual acoustic alignment",
+      "Owner listening review of pronunciation and delivery for the generated, acoustically aligned audio",
       "Full motion/transition/caption pop and all-frame geometry QA",
       "Music/font rights, phone/platform and final manifest/validation",
       "Thumbnail and publication authorization",
@@ -179,5 +179,32 @@
       "sourceTransferLibraryId": "libfile_6622951ca65881919977c5966e48c159",
       "limitations": "480 updated source frame text-bound checks; unchanged 2700 V3 packets retain prior QA. Full decode and PTS verified. Geographic data unchanged, approximate station links not surveyed alignment; no audio, final transitions or rights verification."
     }
-  ]
+  ],
+  "audioReview": {
+    "status": "generated_aligned_pending_owner_review",
+    "scriptRevision": "V1",
+    "ownerApproved": false,
+    "totalSeconds": 50.08,
+    "sceneDurationsSeconds": [
+      8.96,
+      7.92,
+      8.32,
+      7.68,
+      7.44,
+      9.76
+    ],
+    "referenceChecksumVerified": true,
+    "whisperXAligned": true,
+    "offlineAsrCompleted": true,
+    "listeningVerification": "pending; direct listening unavailable in Work Mode",
+    "player": {
+      "libraryId": "libfile_cac827f11d008191b056e618f8adbe0e",
+      "sha256": "d81efb66733e86579bcc6806264142baf2cda57c183c64315dd8d3dcf3c858d3"
+    },
+    "recovery": {
+      "libraryId": "libfile_19e9b400ce1c8191ba14c0080e4d34cc",
+      "sha256": "a42191ef50fcb8d144a198fdae76f78bd4831b365c89b1999e0d55a3f6d4be45"
+    },
+    "nextStep": "Owner listening review of the six scenes before final audio packaging and narrated draft."
+  }
 }
