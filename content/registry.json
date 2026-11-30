@@ -1037,10 +1037,10 @@
     },
     {
       "id": "ID-021",
-      "productionCode": null,
+      "productionCode": "BM-009",
       "slug": "india-gdp-q2-fy2026-27",
       "title": "India records 7.9% real GDP growth in July–September 2026",
-      "stage": "idea",
+      "stage": "in_progress",
       "priority": "high",
       "category": "economy",
       "storyKey": "india-gdp-q2-fy2026-27-release-2026-11-30",
@@ -1056,7 +1056,11 @@
       "discoveredAt": "2026-11-30",
       "updatedAt": "2026-11-30",
       "sourceUrls": [
-        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343758&lang=2&reg=48"
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343758&lang=2&reg=48",
+        "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10619_20261130_15175301.pdf",
+        "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63742",
+        "https://www.reuters.com/world/india/view-indias-gdp-grows-79-july-september-2026-11-30/",
+        "https://indianexpress.com/article/business/economy/gdp-growth-rate-indian-economy-grows-7-9-in-july-september-quarter-beats-rbi-forecast-10984906/lite/"
       ],
       "researchPath": "content/research/ID-021.md",
       "storyPath": null,
@@ -1071,8 +1075,15 @@
           "from": null,
           "to": "idea",
           "note": "Candidate surfaced during current BM-009 story review after owner pointed out GDP release. MoSPI released Q2 FY2026–27 estimates on 30 Nov at 4 PM IST; real GDP growth 7.9% YoY, nominal GDP 12.5%, distinct from ID-020 October IIP. Recommended for owner consideration only; no production code assigned."
+        },
+        {
+          "at": "2026-11-30",
+          "from": "idea",
+          "to": "in_progress",
+          "note": "Owner explicitly selected ID-021 for BM-009 and requested detailed story research. Story treatment approval remains pending."
         }
-      ]
+      ],
+      "productionSelectedAt": "2026-11-30"
     }
   ]
 }
