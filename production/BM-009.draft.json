@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-009",
   "ideaId": "ID-021",
-  "status": "review_rendered_owner_approval_pending",
+  "status": "owner_media_approved_upload_draft_prepared_remaining_QA_not_certified",
   "storyTreatment": {
     "approved": true,
     "approvedOn": "2026-12-01",
@@ -23,7 +23,6 @@
   },
   "qa": {
     "pending": [
-      "Owner review of V3 video and V3 thumbnail",
       "Independent listening and flagged ASR disagreements",
       "Full original font parity, phone/Shorts platform and music rights checks",
       "Final release manifest, CI, owner publishing approval"
@@ -330,8 +329,8 @@
     "productionCode": "BM-009",
     "revision": "V3",
     "coverRevision": "V2",
-    "status": "review_rendered_owner_approval_pending",
-    "approved": false,
+    "status": "owner_approved",
+    "approved": true,
     "coverApproved": false,
     "scriptRevision": "V2",
     "storyboardRevision": "V1",
@@ -413,14 +412,16 @@
         "libraryFileId": "libfile_dfcbc99e2ae08191828b9fdd36f2bfe2",
         "sha256": "19f183a2a5e53f171ea0c6e90028ae174bd13a93babaa12b48ff1215828fac87"
       }
-    ]
+    ],
+    "approvedOn": "2026-12-01",
+    "approvalEvidence": "Owner, 1 December 2026: As per last chat we were working on BM-009, I approved the video and thumbnail so provide the final upload draft for it"
   },
   "latestCover": {
     "productionCode": "BM-009",
     "revision": "V3",
     "baselineRevision": "V2",
-    "status": "owner_requested_color_revision_review_pending",
-    "approved": false,
+    "status": "owner_approved",
+    "approved": true,
     "date": "2026-12-01",
     "ownerRequest": "The thumbnail looks nice but make the 7.9% text in saffron",
     "scope": "Episode-specific large-stat saffron-on-ivory exception only. No change to permanent brand rules, thumbnail layout, or V3 video.",
@@ -461,6 +462,15 @@
         "libraryFileId": "libfile_acb59c2d85dc8191b7bdcd6c502dbbe6",
         "sha256": "ca05a6facec2d21a00d877391d9c4358dc31d93512f78fa6d3fad147965d45b4"
       }
-    ]
+    ],
+    "approvedOn": "2026-12-01",
+    "approvalEvidence": "Owner, 1 December 2026: As per last chat we were working on BM-009, I approved the video and thumbnail so provide the final upload draft for it"
+  },
+  "releasePage": "publishing/BM-009-release-page.json",
+  "approvedMediaHashVerification": {
+    "date": "2026-12-01",
+    "video": "c4112a97741c7e5496c8b8987fd5bfcb11e2e3c0d903a133abfff4161993af73",
+    "thumbnail": "2a36e5b03bdb3aa58c67ee8664ff18c2f0b17a1a9e72048f5f252b2419c9dade",
+    "method": "Recovered exact Library files and independently computed SHA-256, checked MP4 stream metadata and PNG dimensions; copied under canonical names without re-encoding."
   }
 }
