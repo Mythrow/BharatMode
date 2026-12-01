@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-01",
   "nextSequence": 22,
   "items": [
     {
@@ -850,7 +850,7 @@
       "productionCode": "BM-008",
       "slug": "sivok-rangpo-all-tunnels-excavated",
       "title": "Indian Railways completes excavation of all 14 Sivok–Rangpo railway tunnels",
-      "stage": "scheduled",
+      "stage": "published_owner_reported",
       "priority": "high",
       "category": "infrastructure",
       "storyKey": "sivok-rangpo-final-excavation-2026-11-27",
@@ -865,7 +865,7 @@
       "eventDate": "2026-11-27",
       "sourceDate": "2026-11-28",
       "discoveredAt": "2026-11-29",
-      "updatedAt": "2026-11-30",
+      "updatedAt": "2026-12-01",
       "sourceUrls": [
         "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343068&lang=1&reg=3",
         "https://ipr.sikkim.gov.in/Home/News?slug=dc-pakyong-attends-breakthrough-ceremony-of-tunnel-no-10-at-mamkhola",
@@ -900,6 +900,12 @@
           "from": "in_progress",
           "to": "scheduled",
           "note": "Owner confirms BM-008 scheduled for tomorrow, 1 December 2026 at 10 AM IST. Upload inferred from confirmed schedule; retain unresolved release QA."
+        },
+        {
+          "at": "2026-12-01",
+          "from": "scheduled",
+          "to": "published_owner_reported",
+          "note": "Owner report, 1 December 2026: Sikkim video is live. Previous 1 Dec 10:00 IST schedule retained; public URL and independently verified publication date pending."
         }
       ],
       "productionSelectedAt": "2026-11-29",
@@ -908,7 +914,9 @@
       "scheduledAt": "2026-12-01",
       "scheduledReportedOn": "2026-11-30",
       "scheduleTime": "10:00",
-      "scheduleTimezone": "Asia/Kolkata"
+      "scheduleTimezone": "Asia/Kolkata",
+      "ownerConfirmedPublic": true,
+      "publicationReportedOn": "2026-12-01"
     },
     {
       "id": "ID-018",
@@ -1040,7 +1048,7 @@
       "productionCode": "BM-009",
       "slug": "india-gdp-q2-fy2026-27",
       "title": "India records 7.9% real GDP growth in July–September 2026",
-      "stage": "in_progress",
+      "stage": "scheduled",
       "priority": "high",
       "category": "economy",
       "storyKey": "india-gdp-q2-fy2026-27-release-2026-11-30",
@@ -1054,7 +1062,7 @@
       "eventDate": "2026-11-30",
       "sourceDate": "2026-11-30",
       "discoveredAt": "2026-11-30",
-      "updatedAt": "2026-11-30",
+      "updatedAt": "2026-12-01",
       "sourceUrls": [
         "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343758&lang=2&reg=48",
         "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10619_20261130_15175301.pdf",
@@ -1081,9 +1089,21 @@
           "from": "idea",
           "to": "in_progress",
           "note": "Owner explicitly selected ID-021 for BM-009 and requested detailed story research. Story treatment approval remains pending."
+        },
+        {
+          "at": "2026-12-01",
+          "from": "in_progress",
+          "to": "scheduled",
+          "note": "Owner report, 1 December 2026: GDP video has been scheduled. Interpreted as confirmation of preceding proposed 1 December 19:00 IST slot; exact date/time not separately restated. Upload inferred from scheduling; remaining QA not certified."
         }
       ],
-      "productionSelectedAt": "2026-11-30"
+      "productionSelectedAt": "2026-11-30",
+      "uploadConfirmedByOwner": true,
+      "uploadedAt": "2026-12-01",
+      "scheduledAt": "2026-12-01",
+      "scheduledReportedOn": "2026-12-01",
+      "scheduleTime": "19:00",
+      "scheduleTimezone": "Asia/Kolkata"
     }
   ]
 }

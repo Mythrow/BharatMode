@@ -3,7 +3,7 @@
   "ideaId": "ID-017",
   "productionCode": "BM-008",
   "name": "Sikkim's First Railway Link Takes Shape",
-  "releaseReadiness": "scheduled_owner_reported_remaining_QA_not_certified",
+  "releaseReadiness": "published_owner_reported_remaining_QA_not_certified",
   "fields": {
     "YouTube title": "Sikkim's First Railway Link Takes Shape",
     "YouTube description (includes hashtags)": "Indian Railways completed excavation of the 5.3 km Tunnel No. 10 on 27 November 2026, marking the completion of excavation across all 14 tunnels of the Sivok–Rangpo railway project.\n\nThe approximately 45 km Himalayan railway will link West Bengal with Sikkim. Around 86% of its route is underground, with 23 bridges and an underground halt at Teesta Bazaar.\n\nThe video's estimated project cost is based on the Ministry of Railways' 11 March 2026 parliamentary answer: ₹11,973 crore (approximately US$1.3 billion using the 27 November 2026 reference rate of ₹92.9139 per USD). A newer report dated 30 November cites a revised cost of ₹17,124 crore; this has not yet been reconciled with an updated primary cost statement.\n\nThe excavation milestone is not the opening of the railway. Tunnel lining, track laying and safety installations remain. Once operational, the link is expected to improve connectivity for residents, goods and tourism.\n\nSources:\nMinistry of Railways / PIB — 28 November 2026:\nhttps://www.pib.gov.in/PressReleasePage.aspx?PRID=2343068&lang=1&reg=3\n\nLok Sabha answer 3059 — 11 March 2026:\nhttps://sansad.in/getFile/loksabhaquestions/annex/187/AU3059_BeUaft.pdf?source=pqals\n\nRBI reference rate:\nhttps://www.rbi.org.in/?id=10395\n\nIndian Infrastructure — 30 November 2026 (newer reported cost):\nhttps://indianinfrastructure.com/news/breakthrough-achieved-in-tunnel-no-10-of-sevoke-rangpo-new-rail-line-project-12852951\n\n#BharatMode #Sikkim #IndianRailways #RailwayEngineering #IndianInfrastructure #Shorts",
@@ -16,7 +16,7 @@
     "Audience": "No, it is not made for kids",
     "Altered or synthetic content disclosure": "Yes (conservative proposed setting; confirm applicability in Studio)",
     "License": "Standard YouTube License",
-    "Visibility": "Scheduled for 1 December 2026 at 10:00 AM IST (owner confirmed)",
+    "Visibility": "Public (owner confirmed on 1 December 2026; URL and actual publication date pending)",
     "Comments": "Enabled; Basic moderation",
     "Sources and factual caveats": "All 14 tunnel excavations, not operational service. 38 km thumbnail figure is a conservative approximate combined tunnel length, not one tunnel; March parliamentary answer gives 39 km and November PIB gives about 86% of 45 km. Cost/FX based on dated evidence; newer secondary reports cite ₹17,124 crore, latest official estimate unreconciled. Map is approximate; asset rights and attribution pending."
   },
@@ -115,7 +115,7 @@
     }
   ],
   "publication": {
-    "ownerConfirmedPublic": false,
+    "ownerConfirmedPublic": true,
     "youtubeUrl": null,
     "publishedAt": null,
     "uploadConfirmedByOwner": true,
@@ -126,6 +126,7 @@
     "publishApprovedByOwner": false,
     "scheduleTimezone": "Asia/Kolkata",
     "scheduleTime": "10:00",
-    "scheduledReportedOn": "2026-11-30"
+    "scheduledReportedOn": "2026-11-30",
+    "publicationReportedOn": "2026-12-01"
   }
 }
