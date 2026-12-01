@@ -1,0 +1,127 @@
+{
+  "id": "BM-009",
+  "ideaId": "ID-021",
+  "productionCode": "BM-009",
+  "name": "India's GDP Growth Hits 7.9%, Beating RBI Forecast",
+  "releaseReadiness": "owner_media_approved_upload_draft_prepared_remaining_QA_not_certified",
+  "fields": {
+    "YouTube title": "India's GDP Growth Hits 7.9%, Beating RBI Forecast",
+    "YouTube description (includes hashtags)": "India's economy grew by 7.9% year-on-year in July–September 2026 (Q2 FY2026–27), exceeding the Reserve Bank of India's October forecast of 7.2%. The figure measures real GDP growth, adjusted for inflation.\n\nManufacturing and construction recorded real value-added growth of 9.3% and 9.8%, respectively, while services grew 8.8%. Fixed investment rose 10.4%, private consumption 7.1% and exports 15.3%.\n\nGrowth was uneven: agriculture and allied activities grew 2.1%, while mining and quarrying contracted 5.2%. Real GDP growth in the first half of the financial year reached 7.9%, compared with 7.5% a year earlier.\n\nThese are preliminary year-on-year estimates, subject to revision, not full-year growth figures.\n\nSources:\nMoSPI / Press Information Bureau — 30 November 2026:\nhttps://www.pib.gov.in/PressReleasePage.aspx?PRID=2343758&lang=1&reg=3\n\nReserve Bank of India — MPC statement, 7 October 2026:\nhttps://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63742\n\n#BharatMode #IndiaGDP #IndianEconomy #EconomicGrowth #India #Shorts",
+    "Hashtags": "#BharatMode #IndiaGDP #IndianEconomy #EconomicGrowth #India #Shorts",
+    "Tags": "Bharat Mode, India GDP, India GDP growth, Indian economy, GDP 7.9 percent, RBI forecast, Q2 FY27 GDP, September quarter GDP, India economic growth, MoSPI, manufacturing, construction, services sector, fixed investment, India exports, India development, India news",
+    "Playlist": "Economy & Growth",
+    "Category": "Education",
+    "Video language": "English",
+    "Title and description language": "English",
+    "Audience": "No, it is not made for kids",
+    "Altered or synthetic content disclosure": "Yes (conservative proposed setting; confirm applicability in Studio)",
+    "License": "Standard YouTube License",
+    "Visibility": "Proposed schedule: 1 December 2026 at 7:00 PM IST; not scheduled",
+    "Comments": "Enabled; Basic moderation",
+    "Sources and factual caveats": "Real GDP year-on-year, not annualized or full-year growth. RBI October projection was 7.2%; sector rates real GVA; expenditure rates constant-price growth; estimates subject to revision."
+  },
+  "media": {
+    "video": {
+      "filename": "BM-009-india-gdp-growth.mp4",
+      "libraryId": "libfile_266bc6474a78819192ef96783c13c059",
+      "sha256": "c4112a97741c7e5496c8b8987fd5bfcb11e2e3c0d903a133abfff4161993af73",
+      "ownerApproved": true,
+      "approvalDate": "2026-12-01",
+      "revision": "V3",
+      "duration": 51.18333333333333,
+      "frames": 3071,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60
+    },
+    "thumbnail": {
+      "filename": "BM-009-india-gdp-growth-thumbnail.png",
+      "libraryId": "libfile_528d9116f9748191aaa42813b5707166",
+      "sha256": "2a36e5b03bdb3aa58c67ee8664ff18c2f0b17a1a9e72048f5f252b2419c9dade",
+      "ownerApproved": true,
+      "approvalDate": "2026-12-01",
+      "revision": "V3",
+      "width": 1080,
+      "height": 1920
+    }
+  },
+  "source": {
+    "videoBundle": {
+      "filename": "BM-009-narrated-preview-V3-source.zip",
+      "libraryId": "libfile_dfcbc99e2ae08191828b9fdd36f2bfe2",
+      "sha256": "19f183a2a5e53f171ea0c6e90028ae174bd13a93babaa12b48ff1215828fac87"
+    },
+    "thumbnailBundle": {
+      "filename": "BM-009-thumbnail-v3-source.zip",
+      "libraryId": "libfile_acb59c2d85dc8191b7bdcd6c502dbbe6",
+      "sha256": "ca05a6facec2d21a00d877391d9c4358dc31d93512f78fa6d3fad147965d45b4"
+    }
+  },
+  "approvalEvidence": "Owner, 1 December 2026: As per last chat we were working on BM-009, I approved the video and thumbnail so provide the final upload draft for it",
+  "checklist": [
+    {
+      "label": "Story, script, storyboard and narration approved",
+      "done": true
+    },
+    {
+      "label": "V3 video owner-approved",
+      "done": true
+    },
+    {
+      "label": "V3 thumbnail owner-approved",
+      "done": true
+    },
+    {
+      "label": "Canonical media checksums match approved versions",
+      "done": true
+    },
+    {
+      "label": "Publishing metadata prepared",
+      "done": true
+    },
+    {
+      "label": "Independent listening and flagged ASR disagreements",
+      "done": false
+    },
+    {
+      "label": "Full original font parity and rights evidence",
+      "done": false
+    },
+    {
+      "label": "Music rights evidence",
+      "done": false
+    },
+    {
+      "label": "Phone/Shorts platform crop and playback",
+      "done": false
+    },
+    {
+      "label": "Final release manifest and repository validation",
+      "done": false
+    },
+    {
+      "label": "Explicit publication authorization",
+      "done": false
+    },
+    {
+      "label": "Upload and schedule confirmed",
+      "done": false
+    },
+    {
+      "label": "Public URL and publication verified",
+      "done": false
+    }
+  ],
+  "publication": {
+    "ownerConfirmedPublic": false,
+    "youtubeUrl": null,
+    "publishedAt": null,
+    "uploadConfirmedByOwner": false,
+    "uploadedAt": null,
+    "scheduledAt": null,
+    "proposedReleaseDate": "2026-12-01",
+    "proposedTimeIST": "19:00",
+    "publishApprovedByOwner": false,
+    "scheduleTimezone": "Asia/Kolkata"
+  }
+}
