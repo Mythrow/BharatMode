@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-010",
   "ideaId": "ID-022",
-  "status": "narrated_preview_v4_owner_approved_thumbnail_pending",
+  "status": "narrated_preview_v4_owner_approved_thumbnail_v1_review_pending",
   "storyTreatment": {
     "approved": true,
     "approvedOn": "2026-12-01",
@@ -415,5 +415,37 @@
         "channels": 2
       }
     }
-  ]
+  ],
+  "latestCover": {
+    "path": "production/source/BM-010/thumbnail-v1.json",
+    "revision": "V1",
+    "approved": false,
+    "selectedOption": null,
+    "assets": [
+      {
+        "role": "thumbnail_option_A",
+        "path": "/BharatMode/BM-010/BM-010-thumbnail-A.png",
+        "fileId": "file_00000000a1a48212bfbfc1be9788e97c",
+        "libraryFileId": "libfile_53dd8f08be548191b11ccbeed6d7cac2",
+        "sha256": "8db34662631a4c50877307d922f59707b6a65c76c365e44faf7b8e8ee6914bdf",
+        "bytes": 167879
+      },
+      {
+        "role": "thumbnail_option_B",
+        "path": "/BharatMode/BM-010/BM-010-thumbnail-B.png",
+        "fileId": "file_00000000b9d8821288948d4fa153105d",
+        "libraryFileId": "libfile_2609c9d32b8481919658dee0a4cef6af",
+        "sha256": "8075d6cad47be056cb8a2993a8fbd76e31348c0ef8e43a23d94ef1ccbef105d8",
+        "bytes": 156567
+      },
+      {
+        "role": "editable_source_and_qa",
+        "path": "/BharatMode/BM-010/BM-010-thumbnail-v1-editable-source.zip",
+        "fileId": "file_00000000f89c82128b89202f87225bda",
+        "libraryFileId": "libfile_c15a44a342a0819188075cd922f9f918",
+        "sha256": "12480631c9587a963c738ce17bc2d2f61cd9f22847089d08b2ead30fa3b610b2",
+        "bytes": 55973
+      }
+    ]
+  }
 }
