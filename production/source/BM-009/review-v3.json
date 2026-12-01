@@ -1,0 +1,89 @@
+{
+  "productionCode": "BM-009",
+  "revision": "V3",
+  "coverRevision": "V2",
+  "status": "review_rendered_owner_approval_pending",
+  "approved": false,
+  "coverApproved": false,
+  "scriptRevision": "V2",
+  "storyboardRevision": "V1",
+  "date": "2026-12-01",
+  "sourceBase": "Retained V1 editable renderer; V2 editable source unavailable; requested V2 features reimplemented. V2 MP4 used only for comparisons, never rendering input.",
+  "comparisonBaselineSha256": "d7090386861c2cf68d4eb49533a0e3930f97ac24e828fd94a59ddcf8b4898834",
+  "changes": [
+    "Scene 1: sequential grounded buildings with continuous window, loading and crane activity; progressive road construction through 7.8s",
+    "Scenes 3 and 6: consistent oblique building projection; scene 3 verified 9.3%, 9.8%, 8.8% growth rates",
+    "Scene 4: buildings and machinery, household spending, exports appear on acoustic cues",
+    "Scene 5: recreated detailed farm/quarry with +2.1% and −5.2%",
+    "Music resolution: fade from 48.98s to 50.183333s, 60-frame silent hold",
+    "Cover V2: owner-requested Warm Ivory, forecast stat removed, main 7.9% moved down; original avatar and graphite number"
+  ],
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "frames": 3071,
+    "durationSeconds": 51.18333333333333,
+    "codec": "h264",
+    "audioCodec": "aac",
+    "audioSampleRateHz": 48000,
+    "channels": 2,
+    "sizeBytes": 32037291
+  },
+  "audio": {
+    "speechSeconds": 48.64,
+    "fadeStartSeconds": 48.98,
+    "fadeEndSeconds": 50.18333333333333,
+    "musicFadeSeconds": 1.20333333333333,
+    "silentHoldFrames": 60,
+    "mixSha256": "da9873e5d5b16cfc31636e06762357a543f7c5cc8e99a080e19aff43bb6f80fe",
+    "decodedPeakDbFS": -2.6086125811494525,
+    "decodedSilentTailPeak": 0
+  },
+  "qa": {
+    "recordSha256": "b4e9a6fbab1af94bca6a78f9dc23ee32e3570f4afdf72b6677115b0a5be5909f",
+    "allFrameGeometry": 3071,
+    "completeDecodeFrames": 3071,
+    "continuousPts": true,
+    "unintendedFreezeRunsAtLeast12Frames": 0,
+    "decodedSamplesReviewed": 110,
+    "scene2V2DecodedRgbMeanAbsoluteDifferenceAt11_5_14_6_16_2Seconds": [
+      0.02590985082304527,
+      0.024980388374485598,
+      0.00196678883744856
+    ],
+    "fullFontParity": false,
+    "independentAudioListening": false,
+    "phoneQA": false,
+    "fullCI": false,
+    "limitations": [
+      "V2 editable source unavailable; reconstructed from V1 source, not lossless V2 revision.",
+      "Recovered verified episode glyph subsets, full original TTF comparison unavailable. No fallback fonts or AI artwork.",
+      "Contact sheet inspection across all six scenes, not independent continuous human playback.",
+      "Independent listening/flagged ASR disagreements, actual device crop, music rights and publication QA still pending."
+    ]
+  },
+  "files": [
+    {
+      "role": "review_video",
+      "path": "/BharatMode/BM-009/BM-009-narrated-preview-V3.mp4",
+      "fileId": "file_000000007ab881f583c40db179a10564",
+      "libraryFileId": "libfile_266bc6474a78819192ef96783c13c059",
+      "sha256": "c4112a97741c7e5496c8b8987fd5bfcb11e2e3c0d903a133abfff4161993af73"
+    },
+    {
+      "role": "review_thumbnail",
+      "path": "/BharatMode/BM-009/BM-009-india-gdp-growth-thumbnail-v2.png",
+      "fileId": "file_00000000eab881f59da3cfdfeba3a66c",
+      "libraryFileId": "libfile_b1efc64062cc8191a9c562b46d6f02c6",
+      "sha256": "f098ba25a0009e7ab30f7fcee1fced035798c8b35cc34591dcefeab3a2bcce70"
+    },
+    {
+      "role": "editable_source_and_qa",
+      "path": "/BharatMode/BM-009/BM-009-narrated-preview-V3-source.zip",
+      "fileId": "file_000000004cf881f5a9d6f034bf6ec21a",
+      "libraryFileId": "libfile_dfcbc99e2ae08191828b9fdd36f2bfe2",
+      "sha256": "19f183a2a5e53f171ea0c6e90028ae174bd13a93babaa12b48ff1215828fac87"
+    }
+  ]
+}
