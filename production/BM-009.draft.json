@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-009",
   "ideaId": "ID-021",
-  "status": "narration_generated_and_aligned_listening_review_pending",
+  "status": "owner_narration_approved_audio_integration_prepared_font_recovery_blocked",
   "storyTreatment": {
     "approved": true,
     "approvedOn": "2026-12-01",
@@ -23,9 +23,10 @@
   },
   "qa": {
     "pending": [
-      "Independent listening for pronunciation, exact spoken transcript, pacing and voice consistency, followed by owner audio review",
-      "Full-font comparison and recovery replay",
-      "Native full-video rendering, decoded motion/audio/device QA, thumbnail and release gates"
+      "Independent listening / exact pronunciation for flagged scene 1 and 4 ASR findings and final mixed audio",
+      "Recover exact approved fonts and compare against storyboard; do not substitute",
+      "Integrate cue map and captions into renderer, render native 1080x1920/60fps and complete all visual/motion/device QA",
+      "Thumbnail and release gates; full CI and rights"
     ]
   },
   "publication": {
@@ -114,10 +115,10 @@
     "path": "production/BM-009-audio-handoff.md",
     "scriptRevision": "V2",
     "storyboardRevision": "V1",
-    "status": "private_bundle_generated_and_acoustically_aligned",
+    "status": "owner_accepted_verified_audio_bundle",
     "generated": true,
     "aligned": true,
-    "ownerAudioApproved": false,
+    "ownerAudioApproved": true,
     "sceneDurationsSeconds": [
       8.24,
       8.48,
@@ -137,8 +138,8 @@
       "secondaryNormalizedTranscriptMatches": 5,
       "wavEncodingPassed": 6,
       "clippedSamples": 0,
-      "independentListening": "unavailable",
-      "ownerAudioApproved": false
+      "independentListening": "unavailable; owner reports sounds good; independent check not inferred",
+      "ownerAudioApproved": true
     },
     "files": [
       {
@@ -159,6 +160,54 @@
         "sha256": "f49e52605fdfdb0403c6e81b53d82764982c9baeb77d0e15a5e744beac4ab7f7",
         "fileSizeBytes": 2334764
       }
+    ],
+    "ownerApprovedOn": "2026-12-01",
+    "ownerApprovalEvidence": "Owner: Here is the narration, its sounds good. (uploaded narration ZIP, SHA-256 4c3d09a2efa29c9353a6f2357de7b90be65b91b64c579c5ddbccf724d7d110df)"
+  },
+  "audioIntegration": {
+    "status": "mix_and_cue_maps_prepared_no_video_rendered",
+    "approvedScript": "V2",
+    "approvedStoryboard": "V1",
+    "inputStoryboardSha256": "1c91e2311a97a0db3fb3f7d11cf9d3cd7b61c0b8d858fb881b7df21136859319",
+    "inputNarrationSha256": "4c3d09a2efa29c9353a6f2357de7b90be65b91b64c579c5ddbccf724d7d110df",
+    "verifiedInputChecksums": true,
+    "verifiedCompleteNarrationSampleIdentity": true,
+    "alignedWords": 123,
+    "measuredNarrationSeconds": 48.64,
+    "plannedVideoSeconds": 50.45,
+    "plannedFramesAt60fps": 3027,
+    "music": "MUSIC-06",
+    "musicSha256": "adb6260d0dd451add9148e0d3ca1d225ab268c2f8fbe3e2010f10337a92755f9",
+    "musicOffsetSeconds": 1.8,
+    "voiceGain": 88,
+    "musicBetweenSpeech": 55,
+    "musicDuringSpeech": 24,
+    "attackMs": 24,
+    "releaseMs": 280,
+    "musicFadeSeconds": [
+      48.64,
+      49.45
+    ],
+    "silentHoldFrames": 60,
+    "peakDbFS": -2.4987563560098818,
+    "measuredLufs": -19,
+    "measuredTruePeakDbTP": -2.5,
+    "mixSha256": "407cdf8f9405f44ef3afee77892394cdd70f57c48d75ca3afbeeb9883640f43a",
+    "cueLeadSeconds": 0.35,
+    "cueMapSha256": "b3b00b6eee776abe60f3d9886538ea71021db3fb71d02c5ac87e2e6b93ab8438",
+    "captionTimingSha256": "e9f8bc642fd5a0124a8bbcd4ada5751ff706892d44d594862c8a35d122973c74",
+    "privateBundle": {
+      "path": "/BharatMode/BM-009/BM-009-audio-integration-source.zip",
+      "libraryFileId": "libfile_c15cf7b34bb08191a736b890dbe85ddb",
+      "fileId": "file_00000000a2c48208a5ec7f0882569437",
+      "sha256": "2b70406b8abb492e4d9c3cea6332d68e77b0e4811f9a7f0668ac073ea90832de",
+      "recoveredAndHashVerified": true
+    },
+    "limitations": [
+      "Work ASR disagreement retained for scene 1 (twenty twenty-six vs twenty twenty-sixth in CTC) and scene 4 (household vs households spending in Whisper base); owner listening approval accepted; independent auditory review still not performed.",
+      "Approved Sora ExtraBold, Manrope SemiBold and Manrope Medium missing from current runtime. Prior storyboard font subset recovery excluded actual font binaries; original font download blocked (DNS failure and binary download tool unavailable). Do not substitute fonts or claim rendered preview.",
+      "Audio mix prepared and technically measured, not independently listened to; native visual integration, geometry and full decoded video/device QA not performed.",
+      "Full CI, music plan/rights verification and release manifest outstanding."
     ]
   }
 }
