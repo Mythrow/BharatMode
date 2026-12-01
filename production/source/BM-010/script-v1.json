@@ -1,0 +1,48 @@
+{
+  "productionCode": "BM-010",
+  "ideaId": "ID-022",
+  "revision": "V1",
+  "title": "India’s 700 MW Nuclear Reactor Reaches First Criticality",
+  "status": "proposed_pending_owner_script_approval",
+  "storyTreatmentApprovedOn": "2026-12-01",
+  "storyTreatmentApprovalEvidence": "Owner: I approve the BM-010 story treatment and title: India’s 700 MW Nuclear Reactor Reaches First Criticality. Proceed to narration script V1.",
+  "scriptApproved": false,
+  "wordCount": 117,
+  "estimatedDurationSeconds": [
+    49,
+    55
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "narration": "On November thirtieth, India’s new seven hundred megawatt nuclear reactor in Rawatbhata, Rajasthan, achieved first criticality."
+    },
+    {
+      "scene": 2,
+      "narration": "This means the reactor sustained a controlled nuclear chain reaction for the first time, marking a crucial step towards electricity generation."
+    },
+    {
+      "scene": 3,
+      "narration": "Nuclear fission releases heat, which is used to produce steam. The steam spins a turbine connected to an electrical generator."
+    },
+    {
+      "scene": 4,
+      "narration": "Known as RAPP-8, it is the fourth reactor of India’s indigenous seven hundred megawatt design, part of a planned series of sixteen."
+    },
+    {
+      "scene": 5,
+      "narration": "Grid connection, further testing and regulatory clearances remain ahead before the reactor enters commercial operation."
+    },
+    {
+      "scene": 6,
+      "narration": "The milestone supports India’s ambition to expand dependable, low-carbon electricity, with a national nuclear capacity target of one hundred gigawatts by twenty forty-seven."
+    }
+  ],
+  "notes": {
+    "claimLedger": "content/research/ID-022.md",
+    "figures": "700 MW rated electrical capacity, not measured output at first criticality; fourth of planned 16 indigenous 700 MW design units; 100 GW by 2047 is a national capacity target, not forecast or achieved capacity. First criticality is not commercial operation.",
+    "currency": "Non-monetary story; no conversion.",
+    "pronunciation": "Check Rawatbhata, Rajasthan, RAPP-8 and gigawatts against authoritative Indian pronunciation before audio approval. RAPP-8 spoken as RAPP eight (pronunciation cue subject to verification); preserve canonical spelling in captions. No paraphrasing or spoken tagline.",
+    "visualEvidenceStatus": "Story-level beats approved; actual source-rendered storyboard subject to separate approval. No precise reactor operational diagram or real-site claim for illustrative graphics."
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "productionCode": "BM-010",
+  "ideaId": "ID-022",
+  "status": "script_v1_pending_owner_approval",
+  "storyTreatment": {
+    "approved": true,
+    "approvedOn": "2026-12-01",
+    "title": "India’s 700 MW Nuclear Reactor Reaches First Criticality",
+    "evidence": "Owner: I approve the BM-010 story treatment and title: India’s 700 MW Nuclear Reactor Reaches First Criticality. Proceed to narration script V1.",
+    "researchPath": "content/research/ID-022.md"
+  },
+  "script": {
+    "path": "production/source/BM-010/script-v1.json",
+    "revision": "V1",
+    "approved": false,
+    "wordCount": 117,
+    "estimatedDurationSeconds": [
+      49,
+      55
+    ]
+  },
+  "qa": {
+    "pending": [
+      "Owner approval of exact V1 narration",
+      "Source-rendered storyboard and approval",
+      "Approved narrator, independent listening and real acoustic alignment",
+      "Video, thumbnail, rights, phone/platform and final manifest/CI checks",
+      "Owner publishing approval"
+    ]
+  },
+  "publication": {
+    "targetDate": "2026-12-02",
+    "targetTimeIST": "10:00",
+    "scheduled": false
+  }
+}
