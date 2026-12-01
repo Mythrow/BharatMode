@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-009",
   "ideaId": "ID-021",
-  "status": "storyboard_v1_approved_audio_generation_pending",
+  "status": "narration_generated_and_aligned_listening_review_pending",
   "storyTreatment": {
     "approved": true,
     "approvedOn": "2026-12-01",
@@ -23,7 +23,7 @@
   },
   "qa": {
     "pending": [
-      "Approved narrator generation and real acoustic alignment",
+      "Independent listening for pronunciation, exact spoken transcript, pacing and voice consistency, followed by owner audio review",
       "Full-font comparison and recovery replay",
       "Native full-video rendering, decoded motion/audio/device QA, thumbnail and release gates"
     ]
@@ -114,9 +114,51 @@
     "path": "production/BM-009-audio-handoff.md",
     "scriptRevision": "V2",
     "storyboardRevision": "V1",
-    "status": "ready_for_work_mode_audio_only",
-    "generated": false,
-    "aligned": false,
-    "ownerAudioApproved": false
+    "status": "private_bundle_generated_and_acoustically_aligned",
+    "generated": true,
+    "aligned": true,
+    "ownerAudioApproved": false,
+    "sceneDurationsSeconds": [
+      8.24,
+      8.48,
+      8.56,
+      8.72,
+      6.48,
+      8.16
+    ],
+    "totalDurationSeconds": 48.64,
+    "canonicalWordCount": 123,
+    "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+    "modelRevision": "fd4b254389122332181a7c3db7f27e918eec64e3",
+    "referenceSha256": "0e7f4d17e9d16f3ddb5ded7dbde68a6b774af19cb04a479debedb8811355f94c",
+    "independentListening": "unavailable_in_work_mode",
+    "qaSummary": {
+      "primaryNormalizedTranscriptMatches": 5,
+      "secondaryNormalizedTranscriptMatches": 5,
+      "wavEncodingPassed": 6,
+      "clippedSamples": 0,
+      "independentListening": "unavailable",
+      "ownerAudioApproved": false
+    },
+    "files": [
+      {
+        "path": "/Bharat Mode/BM-009-narration.zip",
+        "libraryFileId": "libfile_504670bdd7f48191bdda194cf3867411",
+        "sha256": "4c3d09a2efa29c9353a6f2357de7b90be65b91b64c579c5ddbccf724d7d110df",
+        "fileSizeBytes": 7925509
+      },
+      {
+        "path": "/Bharat Mode/BM-009-narration-review.html",
+        "libraryFileId": "libfile_b48a3c3c7b50819199cecd23507789e3",
+        "sha256": "a8571d460ef3b59c6f77a3cdbc68d25a0b7802987c2872b234cb4e38a444035a",
+        "fileSizeBytes": 6232945
+      },
+      {
+        "path": "/Bharat Mode/BM-009-complete-narration.wav",
+        "libraryFileId": "libfile_f1bc968f0f7c8191b04433dad536e28a",
+        "sha256": "f49e52605fdfdb0403c6e81b53d82764982c9baeb77d0e15a5e744beac4ab7f7",
+        "fileSizeBytes": 2334764
+      }
+    ]
   }
 }
