@@ -1,7 +1,7 @@
 {
   "revision": "V1",
   "scriptRevision": "V2",
-  "approved": false,
+  "approved": true,
   "sourceCommit": "19ce476039696c771dd87167bc1a1be5f02d0734",
   "dimensions": {
     "width": 1080,
@@ -57,5 +57,7 @@
     "Contact-sheet visual review and measured text/caption geometry, not full video or device QA.",
     "Original font binaries not locally available; actual outline subsets have no full upstream hinting/kerning. Full-font comparison and end-to-end recovery recipe replay pending.",
     "Repository-wide CI validation not performed."
-  ]
+  ],
+  "approvedOn": "2026-12-01",
+  "approvalEvidence": "Owner: I approve the BM-009 visual storyboard V1. Proceed to the next production stage."
 }

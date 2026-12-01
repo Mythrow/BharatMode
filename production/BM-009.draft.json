@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-009",
   "ideaId": "ID-021",
-  "status": "script_approved_storyboard_v1_pending_owner_approval",
+  "status": "storyboard_v1_approved_audio_generation_pending",
   "storyTreatment": {
     "approved": true,
     "approvedOn": "2026-12-01",
@@ -23,7 +23,6 @@
   },
   "qa": {
     "pending": [
-      "Owner review and approval of storyboard V1",
       "Approved narrator generation and real acoustic alignment",
       "Full-font comparison and recovery replay",
       "Native full-video rendering, decoded motion/audio/device QA, thumbnail and release gates"
@@ -51,7 +50,7 @@
   "storyboard": {
     "revision": "V1",
     "scriptRevision": "V2",
-    "approved": false,
+    "approved": true,
     "sourceCommit": "19ce476039696c771dd87167bc1a1be5f02d0734",
     "dimensions": {
       "width": 1080,
@@ -107,6 +106,17 @@
       "Contact-sheet visual review and measured text/caption geometry, not full video or device QA.",
       "Original font binaries not locally available; actual outline subsets have no full upstream hinting/kerning. Full-font comparison and end-to-end recovery recipe replay pending.",
       "Repository-wide CI validation not performed."
-    ]
+    ],
+    "approvedOn": "2026-12-01",
+    "approvalEvidence": "Owner: I approve the BM-009 visual storyboard V1. Proceed to the next production stage."
+  },
+  "audioHandoff": {
+    "path": "production/BM-009-audio-handoff.md",
+    "scriptRevision": "V2",
+    "storyboardRevision": "V1",
+    "status": "ready_for_work_mode_audio_only",
+    "generated": false,
+    "aligned": false,
+    "ownerAudioApproved": false
   }
 }
