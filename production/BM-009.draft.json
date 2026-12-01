@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-009",
   "ideaId": "ID-021",
-  "status": "owner_narration_approved_audio_integration_prepared_font_recovery_blocked",
+  "status": "episode_font_subsets_recovered_storyboard_replay_verified_full_font_gate_pending",
   "storyTreatment": {
     "approved": true,
     "approvedOn": "2026-12-01",
@@ -24,7 +24,7 @@
   "qa": {
     "pending": [
       "Independent listening / exact pronunciation for flagged scene 1 and 4 ASR findings and final mixed audio",
-      "Recover exact approved fonts and compare against storyboard; do not substitute",
+      "Full original font binaries and full-font parity preflight; episode-specific subset replay passed 64/64; do not substitute",
       "Integrate cue map and captions into renderer, render native 1080x1920/60fps and complete all visual/motion/device QA",
       "Thumbnail and release gates; full CI and rights"
     ]
@@ -207,7 +207,123 @@
       "Work ASR disagreement retained for scene 1 (twenty twenty-six vs twenty twenty-sixth in CTC) and scene 4 (household vs households spending in Whisper base); owner listening approval accepted; independent auditory review still not performed.",
       "Approved Sora ExtraBold, Manrope SemiBold and Manrope Medium missing from current runtime. Prior storyboard font subset recovery excluded actual font binaries; original font download blocked (DNS failure and binary download tool unavailable). Do not substitute fonts or claim rendered preview.",
       "Audio mix prepared and technically measured, not independently listened to; native visual integration, geometry and full decoded video/device QA not performed.",
-      "Full CI, music plan/rights verification and release manifest outstanding."
+      "Full CI, music plan/rights verification and release manifest outstanding.",
+      "Update 1 Dec: approved episode-specific font outlines and advances recovered; all 64 storyboard frames reproduced pixel-identically. Original full TTF download and full-font parity gate remain unresolved; no video rendered."
+    ]
+  },
+  "fontRecovery": {
+    "status": "episode_specific_font_subset_recovery_verified_full_original_fonts_unavailable",
+    "date": "2026-12-01",
+    "sourceStoryboardSha256": "1c91e2311a97a0db3fb3f7d11cf9d3cd7b61c0b8d858fb881b7df21136859319",
+    "sourceAudioIntegrationSha256": "2b70406b8abb492e4d9c3cea6332d68e77b0e4811f9a7f0668ac073ea90832de",
+    "method": "Original upstream GitHub TTF glyph data via connector; rebuild exact episode-specific outline and advance subsets using approved storyboard FontBuilder recipe, check outline FNV1a and actual family/weight; render all 64 saved V1 sample times using unchanged source and compare RGB pixels against originals.",
+    "fonts": [
+      {
+        "family": "Sora",
+        "weight": 800,
+        "sourceBlob": "9f526a11b5211c7722c046366f4cb5fcaae39f10",
+        "outlineRecordFNV1a": "d97e8030",
+        "glyphCoverage": 41,
+        "priorSubsetSha256": "1f88650bf12e07ada744825d71c58004a75c1215ed271cad863de1dd6301f960",
+        "recoveredSubsetSha256": "1934f2b4b8a113492d7e8c318eb8bf77aded767408bbcb3d443c63a1fecb22be"
+      },
+      {
+        "family": "Manrope",
+        "weight": 600,
+        "sourceBlob": "b045e51fef4906ffc49b7d80b5aef927a5ce95d3",
+        "outlineRecordFNV1a": "20147c8a",
+        "glyphCoverage": 77,
+        "priorSubsetSha256": "2c1ebfec5fc52fa52931dfb46ba3769084a59f4877dfbcd1a8ef16f17b364aa2",
+        "recoveredSubsetSha256": "72afcf3a7783ed8fbdba351cbb54b03ba5d6d90a5c92cc8adee327a394d16bd7"
+      },
+      {
+        "family": "Manrope",
+        "weight": 500,
+        "sourceBlob": "ccc421b77e874aa979dc7c06b1725f1bf340459a",
+        "outlineRecordFNV1a": "7ca3e97d",
+        "glyphCoverage": 7,
+        "priorSubsetSha256": "baa40e68c40935d760468f22b0309390e28d3d7a648741df82afe93703ba367e",
+        "recoveredSubsetSha256": "d1e2377f60cb7c85d1487c6000e88ec6d15872f9c701a05083715aa12d4a85d7"
+      }
+    ],
+    "checks": {
+      "outlineChecksumsMatched": 3,
+      "fontsLoadedAndIdentitiesVerified": 3,
+      "storyboardFramesCompared": 64,
+      "pixelIdentical": 64,
+      "scenesCompared": 6,
+      "comparedTimesSeconds": [
+        0,
+        0.1,
+        0.12,
+        0.2,
+        0.5,
+        1.745,
+        4.5,
+        5,
+        8.7,
+        8.92,
+        9,
+        9.08,
+        9.12,
+        9.34,
+        10,
+        11.294,
+        13.895,
+        14,
+        15,
+        16.088,
+        18.7,
+        18.92,
+        19,
+        19.08,
+        19.12,
+        19.34,
+        19.695,
+        20,
+        20.661,
+        23.5,
+        23.761,
+        25,
+        27.7,
+        27.92,
+        28,
+        28.08,
+        28.12,
+        28.34,
+        30,
+        32.5,
+        33.028,
+        34.239,
+        35,
+        35.656,
+        36.7,
+        36.92,
+        37,
+        37.08,
+        37.12,
+        37.34,
+        38.768,
+        40,
+        41.053,
+        42.7,
+        42.92,
+        43,
+        43.08,
+        43.12,
+        43.34,
+        45,
+        47.193,
+        48.25,
+        50,
+        53.2
+      ]
+    },
+    "limitations": [
+      "Subset binary SHA-256 values differ from original generated subsets; outline checksums and all sampled rendered pixels match. Do not claim byte-identical font files.",
+      "Direct raw.githubusercontent.com download still blocked; full original font binaries and full-font shaping/hinting/kerning comparison remain unavailable.",
+      "Rebuilt files are private temporary runtime dependencies; no font binaries or extracted glyph data committed, shared or persisted in user deliverables. Recover again using archived prepare_fonts.py plus verified original upstream TTFs or connector glyph extraction; do not rely on temporary cache.",
+      "No narrated MP4 rendered, real-time caption/animation states and device QA remain unverified. No changes to approved storyboard, narration, or audio mix."
     ]
   }
 }
