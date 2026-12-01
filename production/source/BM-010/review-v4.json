@@ -3,8 +3,8 @@
   "ideaId": "ID-022",
   "revision": "V4",
   "date": "2026-12-01",
-  "status": "narrated_preview_v4_rendered_pending_owner_review",
-  "approved": false,
+  "status": "narrated_preview_v4_owner_approved_thumbnail_pending",
+  "approved": true,
   "scriptRevision": "V1",
   "storyboardRevision": "V3",
   "narrationRevision": "R2",
@@ -100,5 +100,8 @@
     "Moving illumination pulses along final-scene transmission wires. Original scene cues, audio, transitions and capacity bar unchanged."
   ],
   "interpretation": "64px is an implementation choice, not an owner-specified measurement. Plant exterior, cooling activity and energized-wire motion are generalized editorial illustrations, not claims of actual RAPP-8 commercial operation.",
-  "templateCommit": "862287352166c8da9585369365379e85e982acad"
+  "templateCommit": "862287352166c8da9585369365379e85e982acad",
+  "approvedOn": "2026-12-01",
+  "approvalEvidence": "Owner: Alright it looks good now. Tell me what differed from the v1 version to v4 that we can document so we dont have to do so many revisions or the same issues dont repeat from next time",
+  "approvalScope": "Creative video approval of exact V4, not publication authorization or waiver of remaining technical/rights QA."
 }

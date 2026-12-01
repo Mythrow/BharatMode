@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-010",
   "ideaId": "ID-022",
-  "status": "narrated_preview_v4_rendered_pending_owner_review",
+  "status": "narrated_preview_v4_owner_approved_thumbnail_pending",
   "storyTreatment": {
     "approved": true,
     "approvedOn": "2026-12-01",
@@ -23,7 +23,6 @@
   },
   "qa": {
     "pending": [
-      "Owner review of narrated preview V4 and any video-based corrections",
       "Full-font parity/recovery replay, independent audio listening, map boundary/rights, music/font rights, phone/platform and final manifest/CI checks",
       "Thumbnail and owner publication approval"
     ]
@@ -280,7 +279,7 @@
   "narratedPreview": {
     "path": "production/source/BM-010/review-v4.json",
     "revision": "V4",
-    "approved": false,
+    "approved": true,
     "assets": [
       {
         "role": "review_video",
@@ -309,7 +308,9 @@
       "audioCodec": "aac",
       "audioSampleRateHz": 48000,
       "channels": 2
-    }
+    },
+    "approvedOn": "2026-12-01",
+    "approvalEvidence": "Owner: Alright it looks good now. Tell me what differed from the v1 version to v4 that we can document so we dont have to do so many revisions or the same issues dont repeat from next time"
   },
   "narratedPreviewHistory": [
     {
