@@ -38,6 +38,7 @@ export function validateProduction({story,production}={}){
     require(Array.isArray(p.background)&&p.background.length&&Array.isArray(p.artwork)&&p.artwork.length,'Independent background and artwork layers required');
     require(p.background.some(l=>l.motion),'Contextual background motion required');
     require(p.artwork.some(l=>['path','bar','counter','orbit'].includes(l.type)||l.motion),'Meaningful independent artwork motion required');
+    require(p.artwork.some(l=>l.type==='orbit'||(l.motion&&(Math.abs(l.motion.dx)>0||Math.abs(l.motion.dy)>0)))||typeof p.staticArtReason==='string'&&p.staticArtReason.trim().length>0,'Post-entry artwork motion or explicit static-art reading reason required');
     require(Array.isArray(p.cues),'Original and adjusted acoustic cue map required');
     const cueMap=new Map();
     for(const cue of p.cues){

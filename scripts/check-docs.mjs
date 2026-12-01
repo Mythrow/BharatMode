@@ -38,6 +38,13 @@ const production=read(inv.authorities.production),visual=read('docs/APPROVED_SHO
 const pipeline=read('docs/CONTENT_PIPELINE.md'),editorial=read('docs/EDITORIAL.md');
 const thumb=read('docs/THUMBNAIL_AND_EXPORT_DIRECTION.md'),music=json(inv.authorities.music).approvedMix;
 assert.match(production,/## Mandatory production gates/);
+assert.match(production,/First-preview visual gate/);
+assert.match(production,/Subject-only crops\/layer states/);
+assert.match(visual,/BM-010 first-preview visual refinements/);
+assert.match(visual,/Clean cuts between contrasting themes/);
+assert.match(read('docs/MAP_DIRECTION.md'),/Geographic enumeration/);
+assert.match(read('docs/RENDERER_CONTRACT.md'),/staticArtReason/);
+assert.match(read('src/production-short.jsx'),/previous\.theme===scene\.theme/);
 assert.match(brand,/Deep Charcoal is the preferred\/default video-scene canvas/);
 assert.match(brand,/No fixed percentage distribution/);
 assert.match(thumb,/Deep Charcoal is the default cover canvas/);

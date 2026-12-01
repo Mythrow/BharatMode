@@ -34,11 +34,14 @@ function Layer({layer:l,sec,cues,theme,background=false}){
   }
   return <g opacity={background?1:Math.max(.15,ease(age/.18))} transform={`translate(${dx} ${dy+shift})`}>{art}</g>;
 }
+function SceneBackground({spec,sec}){
+  const theme=getTheme(spec.theme);
+  return <AbsoluteFill style={{background:theme.bg,overflow:'hidden'}}><svg width="1080" height="1920" viewBox="0 0 1080 1920" style={{position:'absolute',inset:0}}>{spec.background.map(l=><Layer key={l.id} layer={l} sec={sec} cues={spec.cueMap} theme={theme} background/>)}</svg></AbsoluteFill>;
+}
 function StoryScene({spec,scene,sec}){
   const theme=getTheme(spec.theme),headlines=scene.headline.split('\n');
-  return <AbsoluteFill style={{background:theme.bg,overflow:'hidden'}}>
+  return <AbsoluteFill style={{overflow:'hidden'}}>
     <svg width="1080" height="1920" viewBox="0 0 1080 1920" style={{position:'absolute',inset:0}}>
-      {spec.background.map(l=><Layer key={l.id} layer={l} sec={sec} cues={spec.cueMap} theme={theme} background/>)}
       <g transform={`translate(0 ${APPROVED_CONTENT_OFFSET_Y})`}>{spec.artwork.map(l=><Layer key={l.id} layer={l} sec={sec} cues={spec.cueMap} theme={theme}/>)}</g>
     </svg>
     <div style={{position:'absolute',left:84,right:84,top:230+APPROVED_CONTENT_OFFSET_Y,color:theme.text,transform:`translateY(${16*(1-ease(sec/.48))}px)`,fontFamily:BODY_FONT,fontSize:29,fontWeight:FONT_ROLES.kicker.weight}}>{typed(scene.kicker,sec)}</div>
@@ -53,13 +56,12 @@ const ProductionComposition=({story,production})=>{
   const plan=validateProduction({story,production}),state=frameState(plan,frame);
   const {scene,index,sec,transition}=state;
   const previous=index>0?plan.scenes[index-1]:null;
-  const old=previous&&transition<1;
+  const blend=previous&&previous.theme===scene.theme&&transition<1;
   const caption=sec<scene.narrationFrames/FPS&&!state.holding?<AlignedNarrationCaptions alignment={scene.alignment} timeSec={sec} theme={scene.theme}/>:null;
   return <ApprovedShortsFrame chapters={plan.chapters} timeSec={state.progressSec} theme={scene.theme} topic={story.category||story.topic} caption={caption}>
-    {old&&<StoryScene spec={previous} scene={story.scenes[index-1]} sec={previous.narrationFrames/FPS-.001}/>}
-    <AbsoluteFill style={{opacity:old ? .15+.85*transition : 1,transform:`translateX(${old?14*(1-transition):0}px)`}}>
-      <StoryScene spec={scene} scene={story.scenes[index]} sec={sec}/>
-    </AbsoluteFill>
+    {blend&&<SceneBackground spec={previous} sec={previous.narrationFrames/FPS-.001}/>}
+    <AbsoluteFill style={{opacity:blend?transition:1}}><SceneBackground spec={scene} sec={sec}/></AbsoluteFill>
+    <StoryScene spec={scene} scene={story.scenes[index]} sec={sec}/>
     <Audio src={staticFile(production.master.path)}/>
   </ApprovedShortsFrame>;
 };
