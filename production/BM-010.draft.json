@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-010",
   "ideaId": "ID-022",
-  "status": "storyboard_v3_owner_approved_audio_handoff_ready",
+  "status": "narration_generated_and_aligned_listening_review_pending",
   "storyTreatment": {
     "approved": true,
     "approvedOn": "2026-12-01",
@@ -23,7 +23,7 @@
   },
   "qa": {
     "pending": [
-      "Work narration generation, independent transcript/listening/pronunciation and voice consistency QA, real WhisperX alignment, owner audio acceptance",
+      "Independent listening for pronunciation, exact spoken wording, pacing and voice consistency, followed by owner audio review",
       "Restore approved fonts and fail closed; compare actual video with V2 design and approved V3 direction; native motion, map rights/boundary, device, final manifest and CI checks",
       "Owner publishing approval"
     ]
@@ -180,8 +180,54 @@
   ],
   "audioHandoff": {
     "path": "production/BM-010-audio-handoff.md",
-    "status": "prepared_pending_work_generation",
+    "status": "private_bundle_generated_and_acoustically_aligned",
     "scriptRevision": "V1",
-    "storyboardRevision": "V3"
+    "storyboardRevision": "V3",
+    "generated": true,
+    "aligned": true,
+    "ownerAudioApproved": false,
+    "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+    "modelRevision": "fd4b254389122332181a7c3db7f27e918eec64e3",
+    "referenceSha256": "0e7f4d17e9d16f3ddb5ded7dbde68a6b774af19cb04a479debedb8811355f94c",
+    "sceneDurationsSeconds": [
+      8.24,
+      8.08,
+      7.52,
+      8.64,
+      6.88,
+      10.56
+    ],
+    "totalDurationSeconds": 49.92,
+    "canonicalWordCount": 117,
+    "independentListening": "unavailable_in_work_mode",
+    "qaSummary": {
+      "primaryNormalizedTranscriptMatches": 5,
+      "secondaryNormalizedTranscriptMatches": 1,
+      "thirdNormalizedTranscriptMatches": 5,
+      "wavEncodingPassed": 6,
+      "clippedSamples": 0,
+      "independentListening": "unavailable",
+      "ownerAudioApproved": false
+    },
+    "files": [
+      {
+        "path": "/BM-010-narration.zip",
+        "libraryFileId": "libfile_38176ca09f388191ada0eade7513116b",
+        "sha256": "616b4a8d0e9a8869b5e72558c3b4ac10045aa5517a5a9c4a01bb6a9ac180626b",
+        "fileSizeBytes": 8193040
+      },
+      {
+        "path": "/BM-010-narration-review.html",
+        "libraryFileId": "libfile_2a59409a11e48191a001e525ecd8e4cd",
+        "sha256": "eb30cf3c986b9a1d3f65b7b4da5e90604355f3c5409eec21950267d1802b5235",
+        "fileSizeBytes": 6396810
+      },
+      {
+        "path": "/BM-010-complete-narration.wav",
+        "libraryFileId": "libfile_fa093aea6cd88191abce12bbd41e25d5",
+        "sha256": "4abac141766b59b762b010e5f0592f3e205db70bdced6e0dd2fde9e0973913c5",
+        "fileSizeBytes": 2396204
+      }
+    ]
   }
 }
