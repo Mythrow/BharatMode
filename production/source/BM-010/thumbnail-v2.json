@@ -1,0 +1,49 @@
+{
+  "productionCode": "BM-010",
+  "ideaId": "ID-022",
+  "revision": "V2",
+  "supersedes": "production/source/BM-010/thumbnail-v1.json",
+  "selectedOption": "A",
+  "status": "owner_approved",
+  "approved": true,
+  "approvedOn": "2026-12-01",
+  "approvalEvidence": "Owner: okay looks good, its approved. prepare the final upload draft",
+  "changeScope": "Owner observed channel-grid top clipping and requested more top space on Option A. Move entire editorial stack including header down 36px, retain background and all original artwork/text/ink. 36px implementation choice approved in exact preview; real YouTube crop remains to be tested.",
+  "baselineSHA256": "8db34662631a4c50877307d922f59707b6a65c76c365e44faf7b8e8ee6914bdf",
+  "sourceSVG_SHA256": "133d4cca13151f5b774c1bfbe425abb504e7cff611f659bb9116937797433277",
+  "qa": {
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "editorialOffsetY": 36,
+    "avatarTop": 120,
+    "pillTop": 156,
+    "headerAlignmentDeltaPx": 0.5,
+    "sourceReplayPixelIdentical": true,
+    "backgroundElementsIdentical": 23,
+    "sourceZipIntegrity": true,
+    "limitations": [
+      "Actual YouTube crop/device not verified; approval is of revised preview.",
+      "Full original-font parity and rights evidence pending."
+    ]
+  },
+  "files": [
+    {
+      "role": "thumbnail",
+      "path": "/BharatMode/BM-010/BM-010-rapp8-nuclear-reactor-thumbnail.png",
+      "fileId": "file_00000000807481faa44ee76e6bf415cb",
+      "libraryFileId": "libfile_1a8860072648819192428aeeb7bde3ae",
+      "sha256": "f2527f289d2ce33a5aa3455a00c2557fbd32eb18c5c77ddb711f1c861a046605",
+      "bytes": 175953
+    },
+    {
+      "role": "editable_source_and_qa",
+      "path": "/BharatMode/BM-010/BM-010-thumbnail-v2-editable-source.zip",
+      "fileId": "file_00000000753081fa8e8ca5f1aac0ac43",
+      "libraryFileId": "libfile_bc84373bb50c81918bd2919c54fd26ae",
+      "sha256": "2cf647f26f9815fff067586ad356c676f8c469ffb036f1a438cd3364c7307f30",
+      "bytes": 189062
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "id": "BM-010",
+  "ideaId": "ID-022",
+  "productionCode": "BM-010",
+  "name": "India’s 700 MW Nuclear Reactor Reaches First Criticality",
+  "releaseReadiness": "owner_media_approved_upload_draft_prepared_remaining_QA_not_certified",
+  "fields": {
+    "YouTube title": "India’s 700 MW Nuclear Reactor Reaches First Criticality",
+    "YouTube description (includes hashtags)": "On 30 November 2026, Rajasthan Atomic Power Project Unit 8 (RAPP-8) at Rawatbhata achieved first criticality — its first controlled, self-sustaining nuclear chain reaction.\n\nOperated by the Nuclear Power Corporation of India Limited (NPCIL), RAPP-8 is the fourth reactor of India's indigenous 700 MW pressurised heavy water reactor (PHWR) design, part of a planned series of 16 units. Three of the four have entered commercial operation; RAPP-8 still requires further commissioning, testing and regulatory clearances before commercial operation.\n\nIndia's installed nuclear power capacity stood at 8.78 GW in July 2026. The national target is 100 GW by 2047. The 700 MW figure is the reactor's rated electrical capacity, not electricity generated at first criticality.\n\nSources:\nPrime Minister's Office — 30 November 2026:\nhttps://www.pmindia.gov.in/en/news_updates/pm-lauds-attainment-of-first-criticality-by-rapp-8-in-rajasthan-as-a-major-milestone-in-indias-nuclear-energy-journey/\n\nDepartment of Atomic Energy / PIB — 20 November 2026:\nhttps://www.pib.gov.in/PressReleasePage.aspx?PRID=2339225&lang=1&reg=3\n\nDepartment of Atomic Energy / PIB — 29 July 2026:\nhttps://www.pib.gov.in/PressReleasePage.aspx?PRID=2291078&lang=1&reg=1\n\n#BharatMode #NuclearEnergy #India #RAPP8 #IndianEngineering #Shorts",
+    "Hashtags": "#BharatMode #NuclearEnergy #India #RAPP8 #IndianEngineering #Shorts",
+    "Tags": "Bharat Mode, India, nuclear energy, nuclear power, RAPP-8, Rawatbhata, Rajasthan Atomic Power Project, NPCIL, PHWR, 700 MW reactor, first criticality, Indian nuclear programme, Indian engineering, indigenous nuclear reactor, energy security, India development, India news",
+    "Playlist": "Energy & Sustainability",
+    "Category": "Science & Technology",
+    "Video language": "English",
+    "Title and description language": "English",
+    "Audience": "No, it is not made for kids",
+    "Altered or synthetic content disclosure": "Yes (conservative proposed setting; confirm applicability in Studio)",
+    "License": "Standard YouTube License",
+    "Visibility": "Private until owner schedules; proposed 2 December 2026 at 10:00 AM IST",
+    "Comments": "Enabled; Basic moderation",
+    "Sources and factual caveats": "First criticality is not commercial operation. 700 MW rated electrical capacity; 8.78 GW July 2026 installed capacity, not current generation; 100 GW by 2047 national target. Generalized plant and map illustrations."
+  },
+  "media": {
+    "video": {
+      "filename": "BM-010-rapp8-nuclear-reactor.mp4",
+      "libraryId": "libfile_fe50d15154748191a820dc916a8010f6",
+      "sha256": "32cfdc15ceee7800baa2e43a3e5af684e97f87568d2b1d03acaf51a50c810567",
+      "ownerApproved": true,
+      "approvalDate": "2026-12-01",
+      "revision": "V4",
+      "duration": 51.7,
+      "frames": 3102,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60
+    },
+    "thumbnail": {
+      "filename": "BM-010-rapp8-nuclear-reactor-thumbnail.png",
+      "libraryId": "libfile_1a8860072648819192428aeeb7bde3ae",
+      "sha256": "f2527f289d2ce33a5aa3455a00c2557fbd32eb18c5c77ddb711f1c861a046605",
+      "ownerApproved": true,
+      "approvalDate": "2026-12-01",
+      "revision": "V2",
+      "width": 1080,
+      "height": 1920
+    }
+  },
+  "source": {
+    "videoBundle": {
+      "filename": "BM-010-V4-editable-source.zip",
+      "libraryId": "libfile_137373e03b588191bb34b43c92f739c1",
+      "sha256": "2fa2ab5fba504d03d7f75e5d9ca05c78de4a350253fa255c96ab3f4410d2d0fa"
+    },
+    "thumbnailBundle": {
+      "filename": "BM-010-thumbnail-v2-editable-source.zip",
+      "libraryId": "libfile_bc84373bb50c81918bd2919c54fd26ae",
+      "sha256": "2cf647f26f9815fff067586ad356c676f8c469ffb036f1a438cd3364c7307f30"
+    }
+  },
+  "approvalEvidence": "Owner: okay looks good, its approved. prepare the final upload draft",
+  "checklist": [
+    {
+      "label": "Story, script, storyboard and narration approved",
+      "done": true
+    },
+    {
+      "label": "V4 video owner-approved",
+      "done": true
+    },
+    {
+      "label": "V2 thumbnail owner-approved",
+      "done": true
+    },
+    {
+      "label": "Canonical media checksums match approved versions",
+      "done": true
+    },
+    {
+      "label": "Publishing metadata prepared",
+      "done": true
+    },
+    {
+      "label": "Independent listening and flagged ASR disagreements",
+      "done": false
+    },
+    {
+      "label": "Full original font parity and rights evidence",
+      "done": false
+    },
+    {
+      "label": "Music and map rights evidence",
+      "done": false
+    },
+    {
+      "label": "Phone/Shorts platform crop and playback",
+      "done": false
+    },
+    {
+      "label": "Final release manifest and repository validation",
+      "done": false
+    },
+    {
+      "label": "Explicit publication authorization",
+      "done": false
+    },
+    {
+      "label": "Upload and schedule confirmed",
+      "done": false
+    },
+    {
+      "label": "Public URL and publication verified",
+      "done": false
+    }
+  ],
+  "publication": {
+    "ownerConfirmedPublic": false,
+    "youtubeUrl": null,
+    "publishedAt": null,
+    "uploadConfirmedByOwner": false,
+    "uploadedAt": null,
+    "scheduledAt": null,
+    "proposedReleaseDate": "2026-12-02",
+    "proposedTimeIST": "10:00",
+    "publishApprovedByOwner": false,
+    "scheduleTimezone": "Asia/Kolkata"
+  }
+}

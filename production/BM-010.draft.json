@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-010",
   "ideaId": "ID-022",
-  "status": "narrated_preview_v4_owner_approved_thumbnail_v1_review_pending",
+  "status": "owner_media_approved_upload_draft_prepared_remaining_QA_not_certified",
   "storyTreatment": {
     "approved": true,
     "approvedOn": "2026-12-01",
@@ -24,7 +24,7 @@
   "qa": {
     "pending": [
       "Full-font parity/recovery replay, independent audio listening, map boundary/rights, music/font rights, phone/platform and final manifest/CI checks",
-      "Thumbnail and owner publication approval"
+      "Explicit owner publication authorization and actual upload/schedule report"
     ]
   },
   "publication": {
@@ -417,35 +417,64 @@
     }
   ],
   "latestCover": {
-    "path": "production/source/BM-010/thumbnail-v1.json",
-    "revision": "V1",
-    "approved": false,
-    "selectedOption": null,
+    "path": "production/source/BM-010/thumbnail-v2.json",
+    "revision": "V2",
+    "approved": true,
+    "selectedOption": "A",
+    "approvedOn": "2026-12-01",
+    "approvalEvidence": "Owner: okay looks good, its approved. prepare the final upload draft",
     "assets": [
       {
-        "role": "thumbnail_option_A",
-        "path": "/BharatMode/BM-010/BM-010-thumbnail-A.png",
-        "fileId": "file_00000000a1a48212bfbfc1be9788e97c",
-        "libraryFileId": "libfile_53dd8f08be548191b11ccbeed6d7cac2",
-        "sha256": "8db34662631a4c50877307d922f59707b6a65c76c365e44faf7b8e8ee6914bdf",
-        "bytes": 167879
-      },
-      {
-        "role": "thumbnail_option_B",
-        "path": "/BharatMode/BM-010/BM-010-thumbnail-B.png",
-        "fileId": "file_00000000b9d8821288948d4fa153105d",
-        "libraryFileId": "libfile_2609c9d32b8481919658dee0a4cef6af",
-        "sha256": "8075d6cad47be056cb8a2993a8fbd76e31348c0ef8e43a23d94ef1ccbef105d8",
-        "bytes": 156567
+        "role": "thumbnail",
+        "path": "/BharatMode/BM-010/BM-010-rapp8-nuclear-reactor-thumbnail.png",
+        "fileId": "file_00000000807481faa44ee76e6bf415cb",
+        "libraryFileId": "libfile_1a8860072648819192428aeeb7bde3ae",
+        "sha256": "f2527f289d2ce33a5aa3455a00c2557fbd32eb18c5c77ddb711f1c861a046605",
+        "bytes": 175953
       },
       {
         "role": "editable_source_and_qa",
-        "path": "/BharatMode/BM-010/BM-010-thumbnail-v1-editable-source.zip",
-        "fileId": "file_00000000f89c82128b89202f87225bda",
-        "libraryFileId": "libfile_c15a44a342a0819188075cd922f9f918",
-        "sha256": "12480631c9587a963c738ce17bc2d2f61cd9f22847089d08b2ead30fa3b610b2",
-        "bytes": 55973
+        "path": "/BharatMode/BM-010/BM-010-thumbnail-v2-editable-source.zip",
+        "fileId": "file_00000000753081fa8e8ca5f1aac0ac43",
+        "libraryFileId": "libfile_bc84373bb50c81918bd2919c54fd26ae",
+        "sha256": "2cf647f26f9815fff067586ad356c676f8c469ffb036f1a438cd3364c7307f30",
+        "bytes": 189062
       }
     ]
-  }
+  },
+  "coverHistory": [
+    {
+      "path": "production/source/BM-010/thumbnail-v1.json",
+      "revision": "V1",
+      "approved": false,
+      "selectedOption": null,
+      "assets": [
+        {
+          "role": "thumbnail_option_A",
+          "path": "/BharatMode/BM-010/BM-010-thumbnail-A.png",
+          "fileId": "file_00000000a1a48212bfbfc1be9788e97c",
+          "libraryFileId": "libfile_53dd8f08be548191b11ccbeed6d7cac2",
+          "sha256": "8db34662631a4c50877307d922f59707b6a65c76c365e44faf7b8e8ee6914bdf",
+          "bytes": 167879
+        },
+        {
+          "role": "thumbnail_option_B",
+          "path": "/BharatMode/BM-010/BM-010-thumbnail-B.png",
+          "fileId": "file_00000000b9d8821288948d4fa153105d",
+          "libraryFileId": "libfile_2609c9d32b8481919658dee0a4cef6af",
+          "sha256": "8075d6cad47be056cb8a2993a8fbd76e31348c0ef8e43a23d94ef1ccbef105d8",
+          "bytes": 156567
+        },
+        {
+          "role": "editable_source_and_qa",
+          "path": "/BharatMode/BM-010/BM-010-thumbnail-v1-editable-source.zip",
+          "fileId": "file_00000000f89c82128b89202f87225bda",
+          "libraryFileId": "libfile_c15a44a342a0819188075cd922f9f918",
+          "sha256": "12480631c9587a963c738ce17bc2d2f61cd9f22847089d08b2ead30fa3b610b2",
+          "bytes": 55973
+        }
+      ]
+    }
+  ],
+  "releasePage": "publishing/BM-010-release-page.json"
 }

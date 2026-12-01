@@ -1,7 +1,7 @@
 // Current source-based cover policy. Brand colors and type roles are imported, not copied.
 import {BRAND,THEME_NAMES,THEMES} from './brand.js';
 import {SHORTS_WIDTH,SHORTS_HEIGHT} from './approved-layout.js';
-export const THUMBNAIL_LAYOUT=Object.freeze({width:SHORTS_WIDTH,height:SHORTS_HEIGHT,defaultTheme:'midnight',gutter:72,avatarSize:138,headerTop:84,pillHeight:65,contentTop:260,contentBottom:1580,dividerWidth:280});
+export const THUMBNAIL_LAYOUT=Object.freeze({width:SHORTS_WIDTH,height:SHORTS_HEIGHT,defaultTheme:'midnight',gutter:72,avatarSize:138,headerTop:120,pillHeight:65,contentTop:296,contentBottom:1616,dividerWidth:280});
 const require=(ok,msg)=>{if(!ok)throw Error(msg)};
 const nonempty=x=>typeof x==='string'&&x.trim().length>0;
 function validateAsset(a){
