@@ -190,14 +190,14 @@
     "modelRevision": "fd4b254389122332181a7c3db7f27e918eec64e3",
     "referenceSha256": "0e7f4d17e9d16f3ddb5ded7dbde68a6b774af19cb04a479debedb8811355f94c",
     "sceneDurationsSeconds": [
-      8.24,
+      8.0,
       8.08,
       7.52,
       8.64,
-      6.88,
+      6.57,
       10.56
     ],
-    "totalDurationSeconds": 49.92,
+    "totalDurationSeconds": 49.37,
     "canonicalWordCount": 117,
     "independentListening": "unavailable_in_work_mode",
     "qaSummary": {
@@ -211,23 +211,68 @@
     },
     "files": [
       {
-        "path": "/BM-010-narration.zip",
-        "libraryFileId": "libfile_38176ca09f388191ada0eade7513116b",
-        "sha256": "616b4a8d0e9a8869b5e72558c3b4ac10045aa5517a5a9c4a01bb6a9ac180626b",
-        "fileSizeBytes": 8193040
+        "path": "/BM-010-narration-R2.zip",
+        "libraryFileId": "libfile_8be18b619afc8191a2771ed256cd5d30",
+        "sha256": "6e346b0058278e8cafbc7440242ea4b32665988220de5c6780f9ea6ac5edc3ff",
+        "fileSizeBytes": 8128756
       },
       {
-        "path": "/BM-010-narration-review.html",
-        "libraryFileId": "libfile_2a59409a11e48191a001e525ecd8e4cd",
-        "sha256": "eb30cf3c986b9a1d3f65b7b4da5e90604355f3c5409eec21950267d1802b5235",
-        "fileSizeBytes": 6396810
+        "path": "/BM-010-narration-review-R2.html",
+        "libraryFileId": "libfile_5f42ddf30e1c81919637c8efbd6568e0",
+        "sha256": "aa42a6ba194ddafa0dcaa787b2b413cde7db9424e2910a8afadfa9f366a990eb",
+        "fileSizeBytes": 6326422
       },
       {
-        "path": "/BM-010-complete-narration.wav",
-        "libraryFileId": "libfile_fa093aea6cd88191abce12bbd41e25d5",
-        "sha256": "4abac141766b59b762b010e5f0592f3e205db70bdced6e0dd2fde9e0973913c5",
-        "fileSizeBytes": 2396204
+        "path": "/BM-010-complete-narration-R2.wav",
+        "libraryFileId": "libfile_f4d26511f6c881919876a0d2d2bf8708",
+        "sha256": "8af07f288ff2ded77802df2b59e19829b788e6146a55e344e27ae5ec7ce0e123",
+        "fileSizeBytes": 2369804
       }
+    ],
+    "audioRevision": "R2",
+    "priorAudioDelivery": {
+      "sceneDurationsSeconds": [
+        8.24,
+        8.08,
+        7.52,
+        8.64,
+        6.88,
+        10.56
+      ],
+      "totalDurationSeconds": 49.92,
+      "files": [
+        {
+          "path": "/BM-010-narration.zip",
+          "libraryFileId": "libfile_38176ca09f388191ada0eade7513116b",
+          "sha256": "616b4a8d0e9a8869b5e72558c3b4ac10045aa5517a5a9c4a01bb6a9ac180626b",
+          "fileSizeBytes": 8193040
+        },
+        {
+          "path": "/BM-010-narration-review.html",
+          "libraryFileId": "libfile_2a59409a11e48191a001e525ecd8e4cd",
+          "sha256": "eb30cf3c986b9a1d3f65b7b4da5e90604355f3c5409eec21950267d1802b5235",
+          "fileSizeBytes": 6396810
+        },
+        {
+          "path": "/BM-010-complete-narration.wav",
+          "libraryFileId": "libfile_fa093aea6cd88191abce12bbd41e25d5",
+          "sha256": "4abac141766b59b762b010e5f0592f3e205db70bdced6e0dd2fde9e0973913c5",
+          "fileSizeBytes": 2396204
+        }
+      ],
+      "qaSummary": {
+        "primaryNormalizedTranscriptMatches": 5,
+        "secondaryNormalizedTranscriptMatches": 1,
+        "thirdNormalizedTranscriptMatches": 5,
+        "wavEncodingPassed": 6,
+        "clippedSamples": 0,
+        "independentListening": "unavailable",
+        "ownerAudioApproved": false
+      }
+    },
+    "revisionNotes": [
+      "Scene 01 uses the owner-requested Rawathbata synthesis cue. Canonical captions retain Rawatbhata.",
+      "Scene 05 removes 310 ms of quiet audio after Grid connection. Scenes 01 and 05 were realigned."
     ]
   }
 }
