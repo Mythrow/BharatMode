@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-010",
   "ideaId": "ID-022",
-  "status": "storyboard_v2_rendered_pending_owner_approval",
+  "status": "storyboard_v3_owner_approved_audio_handoff_ready",
   "storyTreatment": {
     "approved": true,
     "approvedOn": "2026-12-01",
@@ -23,9 +23,8 @@
   },
   "qa": {
     "pending": [
-      "Owner approval of source-rendered storyboard V2",
-      "Approved narrator, independent listening, pronunciation and real acoustic alignment",
-      "Native continuous video render, thumbnail, full-font parity, rights, phone/platform and final manifest/CI checks",
+      "Work narration generation, independent transcript/listening/pronunciation and voice consistency QA, real WhisperX alignment, owner audio acceptance",
+      "Restore approved fonts and fail closed; compare actual video with V2 design and approved V3 direction; native motion, map rights/boundary, device, final manifest and CI checks",
       "Owner publishing approval"
     ]
   },
@@ -35,12 +34,14 @@
     "scheduled": false
   },
   "storyboard": {
-    "path": "production/source/BM-010/storyboard-v2.json",
-    "revision": "V2",
-    "approved": false,
-    "status": "rendered_pending_owner_approval",
+    "path": "production/source/BM-010/storyboard-v3.json",
+    "revision": "V3",
+    "approved": true,
+    "approvedOn": "2026-12-01",
+    "approvalEvidence": "Owner: okay visual storyboard approved next changes would have to be based on the video, so provide the narration based on the rules for the Work chat",
+    "status": "owner_approved_visual_direction_narration_pending",
     "provisionalSeconds": 53,
-    "nativeSamples": 154,
+    "nativeSamples": 155,
     "planningFps": 60,
     "dimensions": [
       1080,
@@ -48,36 +49,44 @@
     ],
     "assets": [
       {
-        "filename": "BM-010-storyboard-v2-source.zip",
-        "fileId": "file_00000000e9948211aabac56a7eabffc2",
-        "libraryId": "libfile_9e3e41b56fdc81918022ab086cfc6a6d",
-        "sha256": "65c54f7eabb29b78b01433e2cac499dc96be61a7ba9bce20d0020af1e78adbc1",
-        "bytes": 32239881,
-        "libraryPath": "/BharatMode/BM-010/BM-010-storyboard-v2-source.zip"
+        "filename": "BM-010-storyboard-v3-source.zip",
+        "fileId": "file_0000000017688211939fc7eec0c09480",
+        "libraryId": "libfile_d2be085193f88191ac7ff91a40d57fc4",
+        "sha256": "17799c80235f7b31e7d415cd7ce976a89eefe9bf4717ec92e6b0a5e9ef395367",
+        "bytes": 93230133,
+        "libraryPath": "/BharatMode/BM-010/BM-010-storyboard-v3-source.zip"
       },
       {
-        "filename": "BM-010-storyboard-v2-gallery.html",
-        "fileId": "file_00000000cd50821192591c0efd1d2fd4",
-        "libraryId": "libfile_2be1649572248191ba635488b0f499ee",
-        "sha256": "c4b291c7c8b0c01645da8e311c5af0a838bdf42232da1246278e1a948b9dd79f",
-        "bytes": 41622523,
-        "libraryPath": "/BharatMode/BM-010/BM-010-storyboard-v2-gallery.html"
+        "filename": "BM-010-storyboard-v3-gallery.html",
+        "fileId": "file_00000000b5bc81fa86bb31dcecdcd900",
+        "libraryId": "libfile_f5aefe84bbdc819193e1bd1a52abd863",
+        "sha256": "7dc6d7a371d7c8728aab287a43543419518603e3763337f5840db077199e5ece",
+        "bytes": 41087897,
+        "libraryPath": "/BharatMode/BM-010/BM-010-storyboard-v3-gallery.html"
       },
       {
-        "filename": "BM-010-storyboard-v2-overview.png",
-        "fileId": "file_00000000edc48211aac4b9d61ce6b591",
-        "libraryId": "libfile_46ab5c1af4388191a0001bbe39dedff7",
-        "sha256": "3338a69560ccec93ecf2fce5790fa21d4585fb88b82aaa6af0fb444dc223a88c",
-        "bytes": 808622,
-        "libraryPath": "/BharatMode/BM-010/BM-010-storyboard-v2-overview.png"
+        "filename": "BM-010-storyboard-v3-overview.png",
+        "fileId": "file_00000000bc3c8211b97042a448875a6f",
+        "libraryId": "libfile_877d7ee005f88191868e507ce44d5d85",
+        "sha256": "4673d930120876f3497ec379fb456b4f8ea6a34ba3468f39c2e5e13a3561cb49",
+        "bytes": 746712,
+        "libraryPath": "/BharatMode/BM-010/BM-010-storyboard-v3-overview.png"
       },
       {
-        "filename": "BM-010-map-camera-storyboard-v2.png",
-        "fileId": "file_00000000fd508211995022aa3679f63b",
-        "libraryId": "libfile_fe68ba316d308191a0ffbbcaba7b954d",
-        "sha256": "e195cddb0430907ca47afc325fe2a8841fba3207c216e12125fb65990c071eb7",
-        "bytes": 198642,
-        "libraryPath": "/BharatMode/BM-010/BM-010-map-camera-storyboard-v2.png"
+        "filename": "BM-010-storyboard-v3-focus.png",
+        "fileId": "file_000000002fc0821199ba237c209ba6ac",
+        "libraryId": "libfile_a87c63e42f088191be4f443f39603643",
+        "sha256": "2c379411109325313cad3b64b4f3c984a7dd0d33fee0d07798878b84464394bd",
+        "bytes": 512655,
+        "libraryPath": "/BharatMode/BM-010/BM-010-storyboard-v3-focus.png"
+      },
+      {
+        "filename": "BM-010-map-camera-storyboard-v3.png",
+        "fileId": "file_00000000ec508211a12495dc0ed9923c",
+        "libraryId": "libfile_23cab24692988191b0a9c06b1f047b6b",
+        "sha256": "ada6f76de1c39c8f7d47757104d73e000dadbbdb74540802ff15c22fd36dded8",
+        "bytes": 206854,
+        "libraryPath": "/BharatMode/BM-010/BM-010-map-camera-storyboard-v3.png"
       }
     ]
   },
@@ -120,6 +129,59 @@
           "libraryPath": "/BharatMode/BM-010/BM-010-storyboard-v1-overview.png"
         }
       ]
+    },
+    {
+      "path": "production/source/BM-010/storyboard-v2.json",
+      "revision": "V2",
+      "approved": false,
+      "status": "rendered_pending_owner_approval",
+      "provisionalSeconds": 53,
+      "nativeSamples": 154,
+      "planningFps": 60,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "assets": [
+        {
+          "filename": "BM-010-storyboard-v2-source.zip",
+          "fileId": "file_00000000e9948211aabac56a7eabffc2",
+          "libraryId": "libfile_9e3e41b56fdc81918022ab086cfc6a6d",
+          "sha256": "65c54f7eabb29b78b01433e2cac499dc96be61a7ba9bce20d0020af1e78adbc1",
+          "bytes": 32239881,
+          "libraryPath": "/BharatMode/BM-010/BM-010-storyboard-v2-source.zip"
+        },
+        {
+          "filename": "BM-010-storyboard-v2-gallery.html",
+          "fileId": "file_00000000cd50821192591c0efd1d2fd4",
+          "libraryId": "libfile_2be1649572248191ba635488b0f499ee",
+          "sha256": "c4b291c7c8b0c01645da8e311c5af0a838bdf42232da1246278e1a948b9dd79f",
+          "bytes": 41622523,
+          "libraryPath": "/BharatMode/BM-010/BM-010-storyboard-v2-gallery.html"
+        },
+        {
+          "filename": "BM-010-storyboard-v2-overview.png",
+          "fileId": "file_00000000edc48211aac4b9d61ce6b591",
+          "libraryId": "libfile_46ab5c1af4388191a0001bbe39dedff7",
+          "sha256": "3338a69560ccec93ecf2fce5790fa21d4585fb88b82aaa6af0fb444dc223a88c",
+          "bytes": 808622,
+          "libraryPath": "/BharatMode/BM-010/BM-010-storyboard-v2-overview.png"
+        },
+        {
+          "filename": "BM-010-map-camera-storyboard-v2.png",
+          "fileId": "file_00000000fd508211995022aa3679f63b",
+          "libraryId": "libfile_fe68ba316d308191a0ffbbcaba7b954d",
+          "sha256": "e195cddb0430907ca47afc325fe2a8841fba3207c216e12125fb65990c071eb7",
+          "bytes": 198642,
+          "libraryPath": "/BharatMode/BM-010/BM-010-map-camera-storyboard-v2.png"
+        }
+      ]
     }
-  ]
+  ],
+  "audioHandoff": {
+    "path": "production/BM-010-audio-handoff.md",
+    "status": "prepared_pending_work_generation",
+    "scriptRevision": "V1",
+    "storyboardRevision": "V3"
+  }
 }

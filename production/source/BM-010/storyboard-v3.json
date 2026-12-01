@@ -1,0 +1,85 @@
+{
+  "productionCode": "BM-010",
+  "ideaId": "ID-022",
+  "revision": "V3",
+  "supersedes": "production/source/BM-010/storyboard-v2.json",
+  "status": "owner_approved_visual_direction_narration_pending",
+  "approved": true,
+  "approvedOn": "2026-12-01",
+  "approvalEvidence": "Owner: okay visual storyboard approved next changes would have to be based on the video, so provide the narration based on the rules for the Work chat",
+  "approvalScope": "Creative visual storyboard only; subsequent changes reviewed in actual video. Does not waive mandatory typography, motion or release QA.",
+  "scriptPath": "production/source/BM-010/script-v1.json",
+  "provisional": true,
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "planningFps": 60
+  },
+  "plannedDurationSeconds": 53,
+  "sceneDurations": [
+    7.8,
+    9,
+    9,
+    9.6,
+    7.1,
+    10.5
+  ],
+  "nativeSampleCount": 155,
+  "assets": [
+    {
+      "filename": "BM-010-storyboard-v3-source.zip",
+      "fileId": "file_0000000017688211939fc7eec0c09480",
+      "libraryId": "libfile_d2be085193f88191ac7ff91a40d57fc4",
+      "sha256": "17799c80235f7b31e7d415cd7ce976a89eefe9bf4717ec92e6b0a5e9ef395367",
+      "bytes": 93230133,
+      "libraryPath": "/BharatMode/BM-010/BM-010-storyboard-v3-source.zip"
+    },
+    {
+      "filename": "BM-010-storyboard-v3-gallery.html",
+      "fileId": "file_00000000b5bc81fa86bb31dcecdcd900",
+      "libraryId": "libfile_f5aefe84bbdc819193e1bd1a52abd863",
+      "sha256": "7dc6d7a371d7c8728aab287a43543419518603e3763337f5840db077199e5ece",
+      "bytes": 41087897,
+      "libraryPath": "/BharatMode/BM-010/BM-010-storyboard-v3-gallery.html"
+    },
+    {
+      "filename": "BM-010-storyboard-v3-overview.png",
+      "fileId": "file_00000000bc3c8211b97042a448875a6f",
+      "libraryId": "libfile_877d7ee005f88191868e507ce44d5d85",
+      "sha256": "4673d930120876f3497ec379fb456b4f8ea6a34ba3468f39c2e5e13a3561cb49",
+      "bytes": 746712,
+      "libraryPath": "/BharatMode/BM-010/BM-010-storyboard-v3-overview.png"
+    },
+    {
+      "filename": "BM-010-storyboard-v3-focus.png",
+      "fileId": "file_000000002fc0821199ba237c209ba6ac",
+      "libraryId": "libfile_a87c63e42f088191be4f443f39603643",
+      "sha256": "2c379411109325313cad3b64b4f3c984a7dd0d33fee0d07798878b84464394bd",
+      "bytes": 512655,
+      "libraryPath": "/BharatMode/BM-010/BM-010-storyboard-v3-focus.png"
+    },
+    {
+      "filename": "BM-010-map-camera-storyboard-v3.png",
+      "fileId": "file_00000000ec508211a12495dc0ed9923c",
+      "libraryId": "libfile_23cab24692988191b0a9c06b1f047b6b",
+      "sha256": "ada6f76de1c39c8f7d47757104d73e000dadbbdb74540802ff15c22fd36dded8",
+      "bytes": 206854,
+      "libraryPath": "/BharatMode/BM-010/BM-010-map-camera-storyboard-v3.png"
+    }
+  ],
+  "changes": {
+    "4": "Use map only for plant site locations and move to a separate programme summary without map.",
+    "6": "Separate installed 8.78 GW July 2026 baseline and 100 GW by 2047 target into successive visual states."
+  },
+  "qa": {
+    "sourceZipIntegrity": "passed on recovery",
+    "textStateChecksPreviouslyReported": 3180,
+    "limitations": [
+      "V3 used temporary DejaVu system fonts after original subsets became unavailable, contrary to production fail-closed font gate. Owner creative approval is not approval of substitute fonts. Restore approved Sora/Manrope before any video preview; remove fallback path.",
+      "Historical V3 package includes duplicated V2-named outputs and stale V2 revision label in internal QA; use explicitly V3-named gallery and overview and this record as authoritative, not stale internal labels.",
+      "Unchanged-scene pixel parity cannot be claimed for V3 with fallback typography. Preserve V2 unaffected source design and restore approved typography; compare actual video against approved visual direction.",
+      "Provisional labels/cues; retime map/site labels to readable holds and capacity states to actual acoustic alignment. Check final comparison bar label separation, no false current-date claim, no clipping, map boundary/rights and full video QA. No complete motion render or audio produced."
+    ]
+  },
+  "nextGate": "Audio-only Work Mode generation from exact V1, then owner audio review and main-chat narrated video preview."
+}
