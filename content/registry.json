@@ -296,7 +296,7 @@
       "id": "ID-006",
       "slug": "construction-equipment-manufacturing-scheme",
       "title": "India approves ₹11,000 crore construction equipment manufacturing scheme",
-      "stage": "scheduled",
+      "stage": "published_owner_reported",
       "priority": "high",
       "category": "manufacturing",
       "storyKey": "construction-equipment-manufacturing-scheme-2026-11-25",
@@ -310,7 +310,7 @@
       "eventDate": "2026-11-25",
       "sourceDate": "2026-11-25",
       "discoveredAt": "2026-11-26",
-      "updatedAt": "2026-11-26",
+      "updatedAt": "2026-12-01",
       "sourceUrls": [
         "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2341171&lang=1&reg=3",
         "https://newsonair.gov.in/cabinet-approves-%E2%82%B911000-crore-scheme-to-boost-construction-equipment-manufacturing/",
@@ -348,6 +348,12 @@
           "from": "in_progress",
           "to": "scheduled",
           "note": "Owner report recorded in publishing/BM-005-release-page.json; no inference of independent verification, creative approval or rights QA."
+        },
+        {
+          "at": "2026-12-01",
+          "from": "scheduled",
+          "to": "published_owner_reported",
+          "note": "Owner retrospectively confirms on 1 December 2026 that BM-005 went live on its scheduled day, 28 November 2026. Actual publication time and URL not independently verified; historical creative and rights QA unchanged."
         }
       ],
       "productionSelectedAt": "2026-11-26",
@@ -356,8 +362,9 @@
       "scheduleTimezone": "Asia/Kolkata",
       "uploadedAt": "2026-11-26",
       "uploadConfirmedByOwner": true,
-      "ownerConfirmedPublic": false,
-      "scheduledReportedOn": "2026-11-26"
+      "ownerConfirmedPublic": true,
+      "scheduledReportedOn": "2026-11-26",
+      "publicationReportedOn": "2026-12-01"
     },
     {
       "id": "ID-007",

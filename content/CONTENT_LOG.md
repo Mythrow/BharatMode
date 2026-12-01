@@ -31,19 +31,19 @@ _No content in this stage._
 
 _No content in this stage._
 
-## Scheduled (owner reported) (2)
+## Scheduled (owner reported) (1)
 
 | Idea ID | Production | Title | Event / as-of | Priority | Research | Story draft | Publication |
 |---|---|---|---|---|---|---|---|
 | **ID-021** | BM-009 | India records 7.9% real GDP growth in July–September 2026 | 2026-11-30 | high | [Research](research/ID-021.md) | — | Scheduled 2026-12-01 19:00 IST (owner reported; link pending) |
-| **ID-006** | BM-005 | India approves ₹11,000 crore construction equipment manufacturing scheme | 2026-11-25 | high | [Research](research/ID-006.md) | — | Scheduled 2026-11-28 10:00 IST (owner reported; link pending) |
 
-## Published (owner reported) (7)
+## Published (owner reported) (8)
 
 | Idea ID | Production | Title | Event / as-of | Priority | Research | Story draft | Publication |
 |---|---|---|---|---|---|---|---|
 | **ID-013** | BM-007 | Indian Navy receives final Project 17A frigate Vindhyagiri | 2026-11-27 | high | [Research](research/ID-013.md) | [Draft](../stories/vindhyagiri-project-17a-delivery.json) | Owner-confirmed published; reported 2026-11-30; URL/date pending |
 | **ID-017** | BM-008 | Indian Railways completes excavation of all 14 Sivok–Rangpo railway tunnels | 2026-11-27 | high | [Research](research/ID-017.md) | — | Owner-confirmed published; reported 2026-12-01; URL/date pending |
+| **ID-006** | BM-005 | India approves ₹11,000 crore construction equipment manufacturing scheme | 2026-11-25 | high | [Research](research/ID-006.md) | — | Owner-confirmed published; reported 2026-12-01; URL/date pending |
 | **ID-009** | BM-006 | Chariot-1 launches domestically trained language and speech foundation models | 2026-11-25 | high | [Research](research/ID-009.md) | [Draft](../stories/chariot-one-indigenous-ai-models.json) | Owner-confirmed published; reported 2026-11-29; URL/date pending |
 | **ID-005** | BM-004 | GalaxEye orders Indian-built propulsion for 30 satellites from Bellatrix | 2026-11-24 | high | [Research](research/ID-005.md) | — | Owner-confirmed published; reported 2026-11-27; URL/date pending |
 | **ID-003** | BM-003 | L&T expands Chennai AI infrastructure with new B300 order | 2026-11-23 | high | [Research](research/ID-003.md) | [Draft](../stories/lt-chennai-ai-cluster-order.json) | Owner-confirmed published; reported 2026-11-24; URL/date pending |

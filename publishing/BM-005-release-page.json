@@ -14,7 +14,7 @@
     "Audience": "No, it is not made for kids",
     "Altered or synthetic content disclosure": "Yes (conservative proposed setting)",
     "License": "Standard YouTube License",
-    "Visibility": "Scheduled for 28 November 2026 at 10:00 AM IST (owner confirmed)",
+    "Visibility": "Public (owner confirms live on 28 November 2026, reported 1 December; URL and independent verification pending)",
     "Comments": "Enabled; Basic moderation",
     "Sources and factual caveats": "₹11,000 crore total approved outlay includes testing facility support; ₹21,000 crore expected investment, not realized. Approximate 45% import dependence, not machine unit share. Maximum 13% on qualifying incremental equipment sales. Original schematic machinery, no specific manufacturers or beneficiaries claimed."
   },
@@ -66,7 +66,7 @@
     }
   ],
   "publication": {
-    "ownerConfirmedPublic": false,
+    "ownerConfirmedPublic": true,
     "youtubeUrl": null,
     "publishedAt": null,
     "uploadConfirmedByOwner": true,
@@ -76,7 +76,11 @@
     "uploadedAt": "2026-11-26",
     "scheduleTime": "10:00",
     "scheduleTimezone": "Asia/Kolkata",
-    "scheduledReportedOn": "2026-11-26"
+    "scheduledReportedOn": "2026-11-26",
+    "publicationReportedOn": "2026-12-01",
+    "ownerReportedLiveDate": "2026-11-28",
+    "ownerPublicationEvidence": "Owner retrospectively confirms on 1 December 2026 that BM-005 went live on its scheduled day, 28 November 2026. Actual publication time and URL not independently verified; historical creative and rights QA unchanged."
   },
-  "productionCode": "BM-005"
+  "productionCode": "BM-005",
+  "releaseReadiness": "published_owner_reported_remaining_QA_not_certified"
 }
