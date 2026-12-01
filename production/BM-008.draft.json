@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-008",
   "ideaId": "ID-017",
-  "status": "scheduled_owner_reported_remaining_QA_not_certified",
+  "status": "published_owner_reported_remaining_QA_not_certified",
   "script": {
     "path": "production/source/BM-008/script-v1.json",
     "revision": "V1",
@@ -363,7 +363,9 @@
     "scheduleTime": "10:00",
     "scheduleTimezone": "Asia/Kolkata",
     "scheduledReportedOn": "2026-11-30",
-    "ownerConfirmedPublic": false,
-    "evidence": "Owner: this video is scheduled for tomorrow 10am."
+    "ownerConfirmedPublic": true,
+    "evidence": "Owner: this video is scheduled for tomorrow 10am.",
+    "publicationReportedOn": "2026-12-01",
+    "publicationReportEvidence": "Owner report, 1 December 2026: Sikkim video is live. Previous 1 Dec 10:00 IST schedule retained; public URL and independently verified publication date pending."
   }
 }
