@@ -1,0 +1,104 @@
+{
+  "productionCode": "BM-010",
+  "ideaId": "ID-022",
+  "revision": "V2",
+  "date": "2026-12-01",
+  "status": "narrated_preview_v2_rendered_pending_owner_review",
+  "approved": false,
+  "scriptRevision": "V1",
+  "storyboardRevision": "V3",
+  "narrationRevision": "R2",
+  "ownerAudioApprovalEvidence": "Owner: This is the approved voice which can be used, you can provide the video along with the music and the voice for preview",
+  "sourceBaseSha256": "8cadf9a979c97df73d71cf70c8fce532cee615c44726dd75cbcc08633405a301",
+  "sourceMethod": "V1 editable source recovered and modified only in scene boundary editorial transitions, shared reactor exterior in scenes 1/6 and capacity graphic in scene 6. Reuse unchanged source-encoded segments 2,4,6 without re-encoding; no V1 MP4 as visual input. Preserve all actual acoustic cues and original mix.",
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "frames": 3102,
+    "durationSeconds": 51.7,
+    "codec": "h264",
+    "audioCodec": "aac",
+    "audioSampleRateHz": 48000,
+    "channels": 2
+  },
+  "audio": {
+    "narrationZipSha256": "6e346b0058278e8cafbc7440242ea4b32665988220de5c6780f9ea6ac5edc3ff",
+    "speechSeconds": 49.37,
+    "alignedWords": 117,
+    "musicId": "MUSIC-06",
+    "musicSha256": "adb6260d0dd451add9148e0d3ca1d225ab268c2f8fbe3e2010f10337a92755f9",
+    "gain": {
+      "voice": 88,
+      "normal": 55,
+      "ducked": 24,
+      "attackMs": 24,
+      "releaseMs": 280
+    },
+    "musicOffsetSeconds": 0.65,
+    "fadeStartSeconds": 49.49,
+    "fadeEndSeconds": 50.7,
+    "silentHoldFrames": 60,
+    "decodedPeakDbFS": -3.2415588369636876,
+    "integratedLUFS": -19,
+    "truePeakDbTP": -3.2,
+    "decodedSilentTailPeak": 0,
+    "mixSha256": "de69cdd17c3d2198bdd62cf4929ecdfe1d8d2f84d282b4d6a633a80a496c5c4c",
+    "integrationRecordSha256": "0c252d642dd515bf37e0a588854eb6c8098b2376f01991a248c8e050e50df20b"
+  },
+  "qa": {
+    "recordSha256": "13705d78319d9f360df789716df1fa4dbe8782108821b743081b1dd1bd3a6830",
+    "sourceGeometryFrames": 3102,
+    "completeDecodeFrames": 3102,
+    "continuousPts": true,
+    "unintendedFreezeRunsAtLeast12Frames": 0,
+    "decodedSamplesReviewed": 173,
+    "fullFontParity": false,
+    "independentAudioListening": false,
+    "phoneQA": false,
+    "fullCI": false,
+    "limitations": [
+      "Verified original Sora and Manrope upstream glyph outlines and advances, not full TTF hinting/kerning parity; complete upstream-font recovery recipe replay pending. No fallback used.",
+      "All frames decoded; 173 samples inspected across all scenes, cues and transitions. Continuous human playback and independent listening unavailable.",
+      "Owner approved exact R2 audio, independent ASR proper-name discrepancy/phonetic spellings retained. Actual device, map boundary and music/font rights verification and final publishing QA pending.",
+      "Exterior is a generalized original vector illustration, not a verified exact architectural reproduction of RAPP-8."
+    ],
+    "regressionSha256": "05a2deea36c383c3b2dbd7563f857e0d400c09ddb634b9a8af56dd971dac7585",
+    "scopeSha256": "a27d4fd035dc4c1fbd4fb0a5f21340b45cfce76c89999e08f153ad12a67055cb",
+    "nativeUnchangedSampleMatches": 33,
+    "reusedEncodedFrames": 776,
+    "unchangedSegments": [
+      2,
+      4,
+      6
+    ],
+    "decodedAudioIdenticalToV1": true,
+    "decodedAudioSha256": "76738ce3c9581f3fe27c420262be9be9fecd7206273fa02d01cad73575c32a4b"
+  },
+  "files": [
+    {
+      "role": "review_video",
+      "path": "/BharatMode/BM-010/BM-010-narrated-preview-V2.mp4",
+      "fileId": "file_00000000bd1881f5871c90de8b77c4b8",
+      "libraryFileId": "libfile_1f6fd6248f6c81918022cec807ed7046",
+      "sha256": "022d4fe2fd6c268c8d1df905dd8bc4bb5dbef75deb5eaab75530dafa4cc17d30",
+      "bytes": 23844989
+    },
+    {
+      "role": "editable_source_and_qa",
+      "path": "/BharatMode/BM-010/BM-010-V2-editable-source.zip",
+      "fileId": "file_0000000018e081f580b704ef5c526705",
+      "libraryFileId": "libfile_7ed9f7b896888191a121f046b89081c9",
+      "sha256": "05af798f573b111b29d3c1b109594e880a73860c100adc75fc52cf3d6992ed75",
+      "bytes": 3141508
+    }
+  ],
+  "supersedes": "production/source/BM-010/review-v1.json",
+  "ownerRevisionRequest": "Owner disliked transitions and reactor illustration; requested a single progress bar for the capacity figures.",
+  "changes": [
+    "Clean cuts for contrasting themes and subtle background dissolves for same theme, outgoing content remains readable until cut.",
+    "Original exterior illustration with concrete containment dome, curved cooling towers and industrial buildings; based on public exterior references, not exact site reconstruction.",
+    "One persistent animated 8.78 / 100 GW capacity graphic, 8.78% fill, July 2026 baseline and 2047 target."
+  ],
+  "interpretation": "8 interpreted as the 8.78 GW installed nuclear capacity, not the 4/16 reactor programme."
+}
