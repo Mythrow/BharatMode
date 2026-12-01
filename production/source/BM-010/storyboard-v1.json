@@ -1,0 +1,195 @@
+{
+  "productionCode": "BM-010",
+  "ideaId": "ID-022",
+  "revision": "V1",
+  "status": "rendered_pending_owner_approval",
+  "approved": false,
+  "createdOn": "2026-12-01",
+  "scriptPath": "production/source/BM-010/script-v1.json",
+  "provisional": true,
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "planningFps": 60
+  },
+  "plannedDurationSeconds": 53,
+  "plannedFramePositions": 3180,
+  "nativeSampleCount": 140,
+  "scenes": [
+    {
+      "scene": 1,
+      "theme": "midnight",
+      "kicker": "RAJASTHAN",
+      "headline": [
+        "First criticality",
+        "achieved"
+      ],
+      "duration": 7.8,
+      "backgroundId": "plant-horizon",
+      "cues": {
+        "plant": 0,
+        "rating": 1.8344406360305694,
+        "location": 4.550295412635659,
+        "milestone": 6.2983900698356585
+      }
+    },
+    {
+      "scene": 2,
+      "theme": "midnight",
+      "kicker": "NUCLEAR FISSION",
+      "headline": [
+        "A sustained",
+        "chain reaction"
+      ],
+      "duration": 9,
+      "backgroundId": "atomic-field",
+      "cues": {
+        "chain": 1.9336527357467985,
+        "meaning": 4.5712851294667605,
+        "step": 7.324778763495449
+      }
+    },
+    {
+      "scene": 3,
+      "theme": "ivory",
+      "kicker": "HOW IT WORKS",
+      "headline": [
+        "From heat",
+        "to electricity"
+      ],
+      "duration": 9,
+      "backgroundId": "steam-flow",
+      "cues": {
+        "heat": 0,
+        "steam": 3.62762559090314,
+        "turbine": 5.565923968488741,
+        "generator": 7.264417979661111
+      }
+    },
+    {
+      "scene": 4,
+      "theme": "midnight",
+      "kicker": "INDIGENOUS ENGINEERING",
+      "headline": [
+        "Built in India",
+        "700 MW design"
+      ],
+      "duration": 9.6,
+      "backgroundId": "engineering-grid",
+      "cues": {
+        "unit": 0,
+        "four": 1.7542093161364685,
+        "fleet": 7.278601556797062
+      }
+    },
+    {
+      "scene": 5,
+      "theme": "midnight",
+      "kicker": "COMMISSIONING",
+      "headline": [
+        "Next steps",
+        "to operation"
+      ],
+      "duration": 7.1,
+      "backgroundId": "grid-perspective",
+      "cues": {
+        "grid": 0,
+        "test": 0.5898967288431959,
+        "reg": 1.8470422848049162,
+        "operation": 5.523306642305594
+      }
+    },
+    {
+      "scene": 6,
+      "theme": "midnight",
+      "kicker": "NUCLEAR ENERGY",
+      "headline": [
+        "A bigger",
+        "energy future"
+      ],
+      "duration": 10.5,
+      "backgroundId": "energy-network",
+      "cues": {
+        "city": 0,
+        "target": 5.13299195003075,
+        "year": 8.979899334664957
+      }
+    }
+  ],
+  "assets": [
+    {
+      "filename": "BM-010-storyboard-v1-source.zip",
+      "fileId": "file_0000000074dc8211a19f7afce1dfc4aa",
+      "libraryId": "libfile_b66fec9912e48191a3633d3ff85d546c",
+      "sha256": "b81d0179467337a295416d9575832057fd0ea76e9d0c98b6e582bcc7daf11193",
+      "bytes": 27247745,
+      "libraryPath": "/BharatMode/BM-010/BM-010-storyboard-v1-source.zip"
+    },
+    {
+      "filename": "BM-010-storyboard-v1-gallery.html",
+      "fileId": "file_0000000038b08212929ef5a37a645b4a",
+      "libraryId": "libfile_5e7230fde5a48191aebb7c00452b5340",
+      "sha256": "6140292ab8231ff2daf12c9d3933e70dbbd40aacd2b7128189430b29cdaf43bd",
+      "bytes": 35695479,
+      "libraryPath": "/BharatMode/BM-010/BM-010-storyboard-v1-gallery.html"
+    },
+    {
+      "filename": "BM-010-storyboard-v1-overview.png",
+      "fileId": "file_000000009758821286f748737bb632b4",
+      "libraryId": "libfile_c203ceefa86c8191a4eda38e083e5cd3",
+      "sha256": "0fe3eaff51349e47483dbed55c3256425b562bfbe27b63164b8d57eca8aeb8bf",
+      "bytes": 716454,
+      "libraryPath": "/BharatMode/BM-010/BM-010-storyboard-v1-overview.png"
+    }
+  ],
+  "sourceRecovery": {
+    "priorSourceBundleSha256": "19f183a2a5e53f171ea0c6e90028ae174bd13a93babaa12b48ff1215828fac87",
+    "tokenSourceCommit": "819d1f7de67b9b0b1eb38ca268d497a9729d29d8",
+    "tokenSnapshotSha256": "27b0b7e215ff5776d4bb8c88a0410c8e5887599949e1a9edb371fedeba841ecf",
+    "avatarGitBlob": "70f6f62c122b2c98045f5f2a98f5081c0c9ea822",
+    "scenePlanSha256": "8f14081b7a976bfd604d853da62063c49428eedd3361a0fbf4862999e3fd134a",
+    "qaSha256": "09cc548892c049fe693d54169c2774d5403cc6a466e8f29e977491d44fc086a6",
+    "fontSources": [
+      {
+        "family": "Sora",
+        "weight": 800,
+        "gitBlob": "9f526a11b5211c7722c046366f4cb5fcaae39f10",
+        "outlineFNV1a": "53793bc6",
+        "glyphCount": 41,
+        "subsetSHA256": "d8f294073e5ffd3b2c609b15792a9d7798d51fd66663ac1a00ece2464b327cbd"
+      },
+      {
+        "family": "Manrope",
+        "weight": 600,
+        "gitBlob": "b045e51fef4906ffc49b7d80b5aef927a5ce95d3",
+        "outlineFNV1a": "997130ff",
+        "glyphCount": 73,
+        "subsetSHA256": "be41bc28430ed60d5f35e43b441305af1b38b6ea5e5fda3736db0d2d4c40cf00"
+      },
+      {
+        "family": "Manrope",
+        "weight": 500,
+        "gitBlob": "ccc421b77e874aa979dc7c06b1725f1bf340459a",
+        "outlineFNV1a": "d110e798",
+        "glyphCount": 5,
+        "subsetSHA256": "0bb80b5feeed4755065e7a8cebc0bc518fb01cf9216a2bf14d81a0a294998823",
+        "note": "Visible glyphs only; empty notdef."
+      }
+    ]
+  },
+  "qa": {
+    "checkedTextCaptionStates": 3180,
+    "scriptWordsCovered": 117,
+    "checkedNativeFrameHashesAndDimensions": 140,
+    "visualReview": "All 140 static native samples reviewed through six contact sheets; final overview inspected.",
+    "galleryJavaScriptSyntaxCheck": "passed",
+    "zipIntegrity": "passed",
+    "limitations": [
+      "Provisional estimated cues, not acoustic alignment.",
+      "Original upstream font outline/advance subsets verified; full TTF hinting/kerning parity unavailable; recovery recipe not replayed against full TTFs.",
+      "Recovered token snapshot checked against current modules; full npm exporter not executed.",
+      "Not full continuous-motion, graphic-collision, final video decode, independent audio, phone, rights or full CI QA."
+    ]
+  },
+  "nextGate": "Owner visual storyboard V1 approval; then narration generation and acoustic alignment."
+}

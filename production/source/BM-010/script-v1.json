@@ -3,10 +3,10 @@
   "ideaId": "ID-022",
   "revision": "V1",
   "title": "India’s 700 MW Nuclear Reactor Reaches First Criticality",
-  "status": "proposed_pending_owner_script_approval",
+  "status": "approved_storyboard_v1_pending_owner_review",
   "storyTreatmentApprovedOn": "2026-12-01",
   "storyTreatmentApprovalEvidence": "Owner: I approve the BM-010 story treatment and title: India’s 700 MW Nuclear Reactor Reaches First Criticality. Proceed to narration script V1.",
-  "scriptApproved": false,
+  "scriptApproved": true,
   "wordCount": 117,
   "estimatedDurationSeconds": [
     49,
@@ -43,6 +43,8 @@
     "figures": "700 MW rated electrical capacity, not measured output at first criticality; fourth of planned 16 indigenous 700 MW design units; 100 GW by 2047 is a national capacity target, not forecast or achieved capacity. First criticality is not commercial operation.",
     "currency": "Non-monetary story; no conversion.",
     "pronunciation": "Check Rawatbhata, Rajasthan, RAPP-8 and gigawatts against authoritative Indian pronunciation before audio approval. RAPP-8 spoken as RAPP eight (pronunciation cue subject to verification); preserve canonical spelling in captions. No paraphrasing or spoken tagline.",
-    "visualEvidenceStatus": "Story-level beats approved; actual source-rendered storyboard subject to separate approval. No precise reactor operational diagram or real-site claim for illustrative graphics."
-  }
+    "visualEvidenceStatus": "Native source-rendered storyboard V1 generated; owner review pending. Generic editorial illustrations, not real-site geometry."
+  },
+  "scriptApprovedOn": "2026-12-01",
+  "scriptApprovalEvidence": "Owner: I approve the BM-010 V1 narration script. Proceed to the visual storyboard."
 }

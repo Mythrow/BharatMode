@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-010",
   "ideaId": "ID-022",
-  "status": "script_v1_pending_owner_approval",
+  "status": "storyboard_v1_rendered_pending_owner_approval",
   "storyTreatment": {
     "approved": true,
     "approvedOn": "2026-12-01",
@@ -12,19 +12,20 @@
   "script": {
     "path": "production/source/BM-010/script-v1.json",
     "revision": "V1",
-    "approved": false,
+    "approved": true,
     "wordCount": 117,
     "estimatedDurationSeconds": [
       49,
       55
-    ]
+    ],
+    "approvedOn": "2026-12-01",
+    "approvalEvidence": "Owner: I approve the BM-010 V1 narration script. Proceed to the visual storyboard."
   },
   "qa": {
     "pending": [
-      "Owner approval of exact V1 narration",
-      "Source-rendered storyboard and approval",
-      "Approved narrator, independent listening and real acoustic alignment",
-      "Video, thumbnail, rights, phone/platform and final manifest/CI checks",
+      "Owner approval of source-rendered storyboard V1",
+      "Approved narrator, independent listening, pronunciation and real acoustic alignment",
+      "Native continuous video render, thumbnail, full-font parity, rights, phone/platform and final manifest/CI checks",
       "Owner publishing approval"
     ]
   },
@@ -32,5 +33,44 @@
     "targetDate": "2026-12-02",
     "targetTimeIST": "10:00",
     "scheduled": false
+  },
+  "storyboard": {
+    "path": "production/source/BM-010/storyboard-v1.json",
+    "revision": "V1",
+    "approved": false,
+    "status": "rendered_pending_owner_approval",
+    "provisionalSeconds": 53,
+    "nativeSamples": 140,
+    "planningFps": 60,
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "assets": [
+      {
+        "filename": "BM-010-storyboard-v1-source.zip",
+        "fileId": "file_0000000074dc8211a19f7afce1dfc4aa",
+        "libraryId": "libfile_b66fec9912e48191a3633d3ff85d546c",
+        "sha256": "b81d0179467337a295416d9575832057fd0ea76e9d0c98b6e582bcc7daf11193",
+        "bytes": 27247745,
+        "libraryPath": "/BharatMode/BM-010/BM-010-storyboard-v1-source.zip"
+      },
+      {
+        "filename": "BM-010-storyboard-v1-gallery.html",
+        "fileId": "file_0000000038b08212929ef5a37a645b4a",
+        "libraryId": "libfile_5e7230fde5a48191aebb7c00452b5340",
+        "sha256": "6140292ab8231ff2daf12c9d3933e70dbbd40aacd2b7128189430b29cdaf43bd",
+        "bytes": 35695479,
+        "libraryPath": "/BharatMode/BM-010/BM-010-storyboard-v1-gallery.html"
+      },
+      {
+        "filename": "BM-010-storyboard-v1-overview.png",
+        "fileId": "file_000000009758821286f748737bb632b4",
+        "libraryId": "libfile_c203ceefa86c8191a4eda38e083e5cd3",
+        "sha256": "0fe3eaff51349e47483dbed55c3256425b562bfbe27b63164b8d57eca8aeb8bf",
+        "bytes": 716454,
+        "libraryPath": "/BharatMode/BM-010/BM-010-storyboard-v1-overview.png"
+      }
+    ]
   }
 }
