@@ -7,8 +7,9 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {
   SHORTS_WIDTH, SHORTS_HEIGHT, SHORTS_FPS,
-  APPROVED_PROGRESS_GUTTER, approvedProgressBounds,
+  APPROVED_PROGRESS_GUTTER, APPROVED_CONTENT_OFFSET_Y, APPROVED_PROGRESS_BOTTOM, APPROVED_PROGRESS_HEIGHT, approvedProgressBounds,
 } from '../src/approved-layout.js';
+import {CAPTION_LAYOUT} from '../src/visual-roles.js';
 import {captionBacking,captionSurfaceStyle,CAPTION_INK,CAPTION_ACTIVE,CAPTION_FONT_WEIGHT,CAPTION_RADIUS} from '../src/caption-style.js';
 import {BRAND,THEME_NAMES,getTheme} from '../src/brand.js';
 for (const theme of THEME_NAMES) {
@@ -35,6 +36,11 @@ assert.equal(SHORTS_WIDTH,1080);
 assert.equal(SHORTS_HEIGHT,1920);
 assert.equal(SHORTS_FPS,60);
 assert.equal(APPROVED_PROGRESS_GUTTER,84);
+assert.equal(APPROVED_CONTENT_OFFSET_Y,64);
+assert.equal(CAPTION_LAYOUT.top,1533);
+assert.ok(CAPTION_LAYOUT.top+CAPTION_LAYOUT.height < SHORTS_HEIGHT-APPROVED_PROGRESS_BOTTOM-APPROVED_PROGRESS_HEIGHT);
+const backingBottom=CAPTION_LAYOUT.top+(CAPTION_LAYOUT.height+CAPTION_LAYOUT.backingHeight)/2;
+assert.ok(SHORTS_HEIGHT-APPROVED_PROGRESS_BOTTOM-APPROVED_PROGRESS_HEIGHT-backingBottom>=40);
 const bounds=approvedProgressBounds();
 assert.deepEqual(bounds,{left:84,right:84,width:912,center:540});
 const files=[
@@ -57,6 +63,6 @@ assert.match(shared,/right=\{APPROVED_PROGRESS_GUTTER\}/);
 const legacy=readFileSync('src/short.jsx','utf8');
 assert.match(legacy,/left=\{84\}\s*right=\{84\}/);
 const production=readFileSync('src/production-short.jsx','utf8');
-assert.match(production,/ApprovedShortsFrame/);assert.match(production,/AlignedNarrationCaptions/);
+assert.match(production,/ApprovedShortsFrame/);assert.match(production,/AlignedNarrationCaptions/);assert.match(production,/top:230\+APPROVED_CONTENT_OFFSET_Y/);assert.match(production,/top:290\+APPROVED_CONTENT_OFFSET_Y/);assert.match(production,/translate\(0 \$\{APPROVED_CONTENT_OFFSET_Y\}\)/);
 console.log('APPROVED: 1080x1920 template, centered 84px / 84px chapter progress, total 912px.');
 console.log('Visual approval does not certify voice alignment or production render.');

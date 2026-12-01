@@ -4,6 +4,7 @@ import {ApprovedShortsFrame} from './approved-shorts-template.jsx';
 import {AlignedNarrationCaptions} from './aligned-captions.jsx';
 import {getTheme} from './brand.js';
 import {DISPLAY_FONT,BODY_FONT,verifyProductionFonts} from './fonts.js';
+import {APPROVED_CONTENT_OFFSET_Y} from './approved-layout.js';
 import {FONT_ROLES} from './visual-roles.js';
 import {validateProduction,frameState,ease,typed,FPS} from './production-contract.js';
 
@@ -38,10 +39,10 @@ function StoryScene({spec,scene,sec}){
   return <AbsoluteFill style={{background:theme.bg,overflow:'hidden'}}>
     <svg width="1080" height="1920" viewBox="0 0 1080 1920" style={{position:'absolute',inset:0}}>
       {spec.background.map(l=><Layer key={l.id} layer={l} sec={sec} cues={spec.cueMap} theme={theme} background/>)}
-      {spec.artwork.map(l=><Layer key={l.id} layer={l} sec={sec} cues={spec.cueMap} theme={theme}/>)}
+      <g transform={`translate(0 ${APPROVED_CONTENT_OFFSET_Y})`}>{spec.artwork.map(l=><Layer key={l.id} layer={l} sec={sec} cues={spec.cueMap} theme={theme}/>)}</g>
     </svg>
-    <div style={{position:'absolute',left:84,right:84,top:230,color:theme.text,transform:`translateY(${16*(1-ease(sec/.48))}px)`,fontFamily:BODY_FONT,fontSize:29,fontWeight:FONT_ROLES.kicker.weight}}>{typed(scene.kicker,sec)}</div>
-    <div style={{position:'absolute',top:290,left:84,right:84,fontFamily:DISPLAY_FONT,fontSize:spec.headlineSize||76,fontWeight:FONT_ROLES.headline.weight,lineHeight:1.12,color:theme.text,transform:`translateY(${16*(1-ease(sec/.48))}px)`}}>
+    <div style={{position:'absolute',left:84,right:84,top:230+APPROVED_CONTENT_OFFSET_Y,color:theme.text,transform:`translateY(${16*(1-ease(sec/.48))}px)`,fontFamily:BODY_FONT,fontSize:29,fontWeight:FONT_ROLES.kicker.weight}}>{typed(scene.kicker,sec)}</div>
+    <div style={{position:'absolute',top:290+APPROVED_CONTENT_OFFSET_Y,left:84,right:84,fontFamily:DISPLAY_FONT,fontSize:spec.headlineSize||76,fontWeight:FONT_ROLES.headline.weight,lineHeight:1.12,color:theme.text,transform:`translateY(${16*(1-ease(sec/.48))}px)`}}>
       {headlines.map((line,i)=><div key={i}>{sec>=i*.18?typed(line,sec-i*.18):''}</div>)}
     </div>
   </AbsoluteFill>;
