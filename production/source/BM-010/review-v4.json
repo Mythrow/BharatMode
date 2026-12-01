@@ -1,0 +1,104 @@
+{
+  "productionCode": "BM-010",
+  "ideaId": "ID-022",
+  "revision": "V4",
+  "date": "2026-12-01",
+  "status": "narrated_preview_v4_rendered_pending_owner_review",
+  "approved": false,
+  "scriptRevision": "V1",
+  "storyboardRevision": "V3",
+  "narrationRevision": "R2",
+  "ownerAudioApprovalEvidence": "Owner: This is the approved voice which can be used, you can provide the video along with the music and the voice for preview",
+  "sourceBaseSha256": "62805a903512375ee4941afc24268180736c09c99d8f6a797945f177636e39de",
+  "sourceMethod": "V3 editable source and preview verified; canonical content offset adopted for editorial/label/caption stack, all 12 segments re-rendered from editable source. No previous MP4 used as visual input. Audio unchanged. Original fonts verified against pinned subset hashes.",
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "frames": 3102,
+    "durationSeconds": 51.7,
+    "codec": "h264",
+    "audioCodec": "aac",
+    "audioSampleRateHz": 48000,
+    "channels": 2
+  },
+  "audio": {
+    "narrationZipSha256": "6e346b0058278e8cafbc7440242ea4b32665988220de5c6780f9ea6ac5edc3ff",
+    "speechSeconds": 49.37,
+    "alignedWords": 117,
+    "musicId": "MUSIC-06",
+    "musicSha256": "adb6260d0dd451add9148e0d3ca1d225ab268c2f8fbe3e2010f10337a92755f9",
+    "gain": {
+      "voice": 88,
+      "normal": 55,
+      "ducked": 24,
+      "attackMs": 24,
+      "releaseMs": 280
+    },
+    "musicOffsetSeconds": 0.65,
+    "fadeStartSeconds": 49.49,
+    "fadeEndSeconds": 50.7,
+    "silentHoldFrames": 60,
+    "decodedPeakDbFS": -3.2415588369636876,
+    "integratedLUFS": -19,
+    "truePeakDbTP": -3.2,
+    "decodedSilentTailPeak": 0,
+    "mixSha256": "de69cdd17c3d2198bdd62cf4929ecdfe1d8d2f84d282b4d6a633a80a496c5c4c",
+    "integrationRecordSha256": "0c252d642dd515bf37e0a588854eb6c8098b2376f01991a248c8e050e50df20b"
+  },
+  "qa": {
+    "recordSha256": "8bdd239fc9b08dc4e33f09c3ecc6cbd92dfd03d8e43bb6372bc3f1382ddcb324",
+    "regressionSha256": "88cb987a210bd1cf412a6a2a6151b0a60a54ea9b0c64ec27bc765b8baee69c39",
+    "scopeSha256": "73360c9609bdd7573f1bfbb3c0e2d7ac5844376abb9eff6afe48205f914ff93b",
+    "sourceGeometryFrames": 3102,
+    "completeDecodeFrames": 3102,
+    "continuousPts": true,
+    "unintendedFreezeRunsAtLeast12Frames": 0,
+    "decodedSamplesReviewed": 234,
+    "exactBackgroundStates": 3102,
+    "exactTextStatesAfterExpectedOffset": 30751,
+    "unchangedSceneArtStates": 1849,
+    "headerOffsetPx": 0,
+    "contentOffsetPx": 64,
+    "captionToBarGapPx": 44.5,
+    "decodedAudioIdenticalToV3": true,
+    "decodedAudioSha256": "12f8f1982be4c4b384c462829476741eaa4e260fe147ab8fbc044ad6576b1526",
+    "fullFontParity": false,
+    "independentAudioListening": false,
+    "phoneQA": false,
+    "fullCI": false,
+    "limitations": [
+      "Original pinned upstream glyph/advance subsets verified, not full TTF parity; no fallback.",
+      "All frames decoded and 234 frames sampled in ten contact sheets, not independent continuous human playback.",
+      "Owner-approved R2 audio; independent listening, actual device, geographic boundary/rights and music/font rights checks and full CI remain pending.",
+      "Generalized plant and grid activity are illustrative, not exact reconstruction or proof of commercial operation."
+    ]
+  },
+  "files": [
+    {
+      "role": "review_video",
+      "path": "/BharatMode/BM-010/BM-010-narrated-preview-V4.mp4",
+      "fileId": "file_0000000040bc81f5988b4840eb5af059",
+      "libraryFileId": "libfile_fe50d15154748191a820dc916a8010f6",
+      "sha256": "32cfdc15ceee7800baa2e43a3e5af684e97f87568d2b1d03acaf51a50c810567",
+      "bytes": 31248390
+    },
+    {
+      "role": "editable_source_and_qa",
+      "path": "/BharatMode/BM-010/BM-010-V4-editable-source.zip",
+      "fileId": "file_00000000670881f599aa67290a01b718",
+      "libraryFileId": "libfile_137373e03b588191bb34b43c92f739c1",
+      "sha256": "2fa2ab5fba504d03d7f75e5d9ca05c78de4a350253fa255c96ab3f4410d2d0fa",
+      "bytes": 4471565
+    }
+  ],
+  "supersedes": "production/source/BM-010/review-v3.json",
+  "ownerRevisionRequest": "Push all content below header and above progress bar down, including in the shared template for future videos; more obvious continuous reactor animation; animated live power wires in final scene.",
+  "changes": [
+    "Canonical APPROVED_CONTENT_OFFSET_Y=64; shared captions derive top 1533 and preserve 44.5px backing-to-progress clearance. Header and progress unchanged. All editorial artwork, typography, maps and captions shifted coherently.",
+    "Continuous visible condensation wisps and stronger window lighting animation in both plant scenes.",
+    "Moving illumination pulses along final-scene transmission wires. Original scene cues, audio, transitions and capacity bar unchanged."
+  ],
+  "interpretation": "64px is an implementation choice, not an owner-specified measurement. Plant exterior, cooling activity and energized-wire motion are generalized editorial illustrations, not claims of actual RAPP-8 commercial operation.",
+  "templateCommit": "862287352166c8da9585369365379e85e982acad"
+}
