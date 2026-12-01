@@ -1,0 +1,106 @@
+{
+  "productionCode": "BM-010",
+  "ideaId": "ID-022",
+  "revision": "V3",
+  "date": "2026-12-01",
+  "status": "narrated_preview_v3_rendered_pending_owner_review",
+  "approved": false,
+  "scriptRevision": "V1",
+  "storyboardRevision": "V3",
+  "narrationRevision": "R2",
+  "ownerAudioApprovalEvidence": "Owner: This is the approved voice which can be used, you can provide the video along with the music and the voice for preview",
+  "sourceBaseSha256": "05af798f573b111b29d3c1b109594e880a73860c100adc75fc52cf3d6992ed75",
+  "sourceMethod": "V2 editable source and preview verified against recorded hashes. Source-only edits to plant artwork in scenes 1/6, geographic unit reveals in scene 4, and commissioning animation in scene 5. Reused V2 source-encoded segments 02–04; no prior MP4 as visual input. Original narration, music mix, acoustic captions, capacity bar and transitions unchanged.",
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "frames": 3102,
+    "durationSeconds": 51.7,
+    "codec": "h264",
+    "audioCodec": "aac",
+    "audioSampleRateHz": 48000,
+    "channels": 2
+  },
+  "audio": {
+    "narrationZipSha256": "6e346b0058278e8cafbc7440242ea4b32665988220de5c6780f9ea6ac5edc3ff",
+    "speechSeconds": 49.37,
+    "alignedWords": 117,
+    "musicId": "MUSIC-06",
+    "musicSha256": "adb6260d0dd451add9148e0d3ca1d225ab268c2f8fbe3e2010f10337a92755f9",
+    "gain": {
+      "voice": 88,
+      "normal": 55,
+      "ducked": 24,
+      "attackMs": 24,
+      "releaseMs": 280
+    },
+    "musicOffsetSeconds": 0.65,
+    "fadeStartSeconds": 49.49,
+    "fadeEndSeconds": 50.7,
+    "silentHoldFrames": 60,
+    "decodedPeakDbFS": -3.2415588369636876,
+    "integratedLUFS": -19,
+    "truePeakDbTP": -3.2,
+    "decodedSilentTailPeak": 0,
+    "mixSha256": "de69cdd17c3d2198bdd62cf4929ecdfe1d8d2f84d282b4d6a633a80a496c5c4c",
+    "integrationRecordSha256": "0c252d642dd515bf37e0a588854eb6c8098b2376f01991a248c8e050e50df20b"
+  },
+  "qa": {
+    "recordSha256": "a56fd2b0a8b94ea3b7d55663727b804d2fc8b071bf63e18c23d7aeef7f96091c",
+    "sourceGeometryFrames": 3102,
+    "completeDecodeFrames": 3102,
+    "continuousPts": true,
+    "unintendedFreezeRunsAtLeast12Frames": 0,
+    "decodedSamplesReviewed": 234,
+    "fullFontParity": false,
+    "independentAudioListening": false,
+    "phoneQA": false,
+    "fullCI": false,
+    "limitations": [
+      "Verified original Sora and Manrope glyph and advance subsets, not full original TTF parity; no fallback.",
+      "All 3102 frames decoded; 234 decoded samples inspected across all scenes, transitions and unit reveals, not independent continuous human playback.",
+      "Owner-approved R2 audio; independent listening, actual device, geographic boundary/rights and music/font rights checks and full CI remain pending.",
+      "Generalized exterior and service activity are illustrative, not an exact site reconstruction or a claim of commercial operation."
+    ],
+    "regressionSha256": "4356bab80a90ed5cd5975f740c6773fd966b72649dddd1051eb5829714e2fe6b",
+    "scopeSha256": "051c955b0571471b0b8270133e032e86c3ebeebcc0ebab4cf968e974e964acb7",
+    "nativeUnchangedSampleMatches": 18,
+    "reusedEncodedFrames": 775,
+    "unchangedSegments": [
+      2,
+      3,
+      4
+    ],
+    "decodedAudioIdenticalToV1": true,
+    "decodedAudioSha256": "76738ce3c9581f3fe27c420262be9be9fecd7206273fa02d01cad73575c32a4b",
+    "exactChromeCaptionRegionMatches": 42,
+    "decodedAudioIdenticalToV2": true
+  },
+  "files": [
+    {
+      "role": "review_video",
+      "path": "/BharatMode/BM-010/BM-010-narrated-preview-V3.mp4",
+      "fileId": "file_00000000bb9481f59fb9d9dfa9d87aca",
+      "libraryFileId": "libfile_8c6c94b314488191b159495cb077dd0e",
+      "sha256": "f8d24b70b02c02a3018fabc429fc69d3a30c5b64d1b18e7cc9221efb96627fa5",
+      "bytes": 25562346
+    },
+    {
+      "role": "editable_source_and_qa",
+      "path": "/BharatMode/BM-010/BM-010-V3-editable-source.zip",
+      "fileId": "file_00000000ad6081f5a385fedcbfb35754",
+      "libraryFileId": "libfile_3788ca381e7c8191a908942e29c5e84a",
+      "sha256": "62805a903512375ee4941afc24268180736c09c99d8f6a797945f177636e39de",
+      "bytes": 4451731
+    }
+  ],
+  "supersedes": "production/source/BM-010/review-v2.json",
+  "ownerRevisionRequest": "NPCIL can be added on the reactor graphic itself to save space on screen; instead of showing just 4/16, point it out one by one on the map; continuous animation in next-step and first/last reactor scenes.",
+  "changes": [
+    "NPCIL facade signage using approved font outlines; full operator name retained below. Service vehicles, ventilation fans and window/site lighting animate throughout both plant illustrations.",
+    "All 16 reactor unit symbols reveal individually in six geographically linked regional callouts; 4 reached criticality, 3 operating, 12 in pipeline. RAPP-8 distinguished from operating units. Map stays visible through scene exit rather than standalone 4/16 summary.",
+    "Commissioning pending icons include scanning highlights, orbiting status indicators and travelling connector dots."
+  ],
+  "interpretation": "Plant activity represents generic site service motion, not evidence RAPP-8 is commercially operational. Reactor unit symbols are grouped within regional callouts linked to site locations, not individual facility coordinates."
+}

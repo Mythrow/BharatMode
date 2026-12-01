@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-010",
   "ideaId": "ID-022",
-  "status": "narrated_preview_v2_rendered_pending_owner_review",
+  "status": "narrated_preview_v3_rendered_pending_owner_review",
   "storyTreatment": {
     "approved": true,
     "approvedOn": "2026-12-01",
@@ -23,7 +23,7 @@
   },
   "qa": {
     "pending": [
-      "Owner review of narrated preview V2 and any video-based corrections",
+      "Owner review of narrated preview V3 and any video-based corrections",
       "Full-font parity/recovery replay, independent audio listening, map boundary/rights, music/font rights, phone/platform and final manifest/CI checks",
       "Thumbnail and owner publication approval"
     ]
@@ -278,25 +278,25 @@
     "ownerAudioApprovalEvidence": "Owner: This is the approved voice which can be used, you can provide the video along with the music and the voice for preview"
   },
   "narratedPreview": {
-    "path": "production/source/BM-010/review-v2.json",
-    "revision": "V2",
+    "path": "production/source/BM-010/review-v3.json",
+    "revision": "V3",
     "approved": false,
     "assets": [
       {
         "role": "review_video",
-        "path": "/BharatMode/BM-010/BM-010-narrated-preview-V2.mp4",
-        "fileId": "file_00000000bd1881f5871c90de8b77c4b8",
-        "libraryFileId": "libfile_1f6fd6248f6c81918022cec807ed7046",
-        "sha256": "022d4fe2fd6c268c8d1df905dd8bc4bb5dbef75deb5eaab75530dafa4cc17d30",
-        "bytes": 23844989
+        "path": "/BharatMode/BM-010/BM-010-narrated-preview-V3.mp4",
+        "fileId": "file_00000000bb9481f59fb9d9dfa9d87aca",
+        "libraryFileId": "libfile_8c6c94b314488191b159495cb077dd0e",
+        "sha256": "f8d24b70b02c02a3018fabc429fc69d3a30c5b64d1b18e7cc9221efb96627fa5",
+        "bytes": 25562346
       },
       {
         "role": "editable_source_and_qa",
-        "path": "/BharatMode/BM-010/BM-010-V2-editable-source.zip",
-        "fileId": "file_0000000018e081f580b704ef5c526705",
-        "libraryFileId": "libfile_7ed9f7b896888191a121f046b89081c9",
-        "sha256": "05af798f573b111b29d3c1b109594e880a73860c100adc75fc52cf3d6992ed75",
-        "bytes": 3141508
+        "path": "/BharatMode/BM-010/BM-010-V3-editable-source.zip",
+        "fileId": "file_00000000ad6081f5a385fedcbfb35754",
+        "libraryFileId": "libfile_3788ca381e7c8191a908942e29c5e84a",
+        "sha256": "62805a903512375ee4941afc24268180736c09c99d8f6a797945f177636e39de",
+        "bytes": 4451731
       }
     ],
     "video": {
@@ -332,6 +332,40 @@
           "libraryFileId": "libfile_87a4174332888191a48ed89815826214",
           "sha256": "8cadf9a979c97df73d71cf70c8fce532cee615c44726dd75cbcc08633405a301",
           "bytes": 3042085
+        }
+      ],
+      "video": {
+        "width": 1080,
+        "height": 1920,
+        "fps": 60,
+        "frames": 3102,
+        "durationSeconds": 51.7,
+        "codec": "h264",
+        "audioCodec": "aac",
+        "audioSampleRateHz": 48000,
+        "channels": 2
+      }
+    },
+    {
+      "path": "production/source/BM-010/review-v2.json",
+      "revision": "V2",
+      "approved": false,
+      "assets": [
+        {
+          "role": "review_video",
+          "path": "/BharatMode/BM-010/BM-010-narrated-preview-V2.mp4",
+          "fileId": "file_00000000bd1881f5871c90de8b77c4b8",
+          "libraryFileId": "libfile_1f6fd6248f6c81918022cec807ed7046",
+          "sha256": "022d4fe2fd6c268c8d1df905dd8bc4bb5dbef75deb5eaab75530dafa4cc17d30",
+          "bytes": 23844989
+        },
+        {
+          "role": "editable_source_and_qa",
+          "path": "/BharatMode/BM-010/BM-010-V2-editable-source.zip",
+          "fileId": "file_0000000018e081f580b704ef5c526705",
+          "libraryFileId": "libfile_7ed9f7b896888191a121f046b89081c9",
+          "sha256": "05af798f573b111b29d3c1b109594e880a73860c100adc75fc52cf3d6992ed75",
+          "bytes": 3141508
         }
       ],
       "video": {
