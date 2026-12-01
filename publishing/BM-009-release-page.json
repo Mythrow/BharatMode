@@ -3,7 +3,7 @@
   "ideaId": "ID-021",
   "productionCode": "BM-009",
   "name": "India's GDP Growth Hits 7.9%, Beating RBI Forecast",
-  "releaseReadiness": "scheduled_owner_reported_remaining_QA_not_certified",
+  "releaseReadiness": "published_owner_reported_remaining_QA_not_certified",
   "fields": {
     "YouTube title": "India's GDP Growth Hits 7.9%, Beating RBI Forecast",
     "YouTube description (includes hashtags)": "India's economy grew by 7.9% year-on-year in July–September 2026 (Q2 FY2026–27), exceeding the Reserve Bank of India's October forecast of 7.2%. The figure measures real GDP growth, adjusted for inflation.\n\nManufacturing and construction recorded real value-added growth of 9.3% and 9.8%, respectively, while services grew 8.8%. Fixed investment rose 10.4%, private consumption 7.1% and exports 15.3%.\n\nGrowth was uneven: agriculture and allied activities grew 2.1%, while mining and quarrying contracted 5.2%. Real GDP growth in the first half of the financial year reached 7.9%, compared with 7.5% a year earlier.\n\nThese are preliminary year-on-year estimates, subject to revision, not full-year growth figures.\n\nSources:\nMoSPI / Press Information Bureau — 30 November 2026:\nhttps://www.pib.gov.in/PressReleasePage.aspx?PRID=2343758&lang=1&reg=3\n\nReserve Bank of India — MPC statement, 7 October 2026:\nhttps://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63742\n\n#BharatMode #IndiaGDP #IndianEconomy #EconomicGrowth #India #Shorts",
@@ -16,7 +16,7 @@
     "Audience": "No, it is not made for kids",
     "Altered or synthetic content disclosure": "Yes (conservative proposed setting; confirm applicability in Studio)",
     "License": "Standard YouTube License",
-    "Visibility": "Scheduled for 1 December 2026 at 7:00 PM IST (owner reported; slot from preceding draft)",
+    "Visibility": "Public (owner confirms 1 December 2026 7 PM slot went live; independent verification/URL pending)",
     "Comments": "Enabled; Basic moderation",
     "Sources and factual caveats": "Real GDP year-on-year, not annualized or full-year growth. RBI October projection was 7.2%; sector rates real GVA; expenditure rates constant-price growth; estimates subject to revision."
   },
@@ -113,7 +113,7 @@
     }
   ],
   "publication": {
-    "ownerConfirmedPublic": false,
+    "ownerConfirmedPublic": true,
     "youtubeUrl": null,
     "publishedAt": null,
     "uploadConfirmedByOwner": true,
@@ -125,6 +125,8 @@
     "scheduleTimezone": "Asia/Kolkata",
     "scheduledReportedOn": "2026-12-01",
     "scheduleTime": "19:00",
-    "scheduleEvidence": "Owner report, 1 December 2026: GDP video has been scheduled. Interpreted as confirmation of preceding proposed 1 December 19:00 IST slot; exact date/time not separately restated. Upload inferred from scheduling; remaining QA not certified."
+    "scheduleEvidence": "Owner report, 1 December 2026: GDP video has been scheduled. Interpreted as confirmation of preceding proposed 1 December 19:00 IST slot; exact date/time not separately restated. Upload inferred from scheduling; remaining QA not certified.",
+    "publicationReportedOn": "2026-12-01",
+    "ownerPublicationEvidence": "Owner confirms on 1 December 2026 that the 7 PM GDP video has gone live. Existing 19:00 IST schedule retained; independent verification and public URL pending."
   }
 }

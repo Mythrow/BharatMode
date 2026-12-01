@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-010",
   "ideaId": "ID-022",
-  "status": "owner_media_approved_upload_draft_prepared_remaining_QA_not_certified",
+  "status": "scheduled_owner_reported_remaining_QA_not_certified",
   "storyTreatment": {
     "approved": true,
     "approvedOn": "2026-12-01",
@@ -24,13 +24,20 @@
   "qa": {
     "pending": [
       "Full-font parity/recovery replay, independent audio listening, map boundary/rights, music/font rights, phone/platform and final manifest/CI checks",
-      "Explicit owner publication authorization and actual upload/schedule report"
+      "Explicit owner publication authorization and independently verified public release evidence"
     ]
   },
   "publication": {
     "targetDate": "2026-12-02",
     "targetTimeIST": "10:00",
-    "scheduled": false
+    "scheduled": true,
+    "scheduledAt": "2026-12-02",
+    "scheduledReportedOn": "2026-12-01",
+    "scheduleTime": "10:00",
+    "scheduleTimezone": "Asia/Kolkata",
+    "uploadConfirmedByOwner": true,
+    "uploadedAt": "2026-12-01",
+    "scheduleEvidence": "Owner confirms on 1 December 2026 that BM-010 is scheduled for tomorrow, 2 December 2026. 10:00 AM IST inferred from the immediately preceding upload draft; not separately restated. Upload inferred from scheduling. Remaining release QA not certified."
   },
   "storyboard": {
     "path": "production/source/BM-010/storyboard-v3.json",

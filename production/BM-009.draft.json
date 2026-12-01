@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-009",
   "ideaId": "ID-021",
-  "status": "scheduled_owner_reported_remaining_QA_not_certified",
+  "status": "published_owner_reported_remaining_QA_not_certified",
   "storyTreatment": {
     "approved": true,
     "approvedOn": "2026-12-01",
@@ -38,7 +38,10 @@
     "scheduleTimezone": "Asia/Kolkata",
     "uploadConfirmedByOwner": true,
     "uploadedAt": "2026-12-01",
-    "scheduleEvidence": "Owner report, 1 December 2026: GDP video has been scheduled. Interpreted as confirmation of preceding proposed 1 December 19:00 IST slot; exact date/time not separately restated. Upload inferred from scheduling; remaining QA not certified."
+    "scheduleEvidence": "Owner report, 1 December 2026: GDP video has been scheduled. Interpreted as confirmation of preceding proposed 1 December 19:00 IST slot; exact date/time not separately restated. Upload inferred from scheduling; remaining QA not certified.",
+    "ownerConfirmedPublic": true,
+    "publicationReportedOn": "2026-12-01",
+    "ownerPublicationEvidence": "Owner confirms on 1 December 2026 that the 7 PM GDP video has gone live. Existing 19:00 IST schedule retained; independent verification and public URL pending."
   },
   "scriptHistory": [
     {

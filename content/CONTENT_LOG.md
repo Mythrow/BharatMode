@@ -24,11 +24,9 @@ Updated: 2026-12-01 (IST) · Permanent IDs: 23 · **Never reassign or delete an 
 | **ID-004** | — | IIT Madras inaugurates sleep and autism research facilities | 2026-11-22 | medium | [Research](research/ID-004.md) | — | — |
 | **ID-012** | — | Hindustan Zinc and IIT Madras demonstrate zinc-air range extender in electric three-wheeler | 2026-11 | medium | [Research](research/ID-012.md) | — | — |
 
-## In Progress (1)
+## In Progress (0)
 
-| Idea ID | Production | Title | Event / as-of | Priority | Research | Story draft | Publication |
-|---|---|---|---|---|---|---|---|
-| **ID-022** | BM-010 | India's fourth indigenous 700 MW nuclear reactor RAPP-8 attains first criticality | 2026-11-30 | high | [Research](research/ID-022.md) | — | — |
+_No content in this stage._
 
 ## Uploaded (owner reported) (0)
 
@@ -38,12 +36,13 @@ _No content in this stage._
 
 | Idea ID | Production | Title | Event / as-of | Priority | Research | Story draft | Publication |
 |---|---|---|---|---|---|---|---|
-| **ID-021** | BM-009 | India records 7.9% real GDP growth in July–September 2026 | 2026-11-30 | high | [Research](research/ID-021.md) | — | Scheduled 2026-12-01 19:00 IST (owner reported; link pending) |
+| **ID-022** | BM-010 | India's fourth indigenous 700 MW nuclear reactor RAPP-8 attains first criticality | 2026-11-30 | high | [Research](research/ID-022.md) | — | Scheduled 2026-12-02 10:00 IST (owner reported; link pending) |
 
-## Published (owner reported) (8)
+## Published (owner reported) (9)
 
 | Idea ID | Production | Title | Event / as-of | Priority | Research | Story draft | Publication |
 |---|---|---|---|---|---|---|---|
+| **ID-021** | BM-009 | India records 7.9% real GDP growth in July–September 2026 | 2026-11-30 | high | [Research](research/ID-021.md) | — | Owner-confirmed published; reported 2026-12-01; URL/date pending |
 | **ID-013** | BM-007 | Indian Navy receives final Project 17A frigate Vindhyagiri | 2026-11-27 | high | [Research](research/ID-013.md) | [Draft](../stories/vindhyagiri-project-17a-delivery.json) | Owner-confirmed published; reported 2026-11-30; URL/date pending |
 | **ID-017** | BM-008 | Indian Railways completes excavation of all 14 Sivok–Rangpo railway tunnels | 2026-11-27 | high | [Research](research/ID-017.md) | — | Owner-confirmed published; reported 2026-12-01; URL/date pending |
 | **ID-006** | BM-005 | India approves ₹11,000 crore construction equipment manufacturing scheme | 2026-11-25 | high | [Research](research/ID-006.md) | — | Owner-confirmed published; reported 2026-12-01; URL/date pending |
