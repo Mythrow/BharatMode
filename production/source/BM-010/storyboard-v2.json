@@ -1,0 +1,271 @@
+{
+  "productionCode": "BM-010",
+  "ideaId": "ID-022",
+  "revision": "V2",
+  "status": "rendered_pending_owner_approval",
+  "approved": false,
+  "createdOn": "2026-12-01",
+  "scriptPath": "production/source/BM-010/script-v1.json",
+  "provisional": true,
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "planningFps": 60
+  },
+  "plannedDurationSeconds": 53,
+  "plannedFramePositions": 3180,
+  "nativeSampleCount": 154,
+  "scenes": [
+    {
+      "scene": 1,
+      "theme": "midnight",
+      "kicker": "RAJASTHAN",
+      "headline": [
+        "First criticality",
+        "achieved"
+      ],
+      "duration": 7.8,
+      "backgroundId": "plant-horizon",
+      "cues": {
+        "plant": 0,
+        "rating": 1.8344406360305694,
+        "location": 4.550295412635659,
+        "milestone": 6.2983900698356585
+      }
+    },
+    {
+      "scene": 2,
+      "theme": "midnight",
+      "kicker": "NUCLEAR FISSION",
+      "headline": [
+        "A sustained",
+        "chain reaction"
+      ],
+      "duration": 9,
+      "backgroundId": "atomic-field",
+      "cues": {
+        "chain": 1.9336527357467985,
+        "meaning": 4.5712851294667605,
+        "step": 7.324778763495449
+      }
+    },
+    {
+      "scene": 3,
+      "theme": "ivory",
+      "kicker": "HOW IT WORKS",
+      "headline": [
+        "From heat",
+        "to electricity"
+      ],
+      "duration": 9,
+      "backgroundId": "steam-flow",
+      "cues": {
+        "heat": 0,
+        "steam": 3.62762559090314,
+        "turbine": 5.565923968488741,
+        "generator": 7.264417979661111
+      }
+    },
+    {
+      "scene": 4,
+      "theme": "midnight",
+      "kicker": "INDIGENOUS ENGINEERING",
+      "headline": [
+        "Built in India",
+        "700 MW design"
+      ],
+      "duration": 9.6,
+      "backgroundId": "engineering-grid",
+      "cues": {
+        "unit": 0,
+        "four": 1.7542093161364685,
+        "fleet": 7.278601556797062
+      }
+    },
+    {
+      "scene": 5,
+      "theme": "midnight",
+      "kicker": "COMMISSIONING",
+      "headline": [
+        "Next steps",
+        "to operation"
+      ],
+      "duration": 7.1,
+      "backgroundId": "grid-perspective",
+      "cues": {
+        "grid": 0,
+        "test": 0.5898967288431959,
+        "reg": 1.8470422848049162,
+        "operation": 5.523306642305594
+      }
+    },
+    {
+      "scene": 6,
+      "theme": "midnight",
+      "kicker": "NUCLEAR ENERGY",
+      "headline": [
+        "A bigger",
+        "energy future"
+      ],
+      "duration": 10.5,
+      "backgroundId": "energy-network",
+      "cues": {
+        "city": 0,
+        "target": 5.13299195003075,
+        "year": 8.979899334664957
+      }
+    }
+  ],
+  "assets": [
+    {
+      "filename": "BM-010-storyboard-v2-source.zip",
+      "fileId": "file_00000000e9948211aabac56a7eabffc2",
+      "libraryId": "libfile_9e3e41b56fdc81918022ab086cfc6a6d",
+      "sha256": "65c54f7eabb29b78b01433e2cac499dc96be61a7ba9bce20d0020af1e78adbc1",
+      "bytes": 32239881,
+      "libraryPath": "/BharatMode/BM-010/BM-010-storyboard-v2-source.zip"
+    },
+    {
+      "filename": "BM-010-storyboard-v2-gallery.html",
+      "fileId": "file_00000000cd50821192591c0efd1d2fd4",
+      "libraryId": "libfile_2be1649572248191ba635488b0f499ee",
+      "sha256": "c4b291c7c8b0c01645da8e311c5af0a838bdf42232da1246278e1a948b9dd79f",
+      "bytes": 41622523,
+      "libraryPath": "/BharatMode/BM-010/BM-010-storyboard-v2-gallery.html"
+    },
+    {
+      "filename": "BM-010-storyboard-v2-overview.png",
+      "fileId": "file_00000000edc48211aac4b9d61ce6b591",
+      "libraryId": "libfile_46ab5c1af4388191a0001bbe39dedff7",
+      "sha256": "3338a69560ccec93ecf2fce5790fa21d4585fb88b82aaa6af0fb444dc223a88c",
+      "bytes": 808622,
+      "libraryPath": "/BharatMode/BM-010/BM-010-storyboard-v2-overview.png"
+    },
+    {
+      "filename": "BM-010-map-camera-storyboard-v2.png",
+      "fileId": "file_00000000fd508211995022aa3679f63b",
+      "libraryId": "libfile_fe68ba316d308191a0ffbbcaba7b954d",
+      "sha256": "e195cddb0430907ca47afc325fe2a8841fba3207c216e12125fb65990c071eb7",
+      "bytes": 198642,
+      "libraryPath": "/BharatMode/BM-010/BM-010-map-camera-storyboard-v2.png"
+    }
+  ],
+  "sourceRecovery": {
+    "priorSourceBundleSha256": "19f183a2a5e53f171ea0c6e90028ae174bd13a93babaa12b48ff1215828fac87",
+    "tokenSourceCommit": "819d1f7de67b9b0b1eb38ca268d497a9729d29d8",
+    "tokenSnapshotSha256": "27b0b7e215ff5776d4bb8c88a0410c8e5887599949e1a9edb371fedeba841ecf",
+    "avatarGitBlob": "70f6f62c122b2c98045f5f2a98f5081c0c9ea822",
+    "scenePlanSha256": "8f14081b7a976bfd604d853da62063c49428eedd3361a0fbf4862999e3fd134a",
+    "qaSha256": "2690d8e69888d15e33bece8820d3658279f4a7c876e6f07dbdeb8043150fc8ec",
+    "fontSources": [
+      {
+        "family": "Sora",
+        "weight": 800,
+        "gitBlob": "9f526a11b5211c7722c046366f4cb5fcaae39f10",
+        "outlineFNV1a": "53793bc6",
+        "glyphCount": 41,
+        "subsetSHA256": "d8f294073e5ffd3b2c609b15792a9d7798d51fd66663ac1a00ece2464b327cbd"
+      },
+      {
+        "family": "Manrope",
+        "weight": 600,
+        "gitBlob": "b045e51fef4906ffc49b7d80b5aef927a5ce95d3",
+        "outlineFNV1a": "997130ff",
+        "glyphCount": 73,
+        "subsetSHA256": "be41bc28430ed60d5f35e43b441305af1b38b6ea5e5fda3736db0d2d4c40cf00"
+      },
+      {
+        "family": "Manrope",
+        "weight": 500,
+        "gitBlob": "ccc421b77e874aa979dc7c06b1725f1bf340459a",
+        "outlineFNV1a": "d110e798",
+        "glyphCount": 5,
+        "subsetSHA256": "0bb80b5feeed4755065e7a8cebc0bc518fb01cf9216a2bf14d81a0a294998823",
+        "note": "Visible glyphs only; empty notdef."
+      }
+    ],
+    "baselineSourceSHA256": "b81d0179467337a295416d9575832057fd0ea76e9d0c98b6e582bcc7daf11193",
+    "mapAssetSHA256": "9728697b1616f462863731fcd225791a2c7427648ad8541d90aeab1eeadc3cee",
+    "mapSource": "Recovered BM-007 approved V8 map.json, identical to V5 map data. Generalized geoBoundaries India-claimed extent via anjishnuHyperworks/india-basemap (recorded source blob 5c212752d587bb2acb5cd7009d9bfef09f731571, CC BY 4.0 as recorded in earlier asset). Original projection retained, rounded region-level anchors, not precise facility coordinates. BM-008 V17 private source was not available in the listed folder. Official boundary/rights verification pending.",
+    "mapRendererSHA256": "87b239bf85b5c435afbb2b665e58d31de5bf42bd711ec6048056327694a1b005"
+  },
+  "qa": {
+    "checkedTextCaptionStates": 3180,
+    "checkedMapStates": 576,
+    "scriptWordsCovered": 117,
+    "checkedNativeFrameHashesAndDimensions": 154,
+    "mapSampleCount": 30,
+    "unchangedScenes": [
+      3,
+      5
+    ],
+    "exactUnchangedPixelMatches": 48,
+    "visualReview": "Settled six-scene overview, revised scenes and map camera sample sequences inspected; unchanged scenes exact sampled pixel match. Brief misleading denominator count-up corrected at source and affected sampled states regenerated. Full continuous-motion playback not performed.",
+    "galleryJavaScriptSyntaxCheck": "passed",
+    "zipIntegrity": "passed",
+    "limitations": [
+      "Provisional timing, not acoustic alignment.",
+      "Same recovered upstream font outline subsets as V1; full-font parity remains unverified.",
+      "Generalized inherited map; fresh Survey of India boundary comparison and rights verification remain pending.",
+      "No continuous full video decode/audio/device QA or full CI."
+    ]
+  },
+  "nextGate": "Owner approval of revised V2 storyboard; then approved narration generation and acoustic alignment.",
+  "supersedes": "production/source/BM-010/storyboard-v1.json",
+  "changeScope": "Owner requested NPCIL, PHWR, 8.78 GW of 100 GW and geographic distribution of the 16-unit programme, explicitly rejecting the crowded inset hand-drawn map and requiring approved map with camera movement. Distribute details across relevant scenes; preserve rest.",
+  "changes": {
+    "1": "Operator: NPCIL and Nuclear Power Corporation of India Limited; original plant art retained.",
+    "2": "Pressurised Heavy Water Reactor and PHWR design label; upper atom moves 28 px with connector attachment adjusted.",
+    "3": "Unchanged",
+    "4": "Replace fleet icon array with exact recovered BM-007 V8 country geometry, national view, eased western focus, pullback, sequential regional callouts. 4/16 fixed denominator: 3 operating, RAPP-8 first criticality, 12 pipeline.",
+    "5": "Unchanged",
+    "6": "Keep network art, 100 GW target, add 8.78 GW installed July 2026 proportional progress comparison."
+  },
+  "facts": {
+    "capacity": "8.78 GW installed in July 2026; 100 GW national target by 2047. Do not add RAPP-8 output before commercial operation.",
+    "fleet": [
+      {
+        "region": "Kakrapar, Gujarat",
+        "operating": 2,
+        "criticality": 0,
+        "pipeline": 0
+      },
+      {
+        "region": "Rawatbhata, Rajasthan",
+        "operating": 1,
+        "criticality": 1,
+        "pipeline": 0
+      },
+      {
+        "region": "Gorakhpur, Haryana",
+        "operating": 0,
+        "criticality": 0,
+        "pipeline": 4
+      },
+      {
+        "region": "Mahi Banswara, Rajasthan",
+        "operating": 0,
+        "criticality": 0,
+        "pipeline": 4
+      },
+      {
+        "region": "Chutka, Madhya Pradesh",
+        "operating": 0,
+        "criticality": 0,
+        "pipeline": 2
+      },
+      {
+        "region": "Kaiga, Karnataka",
+        "operating": 0,
+        "criticality": 0,
+        "pipeline": 2
+      }
+    ],
+    "sources": [
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2291078&lang=2&reg=48",
+      "https://www.npcil.nic.in/content/328_1_AboutNPCIL.aspx",
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344068&lang=1&reg=3",
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2291840&lang=1&reg=48"
+    ]
+  }
+}
