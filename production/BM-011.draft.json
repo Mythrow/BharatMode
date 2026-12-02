@@ -1,0 +1,36 @@
+{
+  "productionCode": "BM-011",
+  "ideaId": "ID-025",
+  "status": "script_v1_pending_owner_approval",
+  "storyTreatment": {
+    "approved": true,
+    "approvedOn": "2026-12-02",
+    "title": "India’s Astrobase Raises $75 Million for Reusable Rockets",
+    "evidence": "Owner: I approve the BM-011 story treatment and title: India’s Astrobase Raises $75 Million for Reusable Rockets. Proceed to narration script V1.",
+    "researchPath": "content/research/ID-025.md"
+  },
+  "script": {
+    "path": "production/source/BM-011/script-v1.json",
+    "revision": "V1",
+    "approved": false,
+    "wordCount": 111,
+    "estimatedDurationSeconds": [
+      47,
+      54
+    ]
+  },
+  "qa": {
+    "pending": [
+      "Owner approval of exact V1 narration",
+      "Source-rendered storyboard, per-scene reference and functional-motion evidence, and owner approval",
+      "Approved narrator, independent listening, pronunciation and real acoustic alignment",
+      "Video, thumbnail, rights, phone/platform, final manifest and CI checks",
+      "Explicit owner publication approval"
+    ]
+  },
+  "publication": {
+    "targetDate": "2026-12-02",
+    "targetTimeIST": "19:00",
+    "scheduled": false
+  }
+}

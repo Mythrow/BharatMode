@@ -1,0 +1,48 @@
+{
+  "productionCode": "BM-011",
+  "ideaId": "ID-025",
+  "revision": "V1",
+  "title": "India’s Astrobase Raises $75 Million for Reusable Rockets",
+  "status": "proposed_pending_owner_script_approval",
+  "storyTreatmentApprovedOn": "2026-12-02",
+  "storyTreatmentApprovalEvidence": "Owner: I approve the BM-011 story treatment and title: India’s Astrobase Raises $75 Million for Reusable Rockets. Proceed to narration script V1.",
+  "scriptApproved": false,
+  "wordCount": 111,
+  "estimatedDurationSeconds": [
+    47,
+    54
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "narration": "Bengaluru-based Astrobase has raised seventy-five million US dollars, around seven hundred crore rupees, to develop reusable rockets."
+    },
+    {
+      "scene": 2,
+      "narration": "Recovering and flying a rocket booster again could lower launch costs, instead of discarding it after a single mission."
+    },
+    {
+      "scene": 3,
+      "narration": "Its domestically developed Everest engine has been assembled, with component testing underway and full-scale integrated firing still ahead."
+    },
+    {
+      "scene": 4,
+      "narration": "The proposed rocket is designed to carry eight tonnes to orbit without recovery, or three tonnes with booster recovery."
+    },
+    {
+      "scene": 5,
+      "narration": "Astrobase plans to expand manufacturing in Bengaluru, targeting forty engines a year, while testing continues in Andhra Pradesh."
+    },
+    {
+      "scene": 6,
+      "narration": "The company is targeting its first orbital launch in early twenty twenty-nine. Successful flight and reuse remain the milestones ahead."
+    }
+  ],
+  "notes": {
+    "claimLedger": "content/research/ID-025.md",
+    "figures": "USD 75 million Series A confirmed by company and lead investor; approximately INR 700 crore is issuer-reported rounded denomination. 8 tonnes expendable and 3 tonnes with booster recovery are proposed design payload capacities, not achieved payload performance. 40 engines/year is planned production capacity; early 2029 is a company orbital launch target, not a guaranteed date. Component testing underway and integrated firing pending as of latest sourced reporting. Potential cost savings conditional on actual reliability and recovery economics.",
+    "currency": "Original foreign-currency-denominated funding retained; both company-published denominations narrated with qualifier. Main visual ₹700 crore (approx.) and $75M. Optional visual-only factory expansion ₹500 crore (planned) ≈ $54M at verified FBIL 92.0456 INR/USD, 1 Dec 2026; disclose basis in description if included. Do not add expansion to raised funding or claim expenditure.",
+    "pronunciation": "Verify Astrobase, Bengaluru, Everest, Andhra Pradesh, crore, tonnes, and 2029. Indian pronunciation mandatory; original approved Qwen3-TTS Base identity only. Pronunciation-only input distinct from canonical captions/script. No paraphrasing or tagline.",
+    "visualEvidenceStatus": "Approved story-level beats only. Proposed external-reference-based generic civilian launch art, not actual flight or exact engine geometry. Conceptual non-operational illustrations only; distinguish proposed from tested capabilities. Follow latest first-preview functional-motion and balanced-placement rules. Actual storyboard requires separate approval."
+  }
+}
