@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-012",
   "ideaId": "ID-028",
-  "status": "script_v2_pending_owner_approval",
+  "status": "script_v3_owner_approved_storyboard_pending",
   "storyTreatment": {
     "approved": true,
     "approvedOn": "2026-12-02",
@@ -10,20 +10,21 @@
     "researchPath": "content/research/ID-028.md"
   },
   "script": {
-    "path": "production/source/BM-012/script-v2.json",
-    "revision": "V2",
-    "approved": false,
+    "path": "production/source/BM-012/script-v3.json",
+    "revision": "V3",
+    "approved": true,
+    "approvedOn": "2026-12-02",
+    "approvalEvidence": "Owner: Yes approved let's use this update scene 6 and proceed",
     "wordCount": 114,
     "estimatedDurationSeconds": [
       46,
-      53
+      54
     ],
-    "baseline": "production/source/BM-012/script-v1.json",
-    "revisionScope": "Only final sentence of scene 6 replaced at owner request, to explain potential impact rather than conclude with outstanding validation. Potential-use wording preserved. Scientific limitations retained in research and must be reflected in description; no claim of demonstrated commercial deployment."
+    "baseline": "production/source/BM-012/script-v2.json",
+    "revisionScope": "Replace scene 6 only with exact owner-approved impact-led ending; keep scenes 1–5 unchanged. Partial substitution of conventional feed ingredients and mineral fertilizer is potential, not measured displacement by this IIT study; retain qualifications in description."
   },
   "qa": {
     "pending": [
-      "Owner approval of narration V2",
       "Full-text methodology, exact study scale and safety not independently verified; avoid unsupported claims",
       "Source-rendered storyboard and widget qualification as applicable",
       "Narration/audio alignment, final video and thumbnail review, rights/device/CI and release gates"
@@ -44,6 +45,19 @@
         45,
         52
       ],
+      "status": "superseded_unapproved"
+    },
+    {
+      "path": "production/source/BM-012/script-v2.json",
+      "revision": "V2",
+      "approved": false,
+      "wordCount": 114,
+      "estimatedDurationSeconds": [
+        46,
+        53
+      ],
+      "baseline": "production/source/BM-012/script-v1.json",
+      "revisionScope": "Only final sentence of scene 6 replaced at owner request, to explain potential impact rather than conclude with outstanding validation. Potential-use wording preserved. Scientific limitations retained in research and must be reflected in description; no claim of demonstrated commercial deployment.",
       "status": "superseded_unapproved"
     }
   ]
