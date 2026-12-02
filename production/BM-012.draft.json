@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-012",
   "ideaId": "ID-028",
-  "status": "script_v1_pending_owner_approval",
+  "status": "script_v2_pending_owner_approval",
   "storyTreatment": {
     "approved": true,
     "approvedOn": "2026-12-02",
@@ -10,18 +10,20 @@
     "researchPath": "content/research/ID-028.md"
   },
   "script": {
-    "path": "production/source/BM-012/script-v1.json",
-    "revision": "V1",
+    "path": "production/source/BM-012/script-v2.json",
+    "revision": "V2",
     "approved": false,
-    "wordCount": 111,
+    "wordCount": 114,
     "estimatedDurationSeconds": [
-      45,
-      52
-    ]
+      46,
+      53
+    ],
+    "baseline": "production/source/BM-012/script-v1.json",
+    "revisionScope": "Only final sentence of scene 6 replaced at owner request, to explain potential impact rather than conclude with outstanding validation. Potential-use wording preserved. Scientific limitations retained in research and must be reflected in description; no claim of demonstrated commercial deployment."
   },
   "qa": {
     "pending": [
-      "Owner approval of narration V1",
+      "Owner approval of narration V2",
       "Full-text methodology, exact study scale and safety not independently verified; avoid unsupported claims",
       "Source-rendered storyboard and widget qualification as applicable",
       "Narration/audio alignment, final video and thumbnail review, rights/device/CI and release gates"
@@ -31,5 +33,18 @@
     "targetDate": null,
     "targetTimeIST": null,
     "scheduled": false
-  }
+  },
+  "scriptHistory": [
+    {
+      "path": "production/source/BM-012/script-v1.json",
+      "revision": "V1",
+      "approved": false,
+      "wordCount": 111,
+      "estimatedDurationSeconds": [
+        45,
+        52
+      ],
+      "status": "superseded_unapproved"
+    }
+  ]
 }
