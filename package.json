@@ -57,7 +57,9 @@
     "visual:tokens": "node scripts/export-visual-standard.mjs",
     "caption:layout:check": "node scripts/test-caption-layout.mjs",
     "docs:check": "node scripts/check-docs.mjs",
-    "thumbnail:check": "node scripts/test-thumbnail-policy.mjs"
+    "thumbnail:check": "node scripts/test-thumbnail-policy.mjs",
+    "spatial:check": "python3 -m unittest discover -s scripts -p test_spatial_layout.py",
+    "spatial:validate": "python3 src/spatial_layout.py"
   },
   "dependencies": {
     "@remotion/cli": "4.0.545",

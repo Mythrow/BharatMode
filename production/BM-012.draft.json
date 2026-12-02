@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-012",
   "ideaId": "ID-028",
-  "status": "narration_generated_and_aligned_listening_review_pending",
+  "status": "narrated_v1_owner_approved_thumbnail_v2_pending",
   "storyTreatment": {
     "approved": true,
     "approvedOn": "2026-12-02",
@@ -26,10 +26,9 @@
   "qa": {
     "pending": [
       "Full-text methodology, exact study scale and safety not independently verified; avoid unsupported claims",
-      "Owner audio review, final video and thumbnail review, rights/device/CI and release gates",
       "Six new episode widget candidates await standalone qualification/catalog promotion",
       "V3 interrupted; exact source/export unavailable, V4 replacement reviewed separately; no inferred owner approval.",
-      "Independent audible narration review; final retimed visual, music, complete native/device/rights/CI QA. Prior V5 review limits retained in history; V7 approval does not certify final QA."
+      "Owner thumbnail V2 review; final canonical file copies and publishing package; independent audible/device/rights and full repository CI pending. No upload or publication approval inferred."
     ]
   },
   "publication": {
@@ -534,7 +533,7 @@
     "scriptRevision": "V3",
     "visualRevision": "V7",
     "status": "private_bundle_generated_and_acoustically_aligned",
-    "narrationApproved": false,
+    "narrationApproved": true,
     "generated": true,
     "aligned": true,
     "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
@@ -543,7 +542,7 @@
     "sceneDurationsSeconds": [
       7.6,
       8.56,
-      6.0,
+      6,
       8.4,
       8.72,
       11.34
@@ -557,7 +556,7 @@
       "wavEncodingPassed": 6,
       "clippedSamples": 0,
       "independentListening": "unavailable",
-      "ownerAudioApproved": false
+      "ownerAudioApproved": true
     },
     "files": [
       {
@@ -578,6 +577,141 @@
         "sha256": "f78b0236baef5275a7e394eb039c612cc8b70d472639800fdd576319fe316445",
         "fileSizeBytes": 2429804
       }
-    ]
+    ],
+    "ownerApprovalEvidence": "Owner: I verified the audio sounds correct except for a longer gap somewhere you can ofcourse check that and fix it in the video."
+  },
+  "narratedReview": {
+    "revision": "V1",
+    "approved": true,
+    "approvalEvidence": "Owner: Yup the video is approved. proceed to the thumbnail",
+    "visualBaseline": "V7",
+    "scriptRevision": "V3",
+    "assets": [
+      {
+        "role": "approved_narrated_video",
+        "filename": "BM-012-food-waste-recycling-narrated-review-v1.mp4",
+        "fileId": "file_00000000dfb08211a1661afa8ec02a1e",
+        "libraryFileId": "libfile_6554366b9fbc81918267deb006465cd2",
+        "bytes": 31452464,
+        "sha256": "35755e3a14652fa299ff3894ab80accca7bc4465a2bf1fa90023befcbacd9e91",
+        "libraryPath": "/BharatMode/BM-012/BM-012-food-waste-recycling-narrated-review-v1.mp4",
+        "recoveryVerified": true
+      },
+      {
+        "role": "narrated_editable_source_and_qa",
+        "filename": "BM-012-narrated-v1-source.zip",
+        "fileId": "file_00000000aa8c82119e6b89df8b0949fe",
+        "libraryFileId": "libfile_9843d0d536ac81918b4c0e00adee25b9",
+        "bytes": 3088141,
+        "sha256": "cbffc3fdc1584acc60b696679d4287d86174a76ad4795415b997359e1201bccd",
+        "libraryPath": "/BharatMode/BM-012/BM-012-narrated-v1-source.zip",
+        "recoveryVerified": true
+      }
+    ],
+    "render": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "frames": 2997,
+      "durationSeconds": 49.95
+    },
+    "audioEdit": "Longest boundary pause from 1.67s to 0.47s; original approved speech samples retained, acoustic timestamps mapped through clip placement. MUSIC-06 88/55/24; 1s silent tail.",
+    "qa": {
+      "allFramesDecoded": true,
+      "consecutivePTS": true,
+      "geometryStates": 2997,
+      "sampledSceneCounts": [
+        35,
+        46,
+        31,
+        41,
+        46,
+        65
+      ],
+      "progressInteriorChecks": 1745,
+      "soilEdgeSettledFrames": 466,
+      "minBrownEdgeCoverage": 1,
+      "audioPeak": 0.777508020401001,
+      "plannedSilentHoldSeconds": 1,
+      "limits": "Prior narrated QA package and approved video recovered; independent audible verification/device/platform/rights/full CI pending. No new rendering in thumbnail correction."
+    }
+  },
+  "thumbnailHistory": [
+    {
+      "revision": "V1",
+      "approved": false,
+      "status": "superseded_spacing_failure",
+      "assets": [
+        {
+          "role": "thumbnail",
+          "filename": "BM-012-food-waste-recycling-thumbnail-v1.png",
+          "fileId": "file_00000000a2a882118bbfe575cc193810",
+          "libraryFileId": "libfile_2e1b18adb9608191ba6086e0b5286fae",
+          "bytes": 185710,
+          "sha256": "d5c6e6ab44f738a033d38e5928491f0d8910db0655be168cd69916af603ac461",
+          "libraryPath": "/BharatMode/BM-012/BM-012-food-waste-recycling-thumbnail-v1.png",
+          "recoveryVerified": true
+        },
+        {
+          "role": "editable_source",
+          "filename": "BM-012-thumbnail-v1-source.zip",
+          "fileId": "file_000000002ecc8211a68f447d5fe25cb4",
+          "libraryFileId": "libfile_ea8abe77d37c81918e5eb41b1d61f482",
+          "bytes": 29922,
+          "sha256": "d4c2782f079bac26da00f88e2327b3958064dd3985fe0e21565997c59b5de59c",
+          "libraryPath": "/BharatMode/BM-012/BM-012-thumbnail-v1-source.zip",
+          "recoveryVerified": true
+        }
+      ],
+      "reason": "Owner rejected crowded lower text and excess usable space. Regression validator blocks hero-to-result compressed band. Retain historical revision."
+    }
+  ],
+  "thumbnail": {
+    "revision": "V2",
+    "approved": false,
+    "status": "pending_owner_thumbnail_review",
+    "baseline": "V1",
+    "changeScope": "Move hero up 40px; reposition statistic and two supporting lines down, maintaining fonts, sizes, palette, header, artwork, all wording and background. Approved narrated video byte-identical.",
+    "sourcePath": "production/source/BM-012/thumbnail-v2",
+    "assets": [
+      {
+        "role": "thumbnail",
+        "filename": "BM-012-food-waste-recycling-thumbnail-v2.png",
+        "fileId": "file_000000004cf48208b48d647806b706c8",
+        "libraryFileId": "libfile_031306c873a4819189a31fa8c58c0528",
+        "bytes": 186547,
+        "sha256": "23e2716d6ba6886a827239699a51fb2c29cad17b47dca3d2a1fd4365b36fc90d",
+        "libraryPath": "/BharatMode/BM-012/BM-012-food-waste-recycling-thumbnail-v2.png",
+        "recoveryVerified": true
+      },
+      {
+        "role": "editable_source_and_qa",
+        "filename": "BM-012-thumbnail-v2-source.zip",
+        "fileId": "file_00000000bc408208afc63ca5f27dc0b0",
+        "libraryFileId": "libfile_75eb7c35bff081918631b78003bb0683",
+        "bytes": 125537,
+        "sha256": "852c86adfbc748b9abed99532a2f6526fe003b913daaa9e12f1c19fbb9a0932f",
+        "libraryPath": "/BharatMode/BM-012/BM-012-thumbnail-v2-source.zip",
+        "recoveryVerified": true
+      }
+    ],
+    "qa": {
+      "nativeDimensions": [
+        1080,
+        1920
+      ],
+      "validatorTests": 8,
+      "v1Rejected": true,
+      "v2Passed": true,
+      "heroToMetricPx": 101,
+      "metricToLabelPx": 73,
+      "labelToQualifierPx": 54,
+      "bottomContentSlackPx": 7,
+      "changedPixels": 292661,
+      "changedPixelsOutsideAuthorizedBounds": 0,
+      "nativeAnd360x640Review": true,
+      "approvedVideoUnchanged": true,
+      "limits": "Actual platform crop/device and full repository CI pending. Shared validator implemented and used in actual V2 cover source; video test is a synthetic settled-state fixture, every future video renderer must emit actual measured bounds and pass before delivery. Archive holds complete editable dependencies; Git thumbnail directory holds the cover implementation and QA, use exact private source archive for execution."
+    }
   }
 }

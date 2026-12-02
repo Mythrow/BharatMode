@@ -1,0 +1,162 @@
+{
+  "states": [
+    {
+      "context": "BM-012 thumbnail V1",
+      "lane": [
+        296,
+        1616
+      ],
+      "elements": [
+        {
+          "id": "IIT GUWAHATI",
+          "band": "kicker",
+          "bounds": [
+            410,
+            310,
+            670,
+            341
+          ]
+        },
+        {
+          "id": "Insects recycle",
+          "band": "headline",
+          "bounds": [
+            197,
+            404,
+            883,
+            487
+          ]
+        },
+        {
+          "id": "food waste",
+          "band": "headline",
+          "bounds": [
+            243,
+            515,
+            837,
+            592
+          ]
+        },
+        {
+          "id": "hero",
+          "band": "hero",
+          "bounds": [
+            0,
+            714,
+            1080,
+            1175
+          ]
+        },
+        {
+          "id": "94.1%",
+          "band": "result",
+          "bounds": [
+            222,
+            1210,
+            857,
+            1375
+          ]
+        },
+        {
+          "id": "Waste reduction",
+          "band": "result",
+          "bounds": [
+            308,
+            1440,
+            772,
+            1483
+          ]
+        },
+        {
+          "id": "Vegetable-only trial",
+          "band": "result",
+          "bounds": [
+            364,
+            1520,
+            716,
+            1558
+          ]
+        }
+      ]
+    },
+    {
+      "context": "BM-012 thumbnail V2",
+      "lane": [
+        296,
+        1616
+      ],
+      "elements": [
+        {
+          "id": "IIT GUWAHATI",
+          "band": "kicker",
+          "bounds": [
+            410,
+            310,
+            670,
+            341
+          ]
+        },
+        {
+          "id": "Insects recycle",
+          "band": "headline",
+          "bounds": [
+            197,
+            404,
+            883,
+            487
+          ]
+        },
+        {
+          "id": "food waste",
+          "band": "headline",
+          "bounds": [
+            243,
+            515,
+            837,
+            592
+          ]
+        },
+        {
+          "id": "hero",
+          "band": "hero",
+          "bounds": [
+            0,
+            674,
+            1080,
+            1135
+          ]
+        },
+        {
+          "id": "94.1%",
+          "band": "result",
+          "bounds": [
+            222,
+            1236,
+            857,
+            1401
+          ]
+        },
+        {
+          "id": "Waste reduction",
+          "band": "result",
+          "bounds": [
+            308,
+            1474,
+            772,
+            1517
+          ]
+        },
+        {
+          "id": "Vegetable-only trial",
+          "band": "result",
+          "bounds": [
+            364,
+            1571,
+            716,
+            1609
+          ]
+        }
+      ]
+    }
+  ]
+}

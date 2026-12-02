@@ -44,6 +44,7 @@
     "handoff": "docs/PROJECT_STATUS.md",
     "thumbnailPolicy": "src/thumbnail-policy.js",
     "widgetCatalog": "src/widgets/catalog.json",
-    "progressStyle": "src/progress-style.js"
+    "progressStyle": "src/progress-style.js",
+    "spatialLayout": "src/spatial_layout.py"
   }
 }

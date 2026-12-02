@@ -1,0 +1,198 @@
+{
+  "states": [
+    {
+      "context": "BM-012 thumbnail V1",
+      "lane": [
+        296,
+        1616
+      ],
+      "elementGapsPx": [
+        {
+          "from": "IIT GUWAHATI",
+          "to": "Insects recycle",
+          "px": 63,
+          "withinBand": false
+        },
+        {
+          "from": "Insects recycle",
+          "to": "food waste",
+          "px": 28,
+          "withinBand": true
+        },
+        {
+          "from": "food waste",
+          "to": "hero",
+          "px": 122,
+          "withinBand": false
+        },
+        {
+          "from": "hero",
+          "to": "94.1%",
+          "px": 35,
+          "withinBand": false
+        },
+        {
+          "from": "94.1%",
+          "to": "Waste reduction",
+          "px": 65,
+          "withinBand": true
+        },
+        {
+          "from": "Waste reduction",
+          "to": "Vegetable-only trial",
+          "px": 37,
+          "withinBand": true
+        }
+      ],
+      "bands": [
+        {
+          "id": "kicker",
+          "top": 310,
+          "bottom": 341
+        },
+        {
+          "id": "headline",
+          "top": 404,
+          "bottom": 592
+        },
+        {
+          "id": "hero",
+          "top": 714,
+          "bottom": 1175
+        },
+        {
+          "id": "result",
+          "top": 1210,
+          "bottom": 1558
+        }
+      ],
+      "bandGapsPx": [
+        {
+          "from": "kicker",
+          "to": "headline",
+          "px": 63
+        },
+        {
+          "from": "headline",
+          "to": "hero",
+          "px": 122
+        },
+        {
+          "from": "hero",
+          "to": "result",
+          "px": 35
+        }
+      ],
+      "outerSlackPx": {
+        "top": 14,
+        "bottom": 58
+      },
+      "reservedOutsideLaneExcluded": true,
+      "medianBandGapPx": 63,
+      "hardErrors": [],
+      "flags": [
+        "compressed-band:hero:result"
+      ],
+      "exceptions": {},
+      "unresolved": [
+        "compressed-band:hero:result"
+      ],
+      "passed": false
+    },
+    {
+      "context": "BM-012 thumbnail V2",
+      "lane": [
+        296,
+        1616
+      ],
+      "elementGapsPx": [
+        {
+          "from": "IIT GUWAHATI",
+          "to": "Insects recycle",
+          "px": 63,
+          "withinBand": false
+        },
+        {
+          "from": "Insects recycle",
+          "to": "food waste",
+          "px": 28,
+          "withinBand": true
+        },
+        {
+          "from": "food waste",
+          "to": "hero",
+          "px": 82,
+          "withinBand": false
+        },
+        {
+          "from": "hero",
+          "to": "94.1%",
+          "px": 101,
+          "withinBand": false
+        },
+        {
+          "from": "94.1%",
+          "to": "Waste reduction",
+          "px": 73,
+          "withinBand": true
+        },
+        {
+          "from": "Waste reduction",
+          "to": "Vegetable-only trial",
+          "px": 54,
+          "withinBand": true
+        }
+      ],
+      "bands": [
+        {
+          "id": "kicker",
+          "top": 310,
+          "bottom": 341
+        },
+        {
+          "id": "headline",
+          "top": 404,
+          "bottom": 592
+        },
+        {
+          "id": "hero",
+          "top": 674,
+          "bottom": 1135
+        },
+        {
+          "id": "result",
+          "top": 1236,
+          "bottom": 1609
+        }
+      ],
+      "bandGapsPx": [
+        {
+          "from": "kicker",
+          "to": "headline",
+          "px": 63
+        },
+        {
+          "from": "headline",
+          "to": "hero",
+          "px": 82
+        },
+        {
+          "from": "hero",
+          "to": "result",
+          "px": 101
+        }
+      ],
+      "outerSlackPx": {
+        "top": 14,
+        "bottom": 7
+      },
+      "reservedOutsideLaneExcluded": true,
+      "medianBandGapPx": 82,
+      "hardErrors": [],
+      "flags": [],
+      "exceptions": {},
+      "unresolved": [],
+      "passed": true
+    }
+  ]
+}

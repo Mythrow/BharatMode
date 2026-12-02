@@ -1,0 +1,207 @@
+{
+  "filename": "BM-012-food-waste-recycling-thumbnail-v2.png",
+  "sha256": "23e2716d6ba6886a827239699a51fb2c29cad17b47dca3d2a1fd4365b36fc90d",
+  "bytes": 186547,
+  "width": 1080,
+  "height": 1920,
+  "theme": "midnight",
+  "bounds": {
+    "hero": [
+      0,
+      674,
+      1080,
+      1135
+    ],
+    "avatar": [
+      72,
+      120,
+      210,
+      258
+    ],
+    "pill": [
+      772,
+      156,
+      1008,
+      221
+    ],
+    "SCIENCE": [
+      825,
+      178,
+      955,
+      200
+    ],
+    "IIT GUWAHATI": [
+      410,
+      310,
+      670,
+      341
+    ],
+    "Insects recycle": [
+      197,
+      404,
+      883,
+      487
+    ],
+    "food waste": [
+      243,
+      515,
+      837,
+      592
+    ],
+    "94.1%": [
+      222,
+      1236,
+      857,
+      1401
+    ],
+    "Waste reduction": [
+      308,
+      1474,
+      772,
+      1517
+    ],
+    "Vegetable-only trial": [
+      364,
+      1571,
+      716,
+      1609
+    ]
+  },
+  "verticalGapsPx": {
+    "IIT GUWAHATI -> Insects recycle": 63,
+    "Insects recycle -> food waste": 28,
+    "food waste -> hero": 82,
+    "hero -> 94.1%": 101,
+    "94.1% -> Waste reduction": 73,
+    "Waste reduction -> Vegetable-only trial": 54
+  },
+  "spatialComposition": {
+    "context": "BM-012 thumbnail V2 settled",
+    "lane": [
+      296,
+      1616
+    ],
+    "elementGapsPx": [
+      {
+        "from": "IIT GUWAHATI",
+        "to": "Insects recycle",
+        "px": 63,
+        "withinBand": false
+      },
+      {
+        "from": "Insects recycle",
+        "to": "food waste",
+        "px": 28,
+        "withinBand": true
+      },
+      {
+        "from": "food waste",
+        "to": "hero",
+        "px": 82,
+        "withinBand": false
+      },
+      {
+        "from": "hero",
+        "to": "94.1%",
+        "px": 101,
+        "withinBand": false
+      },
+      {
+        "from": "94.1%",
+        "to": "Waste reduction",
+        "px": 73,
+        "withinBand": true
+      },
+      {
+        "from": "Waste reduction",
+        "to": "Vegetable-only trial",
+        "px": 54,
+        "withinBand": true
+      }
+    ],
+    "bands": [
+      {
+        "id": "kicker",
+        "top": 310,
+        "bottom": 341
+      },
+      {
+        "id": "headline",
+        "top": 404,
+        "bottom": 592
+      },
+      {
+        "id": "hero",
+        "top": 674,
+        "bottom": 1135
+      },
+      {
+        "id": "result",
+        "top": 1236,
+        "bottom": 1609
+      }
+    ],
+    "bandGapsPx": [
+      {
+        "from": "kicker",
+        "to": "headline",
+        "px": 63
+      },
+      {
+        "from": "headline",
+        "to": "hero",
+        "px": 82
+      },
+      {
+        "from": "hero",
+        "to": "result",
+        "px": 101
+      }
+    ],
+    "outerSlackPx": {
+      "top": 14,
+      "bottom": 7
+    },
+    "reservedOutsideLaneExcluded": true,
+    "medianBandGapPx": 82,
+    "hardErrors": [],
+    "flags": [],
+    "exceptions": {},
+    "unresolved": [],
+    "passed": true
+  },
+  "fonts": {
+    "display": {
+      "family": "Sora",
+      "weight": 800,
+      "sha256": "2b2522064ff47e780d404fdc7e83bfffca82cfdf0377d9be7eff43598026b926",
+      "glyphs": 378
+    },
+    "body": {
+      "family": "Manrope",
+      "weight": 600,
+      "sha256": "f43edb46a08e1538413ea2383ef01ed93cdab191a2c57d2489d9590985858cf7",
+      "glyphs": 678
+    },
+    "topic": {
+      "family": "Manrope",
+      "weight": 500,
+      "sha256": "502ee33a6e140ad6ef10ef8b762a8e5cf01f33316f318800795725f4cfd539d9",
+      "glyphs": 678
+    }
+  },
+  "headerCenterDeltaPx": 0.5,
+  "factualEvidence": "ID-028 paper abstract: T0 vegetable waste alone 94.1% reduction. Not a combined maximum.",
+  "art": "Original BM-012 larva, substrate and vegetable SVG primitives, independently composed; no video raster input.",
+  "ownerApproval": false,
+  "limitations": "Actual YouTube account crop and device inspection pending; no commercial deployment claim.",
+  "revisionIsolation": {
+    "changedPixels": 292661,
+    "changedPixelsOutsideAuthorizedBounds": 0,
+    "baselineSha256": "d5c6e6ab44f738a033d38e5928491f0d8910db0655be168cd69916af603ac461",
+    "comparison": "decoded RGB; union of old/new moved element bounds + 3 px raster stroke allowance"
+  },
+  "nativeAndMobileReview": "Inspected actual native PNG and 360x640 downsample; no overlaps, header and headline unchanged; actual YouTube crop/device pending.",
+  "validatorTests": 8,
+  "approvedVideoSha256": "35755e3a14652fa299ff3894ab80accca7bc4465a2bf1fa90023befcbacd9e91"
+}
