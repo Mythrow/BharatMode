@@ -26,7 +26,8 @@
       "Owner review of narrated preview V1",
       "Independent audio listening and remaining ASR discrepancy adjudication; owner audio approval already recorded",
       "Full original-font parity, reference/rights, device/platform, final manifest and full CI",
-      "Thumbnail and explicit publication approval"
+      "Thumbnail and explicit publication approval",
+      "Recover approved font dependencies before source-rendering thumbnail; V9 and V1 source bundles deliberately exclude font binaries; direct upstream download failed."
     ]
   },
   "publication": {
@@ -409,6 +410,47 @@
         37.12
       ],
       "audio": "AAC stereo 48kHz"
+    },
+    "recoveryVerification": {
+      "date": "2026-12-02",
+      "videoSourceAndCheckpointHashesMatched": true,
+      "fullVideoAndAudioDecodePassed": true,
+      "videoFrames": 2805,
+      "consecutiveVideoPts": true,
+      "decodedCheckpointsInspected": 72,
+      "sceneCount": 6,
+      "notes": "Exact existing V1 recovered without re-encoding; no new render. Owner narrated-video review still pending. Independent continuous playback/listening, phone/rights, full font parity and CI not certified."
     }
+  },
+  "uploadMetadataDraft": {
+    "status": "proposed_fields_only_not_release_ready",
+    "preparedOn": "2026-12-02",
+    "fields": {
+      "YouTube title": "India’s Astrobase Raises $75 Million for Reusable Rockets",
+      "YouTube description (includes hashtags)": "Bengaluru-based Astrobase announced a $75 million Series A funding round (approximately ₹700 crore, as stated by the company) on 30 November 2026 to advance its reusable space launch vehicle programme.\n\nIts domestically developed Everest engine has been assembled, with component testing underway and full-scale integrated firing still ahead as of the cited reporting. Its proposed vehicle is designed to carry 8 tonnes to orbit without booster recovery or 3 tonnes with booster recovery. Reusing costly hardware could reduce launch costs, but successful flight and reuse have not yet been demonstrated.\n\nAstrobase plans to expand manufacturing in Bengaluru, targeting 40 engines a year, while testing continues in Andhra Pradesh. Its first orbital launch is targeted for early 2029; the payload, production and launch figures are plans and design targets, not achieved operational milestones.\n\nSources:\nAstrobase — 30 November 2026:\nhttps://www.astrobase.in/news/astrobase-space-technologies-prepares-for-its-next-phase-of-growth-advancing-india-s-reusable\n\nPeak XV — 30 November 2026:\nhttps://www.peakxv.com/insight/astrobase-indias-ambitions-approach-liftoff\n\nAstrobase — Technology:\nhttps://www.astrobase.in/technology\n\nTechCrunch — 29 November 2026 (30 November IST):\nhttps://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/\n\n#BharatMode #Astrobase #ReusableRockets #IndianSpace #SpaceTechnology #Shorts",
+      "Hashtags": "#BharatMode #Astrobase #ReusableRockets #IndianSpace #SpaceTechnology #Shorts",
+      "Tags": "Bharat Mode, India, Astrobase, reusable rockets, Indian space startups, space technology, private space industry, Everest engine, Bengaluru startups, rocket booster recovery, Indian engineering, space launch, Indian innovation, Series A funding, India news",
+      "Playlist": "Space & Exploration",
+      "Additional playlist": "Technology & Innovation",
+      "Category": "Science & Technology",
+      "Video language": "English",
+      "Title and description language": "English",
+      "Audience": "No, it is not made for kids",
+      "Altered or synthetic content disclosure": "Yes (conservative proposed setting; confirm applicability in Studio)",
+      "License": "Standard YouTube License",
+      "Visibility": "Private until final review; 2 December 2026 19:00 IST was a proposed slot only, not scheduled",
+      "Comments": "Enabled; Basic moderation",
+      "Sources and factual caveats": "Company/lead investor funding denominations; planned capacities and dates, no demonstrated reuse or completed integrated firing as of cited reporting. Original conceptual artwork."
+    },
+    "reviewVideo": {
+      "revision": "V1",
+      "ownerApproved": false,
+      "sha256": "630949aeb226c982a11ee7f424b6da17cd3b27c2e479aa09f288a1bf9af72eb4"
+    },
+    "thumbnail": {
+      "status": "blocked_approved_font_dependencies_not_recovered",
+      "proposedConcept": "Dark charcoal, prominent original rocket artwork, Astrobase headline, $75M dominant figure, canonical SPACE header and top-safe geometry; not rendered or approved."
+    },
+    "publicationAuthorized": false
   }
 }
