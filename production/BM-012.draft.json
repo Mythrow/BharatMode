@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-012",
   "ideaId": "ID-028",
-  "status": "script_v3_approved_visual_review_v4_pending_owner_approval",
+  "status": "script_v3_approved_visual_review_v5_pending_owner_approval",
   "storyTreatment": {
     "approved": true,
     "approvedOn": "2026-12-02",
@@ -27,9 +27,10 @@
     "pending": [
       "Full-text methodology, exact study scale and safety not independently verified; avoid unsupported claims",
       "Narration/audio alignment, final video and thumbnail review, rights/device/CI and release gates",
-      "Owner review of reconstructed visual preview V4; device and audio QA pending",
+      "Owner review of V5 preview; device and audio QA pending",
       "Six new episode widget candidates await standalone qualification/catalog promotion",
-      "V3 interrupted; exact source/export unavailable, V4 replacement reviewed separately; no inferred owner approval."
+      "V3 interrupted; exact source/export unavailable, V4 replacement reviewed separately; no inferred owner approval.",
+      "V5 full exported QA and source integration still outstanding; no approval inferred from filename correction."
     ]
   },
   "publication": {
@@ -282,38 +283,113 @@
       "requestedChange": "Owner approved six-scene constructive process animation and requested detailed actual video.",
       "evidence": "Only sampled stills survived. No completed MP4 or recoverable exact V3 source found in current workspace or Library. Do not claim V3 verification, or convert its stills into a video.",
       "replacement": "V4"
+    },
+    {
+      "productionCode": "BM-012",
+      "ideaId": "ID-028",
+      "revision": "V4",
+      "scriptRevision": "V3",
+      "approved": false,
+      "baseline": "production/source/BM-012/storyboard-v2.json",
+      "baselineSourceSHA256": "3d33d502850bfcce6d1efadbc524fcaa219d0f116f2e24db2d267243c031d95d",
+      "sourcePath": "production/source/BM-012/review-v4",
+      "changeScope": "Reconstruct process-led scene art from verified V2 editable source after interrupted V3; retain approved narration, caption timing estimates, fonts, brand, backgrounds and progress colors. Scene 2 contact corrected during render; V4 is not exact lost V3. Native cropped 1x SVG hero viewport instead of V2 full-frame 2x, disclosed. No prior rendered media used as source.",
+      "assets": [
+        {
+          "role": "visual_preview",
+          "filename": "BM-012-iit-guwahati-black-soldier-fly-food-waste-review-v4.mp4",
+          "fileId": "file_00000000e6f0821187650b1febd5c9e4",
+          "libraryFileId": "libfile_1a349954f598819183bc9e671b53158b",
+          "bytes": 27941692,
+          "sha256": "1babef1eddb0d5eabec0307ac9b825cdd5b050879ffd5b9dd06c2668dac2222d",
+          "libraryPath": "/BharatMode/BM-012/BM-012-iit-guwahati-black-soldier-fly-food-waste-review-v4.mp4",
+          "recoveryVerified": true
+        },
+        {
+          "role": "editable_source_and_qa",
+          "filename": "BM-012-review-v4-editable-source.zip",
+          "fileId": "file_000000008c9c81fa83722bcc91eb6ac6",
+          "libraryFileId": "libfile_f9a6fd2dea748191b349e9d836972708",
+          "bytes": 2228439,
+          "sha256": "4420b7a02de89742c6cb2f7fe14b23c468bb6df8739f9df048d19d0d8558e6a6",
+          "libraryPath": "/BharatMode/BM-012/BM-012-review-v4-editable-source.zip",
+          "recoveryVerified": true
+        }
+      ],
+      "render": {
+        "width": 1080,
+        "height": 1920,
+        "fps": 60,
+        "frames": 3000,
+        "seconds": 50,
+        "sceneFrames": [
+          450,
+          480,
+          432,
+          504,
+          504,
+          630
+        ],
+        "codec": "H.264",
+        "audio": false,
+        "provisionalCaptions": true
+      },
+      "qa": {
+        "allFramesDecoded": true,
+        "consecutivePTS": true,
+        "sourceGeometryStates": 3000,
+        "decodedSamples": 125,
+        "sceneSheetsInspected": 6,
+        "interiorProgressColorChecks": 814,
+        "maxLossyRGBError": 5,
+        "nonidenticalWithinSceneHeroROIPairs": 2994,
+        "identicalWithinSceneHeroROIPairs": 0,
+        "sourceAndVideoRecoveryVerified": true,
+        "exactFontHashesVerified": true,
+        "qaSHA256": "2c28d8d96d48e2a0c312ddee56e15176000a89a084ddcf5085e09ba8da52c517",
+        "scope": "Full technical decode, source geometry, ROI motion checks and chronological sampled decoded contact sheets of all six scenes. ROI includes background; not full real-time human playback."
+      },
+      "limitations": [
+        "Silent visual preview, estimated captions; no measured audio/alignment, soundtrack, final end hold, device testing, full CI or owner approval.",
+        "V3 editable source/export lost; V4 reconstructed from V2. Exact V3 parity cannot be verified.",
+        "Conceptual process and generalized facilities; no commercially verified implementation. Standalone widget qualification pending."
+      ],
+      "status": "superseded_by_delivered_v5"
     }
   ],
   "visualReview": {
     "productionCode": "BM-012",
     "ideaId": "ID-028",
-    "revision": "V4",
+    "revision": "V5",
     "scriptRevision": "V3",
     "approved": false,
-    "baseline": "production/source/BM-012/storyboard-v2.json",
-    "baselineSourceSHA256": "3d33d502850bfcce6d1efadbc524fcaa219d0f116f2e24db2d267243c031d95d",
-    "sourcePath": "production/source/BM-012/review-v4",
-    "changeScope": "Reconstruct process-led scene art from verified V2 editable source after interrupted V3; retain approved narration, caption timing estimates, fonts, brand, backgrounds and progress colors. Scene 2 contact corrected during render; V4 is not exact lost V3. Native cropped 1x SVG hero viewport instead of V2 full-frame 2x, disclosed. No prior rendered media used as source.",
+    "baseline": "production/source/BM-012/review-v4.json",
+    "deliverableSlug": "food-waste-recycling",
+    "changeScope": "Owner requested extended substrate in scene 2, ingredient labels in scenes 4 and 5, full nitrogen/phosphorus/potassium labels. V5 previously delivered in chat; not newly rendered on naming correction. User now requests shortened filenames; copy only, no change in encoded bytes.",
     "assets": [
       {
         "role": "visual_preview",
-        "filename": "BM-012-iit-guwahati-black-soldier-fly-food-waste-review-v4.mp4",
-        "fileId": "file_00000000e6f0821187650b1febd5c9e4",
-        "libraryFileId": "libfile_1a349954f598819183bc9e671b53158b",
-        "bytes": 27941692,
-        "sha256": "1babef1eddb0d5eabec0307ac9b825cdd5b050879ffd5b9dd06c2668dac2222d",
-        "libraryPath": "/BharatMode/BM-012/BM-012-iit-guwahati-black-soldier-fly-food-waste-review-v4.mp4",
-        "recoveryVerified": true
+        "filename": "BM-012-food-waste-recycling-review-v5.mp4",
+        "originalFilename": "BM-012-iit-guwahati-black-soldier-fly-food-waste-review-v5.mp4",
+        "originalFileId": "file_00000000895881fab6c336dab1af5941",
+        "fileId": "file_00000000a8a481fa9cee432086ad409d",
+        "libraryFileId": "libfile_d7bb8bfe88688191898c7a0c65681022",
+        "libraryPath": "/BharatMode/BM-012/BM-012-food-waste-recycling-review-v5.mp4",
+        "bytes": 28007445,
+        "sha256": "2ee03243cec21414d25e56be9c70c6e1615677e96d5fc5eafea1ad2fcc16e317",
+        "localOriginalAndAliasByteIdentical": true,
+        "recoveryVerified": false
       },
       {
-        "role": "editable_source_and_qa",
-        "filename": "BM-012-review-v4-editable-source.zip",
-        "fileId": "file_000000008c9c81fa83722bcc91eb6ac6",
-        "libraryFileId": "libfile_f9a6fd2dea748191b349e9d836972708",
-        "bytes": 2228439,
-        "sha256": "4420b7a02de89742c6cb2f7fe14b23c468bb6df8739f9df048d19d0d8558e6a6",
-        "libraryPath": "/BharatMode/BM-012/BM-012-review-v4-editable-source.zip",
-        "recoveryVerified": true
+        "role": "editable_source_archive_as_delivered",
+        "filename": "BM-012-review-v5-editable-source.zip",
+        "originalFileId": "file_00000000b7708211a86c991e91555f76",
+        "fileId": "file_0000000043ac82119b692ba6b776ffc9",
+        "libraryFileId": "libfile_1c4052c2d21881918d0851ba4b47622f",
+        "libraryPath": "/BharatMode/BM-012/BM-012-review-v5-editable-source.zip",
+        "bytes": 29296514,
+        "sha256": "55f6de6e5682ff8bb29e712204ca0109c46593fed1048455ea90ae0bdceba3ba",
+        "recoveryVerified": false
       }
     ],
     "render": {
@@ -322,37 +398,17 @@
       "fps": 60,
       "frames": 3000,
       "seconds": 50,
-      "sceneFrames": [
-        450,
-        480,
-        432,
-        504,
-        504,
-        630
-      ],
-      "codec": "H.264",
       "audio": false,
       "provisionalCaptions": true
     },
     "qa": {
-      "allFramesDecoded": true,
-      "consecutivePTS": true,
-      "sourceGeometryStates": 3000,
-      "decodedSamples": 125,
-      "sceneSheetsInspected": 6,
-      "interiorProgressColorChecks": 814,
-      "maxLossyRGBError": 5,
-      "nonidenticalWithinSceneHeroROIPairs": 2994,
-      "identicalWithinSceneHeroROIPairs": 0,
-      "sourceAndVideoRecoveryVerified": true,
-      "exactFontHashesVerified": true,
-      "qaSHA256": "2c28d8d96d48e2a0c312ddee56e15176000a89a084ddcf5085e09ba8da52c517",
-      "scope": "Full technical decode, source geometry, ROI motion checks and chronological sampled decoded contact sheets of all six scenes. ROI includes background; not full real-time human playback."
+      "scope": "V5 prior turn source geometry checked all 3000 states; ffprobe reported 3000 frames, 50s, 60fps, 1080x1920; representative frames extracted and visual checks performed. Full V5 decode, all-scene intermediate review, exact revision parity, phone/rights and CI not certified. Archive includes inherited V4 QA/README and encoded segments; inherited QA is not V5 certification. V5 source archive preserved as delivered; Git source integration and clean revision-specific QA outstanding. Current turn verified original and shorter MP4 byte equality via cmp and SHA256; uploaded copies not yet independently materialized."
     },
     "limitations": [
-      "Silent visual preview, estimated captions; no measured audio/alignment, soundtrack, final end hold, device testing, full CI or owner approval.",
-      "V3 editable source/export lost; V4 reconstructed from V2. Exact V3 parity cannot be verified.",
-      "Conceptual process and generalized facilities; no commercially verified implementation. Standalone widget qualification pending."
+      "Scene 2 substrate widened but retained visible side edges in prior sampled frame; true edge-to-edge correction remains unverified.",
+      "Scene 5 ingredient labels use immediate reveal and offset anchors rather than approved typewriter; review/correct before next visual acceptance.",
+      "No visual approval inferred from naming feedback. No audio generation, thumbnail, publishing, schedule or final render inferred."
     ]
-  }
+  },
+  "deliverableSlug": "food-waste-recycling"
 }

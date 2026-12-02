@@ -26,7 +26,7 @@ AI image generation is prohibited unless explicitly authorized for this particul
 
 ## Canonical deliverable naming
 
-Use selected three-digit production code `BM-###` and stable lowercase kebab-case slug, distinct from permanent idea ID `ID-###`. Existing legacy filenames are immutable.
+Use selected three-digit production code `BM-###` and stable lowercase kebab-case **short topic slug**, distinct from permanent idea ID `ID-###` and the registry's editorial/story slug. Owner requested shorter deliverable names on 2 December 2026: choose only the most important topic terms, normally 2–4 words and preferably no more than 30 characters, rather than copying the full YouTube title. Omit redundant institution names, qualifiers, dates or event wording unless needed for recognition; use the same chosen short topic slug throughout that episode's subsequent review, final video and thumbnail names. Record it as `deliverableSlug` in the episode draft/release metadata; preserve exact historical names and hashes. Do not retroactively rename or modify published files. For an already delivered unpublished preview, a shorter-named byte-identical copy is permitted; retain the original and its revision identity. Keep narration and other specialized handoff naming contracts intact. Example: `BM-012-food-waste-recycling-review-v5.mp4`, `BM-012-food-waste-recycling.mp4`, `BM-012-food-waste-recycling-thumbnail.png`. The editorial title, permanent idea ID and registry identity remain unchanged.
 
 - Final video: `BM-###-<slug>.mp4`; thumbnail: `BM-###-<slug>-thumbnail.png`.
 - Review only: `BM-###-<slug>-review-vN.mp4`; optional description, sources and publish HTML use the same stem.
