@@ -1,0 +1,22 @@
+{
+  "nativeDimensions": [
+    1080,
+    1920
+  ],
+  "baselineSha256": "23e2716d6ba6886a827239699a51fb2c29cad17b47dca3d2a1fd4365b36fc90d",
+  "outputSha256": "d9d67921f1d237c1d88f641089ddb2be7657fc7da53aeb6576fb7eb45acb1920",
+  "changedPixels": 78302,
+  "changedPixelsOutsideAuthorizedBounds": 0,
+  "heroToMetricPx": 153,
+  "metricToLabelPx": 115,
+  "bottomContentSlackPx": 5,
+  "contentBottom": 1616,
+  "lastTextBottom": 1611,
+  "spatialValidatorPassed": true,
+  "nativeReview": true,
+  "mobile360x640Review": true,
+  "canonicalAndReviewHashesMatched": true,
+  "privateRecoveryHashesMatched": true,
+  "approvedVideoUnchanged": true,
+  "notes": "Exact delivered V3 script and archive retained. Archive inherits V2 README/mobile/regression files and V3 source report uses stale V2 context label; not evidence of V3 failure or independent CI. Current V3 pixel/geometry and mobile review evidence recorded here. Actual device/YouTube crop pending. Qualifier retained in narration and description."
+}

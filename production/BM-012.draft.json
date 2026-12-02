@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-012",
   "ideaId": "ID-028",
-  "status": "narrated_v1_owner_approved_thumbnail_v2_pending",
+  "status": "media_owner_approved_publishing_package_prepared_pending_release_authorization_and_QA",
   "storyTreatment": {
     "approved": true,
     "approvedOn": "2026-12-02",
@@ -28,7 +28,7 @@
       "Full-text methodology, exact study scale and safety not independently verified; avoid unsupported claims",
       "Six new episode widget candidates await standalone qualification/catalog promotion",
       "V3 interrupted; exact source/export unavailable, V4 replacement reviewed separately; no inferred owner approval.",
-      "Owner thumbnail V2 review; final canonical file copies and publishing package; independent audible/device/rights and full repository CI pending. No upload or publication approval inferred."
+      "Media approved; full production manifest, independent listening/device/Shorts crop, exact rights/paid tier and full repository CI pending; separate release authorization and actual upload/publication report required. Narrated V1 predates new executable spatial gate; not retrospectively certified by it."
     ]
   },
   "publication": {
@@ -664,34 +664,83 @@
         }
       ],
       "reason": "Owner rejected crowded lower text and excess usable space. Regression validator blocks hero-to-result compressed band. Retain historical revision."
+    },
+    {
+      "revision": "V2",
+      "approved": false,
+      "status": "superseded_by_v3",
+      "baseline": "V1",
+      "changeScope": "Move hero up 40px; reposition statistic and two supporting lines down, maintaining fonts, sizes, palette, header, artwork, all wording and background. Approved narrated video byte-identical.",
+      "sourcePath": "production/source/BM-012/thumbnail-v2",
+      "assets": [
+        {
+          "role": "thumbnail",
+          "filename": "BM-012-food-waste-recycling-thumbnail-v2.png",
+          "fileId": "file_000000004cf48208b48d647806b706c8",
+          "libraryFileId": "libfile_031306c873a4819189a31fa8c58c0528",
+          "bytes": 186547,
+          "sha256": "23e2716d6ba6886a827239699a51fb2c29cad17b47dca3d2a1fd4365b36fc90d",
+          "libraryPath": "/BharatMode/BM-012/BM-012-food-waste-recycling-thumbnail-v2.png",
+          "recoveryVerified": true
+        },
+        {
+          "role": "editable_source_and_qa",
+          "filename": "BM-012-thumbnail-v2-source.zip",
+          "fileId": "file_00000000bc408208afc63ca5f27dc0b0",
+          "libraryFileId": "libfile_75eb7c35bff081918631b78003bb0683",
+          "bytes": 125537,
+          "sha256": "852c86adfbc748b9abed99532a2f6526fe003b913daaa9e12f1c19fbb9a0932f",
+          "libraryPath": "/BharatMode/BM-012/BM-012-thumbnail-v2-source.zip",
+          "recoveryVerified": true
+        }
+      ],
+      "qa": {
+        "nativeDimensions": [
+          1080,
+          1920
+        ],
+        "validatorTests": 8,
+        "v1Rejected": true,
+        "v2Passed": true,
+        "heroToMetricPx": 101,
+        "metricToLabelPx": 73,
+        "labelToQualifierPx": 54,
+        "bottomContentSlackPx": 7,
+        "changedPixels": 292661,
+        "changedPixelsOutsideAuthorizedBounds": 0,
+        "nativeAnd360x640Review": true,
+        "approvedVideoUnchanged": true,
+        "limits": "Actual platform crop/device and full repository CI pending. Shared validator implemented and used in actual V2 cover source; video test is a synthetic settled-state fixture, every future video renderer must emit actual measured bounds and pass before delivery. Archive holds complete editable dependencies; Git thumbnail directory holds the cover implementation and QA, use exact private source archive for execution."
+      }
     }
   ],
   "thumbnail": {
-    "revision": "V2",
-    "approved": false,
-    "status": "pending_owner_thumbnail_review",
-    "baseline": "V1",
-    "changeScope": "Move hero up 40px; reposition statistic and two supporting lines down, maintaining fonts, sizes, palette, header, artwork, all wording and background. Approved narrated video byte-identical.",
-    "sourcePath": "production/source/BM-012/thumbnail-v2",
+    "revision": "V3",
+    "approved": true,
+    "approvedOn": "2026-12-03",
+    "approvalEvidence": "Owner: yes this is approved (thumbnail V3, after removing Vegetable-only trial and lowering both remaining result lines).",
+    "baseline": "V2",
+    "changeScope": "Remove Vegetable-only trial; lower 94.1% by 52px and Waste reduction by 94px; all other pixels unchanged.",
+    "sourcePath": "production/source/BM-012/thumbnail-v3",
     "assets": [
       {
-        "role": "thumbnail",
-        "filename": "BM-012-food-waste-recycling-thumbnail-v2.png",
-        "fileId": "file_000000004cf48208b48d647806b706c8",
-        "libraryFileId": "libfile_031306c873a4819189a31fa8c58c0528",
-        "bytes": 186547,
-        "sha256": "23e2716d6ba6886a827239699a51fb2c29cad17b47dca3d2a1fd4365b36fc90d",
-        "libraryPath": "/BharatMode/BM-012/BM-012-food-waste-recycling-thumbnail-v2.png",
+        "role": "approved_thumbnail_review",
+        "filename": "BM-012-food-waste-recycling-thumbnail-v3.png",
+        "fileId": "file_0000000055a08208b960c97786c1f8f1",
+        "libraryFileId": "libfile_79269ba671e081918cb3be9c6ee9571f",
+        "bytes": 180044,
+        "sha256": "d9d67921f1d237c1d88f641089ddb2be7657fc7da53aeb6576fb7eb45acb1920",
+        "libraryPath": "/BharatMode/BM-012/BM-012-food-waste-recycling-thumbnail-v3.png",
         "recoveryVerified": true
       },
       {
-        "role": "editable_source_and_qa",
-        "filename": "BM-012-thumbnail-v2-source.zip",
-        "fileId": "file_00000000bc408208afc63ca5f27dc0b0",
-        "libraryFileId": "libfile_75eb7c35bff081918631b78003bb0683",
-        "bytes": 125537,
-        "sha256": "852c86adfbc748b9abed99532a2f6526fe003b913daaa9e12f1c19fbb9a0932f",
-        "libraryPath": "/BharatMode/BM-012/BM-012-thumbnail-v2-source.zip",
+        "role": "editable_source_archive_as_delivered",
+        "filename": "BM-012-thumbnail-v3-source.zip",
+        "fileId": "file_00000000e71c8208bdc94b8ffe64edc3",
+        "libraryFileId": "libfile_b758024e7ae48191842f5426319a104c",
+        "bytes": 181918,
+        "sha256": "b43b94b754f3b2fd49542b99f01d82fc2eff6320183922c9a06be3220242d9c2",
+        "libraryPath": "/BharatMode/BM-012/BM-012-thumbnail-v3-source.zip",
         "recoveryVerified": true
       }
     ],
@@ -700,18 +749,45 @@
         1080,
         1920
       ],
-      "validatorTests": 8,
-      "v1Rejected": true,
-      "v2Passed": true,
-      "heroToMetricPx": 101,
-      "metricToLabelPx": 73,
-      "labelToQualifierPx": 54,
-      "bottomContentSlackPx": 7,
-      "changedPixels": 292661,
+      "baselineSha256": "23e2716d6ba6886a827239699a51fb2c29cad17b47dca3d2a1fd4365b36fc90d",
+      "outputSha256": "d9d67921f1d237c1d88f641089ddb2be7657fc7da53aeb6576fb7eb45acb1920",
+      "changedPixels": 78302,
       "changedPixelsOutsideAuthorizedBounds": 0,
-      "nativeAnd360x640Review": true,
+      "heroToMetricPx": 153,
+      "metricToLabelPx": 115,
+      "bottomContentSlackPx": 5,
+      "contentBottom": 1616,
+      "lastTextBottom": 1611,
+      "spatialValidatorPassed": true,
+      "nativeReview": true,
+      "mobile360x640Review": true,
+      "canonicalAndReviewHashesMatched": true,
+      "privateRecoveryHashesMatched": true,
       "approvedVideoUnchanged": true,
-      "limits": "Actual platform crop/device and full repository CI pending. Shared validator implemented and used in actual V2 cover source; video test is a synthetic settled-state fixture, every future video renderer must emit actual measured bounds and pass before delivery. Archive holds complete editable dependencies; Git thumbnail directory holds the cover implementation and QA, use exact private source archive for execution."
+      "notes": "Exact delivered V3 script and archive retained. Archive inherits V2 README/mobile/regression files and V3 source report uses stale V2 context label; not evidence of V3 failure or independent CI. Current V3 pixel/geometry and mobile review evidence recorded here. Actual device/YouTube crop pending. Qualifier retained in narration and description."
     }
+  },
+  "canonicalDeliverables": {
+    "video": {
+      "role": "canonical_approved_video",
+      "filename": "BM-012-food-waste-recycling.mp4",
+      "fileId": "file_00000000aec48208bd7a5cf8a4c58e89",
+      "libraryFileId": "libfile_1e49473fe4c88191a6245d3e59ce42c2",
+      "bytes": 31452464,
+      "sha256": "35755e3a14652fa299ff3894ab80accca7bc4465a2bf1fa90023befcbacd9e91",
+      "libraryPath": "/BharatMode/BM-012/BM-012-food-waste-recycling.mp4",
+      "recoveryVerified": true
+    },
+    "thumbnail": {
+      "role": "canonical_approved_thumbnail",
+      "filename": "BM-012-food-waste-recycling-thumbnail.png",
+      "fileId": "file_000000004118820890bba7cf22874d3d",
+      "libraryFileId": "libfile_84c01c398ac4819180da2a496ba406b9",
+      "bytes": 180044,
+      "sha256": "d9d67921f1d237c1d88f641089ddb2be7657fc7da53aeb6576fb7eb45acb1920",
+      "libraryPath": "/BharatMode/BM-012/BM-012-food-waste-recycling-thumbnail.png",
+      "recoveryVerified": true
+    },
+    "byteIdenticalToApproved": true
   }
 }
