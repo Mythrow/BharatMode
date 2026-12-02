@@ -43,6 +43,7 @@
     "registry": "content/registry.json",
     "handoff": "docs/PROJECT_STATUS.md",
     "thumbnailPolicy": "src/thumbnail-policy.js",
-    "widgetCatalog": "src/widgets/catalog.json"
+    "widgetCatalog": "src/widgets/catalog.json",
+    "progressStyle": "src/progress-style.js"
   }
 }

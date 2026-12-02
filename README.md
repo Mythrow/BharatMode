@@ -19,7 +19,7 @@ Read [AGENTS.md](AGENTS.md), then [current handoff](docs/PROJECT_STATUS.md) and 
 
 ## Machine-readable sources of truth
 
-Visuals: [palette](src/brand.js), [font roles](src/visual-roles.js), [caption style](src/caption-style.js), [caption layout](src/caption-layout.js), [frame geometry](src/approved-layout.js). Export tokens via `npm run --silent visual:tokens`. Audio: [voice](config/voice.json), [reference](config/narrator-reference.json), [music](config/music.json). Release stages: [registry](content/registry.json), generated [content log](content/CONTENT_LOG.md), per-release JSON in [publishing/](publishing/). Do not copy numeric settings into competing documents; change canonical values and their tests together.
+Visuals: [palette](src/brand.js), [font roles](src/visual-roles.js), [caption style](src/caption-style.js), [caption layout](src/caption-layout.js), [frame geometry](src/approved-layout.js), [chapter progress colors](src/progress-style.js). Export tokens via `npm run --silent visual:tokens`. Audio: [voice](config/voice.json), [reference](config/narrator-reference.json), [music](config/music.json). Release stages: [registry](content/registry.json), generated [content log](content/CONTENT_LOG.md), per-release JSON in [publishing/](publishing/). Do not copy numeric settings into competing documents; change canonical values and their tests together.
 
 ## Maintenance
 

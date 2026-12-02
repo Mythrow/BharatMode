@@ -5,6 +5,8 @@
  */
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
+import {execFileSync} from 'node:child_process';
+import {PROGRESS_COLORS,progressColors} from '../src/progress-style.js';
 import {
   SHORTS_WIDTH, SHORTS_HEIGHT, SHORTS_FPS,
   APPROVED_PROGRESS_GUTTER, APPROVED_CONTENT_OFFSET_Y, APPROVED_PROGRESS_BOTTOM, APPROVED_PROGRESS_HEIGHT, approvedProgressBounds,
@@ -19,6 +21,15 @@ for (const theme of THEME_NAMES) {
   assert.equal(captionSurfaceStyle(theme).boxShadow,'none');
   assert.equal(captionSurfaceStyle(theme).backdropFilter,'none');
 }
+const expectedProgress={midnight:{fill:'#E8752E',track:'#3B464F'},ivory:{fill:'#E8752E',track:'#D9D4CF'},saffron:{fill:'#FFF7EB',track:'rgba(11,16,24,0.24)'}};
+assert.deepEqual(PROGRESS_COLORS,expectedProgress);
+for(const theme of THEME_NAMES)assert.deepEqual(progressColors(theme),expectedProgress[theme]);
+assert.throws(()=>progressColors('unknown'));
+const exported=JSON.parse(execFileSync(process.execPath,['scripts/export-visual-standard.mjs'],{encoding:'utf8'}));
+assert.deepEqual(exported.progress.colors,expectedProgress);
+const motion=readFileSync('src/motion-system.jsx','utf8');
+assert.match(motion,/const \{fill:activeColor,track\}=progressColors\(themeName\)/);
+assert.doesNotMatch(motion,/#3B464F|#D9D4CF|rgba\(11,16,24,0\.24\)/);
 assert.equal(CAPTION_RADIUS,24);
 assert.equal(CAPTION_FONT_WEIGHT,600);
 assert.equal(CAPTION_INK,BRAND.ivory);

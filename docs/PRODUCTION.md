@@ -59,6 +59,10 @@ Strengthens the existing reference-based visual, constructive motion, camera iso
 
 Record a per-scene sequence and direction plan, camera intent, relevant reference evidence, actual decoded intermediate and settled review states and any justified exceptions. Correct defects before delivery; numerical geometry/continuity checks alone do not certify factual motion.
 
+### Mandatory progress color QA (owner approved 2 December 2026)
+
+Follow the [shared progress color standard](APPROVED_SHORTS_TEMPLATE.md#fixed-chrome-and-captions). Consume exported `progress.colors` without per-renderer color overrides; fail on missing/unknown theme. Run all-three-theme empty/partial/complete raster checks through the actual drawing implementation, including translucent saffron track composition, and verify representative exported frames and theme boundaries for exact interior fill/track colors. A token comparison alone is not rendered-color validation. Preserve progress geometry, captions and unrelated artwork. Store test evidence and token hashes; a color mismatch blocks delivery.
+
 ### Mandatory spatial composition QA (owner approved 2 December 2026)
 
 Applies to every source-rendered storyboard, video scene, silent/narrated preview, revision, final export and thumbnail. Passing collision, clipping or safe-margin checks alone is not sufficient.

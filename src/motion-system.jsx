@@ -9,6 +9,7 @@ import {Easing,interpolate,spring,useCurrentFrame} from 'remotion';
 import {BRAND as B} from './brand.js';
 import {BODY_FONT} from './fonts.js';
 import {APPROVED_PROGRESS_GUTTER} from './approved-layout.js';
+import {progressColors} from './progress-style.js';
 
 const clamp={extrapolateLeft:'clamp',extrapolateRight:'clamp'};
 const ease=Easing.bezier(0.2,0.8,0.2,1);
@@ -49,9 +50,7 @@ export const ChapterProgress=({
 })=>{
   const frame=useCurrentFrame();
   const time=timeSec==null?frame/30:timeSec;
-  const onSaffron=themeName==='saffron';
-  const activeColor=onSaffron?B.ivory:B.primary;
-  const track=themeName==='midnight'?'#3B464F':onSaffron?'rgba(11,16,24,0.24)':'#D9D4CF';
+  const {fill:activeColor,track}=progressColors(themeName);
   if (!chapters.length) return null;
   return <div aria-label="Story chapter progress" style={{
     position:'absolute',left,right,bottom,height,
