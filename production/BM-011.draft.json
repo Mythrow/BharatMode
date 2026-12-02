@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-011",
   "ideaId": "ID-025",
-  "status": "script_v1_owner_approved_storyboard_v5_pending_review",
+  "status": "script_v1_owner_approved_storyboard_v6_pending_review",
   "storyTreatment": {
     "approved": true,
     "approvedOn": "2026-12-02",
@@ -23,7 +23,7 @@
   },
   "qa": {
     "pending": [
-      "Owner review of complete silent preview V5; font parity and remaining reference/rights checks",
+      "Owner review of complete silent preview V6; font parity and remaining reference/rights checks",
       "Approved narrator, independent listening, pronunciation and real acoustic alignment",
       "Video, thumbnail, rights, phone/platform, final manifest and CI checks",
       "Explicit owner publication approval"
@@ -35,33 +35,33 @@
     "scheduled": false
   },
   "storyboard": {
-    "path": "production/source/BM-011/storyboard-v5.json",
-    "revision": "V5",
+    "path": "production/source/BM-011/storyboard-v6.json",
+    "revision": "V6",
     "approved": false,
     "assets": [
       {
         "role": "silent_preview",
-        "path": "/BharatMode/BM-011/BM-011-silent-preview-V5.mp4",
-        "fileId": "file_0000000096b08210bc678fe099115b22",
-        "libraryFileId": "libfile_f995aec8e404819183f6af452787acc5",
-        "bytes": 27101158,
-        "sha256": "b1cf3564393b3f0e7502f909ef1ae32c347026f1abb1aa07d9d0335dd67e6569"
+        "path": "/BharatMode/BM-011/BM-011-silent-preview-V6.mp4",
+        "fileId": "file_00000000f53c8210b6b5abdbfc34ca13",
+        "libraryFileId": "libfile_917e1b6d756c8191a338145aecb02e10",
+        "bytes": 31616302,
+        "sha256": "ae56e82273f365c4ce55aa6b24538ce69c6f16dbebcb896a7df98701468f007d"
       },
       {
         "role": "editable_source_and_qa",
-        "path": "/BharatMode/BM-011/BM-011-V5-editable-source.zip",
-        "fileId": "file_00000000370482108e6bb702ccd627da",
-        "libraryFileId": "libfile_649de94a05108191b231c6d2d0d19ca3",
-        "bytes": 2853035,
-        "sha256": "3f64e299265b719bf36d9fc4c2eb2d954fe440fc4349cf57c0207e7a2103335f"
+        "path": "/BharatMode/BM-011/BM-011-V6-editable-source.zip",
+        "fileId": "file_0000000030348210bda78e9a7766e506",
+        "libraryFileId": "libfile_acd959ad3bf08191931786f70782be3d",
+        "bytes": 4186359,
+        "sha256": "038b836ed0cb7776320b102f79bc28eec272ca9a24985a4c5841414e7b7679ba"
       },
       {
         "role": "five_second_checkpoints",
-        "path": "/BharatMode/BM-011/BM-011-every-5-seconds-V5.jpg",
-        "fileId": "file_000000009eb082109a321db0540251b3",
-        "libraryFileId": "libfile_3740efd872208191a65592eae41fd632",
-        "bytes": 300018,
-        "sha256": "bd875adaf6735959618b92a9c463c5cf3b40daeb08c574e0e054b58919587b30"
+        "path": "/BharatMode/BM-011/BM-011-every-5-seconds-V6.jpg",
+        "fileId": "file_000000000d2082108e6786956f305b60",
+        "libraryFileId": "libfile_712cc06c8450819186295963f830cf8f",
+        "bytes": 301032,
+        "sha256": "b701b4dca68934ef769db05b151548c964147b6188c7fcf4d0df2f62c790c5df"
       }
     ],
     "plannedDurationSeconds": 53
@@ -207,6 +207,38 @@
           "libraryFileId": "libfile_e64e7cb457608191ad3700dfc3d9420d",
           "bytes": 16567077,
           "sha256": "07c01d29147f46643ea46929709ad7cdcddb8d239b923566c229d9992405978d"
+        }
+      ],
+      "plannedDurationSeconds": 53
+    },
+    {
+      "path": "production/source/BM-011/storyboard-v5.json",
+      "revision": "V5",
+      "approved": false,
+      "assets": [
+        {
+          "role": "silent_preview",
+          "path": "/BharatMode/BM-011/BM-011-silent-preview-V5.mp4",
+          "fileId": "file_0000000096b08210bc678fe099115b22",
+          "libraryFileId": "libfile_f995aec8e404819183f6af452787acc5",
+          "bytes": 27101158,
+          "sha256": "b1cf3564393b3f0e7502f909ef1ae32c347026f1abb1aa07d9d0335dd67e6569"
+        },
+        {
+          "role": "editable_source_and_qa",
+          "path": "/BharatMode/BM-011/BM-011-V5-editable-source.zip",
+          "fileId": "file_00000000370482108e6bb702ccd627da",
+          "libraryFileId": "libfile_649de94a05108191b231c6d2d0d19ca3",
+          "bytes": 2853035,
+          "sha256": "3f64e299265b719bf36d9fc4c2eb2d954fe440fc4349cf57c0207e7a2103335f"
+        },
+        {
+          "role": "five_second_checkpoints",
+          "path": "/BharatMode/BM-011/BM-011-every-5-seconds-V5.jpg",
+          "fileId": "file_000000009eb082109a321db0540251b3",
+          "libraryFileId": "libfile_3740efd872208191a65592eae41fd632",
+          "bytes": 300018,
+          "sha256": "bd875adaf6735959618b92a9c463c5cf3b40daeb08c574e0e054b58919587b30"
         }
       ],
       "plannedDurationSeconds": 53

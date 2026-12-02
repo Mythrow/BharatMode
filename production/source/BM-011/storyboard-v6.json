@@ -1,0 +1,129 @@
+{
+  "productionCode": "BM-011",
+  "ideaId": "ID-025",
+  "revision": "V6",
+  "date": "2026-12-02",
+  "approved": false,
+  "status": "source_rendered_storyboard_v6_pending_owner_review",
+  "scriptRevision": "V1",
+  "scriptPath": "production/source/BM-011/script-v1.json",
+  "sourceBaseCommit": "b2b62fbd70e9315cfa8470a2c2c59ba6a4a99079",
+  "scriptExact": true,
+  "estimatedTimeline": {
+    "seconds": 53,
+    "fps": 60,
+    "frames": 3180,
+    "speechSeconds": 51,
+    "finalIntentionalSilentHoldSeconds": 1,
+    "alignment": "estimated_only",
+    "audioGenerated": false
+  },
+  "sourceMethod": "Verified V5 editable source; native source-rendered full 1080x1920/60fps silent video. Only hero artwork in scenes 2, 3 and 6 changed; all original text, background, caption, script and timeline states retained. No previous export used as a visual input.",
+  "scenes": [
+    {
+      "scene": 1,
+      "subject": "Concept stainless-steel rocket in service gantry",
+      "reference": "https://www.astrobase.in/technology",
+      "motion": "Travelling gantry and inspection light, hero visible at frame zero",
+      "fact": "$75M Series A, around INR 700 crore"
+    },
+    {
+      "scene": 2,
+      "subject": "Conceptual reuse cycle",
+      "reference": "https://www.astrobase.in/technology",
+      "motion": "Rightward diagonal launch, separation, upper stage travels off the right edge at full opacity, lower stage curves down and remains on pad.",
+      "fact": "Potential launch cost reductions"
+    },
+    {
+      "scene": 3,
+      "subject": "Generalized exterior of Everest engine",
+      "reference": "https://www.astrobase.in/news/indias-first-full-flow-staged-combustion-engine",
+      "additionalReference": "https://www.fortuneindia.com/startups-news/how-a-bengaluru-startup-is-taking-a-leaf-out-of-the-quick-commerce-playbook-to-launch-rockets-on-demand/155337",
+      "motion": "Generalized exterior engine component groups assemble sequentially onto seated base; no scan line.",
+      "fact": "Assembly, testing underway, integrated firing pending"
+    },
+    {
+      "scene": 4,
+      "subject": "Two symbolic payload satellites",
+      "reference": "https://www.astrobase.in/technology",
+      "motion": "Detailed symbolic satellite icons and proportional bars",
+      "fact": "8t expendable / 3t reusable design targets"
+    },
+    {
+      "scene": 5,
+      "subject": "Representative fabrication hall",
+      "reference": "https://www.astrobase.in/news/astrobase-space-technologies-prepares-for-its-next-phase-of-growth-advancing-india-s-reusable",
+      "motion": "Moving original factory crane/conveyor on coherent slab",
+      "fact": "Bengaluru expansion, 40 engines/year planned, testing in Andhra Pradesh"
+    },
+    {
+      "scene": 6,
+      "subject": "Conceptual orbit",
+      "reference": "https://www.astrobase.in/news/astrobase-space-technologies-prepares-for-its-next-phase-of-growth-advancing-india-s-reusable",
+      "motion": "Geographic land contours rotate continuously while satellites move along neutral layered orbits.",
+      "fact": "Early 2029 launch target; flight/reuse still ahead"
+    }
+  ],
+  "qa": {
+    "geometryStates": 3180,
+    "textPlacements": 19797,
+    "allTimelineStatesCompared": 3180,
+    "identicalAllBackgroundAndTextStates": 3180,
+    "unchangedSceneArtworkStates": 1488,
+    "changedSceneArtworkStates": 1692,
+    "upperStageFullOpacityStates": 96,
+    "landedBoosterOnlyStates": 99,
+    "geographicRotationVerified": true,
+    "artLabelSampleStates": 114,
+    "artLabelOverlapSamples": 0,
+    "framesDecoded": 3180,
+    "consecutivePts": true,
+    "decodedSamplesReviewed": 261,
+    "reviewSheetsInspected": 17,
+    "unintendedFreezeRuns": [],
+    "audioStreams": 0,
+    "sourceQaSha256": "49e8190e6a0940ea6b4aed44fff7ee1ef04e2bf4c7dc2a4553e0f31d17e6f596",
+    "exportQaSha256": "6e4b5c01659fa800670c51378ee48edd2a4ed04e488707779cadbe4d2fec6dc4",
+    "limitations": [
+      "Generalized non-operational engine assembly and rocket flight imagery; not verified reconstruction of actual Astrobase hardware or flight.",
+      "Silent preview with provisional narration timing; no independent continuous human playback.",
+      "Full font parity, device/rights, audio alignment and repository-wide CI pending."
+    ]
+  },
+  "files": [
+    {
+      "role": "silent_preview",
+      "path": "/BharatMode/BM-011/BM-011-silent-preview-V6.mp4",
+      "fileId": "file_00000000f53c8210b6b5abdbfc34ca13",
+      "libraryFileId": "libfile_917e1b6d756c8191a338145aecb02e10",
+      "bytes": 31616302,
+      "sha256": "ae56e82273f365c4ce55aa6b24538ce69c6f16dbebcb896a7df98701468f007d"
+    },
+    {
+      "role": "editable_source_and_qa",
+      "path": "/BharatMode/BM-011/BM-011-V6-editable-source.zip",
+      "fileId": "file_0000000030348210bda78e9a7766e506",
+      "libraryFileId": "libfile_acd959ad3bf08191931786f70782be3d",
+      "bytes": 4186359,
+      "sha256": "038b836ed0cb7776320b102f79bc28eec272ca9a24985a4c5841414e7b7679ba"
+    },
+    {
+      "role": "five_second_checkpoints",
+      "path": "/BharatMode/BM-011/BM-011-every-5-seconds-V6.jpg",
+      "fileId": "file_000000000d2082108e6786956f305b60",
+      "libraryFileId": "libfile_712cc06c8450819186295963f830cf8f",
+      "bytes": 301032,
+      "sha256": "b701b4dca68934ef769db05b151548c964147b6188c7fcf4d0df2f62c790c5df"
+    }
+  ],
+  "supersedes": "production/source/BM-011/storyboard-v5.json",
+  "sourceBaseSHA256": "d0fe6baf6200a0d60dde4b99cba36cbe13da3b6b885c65ac333242f826c41d37",
+  "ownerRevisionRequest": "Physical upper-stage exit after rightward launch and separation; curved booster landing; remove detached paths; improve and assemble engine component by component, no scan line; neutral orbit colors and Earth rotation.",
+  "changes": [
+    "Scene 2: diagonal launch; upper stage exits through right screen edge at full opacity; lower stage curves down, lands and stays on pad; detached trajectory paths removed.",
+    "Scene 3: generalized exterior engine assembled through independently animated visual components, connected seated parts, metallic surface details clipped to silhouette; scan line removed.",
+    "Scene 6: rotating orthographic Natural Earth geographic polygons; normal orbit colors; no orange accent arc."
+  ],
+  "intermediateRevision": "V3 was delivered in chat but not recorded on main; its exact editable source retained inside V4 source archive.",
+  "textRuleCommit": "3f4b07ba07faf5ff6b4c94605be1b7d5cf44b9e5"
+}
