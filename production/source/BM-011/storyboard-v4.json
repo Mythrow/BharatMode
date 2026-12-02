@@ -1,0 +1,151 @@
+{
+  "productionCode": "BM-011",
+  "ideaId": "ID-025",
+  "revision": "V4",
+  "date": "2026-12-02",
+  "approved": false,
+  "status": "source_rendered_storyboard_v4_pending_owner_review",
+  "scriptRevision": "V1",
+  "scriptPath": "production/source/BM-011/script-v1.json",
+  "sourceBaseCommit": "66103fa4d3db6dc360c1f542beca621b81ce6218",
+  "scriptExact": true,
+  "estimatedTimeline": {
+    "seconds": 53,
+    "fps": 60,
+    "frames": 3180,
+    "speechSeconds": 51,
+    "finalIntentionalSilentHoldSeconds": 1,
+    "alignment": "estimated_only",
+    "audioGenerated": false
+  },
+  "sourceMethod": "Exact local V3 source recovered, source-only revision to scene 2. Matching original rocket silhouette split into distinct visual layers; upper moves up and fades at artwork boundary; booster retains flat top, returns and stays landed, no instantaneous reassembly/relaunch. All other scene source art, fixed chrome, script and estimated timing preserved. No previous video pixels used for rendering.",
+  "scenes": [
+    {
+      "scene": 1,
+      "subject": "Concept stainless-steel rocket in service gantry",
+      "reference": "https://www.astrobase.in/technology",
+      "motion": "Travelling gantry and inspection light, hero visible at frame zero",
+      "fact": "$75M Series A, around INR 700 crore"
+    },
+    {
+      "scene": 2,
+      "subject": "Conceptual reuse cycle",
+      "reference": "https://www.astrobase.in/technology",
+      "motion": "Intact conceptual launch; two visually matched stage layers separate; upper stage exits upward, flat-ended booster lands and stays on pad.",
+      "fact": "Potential launch cost reductions"
+    },
+    {
+      "scene": 3,
+      "subject": "Generalized exterior of Everest engine",
+      "reference": "https://www.astrobase.in/news/indias-first-full-flow-staged-combustion-engine",
+      "additionalReference": "https://www.fortuneindia.com/startups-news/how-a-bengaluru-startup-is-taking-a-leaf-out-of-the-quick-commerce-playbook-to-launch-rockets-on-demand/155337",
+      "motion": "Moving inspection line and indicators, no firing",
+      "fact": "Assembly, testing underway, integrated firing pending"
+    },
+    {
+      "scene": 4,
+      "subject": "Two symbolic payload satellites",
+      "reference": "https://www.astrobase.in/technology",
+      "motion": "Detailed symbolic satellite icons and proportional bars",
+      "fact": "8t expendable / 3t reusable design targets"
+    },
+    {
+      "scene": 5,
+      "subject": "Representative fabrication hall",
+      "reference": "https://www.astrobase.in/news/astrobase-space-technologies-prepares-for-its-next-phase-of-growth-advancing-india-s-reusable",
+      "motion": "Moving original factory crane/conveyor on coherent slab",
+      "fact": "Bengaluru expansion, 40 engines/year planned, testing in Andhra Pradesh"
+    },
+    {
+      "scene": 6,
+      "subject": "Conceptual orbit",
+      "reference": "https://www.astrobase.in/news/astrobase-space-technologies-prepares-for-its-next-phase-of-growth-advancing-india-s-reusable",
+      "motion": "Shaded geographic globe and moving satellites on layered analytic orbital paths",
+      "fact": "Early 2029 launch target; flight/reuse still ahead"
+    }
+  ],
+  "qa": {
+    "geometryStates": 3180,
+    "textPlacements": 25008,
+    "nativeSamples": 99,
+    "exactOtherSceneNativeSamples": 59,
+    "allTimelineStatesCompared": 3180,
+    "scene2Clip": {
+      "frames": 504,
+      "fps": 60,
+      "duration": 8.4,
+      "completeDecode": true,
+      "consecutivePts": true,
+      "decodedSamplesReviewed": 28
+    },
+    "upperStageVisibleSourceFrameRange": [
+      132,
+      167
+    ],
+    "landedBoosterOnlySourceFrames": 102,
+    "artLabelOverlapSamples": 0,
+    "qaSHA256": "34859d733cd117d24b610f2da7c203f4a5512852f7235066f447e20e4fefd355",
+    "regressionSHA256": "2d12a38917295432821234a0cbda5b58c547ee935fc09123fe4474d2947bd5bf",
+    "limitations": [
+      "Only scene 2 is a continuous silent MP4; full storyboard uses sampled frames. Conceptual sequence, not actual flight dynamics. Upper stage fades at top of artwork lane.",
+      "Actual narration, real alignment, full-font parity, device/rights and full CI remain pending."
+    ]
+  },
+  "files": [
+    {
+      "role": "review_html",
+      "path": "/BharatMode/BM-011/BM-011-storyboard-V4.html",
+      "fileId": "file_000000000f0c82108ff97ede1080ac8d",
+      "libraryFileId": "libfile_c9df3527e4ec81918cce35f76589c697",
+      "bytes": 15207085,
+      "sha256": "627e4674e8b02c403e6986340d00e34043701c9113a6b33c066399b0193ed67a"
+    },
+    {
+      "role": "scene2_motion_preview",
+      "path": "/BharatMode/BM-011/BM-011-launch-recovery-V4.mp4",
+      "fileId": "file_0000000005408210aebf52cba866f37d",
+      "libraryFileId": "libfile_e004aa7aa2988191b4d89dbd0f28dcc3",
+      "bytes": 3398770,
+      "sha256": "f2ac5ef991d30039a9e9768b2fd35ff2e6334d8c69b8acc1bc85f533ae3e895f"
+    },
+    {
+      "role": "five_second_checkpoints",
+      "path": "/BharatMode/BM-011/BM-011-every-5-seconds-V4.jpg",
+      "fileId": "file_00000000e6d08210845e801d4ad1a341",
+      "libraryFileId": "libfile_452b3d0338348191ae973ee1c95c18a2",
+      "bytes": 315960,
+      "sha256": "dd3a88da477a5dc3a071b1d53e889f53c51871819d30f0e5f637e096f0a5f2fd"
+    },
+    {
+      "role": "separation_keyframes",
+      "path": "/BharatMode/BM-011/BM-011-stage-separation-V4.jpg",
+      "fileId": "file_00000000028c821092d169b74de3210f",
+      "libraryFileId": "libfile_e88fb7fece388191bf5923e3a70cf68b",
+      "bytes": 132990,
+      "sha256": "39656aaf6b172123650dedb5c1fbd859cf55df76f3460e4a62f08e1624aa2af8"
+    },
+    {
+      "role": "editable_source_and_qa",
+      "path": "/BharatMode/BM-011/BM-011-storyboard-V4-editable-source.zip",
+      "fileId": "file_000000002f5082108472a307aadce56d",
+      "libraryFileId": "libfile_b1eca728e21881919847bff705b0ee51",
+      "bytes": 1721829,
+      "sha256": "4de958fc62bca2535a253cea22be6e097025e0944f251f158efa7c1ddb350696"
+    },
+    {
+      "role": "native_frame_samples",
+      "path": "/BharatMode/BM-011/BM-011-storyboard-V4-native-frames.zip",
+      "fileId": "file_00000000bd64821083f3ed85165105a1",
+      "libraryFileId": "libfile_e64e7cb457608191ad3700dfc3d9420d",
+      "bytes": 16567077,
+      "sha256": "07c01d29147f46643ea46929709ad7cdcddb8d239b923566c229d9992405978d"
+    }
+  ],
+  "supersedes": "production/source/BM-011/storyboard-v2.json",
+  "sourceBaseSHA256": "d0fe6baf6200a0d60dde4b99cba36cbe13da3b6b885c65ac333242f826c41d37",
+  "ownerRevisionRequest": "I still see the upper stage landing back",
+  "changes": [
+    "Scene 2 only: launch, separate upper stage, booster-only recovery, landed hold. Phase text corrected. Upper fades out at art boundary to preserve heading."
+  ],
+  "intermediateRevision": "V3 was delivered in chat but not recorded on main; its exact editable source retained inside V4 source archive."
+}
