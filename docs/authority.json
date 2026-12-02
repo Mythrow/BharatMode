@@ -42,6 +42,7 @@
     "production": "docs/PRODUCTION.md",
     "registry": "content/registry.json",
     "handoff": "docs/PROJECT_STATUS.md",
-    "thumbnailPolicy": "src/thumbnail-policy.js"
+    "thumbnailPolicy": "src/thumbnail-policy.js",
+    "widgetCatalog": "src/widgets/catalog.json"
   }
 }

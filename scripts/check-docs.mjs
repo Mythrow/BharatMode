@@ -40,6 +40,26 @@ const thumb=read('docs/THUMBNAIL_AND_EXPORT_DIRECTION.md'),music=json(inv.author
 assert.match(production,/## Mandatory production gates/);
 assert.match(production,/First-preview visual gate/);
 assert.match(production,/Mandatory visible-text necessity audit/);
+// Owner-approved widget policy and catalog are separate from model approval.
+const widgetCatalog=json(inv.authorities.widgetCatalog);
+assert.equal(widgetCatalog.reuse,'exact-model-and-behavior-match-only');
+assert.match(read('docs/RENDERER_CONTRACT.md'),/Exact-model reuse only/);
+assert.ok(production.includes('RENDERER_CONTRACT.md#reusable-graphic-widgets-owner-approved-2-december-2026'));
+assert.ok(Array.isArray(widgetCatalog.versions)&&widgetCatalog.versions.length>0);
+const widgetKeys=new Set();
+for(const version of widgetCatalog.versions){
+ const manifest=json(version.manifest);
+ assert.equal(version.count,manifest.items.length);
+ for(const item of manifest.items){
+  const key=item.id+'@'+item.version;
+  assert.ok(!widgetKeys.has(key),'Duplicate widget identity: '+key);widgetKeys.add(key);
+  assert.ok(['candidate','approved','withdrawn','superseded'].includes(item.status),'Unknown widget status');
+  if(item.status==='approved')assert.ok(item.approvalEvidence,'Approved widget missing owner evidence');
+ }
+ assert.equal(version.qualification.approvedCount,manifest.items.filter(item=>item.status==='approved').length);
+ assert.match(version.archive.sha256,/^[a-f0-9]{64}$/);
+}
+
 // Owner-approved BM-011 motion, artifact and revision QA contracts.
 assert.match(production,/### Mandatory process and motion fidelity/);
 for(const rule of ['Physical process continuity','Purpose-driven camera choreography','Complete constructive animation','Directional accuracy'])assert.ok(production.includes('**'+rule+':**'),'Missing approved motion rule: '+rule);

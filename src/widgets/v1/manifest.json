@@ -1,0 +1,381 @@
+{
+  "schemaVersion": 1,
+  "libraryVersion": 1,
+  "created": "2026-12-02",
+  "status": "candidate_library",
+  "originArchives": [
+    {
+      "episode": "BM-011",
+      "revision": "V9",
+      "filename": "BM-011-V9-editable-source.zip",
+      "sha256": "f7f89873c9e8ee98b2746720aabacbc3c0df33a9be007963b85534e2b3b08bc8",
+      "libraryId": "libfile_4f524810970481919a8ad5d066b855e6"
+    },
+    {
+      "episode": "BM-010",
+      "revision": "V4",
+      "filename": "BM-010-V4-editable-source.zip",
+      "sha256": "2fa2ab5fba504d03d7f75e5d9ca05c78de4a350253fa255c96ab3f4410d2d0fa",
+      "libraryId": "libfile_137373e03b588191bb34b43c92f739c1"
+    },
+    {
+      "episode": "BM-009",
+      "revision": "V3",
+      "filename": "BM-009-narrated-preview-V3-source.zip",
+      "sha256": "19f183a2a5e53f171ea0c6e90028ae174bd13a93babaa12b48ff1215828fac87",
+      "libraryId": "libfile_dfcbc99e2ae08191828b9fdd36f2bfe2"
+    },
+    {
+      "episode": "BM-008",
+      "revision": "V18",
+      "filename": "BM-008-V18-private-source.zip",
+      "sha256": "69ace673d94e717f6484bef8474c222e8751b13f3f4754240ca974f41faf30c8",
+      "libraryId": "libfile_ef14f6cf95b08191af49889123f2a89d"
+    },
+    {
+      "episode": "BM-006",
+      "revision": "V9",
+      "filename": "BM-006-V9-upload-source.zip",
+      "sha256": "42b765613a094b9ba00df80ab690ad3c497ed61835dbf16de80c32d82360892d",
+      "libraryId": "libfile_09a78bb43e8081919794bebb175fec4b"
+    }
+  ],
+  "items": [
+    {
+      "id": "bm011-earth",
+      "version": 1,
+      "origin": "BM-011 V9",
+      "package": "bm_widgets_v1",
+      "entry": "earth",
+      "status": "candidate",
+      "qa": {
+        "widget": "earth",
+        "svg_exact_samples": 17,
+        "raster_pixel_exact_samples": 3,
+        "status": "candidate_pending_owner_qualification"
+      },
+      "rights": "original generalized source art; geographic dependency provenance recorded; reuse rights confirmation pending"
+    },
+    {
+      "id": "bm011-satellite",
+      "version": 1,
+      "origin": "BM-011 V9",
+      "package": "bm_widgets_v1",
+      "entry": "satellite",
+      "status": "candidate",
+      "qa": {
+        "widget": "satellite",
+        "svg_exact_samples": 17,
+        "raster_pixel_exact_samples": 3,
+        "status": "candidate_pending_owner_qualification"
+      },
+      "rights": "original generalized source art; geographic dependency provenance recorded; reuse rights confirmation pending"
+    },
+    {
+      "id": "bm011-rocket",
+      "version": 1,
+      "origin": "BM-011 V9",
+      "package": "bm_widgets_v1",
+      "entry": "rocket",
+      "status": "candidate",
+      "qa": {
+        "widget": "rocket",
+        "svg_exact_samples": 17,
+        "raster_pixel_exact_samples": 3,
+        "status": "candidate_pending_owner_qualification"
+      },
+      "rights": "original generalized source art; geographic dependency provenance recorded; reuse rights confirmation pending"
+    },
+    {
+      "id": "bm011-service-gantry",
+      "version": 1,
+      "origin": "BM-011 V9",
+      "package": "bm_widgets_v1",
+      "entry": "service-gantry",
+      "status": "candidate",
+      "qa": {
+        "widget": "service-gantry",
+        "svg_exact_samples": 17,
+        "raster_pixel_exact_samples": 3,
+        "status": "candidate_pending_owner_qualification"
+      },
+      "rights": "original generalized source art; geographic dependency provenance recorded; reuse rights confirmation pending"
+    },
+    {
+      "id": "bm011-engine-assembly",
+      "version": 1,
+      "origin": "BM-011 V9",
+      "package": "bm_widgets_v1",
+      "entry": "engine-assembly",
+      "status": "candidate",
+      "qa": {
+        "widget": "engine-assembly",
+        "svg_exact_samples": 17,
+        "raster_pixel_exact_samples": 3,
+        "status": "candidate_pending_owner_qualification"
+      },
+      "rights": "original generalized source art; geographic dependency provenance recorded; reuse rights confirmation pending"
+    },
+    {
+      "id": "bm011-factory",
+      "version": 1,
+      "origin": "BM-011 V9",
+      "package": "bm_widgets_v1",
+      "entry": "factory",
+      "status": "candidate",
+      "qa": {
+        "widget": "factory",
+        "svg_exact_samples": 17,
+        "raster_pixel_exact_samples": 3,
+        "status": "candidate_pending_owner_qualification"
+      },
+      "rights": "original generalized source art; geographic dependency provenance recorded; reuse rights confirmation pending"
+    },
+    {
+      "id": "bm011-orbit-system",
+      "version": 1,
+      "origin": "BM-011 V9",
+      "package": "bm_widgets_v1",
+      "entry": "orbit-system",
+      "status": "candidate",
+      "qa": {
+        "widget": "orbit-system",
+        "svg_exact_samples": 17,
+        "raster_pixel_exact_samples": 3,
+        "status": "candidate_pending_owner_qualification"
+      },
+      "rights": "original generalized source art; geographic dependency provenance recorded; reuse rights confirmation pending"
+    },
+    {
+      "id": "bm011-rocket-recovery",
+      "version": 1,
+      "origin": "BM-011 V9",
+      "package": "bm_widgets_v1",
+      "entry": "rocket-recovery",
+      "status": "candidate",
+      "qa": {
+        "widget": "rocket-recovery",
+        "svg_exact_samples": 17,
+        "raster_pixel_exact_samples": 3,
+        "status": "candidate_pending_owner_qualification"
+      },
+      "rights": "original generalized source art; geographic dependency provenance recorded; reuse rights confirmation pending"
+    },
+    {
+      "id": "bm009-office",
+      "version": 1,
+      "origin": "BM-009 V3",
+      "package": "bm_widgets_infrastructure_v1",
+      "entry": "office3",
+      "status": "candidate",
+      "qa": {
+        "widget": "BM009 office",
+        "pixel_exact_samples": 3,
+        "status": "candidate_pending_owner_qualification"
+      },
+      "rights": "original source-rendered illustration per origin; reuse rights confirmation pending"
+    },
+    {
+      "id": "bm009-factory",
+      "version": 1,
+      "origin": "BM-009 V3",
+      "package": "bm_widgets_infrastructure_v1",
+      "entry": "factory3",
+      "status": "candidate",
+      "qa": {
+        "widget": "BM009 factory",
+        "pixel_exact_samples": 3,
+        "status": "candidate_pending_owner_qualification"
+      },
+      "rights": "original source-rendered illustration per origin; reuse rights confirmation pending"
+    },
+    {
+      "id": "bm009-crane",
+      "version": 1,
+      "origin": "BM-009 V3",
+      "package": "bm_widgets_infrastructure_v1",
+      "entry": "crane3",
+      "status": "candidate",
+      "qa": {
+        "widget": "BM009 crane",
+        "pixel_exact_samples": 3,
+        "status": "candidate_pending_owner_qualification"
+      },
+      "rights": "original source-rendered illustration per origin; reuse rights confirmation pending"
+    },
+    {
+      "id": "bm009-vehicle",
+      "version": 1,
+      "origin": "BM-009 V3",
+      "package": "bm_widgets_infrastructure_v1",
+      "entry": "vehicle3",
+      "status": "candidate",
+      "qa": {
+        "widget": "BM009 vehicle",
+        "pixel_exact_samples": 3,
+        "status": "candidate_pending_owner_qualification"
+      },
+      "rights": "original source-rendered illustration per origin; reuse rights confirmation pending"
+    },
+    {
+      "id": "bm009-road",
+      "version": 1,
+      "origin": "BM-009 V3",
+      "package": "bm_widgets_infrastructure_v1",
+      "entry": "road",
+      "status": "candidate",
+      "qa": {
+        "widget": "BM009 road",
+        "pixel_exact_samples": 3,
+        "status": "candidate_pending_owner_qualification"
+      },
+      "rights": "original source-rendered illustration per origin; reuse rights confirmation pending"
+    },
+    {
+      "id": "bm009-city",
+      "version": 1,
+      "origin": "BM-009 V3",
+      "package": "bm_widgets_infrastructure_v1",
+      "entry": "city",
+      "status": "candidate",
+      "qa": {
+        "widget": "BM009 city",
+        "pixel_exact_samples": 3,
+        "status": "candidate_pending_owner_qualification"
+      },
+      "rights": "original source-rendered illustration per origin; reuse rights confirmation pending"
+    },
+    {
+      "id": "bm009-farm",
+      "version": 1,
+      "origin": "BM-009 V3",
+      "package": "bm_widgets_infrastructure_v1",
+      "entry": "farm3",
+      "status": "candidate",
+      "qa": {
+        "widget": "BM009 farm",
+        "pixel_exact_samples": 3,
+        "status": "candidate_pending_owner_qualification"
+      },
+      "rights": "original source-rendered illustration per origin; reuse rights confirmation pending"
+    },
+    {
+      "id": "bm009-quarry",
+      "version": 1,
+      "origin": "BM-009 V3",
+      "package": "bm_widgets_infrastructure_v1",
+      "entry": "quarry3",
+      "status": "candidate",
+      "qa": {
+        "widget": "BM009 quarry",
+        "pixel_exact_samples": 3,
+        "status": "candidate_pending_owner_qualification"
+      },
+      "rights": "original source-rendered illustration per origin; reuse rights confirmation pending"
+    },
+    {
+      "id": "bm008-train-model",
+      "version": 1,
+      "origin": "BM-008 V18",
+      "package": "bm_widgets_rail_v1",
+      "entry": "train_sprite",
+      "status": "candidate",
+      "qa": {
+        "widget": "BM008 train model (static)",
+        "pixel_exact_samples": 3,
+        "status": "candidate_pending_owner_qualification"
+      },
+      "rights": "original source-rendered illustration per origin; reuse rights confirmation pending"
+    },
+    {
+      "id": "bm008-mountain-terrain",
+      "version": 1,
+      "origin": "BM-008 V18",
+      "package": "bm_widgets_rail_v1",
+      "entry": "cutaway",
+      "status": "candidate",
+      "qa": {
+        "widget": "BM008 mountain terrain (static)",
+        "pixel_exact_samples": 3,
+        "status": "candidate_pending_owner_qualification"
+      },
+      "rights": "original source-rendered illustration per origin; reuse rights confirmation pending"
+    },
+    {
+      "id": "bm006-chip",
+      "version": 1,
+      "origin": "BM-006 V9",
+      "package": "bm_widgets_chip_v1",
+      "entry": "chip",
+      "status": "candidate",
+      "qa": {
+        "widget": "BM006 chip",
+        "pixel_exact_samples": 3,
+        "status": "candidate_pending_owner_qualification"
+      },
+      "rights": "original source-rendered illustration per origin; reuse rights confirmation pending"
+    },
+    {
+      "id": "bm010-building",
+      "version": 1,
+      "origin": "BM-010 V4",
+      "package": "bm_widgets_utility_v1",
+      "entry": "building",
+      "status": "candidate",
+      "qa": {
+        "widget": "BM010 building",
+        "pixel_exact_samples": 3,
+        "status": "candidate_pending_owner_qualification"
+      },
+      "rights": "original source-rendered illustration per origin; reuse rights confirmation pending"
+    },
+    {
+      "id": "bm010-pending-pylon",
+      "version": 1,
+      "origin": "BM-010 V4",
+      "package": "bm_widgets_utility_v1",
+      "entry": "pending_pylon",
+      "status": "candidate",
+      "qa": {
+        "widget": "BM010 pending-pylon",
+        "pixel_exact_samples": 3,
+        "status": "candidate_pending_owner_qualification"
+      },
+      "rights": "original source-rendered illustration per origin; reuse rights confirmation pending"
+    }
+  ],
+  "files": {
+    "BM-historical-widget-review.jpg": "db271998fbe1da26c6dd53582ff678f6e5befe8373486df07b915b0e3840c04c",
+    "BM-widget-review.jpg": "b0e1a8210cd45cf1e45896206e78bdcd2a67088ce8b5d031e0a14878e675178e",
+    "QA-historical.json": "55e4feff3b5dd534b2d5097fafff0528f4d0354bd6e53b55354e753d732a59a7",
+    "QA.json": "2b6c1f1f88845e1efead6a14da31ce9dcc975e498e30e46e55628a75e0188b98",
+    "README.md": "426ab5e8456f8acbe4c43ff48a82e07c57742a4c917ddac5dedd411fde61e7b8",
+    "bm_widgets_chip_v1/__init__.py": "87b71e70b600da151fd5aa099553103921dcf13582aa271da9da45d291749d98",
+    "bm_widgets_infrastructure_v1/__init__.py": "771883c14be74a11114b1995c5bfc7fed0882c385df261ee24137dc86feb0246",
+    "bm_widgets_infrastructure_v1/base.py": "7d615a620c0ff2c1a7435bb53df4b11fb51856dc93e4ade3ba47aeae01e3afcd",
+    "bm_widgets_infrastructure_v1/models.py": "480e568508f0a3d72c4a8a26ed4e7a6ce9d4d6619913c87b302e3a45e38616e0",
+    "bm_widgets_rail_v1/__init__.py": "21e94e0f6fc99ba9fcc78e2404220f1aa97ceec64cfd4c6f32dec54d84c9ce10",
+    "bm_widgets_rail_v1/terrain.py": "b5fbf72d8d3b07636ccda7d8ecd13025d0eca3eb3e58c336c8297eb7e23c647c",
+    "bm_widgets_rail_v1/train.py": "7b1aea1df87d5d33c4dda56a57a989e94737b6fd7beee80ccc81fd3137a4b6e3",
+    "bm_widgets_utility_v1/__init__.py": "96d1922a481ece22e17f7f0c7cf267b06965ba0e429e2da675f1ce8ebf922029",
+    "bm_widgets_utility_v1/art.py": "076b51d2309c6e8bca7cd5e85b0479fe6b1dc8bc1539d29893479074b209689c",
+    "bm_widgets_v1/__init__.py": "8b15e0d221f51c56f8641ab2fc80c0e7431eab2c6bb9374322a47c75cc673207",
+    "bm_widgets_v1/art.py": "e07af958311adf870d02ee25460d1dafe9cb2da5a78c65a80f333f2e9a43b856",
+    "bm_widgets_v1/base.py": "2705687b717ca73de8f9196b4685b35b818bc330644c4f5a7b8a4937a1569648",
+    "bm_widgets_v1/engine.py": "b423bba07fe1b93a93e44c0078c406e9a785e284f84b96b35b68dea31556aae4",
+    "bm_widgets_v1/global-land.json": "b274d8c3610cfa803958093728c849890c31ea8b111f689498961714d0158bef",
+    "bm_widgets_v1/globe_rotation.py": "5a265be1e0ae87a2b2e730ba366abef214a3296f14976266312986f1cca26e06",
+    "bm_widgets_v1/models.py": "09bb43ce427887083b4e5d76c73c9084467923266995dc9d6a0bf105a3535545",
+    "bm_widgets_v1/space.py": "2b360c866ea073f808193796ba741cd9c16836fb0ad686f8e1d9e9bd0fdf0c52",
+    "extract_bm011.py": "2451943e864b1d7a3869eecf4ff7bdaefec4b53ccef1f9d34659e09e2f6a9462",
+    "extract_earlier.py": "b3f717f7e6847d76c3582453e682133a6ee1f7331ef70fbd7cbe47cdd44e52b1",
+    "test_earlier.py": "4d4c674893f55641745f57745a3eeab8564dfd3afdb4e0966e0b5a7717825a95",
+    "test_widgets.py": "c330780e8beb30951929f53241c0e4c26addb6f9fb6f68eefe77a27791ff2449"
+  },
+  "pending": [
+    "Full native standalone motion and parameter QA",
+    "Owner widget approval",
+    "Rights confirmation",
+    "Further selective historical backfill: BM-001\u2013005, BM-007; unextracted BM-006/008/010 artwork"
+  ]
+}

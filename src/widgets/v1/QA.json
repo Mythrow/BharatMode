@@ -1,0 +1,54 @@
+{
+  "source_fragment_parity": [
+    {
+      "widget": "earth",
+      "svg_exact_samples": 17,
+      "raster_pixel_exact_samples": 3,
+      "status": "candidate_pending_owner_qualification"
+    },
+    {
+      "widget": "satellite",
+      "svg_exact_samples": 17,
+      "raster_pixel_exact_samples": 3,
+      "status": "candidate_pending_owner_qualification"
+    },
+    {
+      "widget": "rocket",
+      "svg_exact_samples": 17,
+      "raster_pixel_exact_samples": 3,
+      "status": "candidate_pending_owner_qualification"
+    },
+    {
+      "widget": "service-gantry",
+      "svg_exact_samples": 17,
+      "raster_pixel_exact_samples": 3,
+      "status": "candidate_pending_owner_qualification"
+    },
+    {
+      "widget": "engine-assembly",
+      "svg_exact_samples": 17,
+      "raster_pixel_exact_samples": 3,
+      "status": "candidate_pending_owner_qualification"
+    },
+    {
+      "widget": "factory",
+      "svg_exact_samples": 17,
+      "raster_pixel_exact_samples": 3,
+      "status": "candidate_pending_owner_qualification"
+    },
+    {
+      "widget": "orbit-system",
+      "svg_exact_samples": 17,
+      "raster_pixel_exact_samples": 3,
+      "status": "candidate_pending_owner_qualification"
+    },
+    {
+      "widget": "rocket-recovery",
+      "svg_exact_samples": 17,
+      "raster_pixel_exact_samples": 3,
+      "status": "candidate_pending_owner_qualification"
+    }
+  ],
+  "multi_instance_svg_pass": true,
+  "scope": "standalone sampled-state equivalence; no native 60fps full-motion qualification, no owner widget approval"
+}

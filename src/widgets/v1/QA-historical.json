@@ -1,0 +1,72 @@
+{
+  "rows": [
+    {
+      "widget": "BM009 office",
+      "pixel_exact_samples": 3,
+      "status": "candidate_pending_owner_qualification"
+    },
+    {
+      "widget": "BM009 factory",
+      "pixel_exact_samples": 3,
+      "status": "candidate_pending_owner_qualification"
+    },
+    {
+      "widget": "BM009 crane",
+      "pixel_exact_samples": 3,
+      "status": "candidate_pending_owner_qualification"
+    },
+    {
+      "widget": "BM009 vehicle",
+      "pixel_exact_samples": 3,
+      "status": "candidate_pending_owner_qualification"
+    },
+    {
+      "widget": "BM009 road",
+      "pixel_exact_samples": 3,
+      "status": "candidate_pending_owner_qualification"
+    },
+    {
+      "widget": "BM009 city",
+      "pixel_exact_samples": 3,
+      "status": "candidate_pending_owner_qualification"
+    },
+    {
+      "widget": "BM009 farm",
+      "pixel_exact_samples": 3,
+      "status": "candidate_pending_owner_qualification"
+    },
+    {
+      "widget": "BM009 quarry",
+      "pixel_exact_samples": 3,
+      "status": "candidate_pending_owner_qualification"
+    },
+    {
+      "widget": "BM008 train model (static)",
+      "pixel_exact_samples": 3,
+      "status": "candidate_pending_owner_qualification"
+    },
+    {
+      "widget": "BM008 mountain terrain (static)",
+      "pixel_exact_samples": 3,
+      "status": "candidate_pending_owner_qualification"
+    },
+    {
+      "widget": "BM006 chip",
+      "pixel_exact_samples": 3,
+      "status": "candidate_pending_owner_qualification"
+    },
+    {
+      "widget": "BM010 building",
+      "pixel_exact_samples": 3,
+      "status": "candidate_pending_owner_qualification"
+    },
+    {
+      "widget": "BM010 pending-pylon",
+      "pixel_exact_samples": 3,
+      "status": "candidate_pending_owner_qualification"
+    }
+  ],
+  "svg_exact_samples_per_animated_model": 17,
+  "svg_model_count": 11,
+  "scope": "standalone sampled equivalence only; no release media modified, full motion qualification pending"
+}

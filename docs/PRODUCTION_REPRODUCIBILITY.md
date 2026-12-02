@@ -10,6 +10,10 @@ Use `production/BM-###.draft.json` during story/storyboard/audio preparation to 
 
 Apply the [complete revision traceability gate](PRODUCTION.md#complete-revision-traceability-owner-approved-2-december-2026) and [delivered artifact verification](PRODUCTION.md#delivered-artifact-verification-owner-approved-2-december-2026) to every delivered revision, including intermediate, withdrawn and defective previews. Maintain individually identifiable revision records with baseline, authorized and actual changes, original output hash/filename, recoverable editable source, QA and approval status; retain historical records and replacement references. Explain and measure necessary changes outside the authorized scope; unresolved differences or missing evidence must remain explicit and cannot be certified as resolved.
 
+## Reusable widget recovery
+
+Follow the [approved reusable graphic widget policy](RENDERER_CONTRACT.md#reusable-graphic-widgets-owner-approved-2-december-2026). Read the [widget catalog](../src/widgets/catalog.json), recover the exact version archive from its private Library reference, verify the archive SHA-256 and each manifest-listed file before use. The committed non-sensitive V1 Python source is under `src/widgets/v1/`; restore the exact `bm_widgets_v1/global-land.json` dependency from the verified private archive for the globe/orbit modules. Preview sheets are review evidence, not render inputs. Use current canonical tokens and keep the original approved model immutable. Preserve new reusable model source, version metadata, parameters and QA separately from story-specific scenes. Record candidate versus approved status explicitly; pin versions in each episode. Do not infer approval from origin episode acceptance or sampled replay.
+
 ## Recovery in a new chat
 
 1. Read latest registry and matching research/release records. Locate private source bundle/asset by Library ID or exact filename/path recorded in manifest. Use authorized Library/file lookup; do not assume a prior sandbox path exists.

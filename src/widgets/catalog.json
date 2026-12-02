@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "policy": "docs/RENDERER_CONTRACT.md#reusable-graphic-widgets-owner-approved-2-december-2026",
+  "ownerPolicyApprovedOn": "2026-12-02",
+  "reuse": "exact-model-and-behavior-match-only",
+  "historicalStrategy": "selective-exact-source-backfill",
+  "versions": [
+    {
+      "version": 1,
+      "status": "candidate_library",
+      "manifest": "src/widgets/v1/manifest.json",
+      "source": "src/widgets/v1",
+      "count": 21,
+      "archive": {
+        "filename": "BharatMode-widget-library-v1.zip",
+        "libraryPath": "/BharatMode/Widgets/BharatMode-widget-library-v1.zip",
+        "libraryFileId": "libfile_1ff3e4b94fb48191a243684584e99292",
+        "fileId": "file_0000000019dc81f590f2fff8dc858e3c",
+        "sha256": "f7364b6cb69ecff858d5d53e99ef962ea8141fc78aa6aa935931c7bc1b68e634",
+        "bytes": 519726,
+        "recoveryVerified": true
+      },
+      "privateDependencies": [
+        "bm_widgets_v1/global-land.json"
+      ],
+      "reviewSheets": [
+        {
+          "filename": "BharatMode-space-widgets-v1.jpg",
+          "libraryFileId": "libfile_5b23b83681a481918f9b768e2325b768"
+        },
+        {
+          "filename": "BharatMode-historical-widgets-v1.jpg",
+          "libraryFileId": "libfile_da7b6dce997c81919341a6a98c1ae358"
+        }
+      ],
+      "qualification": {
+        "approvedCount": 0,
+        "svgComparisons": 323,
+        "pixelComparisons": 63,
+        "verifiedArchiveMembers": 26,
+        "fullNativeMotion": false,
+        "parameterRanges": false,
+        "rendererCertified": false,
+        "ownerWidgetApproval": false
+      }
+    }
+  ],
+  "backfillPending": [
+    "BM-001–005",
+    "BM-007",
+    "additional useful BM-006/008/010 models"
+  ]
+}
