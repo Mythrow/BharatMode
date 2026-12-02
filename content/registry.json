@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-01",
-  "nextSequence": 24,
+  "updatedAt": "2026-12-02",
+  "nextSequence": 28,
   "items": [
     {
       "id": "ID-001",
@@ -1224,6 +1224,169 @@
           "from": null,
           "to": "idea",
           "note": "Order disclosed 30 Nov; NSE filing visually verified both pages, PV Magazine and ET Energy corroborate. Planned 200 kW grid-connected fuel cell facility at IITGN Palaj campus, makes hydrogen from methanol on site; research on fuel cells and microgrids. Reported project schedule 12 months to fuel cell power and 15 months to full system, not operational. Lifecycle emissions depend on methanol source. No claim of green hydrogen or measured performance. Proposed candidate score 21/25 (4,5,3,5,4); owner selection pending. Distinct from ID-012 zinc-air vehicle prototype."
+        }
+      ]
+    },
+    {
+      "id": "ID-024",
+      "productionCode": null,
+      "title": "India reports 89.1% decline in AIDS-related deaths and 60.6% decline in new HIV infections since 2010",
+      "slug": "india-hiv-estimates-2026",
+      "storyKey": "india-hiv-midterm-estimates-2026-12-01",
+      "topicKey": "india-hiv-public-health-progress",
+      "category": "health",
+      "eventDate": "2026-12-01",
+      "aliases": [
+        "World AIDS Day 2026",
+        "NACO Sankalak",
+        "India HIV Mid-Term Estimates 2026",
+        "UNAIDS 95-95-95"
+      ],
+      "sourceUrls": [
+        "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2344250&lang=1&reg=1",
+        "https://indianexpress.com/article/india/india-makes-strides-in-hiv-fight-but-challenges-remain-10987502/",
+        "https://timesofindia.indiatimes.com/india/50k-new-hiv-infections-18k-deaths-in-26-report/amp_articleshow/136347225.cms"
+      ],
+      "stage": "idea",
+      "priority": "high",
+      "sourceDate": "2026-12-01",
+      "discoveredAt": "2026-12-02",
+      "updatedAt": "2026-12-02",
+      "researchPath": "content/research/ID-024.md",
+      "storyPath": null,
+      "relatedIds": [],
+      "distinguishingUpdate": null,
+      "publishedAt": null,
+      "youtubeUrl": null,
+      "publishApprovedByOwner": false,
+      "stageHistory": [
+        {
+          "at": "2026-12-02",
+          "from": null,
+          "to": "idea",
+          "note": "MoHFW announcement 1 Dec 15:20 IST on World AIDS Day; reporting 2 Dec including TOI 01:31 IST. India HIV Mid-Term Estimates 2026 reports AIDS-related mortality down 89.1% and annual new infections down 60.6% since 2010; 10 states and 250 districts meet three UNAIDS targets; national cascade 94.3/91.5/96.4, not all targets achieved. Government estimates, not eradication. Approximately 50,000 new infections and 18,000 deaths estimated in 2026; avoid stigmatizing language and claims of cure. Score 24/25 (surprise 5, sourcing 5, significance 5, explanatory 5, visuals 4). Recommended for owner review; distinct from ICMR transfer agreements."
+        }
+      ]
+    },
+    {
+      "id": "ID-025",
+      "productionCode": null,
+      "title": "Astrobase raises $75 million to develop reusable space launch vehicles",
+      "slug": "astrobase-reusable-rocket-series-a",
+      "storyKey": "astrobase-series-a-2026-11-30",
+      "topicKey": "astrobase-reusable-space-launch",
+      "category": "space",
+      "eventDate": "2026-11-30",
+      "aliases": [
+        "Astrobase Space Technologies",
+        "Peak XV",
+        "Everest engine",
+        "reusable orbital rocket"
+      ],
+      "sourceUrls": [
+        "https://www.astrobase.in/news/astrobase-space-technologies-prepares-for-its-next-phase-of-growth-advancing-india-s-reusable",
+        "https://www.peakxv.com/insight/astrobase-indias-ambitions-approach-liftoff",
+        "https://www.business-standard.com/companies/start-ups/astrobase-space-technologies-raises-75-million-in-series-a-funding-126112900436_1.html"
+      ],
+      "stage": "idea",
+      "priority": "high",
+      "sourceDate": "2026-11-30",
+      "discoveredAt": "2026-12-02",
+      "updatedAt": "2026-12-02",
+      "researchPath": "content/research/ID-025.md",
+      "storyPath": null,
+      "relatedIds": [],
+      "distinguishingUpdate": null,
+      "publishedAt": null,
+      "youtubeUrl": null,
+      "publishApprovedByOwner": false,
+      "stageHistory": [
+        {
+          "at": "2026-12-02",
+          "from": null,
+          "to": "idea",
+          "note": "Company and lead investor announced USD 75M (company-stated INR 700 crore) Series A 30 Nov; Business Standard corroborates. Planned 40 engines annually, early 2029 orbital launch target, 800 kN design rating referenced by company. Funding confirmed, not orbital flight or demonstrated reuse. Before scripting confirm currency presentation, source dates and all technical claims; keep civilian launch explanation high-level and illustrative. Score 23/25 (5,5,4,4,5). Distinct from BM-004 satellite propulsion order."
+        }
+      ]
+    },
+    {
+      "id": "ID-026",
+      "productionCode": null,
+      "title": "Dalmia Cement commences commercial production at Rewa facility",
+      "slug": "dalmia-rewa-commercial-production",
+      "storyKey": "dalmia-rewa-production-2026-12-01",
+      "topicKey": "dalmia-rewa-cement-capacity",
+      "category": "manufacturing",
+      "eventDate": "2026-12-01",
+      "aliases": [
+        "Dalmia Bharat",
+        "DCBL",
+        "Rewa cement plant",
+        "3.3 MTPA clinker"
+      ],
+      "sourceUrls": [
+        "https://www.dalmiacement.com/investors-relations/notices-and-announcements",
+        "https://bazaarwatch.com/announcement/350143/dalmia-bharat-ltd-please-find-attached-intimation-related-to-commencement-of-commercial-production-a",
+        "https://www.equitybulls.com/news/379948/dalmia-cement-bharat-ltd-commences-commercial-production"
+      ],
+      "stage": "idea",
+      "priority": "high",
+      "sourceDate": "2026-12-01",
+      "discoveredAt": "2026-12-02",
+      "updatedAt": "2026-12-02",
+      "researchPath": "content/research/ID-026.md",
+      "storyPath": null,
+      "relatedIds": [],
+      "distinguishingUpdate": null,
+      "publishedAt": null,
+      "youtubeUrl": null,
+      "publishApprovedByOwner": false,
+      "stageHistory": [
+        {
+          "at": "2026-12-02",
+          "from": null,
+          "to": "idea",
+          "note": "Company investor page lists 1 Dec Regulation 30 intimation, full filing text reproduced by BazaarWatch and corroborated by EquityBulls. Commercial production began 1 Dec at Rewa; 3.3 million tonnes/year clinker and 1.1 million tonnes/year grinding capacity. Capacity not actual output; acquired facility, not a greenfield construction claim. Original PDF not independently inspected; reopen if selected. Score 21/25 (3,5,4,4,5). Distinct from construction equipment scheme."
+        }
+      ]
+    },
+    {
+      "id": "ID-027",
+      "productionCode": null,
+      "title": "Aerospace Services India inaugurates air defence maintenance and innovation centre",
+      "slug": "asi-resilience-innovation-centre",
+      "storyKey": "asi-ric-inauguration-2026-12-01",
+      "topicKey": "indian-air-defence-maintenance-support",
+      "category": "defence",
+      "eventDate": "2026-12-01",
+      "aliases": [
+        "Aerospace Services India",
+        "Resilience and Innovation Centre",
+        "Gurugram",
+        "MRSAM MRO"
+      ],
+      "sourceUrls": [
+        "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2344427&lang=2&reg=48",
+        "https://timesofindia.indiatimes.com/defence/news/new-innovation-hub-in-gurgaon-to-power-indigenous-maintenance-for-indo-israel-missile/articleshow/136341242.cms"
+      ],
+      "stage": "idea",
+      "priority": "high",
+      "sourceDate": "2026-12-01",
+      "discoveredAt": "2026-12-02",
+      "updatedAt": "2026-12-02",
+      "researchPath": "content/research/ID-027.md",
+      "storyPath": null,
+      "relatedIds": [],
+      "distinguishingUpdate": null,
+      "publishedAt": null,
+      "youtubeUrl": null,
+      "publishApprovedByOwner": false,
+      "stageHistory": [
+        {
+          "at": "2026-12-02",
+          "from": null,
+          "to": "idea",
+          "note": "MoD statement 1 Dec 18:13 IST and TOI 1 Dec 22:27 confirm inauguration of ASI centre for local maintenance and engineering support. Inauguration, not independently measured readiness improvement. High-level industrial support story only, no detailed weapon operation or facility layouts. Score 20/25 (3,5,4,4,4). Distinct from BM-007 frigate delivery."
         }
       ]
     }

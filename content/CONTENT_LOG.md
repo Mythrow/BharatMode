@@ -2,16 +2,20 @@
 
 **Canonical register:** [`registry.json`](registry.json) · **Story research:** [`research/`](research/) · **Workflow:** [`docs/CONTENT_PIPELINE.md`](../docs/CONTENT_PIPELINE.md)
 
-Updated: 2026-12-01 (IST) · Permanent IDs: 23 · **Never reassign or delete an ID.**
+Updated: 2026-12-02 (IST) · Permanent IDs: 27 · **Never reassign or delete an ID.**
 
 > This document is generated from `content/registry.json`. Use the registry command to add and move content; run `npm run content:check` before committing. An idea is not a published video.
 
-## Idea (13)
+## Idea (17)
 
 | Idea ID | Production | Title | Event / as-of | Priority | Research | Story draft | Publication |
 |---|---|---|---|---|---|---|---|
+| **ID-024** | — | India reports 89.1% decline in AIDS-related deaths and 60.6% decline in new HIV infections since 2010 | 2026-12-01 | high | [Research](research/ID-024.md) | — | — |
+| **ID-026** | — | Dalmia Cement commences commercial production at Rewa facility | 2026-12-01 | high | [Research](research/ID-026.md) | — | — |
+| **ID-027** | — | Aerospace Services India inaugurates air defence maintenance and innovation centre | 2026-12-01 | high | [Research](research/ID-027.md) | — | — |
 | **ID-020** | — | India's industrial production rises 13.2% in October 2026 | 2026-11-30 | high | [Research](research/ID-020.md) | — | — |
 | **ID-023** | — | IIT Gandhinagar awards order for 200 kW methanol-to-power fuel cell research plant | 2026-11-30 | high | [Research](research/ID-023.md) | — | — |
+| **ID-025** | — | Astrobase raises $75 million to develop reusable space launch vehicles | 2026-11-30 | high | [Research](research/ID-025.md) | — | — |
 | **ID-018** | — | Alpex Solar begins commercial production at 2.2 GW TOPCon solar-cell factory | 2026-11-28 | high | [Research](research/ID-018.md) | — | — |
 | **ID-019** | — | BPCL board approves major Ramayapatnam refinery and petrochemical project | 2026-11-28 | high | [Research](research/ID-019.md) | — | — |
 | **ID-014** | — | Goa Shipyard launches hybrid dredger Jeanne Baret for Jan De Nul | 2026-11-27 | high | [Research](research/ID-014.md) | — | — |
