@@ -2,14 +2,16 @@
 
 **Canonical register:** [`registry.json`](registry.json) · **Story research:** [`research/`](research/) · **Workflow:** [`docs/CONTENT_PIPELINE.md`](../docs/CONTENT_PIPELINE.md)
 
-Updated: 2026-12-03 (IST) · Permanent IDs: 29 · **Never reassign or delete an ID.**
+Updated: 2026-12-03 (IST) · Permanent IDs: 31 · **Never reassign or delete an ID.**
 
 > This document is generated from `content/registry.json`. Use the registry command to add and move content; run `npm run content:check` before committing. An idea is not a published video.
 
-## Idea (17)
+## Idea (19)
 
 | Idea ID | Production | Title | Event / as-of | Priority | Research | Story draft | Publication |
 |---|---|---|---|---|---|---|---|
+| **ID-030** | — | L&T wins Bengaluru Airport Terminal 2 Phase II expansion order targeting 45 million annual passengers | 2026-12-02 | high | [Research](research/ID-030.md) | — | — |
+| **ID-031** | — | BEML begins prototype manufacturing for Chennai Metro Phase II driverless train order | 2026-12-02 | high | [Research](research/ID-031.md) | — | — |
 | **ID-024** | — | India reports 89.1% decline in AIDS-related deaths and 60.6% decline in new HIV infections since 2010 | 2026-12-01 | high | [Research](research/ID-024.md) | — | — |
 | **ID-026** | — | Dalmia Cement commences commercial production at Rewa facility | 2026-12-01 | high | [Research](research/ID-026.md) | — | — |
 | **ID-027** | — | Aerospace Services India inaugurates air defence maintenance and innovation centre | 2026-12-01 | high | [Research](research/ID-027.md) | — | — |

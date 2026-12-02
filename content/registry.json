@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "updatedAt": "2026-12-03",
-  "nextSequence": 30,
+  "nextSequence": 32,
   "items": [
     {
       "id": "ID-001",
@@ -1524,6 +1524,88 @@
           "from": null,
           "to": "idea",
           "note": "Company exchange announcement 2 Dec: approximately USD 50 million multi-year, multi-phase investment for 243 KL additional drug substance manufacturing capacity. Approval/announcement, not commissioned capacity. Score 19/25; no matching event in existing registry."
+        }
+      ]
+    },
+    {
+      "id": "ID-030",
+      "productionCode": null,
+      "slug": "bengaluru-airport-terminal-2-phase-2",
+      "title": "L&T wins Bengaluru Airport Terminal 2 Phase II expansion order targeting 45 million annual passengers",
+      "stage": "idea",
+      "priority": "high",
+      "category": "infrastructure",
+      "storyKey": "bengaluru-airport-t2-phase-2-lt-order-2026-12-02",
+      "topicKey": "bengaluru-airport-terminal-2-expansion",
+      "aliases": [
+        "Kempegowda International Airport T2",
+        "Bengaluru airport expansion",
+        "BIAL Phase II",
+        "L&T airport EPC"
+      ],
+      "eventDate": "2026-12-02",
+      "sourceDate": "2026-12-02",
+      "discoveredAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "sourceUrls": [
+        "https://www.larsentoubro.com/pressreleases/2026/2026-12-02-lt-wins-major-order-for-bengaluru-airport-expansion",
+        "https://nsearchives.nseindia.in/corporate/PAM_02122026112330_PressRelease02122026-1.pdf",
+        "https://timesofindia.indiatimes.com/city/bengaluru/lt-bags-order-for-kempegowda-international-airports-terminal-2-expansion-in-bengaluru/articleshow/136381492.cms",
+        "https://www.business-standard.com/companies/news/l-t-bags-5k-cr-10k-cr-order-for-bengaluru-airport-s-terminal-2-expansion-126120200592_1.html"
+      ],
+      "researchPath": "content/research/ID-030.md",
+      "storyPath": null,
+      "relatedIds": [],
+      "distinguishingUpdate": null,
+      "publishedAt": null,
+      "youtubeUrl": null,
+      "publishApprovedByOwner": false,
+      "stageHistory": [
+        {
+          "at": "2026-12-03",
+          "from": null,
+          "to": "idea",
+          "note": "2 Dec L&T exchange filing and company release announce EPC award from BIAL to expand T2 to 45 million passenger handling capacity per year; structural works, finishes, MEP, airport systems and apron. Major order category denotes ₹5,000–10,000 crore range, not disclosed exact contract value. New award, not a completed terminal or actual passenger count. Score 22/25 (4 surprise,5 sourcing,4 significance,4 explanation,5 visuals). Distinct from BM-003 L&T Chennai AI order and BM-008 rail. Company page indexed; filing text read, PDF screenshot access failed. Verify original terminal baseline, schedule, currency and scope in detailed research. New idea only."
+        }
+      ]
+    },
+    {
+      "id": "ID-031",
+      "productionCode": null,
+      "slug": "beml-chennai-metro-driverless-prototype",
+      "title": "BEML begins prototype manufacturing for Chennai Metro Phase II driverless train order",
+      "stage": "idea",
+      "priority": "high",
+      "category": "engineering",
+      "storyKey": "beml-chennai-metro-are02a-prototype-start-2026-12-02",
+      "topicKey": "chennai-metro-driverless-train-manufacturing",
+      "aliases": [
+        "BEML ARE02A",
+        "Chennai Metro Phase II",
+        "70 driverless trains",
+        "210 metro cars"
+      ],
+      "eventDate": "2026-12-02",
+      "sourceDate": "2026-12-02",
+      "discoveredAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "sourceUrls": [
+        "https://www.psuconnect.in/psu-news/beml-commences-prototype-train-manufacturing-for-chennai-metro-phase-ii-advancing-next-generation-urban-mobility",
+        "https://wcag.chennaimetrorail.org/wp-content/uploads/2024/12/Press-Release-23.12.2024-English.pdf"
+      ],
+      "researchPath": "content/research/ID-031.md",
+      "storyPath": null,
+      "relatedIds": [],
+      "distinguishingUpdate": null,
+      "publishedAt": null,
+      "youtubeUrl": null,
+      "publishApprovedByOwner": false,
+      "stageHistory": [
+        {
+          "at": "2026-12-03",
+          "from": null,
+          "to": "idea",
+          "note": "2 Dec PSU Connect reports commencement ceremony at BEML Bengaluru Rail Complex, with attributed BEML and CMRL leadership statements; official CMRL contract dated 23 Dec 2024 corroborates 70 three-car driverless trains (210 cars), for corridors 3 and 5. Prototype start is the fresh event, contract award is historical. Actual trains not delivered or operational. Direct current BEML release not independently accessible; older CMRL PDF text accessible but screenshot failed. Reconfirm current milestone and exact corridor allocation before script; source distinction explicit. Score 20/25 (4,3,4,4,5). Distinct from Sikkim railway, not same rolling stock. New idea only."
         }
       ]
     }
