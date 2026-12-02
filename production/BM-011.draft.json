@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-011",
   "ideaId": "ID-025",
-  "status": "narration_generated_and_aligned_listening_review_pending",
+  "status": "narrated_preview_v1_pending_owner_review",
   "storyTreatment": {
     "approved": true,
     "approvedOn": "2026-12-02",
@@ -23,10 +23,10 @@
   },
   "qa": {
     "pending": [
-      "Full original-font parity and remaining visual reference/rights checks; owner-approved V9 creative baseline retained",
-      "Independent listening for pronunciation, pacing and audible voice consistency, followed by owner audio review",
-      "Video, thumbnail, rights, phone/platform, final manifest and CI checks",
-      "Explicit owner publication approval"
+      "Owner review of narrated preview V1",
+      "Independent audio listening and remaining ASR discrepancy adjudication; owner audio approval already recorded",
+      "Full original-font parity, reference/rights, device/platform, final manifest and full CI",
+      "Thumbnail and explicit publication approval"
     ]
   },
   "publication": {
@@ -306,17 +306,17 @@
     "path": "production/BM-011-audio-handoff.md",
     "scriptRevision": "V1",
     "storyboardRevision": "V9",
-    "ownerAudioApproved": false,
-    "status": "private_bundle_generated_and_acoustically_aligned",
+    "ownerAudioApproved": true,
+    "status": "owner_approved_audio_integrated",
     "generated": true,
     "aligned": true,
     "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
     "modelRevision": "fd4b254389122332181a7c3db7f27e918eec64e3",
     "referenceSha256": "0e7f4d17e9d16f3ddb5ded7dbde68a6b774af19cb04a479debedb8811355f94c",
     "sceneDurationsSeconds": [
-      8.0,
+      8,
       6.64,
-      8.0,
+      8,
       6.72,
       7.76,
       7.82
@@ -330,7 +330,7 @@
       "wavEncodingPassed": 6,
       "clippedSamples": 0,
       "independentListening": "unavailable",
-      "ownerAudioApproved": false
+      "ownerAudioApproved": true
     },
     "files": [
       {
@@ -351,6 +351,64 @@
         "sha256": "c9c5f25c68767a978221e2e498411dcc62730a0cb9f74e8c3a73d7d6fc065f6d",
         "fileSizeBytes": 2157164
       }
-    ]
+    ],
+    "ownerAudioApprovedOn": "2026-12-02",
+    "approvalEvidence": "Owner: Narration is approved, you can use this and show me the final preview after that we can prepare the final upload draft"
+  },
+  "narratedPreview": {
+    "path": "production/source/BM-011/narrated-preview-v1.json",
+    "revision": "V1",
+    "approved": false,
+    "assets": [
+      {
+        "role": "narrated_preview",
+        "path": "/BharatMode/BM-011/BM-011-narrated-preview-V1.mp4",
+        "fileId": "file_00000000a9a481fbab69f26d62cefe42",
+        "libraryFileId": "libfile_7eaef6519f6c8191923675205d24a3d6",
+        "bytes": 28656280,
+        "sha256": "630949aeb226c982a11ee7f424b6da17cd3b27c2e479aa09f288a1bf9af72eb4"
+      },
+      {
+        "role": "editable_source_and_qa",
+        "path": "/BharatMode/BM-011/BM-011-narrated-V1-editable-source.zip",
+        "fileId": "file_00000000992881f5a22b0269b6cd5682",
+        "libraryFileId": "libfile_fbc68827ce088191b1eca48f3ea0ceef",
+        "bytes": 4989569,
+        "sha256": "06c0c8a661cd72bac8b1c6a8dcf0de8a80fc48ca40ec174bd5eb84021fe20d69"
+      },
+      {
+        "role": "five_second_checkpoints",
+        "path": "/BharatMode/BM-011/BM-011-narrated-every-5-seconds.jpg",
+        "fileId": "file_00000000f46881f5bbcb3bc197412d0a",
+        "libraryFileId": "libfile_b3c7ff98c6e08191ba73a8aff953e63e",
+        "bytes": 260833,
+        "sha256": "47f96ece075e949fc245248be171d9aa3e38f4b77800ef7b91e119547ffd07c0"
+      }
+    ],
+    "video": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "frames": 2805,
+      "durationSeconds": 46.75,
+      "narrationSeconds": 44.94,
+      "sceneDurationsSeconds": [
+        8,
+        6.64,
+        8,
+        6.72,
+        7.76,
+        7.82
+      ],
+      "sceneStartsSeconds": [
+        0,
+        8,
+        14.64,
+        22.64,
+        29.36,
+        37.12
+      ],
+      "audio": "AAC stereo 48kHz"
+    }
   }
 }

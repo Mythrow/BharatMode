@@ -1,0 +1,102 @@
+{
+  "productionCode": "BM-011",
+  "ideaId": "ID-025",
+  "revision": "V1",
+  "date": "2026-12-02",
+  "approved": false,
+  "status": "narrated_preview_v1_pending_owner_review",
+  "storyboardBaseline": "V9",
+  "storyboardRecord": "production/source/BM-011/storyboard-v9.json",
+  "storyboardSourceSha256": "f7f89873c9e8ee98b2746720aabacbc3c0df33a9be007963b85534e2b3b08bc8",
+  "scriptRevision": "V1",
+  "narrationZipSha256": "2436b41d6b6d7b1e57841a93ed81233559dbb8214887785e289573147dbce58b",
+  "ownerAudioApproval": "Owner: Narration is approved, you can use this and show me the final preview after that we can prepare the final upload draft",
+  "sourceMethod": "Source-rendered approved V9 artwork, typography and exact script; actual per-scene WAV timings and supplied WhisperX alignment checked against WAV hashes and transcript; normalized original motion clocks for shorter scenes 2/3, no previous video raster input. No narration regeneration, trimming, or stretch.",
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "frames": 2805,
+    "durationSeconds": 46.75,
+    "narrationSeconds": 44.94,
+    "sceneDurationsSeconds": [
+      8,
+      6.64,
+      8,
+      6.72,
+      7.76,
+      7.82
+    ],
+    "sceneStartsSeconds": [
+      0,
+      8,
+      14.64,
+      22.64,
+      29.36,
+      37.12
+    ],
+    "audio": "AAC stereo 48kHz"
+  },
+  "music": {
+    "id": "MUSIC-06",
+    "sha256": "adb6260d0dd451add9148e0d3ca1d225ab268c2f8fbe3e2010f10337a92755f9",
+    "voiceGain": 0.88,
+    "normalGain": 0.55,
+    "duckGain": 0.24,
+    "attackMs": 24,
+    "releaseMs": 280,
+    "offsetSeconds": 0.65,
+    "fadeStartSeconds": 44.45,
+    "fadeEndSeconds": 45.75,
+    "silentHoldSeconds": 1,
+    "mixSha256": "83d24add70a17fd7e460730ab9449b012c7bfa0f7c6817ffcefab85f6078aaa2"
+  },
+  "qa": {
+    "framesDecoded": 2805,
+    "consecutivePts": true,
+    "sourceLayoutStates": 2805,
+    "textPlacements": 17002,
+    "decodedSamplesReviewed": 228,
+    "reviewSheetsInspected": 15,
+    "exactCanonicalAlignmentWordCount": 111,
+    "exactWavConcatenation": true,
+    "unchangedVisualAssetFiles": 13,
+    "decodedAudioPeakDbfs": -2.3240296713313353,
+    "decodedSilentTailPeak": 0,
+    "fullOriginalFontParity": false,
+    "fontFallback": false,
+    "pinnedFontSubsetsVerified": true,
+    "qaSha256": "4349581b3ab9ac979ebdaee654500180454e3152608628f3ce76a01ee1cb58af",
+    "limitations": [
+      "Work supplied genuine alignment validated by hashes and transcript; aligner not rerun in main.",
+      "Owner approved exact narration; independent human listening and resolution of documented ASR discrepancies remain unverified.",
+      "Full font parity, independent continuous playback, device/rights and full repository CI pending."
+    ]
+  },
+  "files": [
+    {
+      "role": "narrated_preview",
+      "path": "/BharatMode/BM-011/BM-011-narrated-preview-V1.mp4",
+      "fileId": "file_00000000a9a481fbab69f26d62cefe42",
+      "libraryFileId": "libfile_7eaef6519f6c8191923675205d24a3d6",
+      "bytes": 28656280,
+      "sha256": "630949aeb226c982a11ee7f424b6da17cd3b27c2e479aa09f288a1bf9af72eb4"
+    },
+    {
+      "role": "editable_source_and_qa",
+      "path": "/BharatMode/BM-011/BM-011-narrated-V1-editable-source.zip",
+      "fileId": "file_00000000992881f5a22b0269b6cd5682",
+      "libraryFileId": "libfile_fbc68827ce088191b1eca48f3ea0ceef",
+      "bytes": 4989569,
+      "sha256": "06c0c8a661cd72bac8b1c6a8dcf0de8a80fc48ca40ec174bd5eb84021fe20d69"
+    },
+    {
+      "role": "five_second_checkpoints",
+      "path": "/BharatMode/BM-011/BM-011-narrated-every-5-seconds.jpg",
+      "fileId": "file_00000000f46881f5bbcb3bc197412d0a",
+      "libraryFileId": "libfile_b3c7ff98c6e08191ba73a8aff953e63e",
+      "bytes": 260833,
+      "sha256": "47f96ece075e949fc245248be171d9aa3e38f4b77800ef7b91e119547ffd07c0"
+    }
+  ]
+}
