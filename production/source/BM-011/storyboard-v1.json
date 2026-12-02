@@ -1,0 +1,129 @@
+{
+  "productionCode": "BM-011",
+  "ideaId": "ID-025",
+  "revision": "V1",
+  "date": "2026-12-02",
+  "approved": false,
+  "status": "source_rendered_storyboard_pending_owner_review",
+  "scriptRevision": "V1",
+  "scriptPath": "production/source/BM-011/script-v1.json",
+  "sourceBaseCommit": "162b75f43ac26d1a97ba15451cca09ac3024bc23",
+  "scriptExact": true,
+  "estimatedTimeline": {
+    "seconds": 53,
+    "fps": 60,
+    "frames": 3180,
+    "speechSeconds": 51,
+    "finalIntentionalSilentHoldSeconds": 1,
+    "alignment": "estimated_only",
+    "audioGenerated": false
+  },
+  "sourceMethod": "Original Python/SVG art and native Cairo/librsvg rendering using shared BM-010 V4 typography/caption/frame primitives, exact avatar and canonical current layout/brand values. No prior MP4 as input, no AI or third-party image pixels. Font subsets recovered from pinned upstream outlines and advances, no fallback.",
+  "scenes": [
+    {
+      "scene": 1,
+      "subject": "Concept stainless-steel rocket in service gantry",
+      "reference": "https://www.astrobase.in/technology",
+      "motion": "Travelling gantry and inspection light, hero visible at frame zero",
+      "fact": "$75M Series A, around INR 700 crore"
+    },
+    {
+      "scene": 2,
+      "subject": "Conceptual reuse cycle",
+      "reference": "https://www.astrobase.in/technology",
+      "motion": "Launch/recovery symbols move with illustrative exhaust and travelling cycle indicator",
+      "fact": "Potential launch cost reductions"
+    },
+    {
+      "scene": 3,
+      "subject": "Generalized exterior of Everest engine",
+      "reference": "https://www.astrobase.in/news/indias-first-full-flow-staged-combustion-engine",
+      "additionalReference": "https://www.fortuneindia.com/startups-news/how-a-bengaluru-startup-is-taking-a-leaf-out-of-the-quick-commerce-playbook-to-launch-rockets-on-demand/155337",
+      "motion": "Moving inspection line and indicators, no firing",
+      "fact": "Assembly, testing underway, integrated firing pending"
+    },
+    {
+      "scene": 4,
+      "subject": "Two symbolic payload satellites",
+      "reference": "https://www.astrobase.in/technology",
+      "motion": "Independent satellite motion, true 8:3 proportional bars and narration-led counts",
+      "fact": "8t expendable / 3t reusable design targets"
+    },
+    {
+      "scene": 5,
+      "subject": "Representative fabrication hall",
+      "reference": "https://www.astrobase.in/news/astrobase-space-technologies-prepares-for-its-next-phase-of-growth-advancing-india-s-reusable",
+      "motion": "Moving crane carriage, rollers and workpieces",
+      "fact": "Bengaluru expansion, 40 engines/year planned, testing in Andhra Pradesh"
+    },
+    {
+      "scene": 6,
+      "subject": "Conceptual orbit",
+      "reference": "https://www.astrobase.in/news/astrobase-space-technologies-prepares-for-its-next-phase-of-growth-advancing-india-s-reusable",
+      "motion": "Orbiting satellite, intentional final static hold",
+      "fact": "Early 2029 launch target; flight/reuse still ahead"
+    }
+  ],
+  "qa": {
+    "nativeDimensions": [
+      1080,
+      1920
+    ],
+    "geometryStates": 3180,
+    "textPlacements": 26220,
+    "nativeSamples": 69,
+    "nativeFrameHashesVerified": true,
+    "subjectOnlyLateMotionChangedPixels": [
+      2096,
+      16512,
+      2894,
+      25280,
+      19753,
+      4251
+    ],
+    "captionBackingClearancePx": 44.5,
+    "editorialOffsetY": 64,
+    "qaSHA256": "8e07858bbcaab04da89cadc3ee435c0ae448fccaf442b108f717700edf250211",
+    "htmlJavaScriptSyntaxPassed": true,
+    "limitations": [
+      "Sampled source-rendered frames and motion states; no continuous MP4 or real acoustic alignment.",
+      "Original glyph/advance subsets verified; full TTF parity and complete font-recovery replay unverified. INR explicit currency code used because pinned Sora lacks rupee glyph.",
+      "Official image endpoints unavailable; public engine photo and textual design references inspected. All art is generalized, not exact vehicle, facility or flight.",
+      "Native sample review and isolated geometry/motion checks are not full repository CI, device, media rights, or final-video certification."
+    ]
+  },
+  "files": [
+    {
+      "role": "review_html",
+      "path": "/BharatMode/BM-011/BM-011-storyboard-V1.html",
+      "fileId": "file_00000000bbe482108fabac1445efb60a",
+      "libraryFileId": "libfile_8ddfaed6ccd88191843bfc940644fc25",
+      "sha256": "30670afcde76357b5786d47688e4d83a39a8f56393198e33e64952e7c396bf86",
+      "bytes": 10869747
+    },
+    {
+      "role": "editable_source_and_qa",
+      "path": "/BharatMode/BM-011/BM-011-storyboard-V1-editable-source.zip",
+      "fileId": "file_0000000041e08210bc183dbe790c7101",
+      "libraryFileId": "libfile_55929162419c8191b57a754c3f6433c2",
+      "sha256": "d0fe6baf6200a0d60dde4b99cba36cbe13da3b6b885c65ac333242f826c41d37",
+      "bytes": 1132414
+    },
+    {
+      "role": "native_frame_samples",
+      "path": "/BharatMode/BM-011/BM-011-storyboard-V1-native-frames.zip",
+      "fileId": "file_00000000869882109dd7a820da4a91d0",
+      "libraryFileId": "libfile_946665948194819184379bdbfefa4981",
+      "sha256": "a6754238b2174c2bc6d7fa8b5d715c8edf04eab99d3015db13bd97b0b8db5fc6",
+      "bytes": 9548880
+    },
+    {
+      "role": "overview",
+      "path": "/BharatMode/BM-011/BM-011-storyboard-overview.jpg",
+      "fileId": "file_00000000409c8210824e75d6cd6a64e9",
+      "libraryFileId": "libfile_c9b73744f3b4819186dd3902584a8971",
+      "sha256": "07dc953891adff8cfb1ae416655e71cd3bd647d42213179ac0b3bd9942f05753",
+      "bytes": 215570
+    }
+  ]
+}

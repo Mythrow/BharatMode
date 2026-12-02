@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-011",
   "ideaId": "ID-025",
-  "status": "script_v1_pending_owner_approval",
+  "status": "script_v1_owner_approved_storyboard_v1_pending_review",
   "storyTreatment": {
     "approved": true,
     "approvedOn": "2026-12-02",
@@ -12,17 +12,18 @@
   "script": {
     "path": "production/source/BM-011/script-v1.json",
     "revision": "V1",
-    "approved": false,
+    "approved": true,
     "wordCount": 111,
     "estimatedDurationSeconds": [
       47,
       54
-    ]
+    ],
+    "approvedOn": "2026-12-02",
+    "approvalEvidence": "Owner: I approve the BM-011 V1 narration script. Proceed to the visual storyboard, following all newly approved BM-010 visual and animation standards."
   },
   "qa": {
     "pending": [
-      "Owner approval of exact V1 narration",
-      "Source-rendered storyboard, per-scene reference and functional-motion evidence, and owner approval",
+      "Owner review of actual source-rendered storyboard V1; font recovery/full parity and remaining reference/rights verification",
       "Approved narrator, independent listening, pronunciation and real acoustic alignment",
       "Video, thumbnail, rights, phone/platform, final manifest and CI checks",
       "Explicit owner publication approval"
@@ -32,5 +33,45 @@
     "targetDate": "2026-12-02",
     "targetTimeIST": "19:00",
     "scheduled": false
+  },
+  "storyboard": {
+    "path": "production/source/BM-011/storyboard-v1.json",
+    "revision": "V1",
+    "approved": false,
+    "assets": [
+      {
+        "role": "review_html",
+        "path": "/BharatMode/BM-011/BM-011-storyboard-V1.html",
+        "fileId": "file_00000000bbe482108fabac1445efb60a",
+        "libraryFileId": "libfile_8ddfaed6ccd88191843bfc940644fc25",
+        "sha256": "30670afcde76357b5786d47688e4d83a39a8f56393198e33e64952e7c396bf86",
+        "bytes": 10869747
+      },
+      {
+        "role": "editable_source_and_qa",
+        "path": "/BharatMode/BM-011/BM-011-storyboard-V1-editable-source.zip",
+        "fileId": "file_0000000041e08210bc183dbe790c7101",
+        "libraryFileId": "libfile_55929162419c8191b57a754c3f6433c2",
+        "sha256": "d0fe6baf6200a0d60dde4b99cba36cbe13da3b6b885c65ac333242f826c41d37",
+        "bytes": 1132414
+      },
+      {
+        "role": "native_frame_samples",
+        "path": "/BharatMode/BM-011/BM-011-storyboard-V1-native-frames.zip",
+        "fileId": "file_00000000869882109dd7a820da4a91d0",
+        "libraryFileId": "libfile_946665948194819184379bdbfefa4981",
+        "sha256": "a6754238b2174c2bc6d7fa8b5d715c8edf04eab99d3015db13bd97b0b8db5fc6",
+        "bytes": 9548880
+      },
+      {
+        "role": "overview",
+        "path": "/BharatMode/BM-011/BM-011-storyboard-overview.jpg",
+        "fileId": "file_00000000409c8210824e75d6cd6a64e9",
+        "libraryFileId": "libfile_c9b73744f3b4819186dd3902584a8971",
+        "sha256": "07dc953891adff8cfb1ae416655e71cd3bd647d42213179ac0b3bd9942f05753",
+        "bytes": 215570
+      }
+    ],
+    "plannedDurationSeconds": 53
   }
 }

@@ -3,10 +3,10 @@
   "ideaId": "ID-025",
   "revision": "V1",
   "title": "India’s Astrobase Raises $75 Million for Reusable Rockets",
-  "status": "proposed_pending_owner_script_approval",
+  "status": "script_v1_owner_approved_storyboard_v1_pending_review",
   "storyTreatmentApprovedOn": "2026-12-02",
   "storyTreatmentApprovalEvidence": "Owner: I approve the BM-011 story treatment and title: India’s Astrobase Raises $75 Million for Reusable Rockets. Proceed to narration script V1.",
-  "scriptApproved": false,
+  "scriptApproved": true,
   "wordCount": 111,
   "estimatedDurationSeconds": [
     47,
@@ -44,5 +44,7 @@
     "currency": "Original foreign-currency-denominated funding retained; both company-published denominations narrated with qualifier. Main visual ₹700 crore (approx.) and $75M. Optional visual-only factory expansion ₹500 crore (planned) ≈ $54M at verified FBIL 92.0456 INR/USD, 1 Dec 2026; disclose basis in description if included. Do not add expansion to raised funding or claim expenditure.",
     "pronunciation": "Verify Astrobase, Bengaluru, Everest, Andhra Pradesh, crore, tonnes, and 2029. Indian pronunciation mandatory; original approved Qwen3-TTS Base identity only. Pronunciation-only input distinct from canonical captions/script. No paraphrasing or tagline.",
     "visualEvidenceStatus": "Approved story-level beats only. Proposed external-reference-based generic civilian launch art, not actual flight or exact engine geometry. Conceptual non-operational illustrations only; distinguish proposed from tested capabilities. Follow latest first-preview functional-motion and balanced-placement rules. Actual storyboard requires separate approval."
-  }
+  },
+  "scriptApprovedOn": "2026-12-02",
+  "scriptApprovalEvidence": "Owner: I approve the BM-011 V1 narration script. Proceed to the visual storyboard, following all newly approved BM-010 visual and animation standards."
 }
