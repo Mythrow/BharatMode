@@ -3,8 +3,8 @@
   "ideaId": "ID-025",
   "revision": "V9",
   "date": "2026-12-02",
-  "approved": false,
-  "status": "source_rendered_storyboard_v9_music_preview_pending_owner_review",
+  "approved": true,
+  "status": "owner_approved_visual_music_preview",
   "scriptRevision": "V1",
   "scriptPath": "production/source/BM-011/script-v1.json",
   "sourceBaseCommit": "9a7d1c2e5f375f59c3220328a74251168a609402",
@@ -135,5 +135,8 @@
     "fadeStartSeconds": 50.7,
     "fadeEndSeconds": 52,
     "narrationPresent": false
-  }
+  },
+  "approvedOn": "2026-12-02",
+  "approvalEvidence": "Owner: okay video is approved now, lets proceed",
+  "approvalScope": "Exact V9 visual and music-only preview. Narration, real alignment, final mixed video and publication not yet approved."
 }

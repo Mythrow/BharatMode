@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-011",
   "ideaId": "ID-025",
-  "status": "script_v1_owner_approved_storyboard_v9_pending_review",
+  "status": "storyboard_v9_owner_approved_audio_handoff_ready",
   "storyTreatment": {
     "approved": true,
     "approvedOn": "2026-12-02",
@@ -23,7 +23,7 @@
   },
   "qa": {
     "pending": [
-      "Owner review of music-only preview V9; full font parity and remaining reference/rights checks",
+      "Full original-font parity and remaining visual reference/rights checks; owner-approved V9 creative baseline retained",
       "Approved narrator, independent listening, pronunciation and real acoustic alignment",
       "Video, thumbnail, rights, phone/platform, final manifest and CI checks",
       "Explicit owner publication approval"
@@ -37,7 +37,7 @@
   "storyboard": {
     "path": "production/source/BM-011/storyboard-v9.json",
     "revision": "V9",
-    "approved": false,
+    "approved": true,
     "assets": [
       {
         "role": "music_preview",
@@ -64,7 +64,9 @@
         "sha256": "78e189e4bdb9c05fa6a1a42c5fbae5016034d67b055987e7468100206544d1dc"
       }
     ],
-    "plannedDurationSeconds": 53
+    "plannedDurationSeconds": 53,
+    "approvedOn": "2026-12-02",
+    "approvalEvidence": "Owner: okay video is approved now, lets proceed"
   },
   "storyboardHistory": [
     {
@@ -299,5 +301,12 @@
       ],
       "plannedDurationSeconds": 53
     }
-  ]
+  ],
+  "audioHandoff": {
+    "path": "production/BM-011-audio-handoff.md",
+    "scriptRevision": "V1",
+    "storyboardRevision": "V9",
+    "ownerAudioApproved": false,
+    "status": "ready_for_work_mode_generation"
+  }
 }
