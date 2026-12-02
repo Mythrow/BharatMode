@@ -13,6 +13,18 @@ Use `production/BM-###.draft.json` during story/storyboard/audio preparation to 
 3. Inspect locked tool/font versions and render command, confirm story source and dimensions. Only main production conversation renders video; Work audio-only. Missing private source, hash mismatch, expired/unavailable access, rights gaps or missing fonts are blockers; ask owner to supply the exact asset rather than silently substitute it.
 4. For new episodes save editable source bundle and QA report to private Library, record checksum and recovery metadata in manifest, preserve final delivered bytes. Never claim that a Library identifier has been recovered without materialization and hash validation.
 
+## Approved complete font recovery (2 December 2026)
+
+Use the complete original owner-supplied static TTFs for all new video and cover renders; never reconstruct outline subsets or silently fall back. Recover private Library archive `/BharatMode/Fonts/approved-fonts-private.zip` (Library ID `libfile_9096cbadb02c81918ce406bb0759d1ca`, file ID `file_000000000afc81f582a737778c6cfc2f`, SHA-256 `a550af97074a81ffb4cd16062408ddd7932ab6f44998ec106bbbf4cfa7b338b1`). Archive was independently materialized and hash-verified on 2 Dec; individual TTF materialization is unsupported, so prefer the ZIP. No binaries in Git.
+
+| Original filename | Family/weight | SHA-256 | Upstream Git blob SHA-1 |
+|---|---|---|---|
+| Sora-ExtraBold.ttf | Sora 800 | `2b2522064ff47e780d404fdc7e83bfffca82cfdf0377d9be7eff43598026b926` | `9f526a11b5211c7722c046366f4cb5fcaae39f10` |
+| manrope-semibold.ttf | Manrope 600 | `f43edb46a08e1538413ea2383ef01ed93cdab191a2c57d2489d9590985858cf7` | `b045e51fef4906ffc49b7d80b5aef927a5ce95d3` |
+| manrope-medium.ttf | Manrope 500 | `502ee33a6e140ad6ef10ef8b762a8e5cf01f33316f318800795725f4cfd539d9` | `ccc421b77e874aa979dc7c06b1725f1bf340459a` |
+
+Embedded license metadata identifies SIL OFL 1.1. Verify archive and individual hashes, typographic family (OpenType name ID 16, falling back to name ID 1 only if absent), OS/2 weight, complete character coverage for rendered strings and no fallback. Apply shared role mapping in `src/visual-roles.js`; preserve episode-specific shaping settings when revising. Record actual font hashes for video and cover. If unavailable, stop and report blocker; do not reopen published episodes. Historical subset evidence remains historical. BM-011 narrated review V2 demonstrates full-font rendering; it is not a certification of every generic renderer.
+
 ## Historical recovery pointers (recorded, not freshly recovered)
 
 - BM-001: ID-001 research records music-fixed source ZIP and exact release media.
