@@ -1,0 +1,47 @@
+{
+  "productionCode": "BM-012",
+  "ideaId": "ID-028",
+  "revision": "V1",
+  "title": "IIT Guwahati Uses Insects to Turn Food Waste Into Useful Resources",
+  "status": "script_v1_pending_owner_approval",
+  "storyTreatmentApprovedOn": "2026-12-02",
+  "storyTreatmentApprovalEvidence": "Owner: I approve the BM-012 story treatment and recommended title: IIT Guwahati Uses Insects to Turn Food Waste Into Useful Resources. Proceed to narration script V1.",
+  "scriptApproved": false,
+  "wordCount": 111,
+  "estimatedDurationSeconds": [
+    45,
+    52
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "narration": "Researchers at IIT Guwahati have demonstrated how insects can turn discarded vegetables into two valuable resources."
+    },
+    {
+      "scene": 2,
+      "narration": "Black soldier fly larvae feed on organic matter, growing into protein-rich biomass and leaving behind a material called frass."
+    },
+    {
+      "scene": 3,
+      "narration": "With vegetable waste alone, the researchers recorded a waste reduction of ninety-four point one percent."
+    },
+    {
+      "scene": 4,
+      "narration": "In a separate experiment, adding sawdust to vegetable waste produced larvae containing up to forty-five point five percent crude protein."
+    },
+    {
+      "scene": 5,
+      "narration": "A third mixture of vegetable waste, cow dung and sawdust took just eleven days to compost, producing nutrient-rich residue."
+    },
+    {
+      "scene": 6,
+      "narration": "The larvae could provide protein for fish feed, while the residue could enrich agricultural soil. Large-scale use and safety still need validation."
+    }
+  ],
+  "notes": {
+    "claimLedger": "content/research/ID-028.md",
+    "figures": "T0 vegetable waste alone: 94.1% waste reduction. T1 vegetable waste plus sawdust: 45.5% maximum crude protein content of larvae. T2 vegetable waste, cow dung and sawdust: 11-day composting and nutrient-rich residue. Never combine treatment maxima, imply protein yield or universal composting duration, or infer dry/wet basis. Potential fish feed and soil enrichment, not approved commercial products; scale and safety still require validation.",
+    "pronunciation": "IIT spoken letter by letter; verify Guwahati (goo-wah-HAH-tee, natural Indian pronunciation), larvae (LAR-vee), frass (rhymes with grass in short-a pronunciation), and decimal percentages. Original pinned Qwen3-TTS Base narrator only; pronunciation-only synthesis changes must not change canonical script/captions. No tagline.",
+    "visualEvidenceStatus": "Approved story treatment only. Actual storyboard after script approval. Three distinct treatments must be visually distinguished with appropriate cue-led graphics. New source-rendered larva, waste and frass models likely required. Exact-model widget reuse only; no existing candidate promoted. No AI image generation. Full-text methods, scale and safety remain unverified."
+  }
+}

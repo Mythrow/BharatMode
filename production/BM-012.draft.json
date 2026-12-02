@@ -1,0 +1,35 @@
+{
+  "productionCode": "BM-012",
+  "ideaId": "ID-028",
+  "status": "script_v1_pending_owner_approval",
+  "storyTreatment": {
+    "approved": true,
+    "approvedOn": "2026-12-02",
+    "title": "IIT Guwahati Uses Insects to Turn Food Waste Into Useful Resources",
+    "evidence": "Owner: I approve the BM-012 story treatment and recommended title: IIT Guwahati Uses Insects to Turn Food Waste Into Useful Resources. Proceed to narration script V1.",
+    "researchPath": "content/research/ID-028.md"
+  },
+  "script": {
+    "path": "production/source/BM-012/script-v1.json",
+    "revision": "V1",
+    "approved": false,
+    "wordCount": 111,
+    "estimatedDurationSeconds": [
+      45,
+      52
+    ]
+  },
+  "qa": {
+    "pending": [
+      "Owner approval of narration V1",
+      "Full-text methodology, exact study scale and safety not independently verified; avoid unsupported claims",
+      "Source-rendered storyboard and widget qualification as applicable",
+      "Narration/audio alignment, final video and thumbnail review, rights/device/CI and release gates"
+    ]
+  },
+  "publication": {
+    "targetDate": null,
+    "targetTimeIST": null,
+    "scheduled": false
+  }
+}
