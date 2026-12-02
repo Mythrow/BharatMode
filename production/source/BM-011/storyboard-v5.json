@@ -1,0 +1,120 @@
+{
+  "productionCode": "BM-011",
+  "ideaId": "ID-025",
+  "revision": "V5",
+  "date": "2026-12-02",
+  "approved": false,
+  "status": "source_rendered_storyboard_v5_pending_owner_review",
+  "scriptRevision": "V1",
+  "scriptPath": "production/source/BM-011/script-v1.json",
+  "sourceBaseCommit": "3f4b07ba07faf5ff6b4c94605be1b7d5cf44b9e5",
+  "scriptExact": true,
+  "estimatedTimeline": {
+    "seconds": 53,
+    "fps": 60,
+    "frames": 3180,
+    "speechSeconds": 51,
+    "finalIntentionalSilentHoldSeconds": 1,
+    "alignment": "estimated_only",
+    "audioGenerated": false
+  },
+  "sourceMethod": "Exact V4 editable source; only redundant art-label calls removed or shortened; all 3180 hero artwork, background, heading, caption and header states identical to V4. Native full 1080x1920/60fps silent MP4, 53s provisional. No prior video pixels used.",
+  "scenes": [
+    {
+      "scene": 1,
+      "subject": "Concept stainless-steel rocket in service gantry",
+      "reference": "https://www.astrobase.in/technology",
+      "motion": "Travelling gantry and inspection light, hero visible at frame zero",
+      "fact": "$75M Series A, around INR 700 crore"
+    },
+    {
+      "scene": 2,
+      "subject": "Conceptual reuse cycle",
+      "reference": "https://www.astrobase.in/technology",
+      "motion": "Intact conceptual launch; two visually matched stage layers separate; upper stage exits upward, flat-ended booster lands and stays on pad.",
+      "fact": "Potential launch cost reductions"
+    },
+    {
+      "scene": 3,
+      "subject": "Generalized exterior of Everest engine",
+      "reference": "https://www.astrobase.in/news/indias-first-full-flow-staged-combustion-engine",
+      "additionalReference": "https://www.fortuneindia.com/startups-news/how-a-bengaluru-startup-is-taking-a-leaf-out-of-the-quick-commerce-playbook-to-launch-rockets-on-demand/155337",
+      "motion": "Moving inspection line and indicators, no firing",
+      "fact": "Assembly, testing underway, integrated firing pending"
+    },
+    {
+      "scene": 4,
+      "subject": "Two symbolic payload satellites",
+      "reference": "https://www.astrobase.in/technology",
+      "motion": "Detailed symbolic satellite icons and proportional bars",
+      "fact": "8t expendable / 3t reusable design targets"
+    },
+    {
+      "scene": 5,
+      "subject": "Representative fabrication hall",
+      "reference": "https://www.astrobase.in/news/astrobase-space-technologies-prepares-for-its-next-phase-of-growth-advancing-india-s-reusable",
+      "motion": "Moving original factory crane/conveyor on coherent slab",
+      "fact": "Bengaluru expansion, 40 engines/year planned, testing in Andhra Pradesh"
+    },
+    {
+      "scene": 6,
+      "subject": "Conceptual orbit",
+      "reference": "https://www.astrobase.in/news/astrobase-space-technologies-prepares-for-its-next-phase-of-growth-advancing-india-s-reusable",
+      "motion": "Shaded geographic globe and moving satellites on layered analytic orbital paths",
+      "fact": "Early 2029 launch target; flight/reuse still ahead"
+    }
+  ],
+  "qa": {
+    "geometryStates": 3180,
+    "textPlacements": 19797,
+    "allTimelineStatesCompared": 3180,
+    "identicalBackgroundHeroHeadingCaptionHeaderStates": 3180,
+    "framesDecoded": 3180,
+    "consecutivePts": true,
+    "decodedSamplesReviewed": 191,
+    "reviewSheetsInspected": 12,
+    "unintendedFreezeRuns": [],
+    "audioStreams": 0,
+    "sourceQaSha256": "93e1a1cecc8d7004ee96fbe98c32594d3efde335ffe6a0285ecd0b856ed6e785",
+    "exportQaSha256": "dc396a7ae0f4062d80e5de8358461e96c317f43b334f9ed4b7406155641ba5e6",
+    "limitations": [
+      "Silent full preview with provisional caption timing, not actual acoustic alignment.",
+      "All decoded samples inspected, not independent continuous human playback.",
+      "Full font parity, device/rights and full CI remain pending."
+    ]
+  },
+  "files": [
+    {
+      "role": "silent_preview",
+      "path": "/BharatMode/BM-011/BM-011-silent-preview-V5.mp4",
+      "fileId": "file_0000000096b08210bc678fe099115b22",
+      "libraryFileId": "libfile_f995aec8e404819183f6af452787acc5",
+      "bytes": 27101158,
+      "sha256": "b1cf3564393b3f0e7502f909ef1ae32c347026f1abb1aa07d9d0335dd67e6569"
+    },
+    {
+      "role": "editable_source_and_qa",
+      "path": "/BharatMode/BM-011/BM-011-V5-editable-source.zip",
+      "fileId": "file_00000000370482108e6bb702ccd627da",
+      "libraryFileId": "libfile_649de94a05108191b231c6d2d0d19ca3",
+      "bytes": 2853035,
+      "sha256": "3f64e299265b719bf36d9fc4c2eb2d954fe440fc4349cf57c0207e7a2103335f"
+    },
+    {
+      "role": "five_second_checkpoints",
+      "path": "/BharatMode/BM-011/BM-011-every-5-seconds-V5.jpg",
+      "fileId": "file_000000009eb082109a321db0540251b3",
+      "libraryFileId": "libfile_3740efd872208191a65592eae41fd632",
+      "bytes": 300018,
+      "sha256": "bd875adaf6735959618b92a9c463c5cf3b40daeb08c574e0e054b58919587b30"
+    }
+  ],
+  "supersedes": "production/source/BM-011/storyboard-v4.json",
+  "sourceBaseSHA256": "d0fe6baf6200a0d60dde4b99cba36cbe13da3b6b885c65ac333242f826c41d37",
+  "ownerRevisionRequest": "Remove redundant reference/descriptive labels including Concept vehicle and Engine assembled, reinforce the permanent rule, and deliver updated preview video.",
+  "changes": [
+    "Remove 18 unnecessary labels or repeated summaries (including phase labels and duplicated qualifiers already evident in narration); retain meaningful figures, units, comparison categories and essential status qualifiers."
+  ],
+  "intermediateRevision": "V3 was delivered in chat but not recorded on main; its exact editable source retained inside V4 source archive.",
+  "textRuleCommit": "3f4b07ba07faf5ff6b4c94605be1b7d5cf44b9e5"
+}

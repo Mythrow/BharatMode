@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-011",
   "ideaId": "ID-025",
-  "status": "script_v1_owner_approved_storyboard_v4_pending_review",
+  "status": "script_v1_owner_approved_storyboard_v5_pending_review",
   "storyTreatment": {
     "approved": true,
     "approvedOn": "2026-12-02",
@@ -23,7 +23,7 @@
   },
   "qa": {
     "pending": [
-      "Owner review of corrected storyboard V4 and scene-2 motion preview; font parity and remaining reference/rights checks",
+      "Owner review of complete silent preview V5; font parity and remaining reference/rights checks",
       "Approved narrator, independent listening, pronunciation and real acoustic alignment",
       "Video, thumbnail, rights, phone/platform, final manifest and CI checks",
       "Explicit owner publication approval"
@@ -35,57 +35,33 @@
     "scheduled": false
   },
   "storyboard": {
-    "path": "production/source/BM-011/storyboard-v4.json",
-    "revision": "V4",
+    "path": "production/source/BM-011/storyboard-v5.json",
+    "revision": "V5",
     "approved": false,
     "assets": [
       {
-        "role": "review_html",
-        "path": "/BharatMode/BM-011/BM-011-storyboard-V4.html",
-        "fileId": "file_000000000f0c82108ff97ede1080ac8d",
-        "libraryFileId": "libfile_c9df3527e4ec81918cce35f76589c697",
-        "bytes": 15207085,
-        "sha256": "627e4674e8b02c403e6986340d00e34043701c9113a6b33c066399b0193ed67a"
-      },
-      {
-        "role": "scene2_motion_preview",
-        "path": "/BharatMode/BM-011/BM-011-launch-recovery-V4.mp4",
-        "fileId": "file_0000000005408210aebf52cba866f37d",
-        "libraryFileId": "libfile_e004aa7aa2988191b4d89dbd0f28dcc3",
-        "bytes": 3398770,
-        "sha256": "f2ac5ef991d30039a9e9768b2fd35ff2e6334d8c69b8acc1bc85f533ae3e895f"
-      },
-      {
-        "role": "five_second_checkpoints",
-        "path": "/BharatMode/BM-011/BM-011-every-5-seconds-V4.jpg",
-        "fileId": "file_00000000e6d08210845e801d4ad1a341",
-        "libraryFileId": "libfile_452b3d0338348191ae973ee1c95c18a2",
-        "bytes": 315960,
-        "sha256": "dd3a88da477a5dc3a071b1d53e889f53c51871819d30f0e5f637e096f0a5f2fd"
-      },
-      {
-        "role": "separation_keyframes",
-        "path": "/BharatMode/BM-011/BM-011-stage-separation-V4.jpg",
-        "fileId": "file_00000000028c821092d169b74de3210f",
-        "libraryFileId": "libfile_e88fb7fece388191bf5923e3a70cf68b",
-        "bytes": 132990,
-        "sha256": "39656aaf6b172123650dedb5c1fbd859cf55df76f3460e4a62f08e1624aa2af8"
+        "role": "silent_preview",
+        "path": "/BharatMode/BM-011/BM-011-silent-preview-V5.mp4",
+        "fileId": "file_0000000096b08210bc678fe099115b22",
+        "libraryFileId": "libfile_f995aec8e404819183f6af452787acc5",
+        "bytes": 27101158,
+        "sha256": "b1cf3564393b3f0e7502f909ef1ae32c347026f1abb1aa07d9d0335dd67e6569"
       },
       {
         "role": "editable_source_and_qa",
-        "path": "/BharatMode/BM-011/BM-011-storyboard-V4-editable-source.zip",
-        "fileId": "file_000000002f5082108472a307aadce56d",
-        "libraryFileId": "libfile_b1eca728e21881919847bff705b0ee51",
-        "bytes": 1721829,
-        "sha256": "4de958fc62bca2535a253cea22be6e097025e0944f251f158efa7c1ddb350696"
+        "path": "/BharatMode/BM-011/BM-011-V5-editable-source.zip",
+        "fileId": "file_00000000370482108e6bb702ccd627da",
+        "libraryFileId": "libfile_649de94a05108191b231c6d2d0d19ca3",
+        "bytes": 2853035,
+        "sha256": "3f64e299265b719bf36d9fc4c2eb2d954fe440fc4349cf57c0207e7a2103335f"
       },
       {
-        "role": "native_frame_samples",
-        "path": "/BharatMode/BM-011/BM-011-storyboard-V4-native-frames.zip",
-        "fileId": "file_00000000bd64821083f3ed85165105a1",
-        "libraryFileId": "libfile_e64e7cb457608191ad3700dfc3d9420d",
-        "bytes": 16567077,
-        "sha256": "07c01d29147f46643ea46929709ad7cdcddb8d239b923566c229d9992405978d"
+        "role": "five_second_checkpoints",
+        "path": "/BharatMode/BM-011/BM-011-every-5-seconds-V5.jpg",
+        "fileId": "file_000000009eb082109a321db0540251b3",
+        "libraryFileId": "libfile_3740efd872208191a65592eae41fd632",
+        "bytes": 300018,
+        "sha256": "bd875adaf6735959618b92a9c463c5cf3b40daeb08c574e0e054b58919587b30"
       }
     ],
     "plannedDurationSeconds": 53
@@ -175,6 +151,62 @@
           "libraryFileId": "libfile_f7c46ca5ae0c8191b21c30ad48933396",
           "sha256": "64dacec18aea42a6d8267d082440e263cca146297bd09ead6a59ecbf301070f3",
           "bytes": 3875203
+        }
+      ],
+      "plannedDurationSeconds": 53
+    },
+    {
+      "path": "production/source/BM-011/storyboard-v4.json",
+      "revision": "V4",
+      "approved": false,
+      "assets": [
+        {
+          "role": "review_html",
+          "path": "/BharatMode/BM-011/BM-011-storyboard-V4.html",
+          "fileId": "file_000000000f0c82108ff97ede1080ac8d",
+          "libraryFileId": "libfile_c9df3527e4ec81918cce35f76589c697",
+          "bytes": 15207085,
+          "sha256": "627e4674e8b02c403e6986340d00e34043701c9113a6b33c066399b0193ed67a"
+        },
+        {
+          "role": "scene2_motion_preview",
+          "path": "/BharatMode/BM-011/BM-011-launch-recovery-V4.mp4",
+          "fileId": "file_0000000005408210aebf52cba866f37d",
+          "libraryFileId": "libfile_e004aa7aa2988191b4d89dbd0f28dcc3",
+          "bytes": 3398770,
+          "sha256": "f2ac5ef991d30039a9e9768b2fd35ff2e6334d8c69b8acc1bc85f533ae3e895f"
+        },
+        {
+          "role": "five_second_checkpoints",
+          "path": "/BharatMode/BM-011/BM-011-every-5-seconds-V4.jpg",
+          "fileId": "file_00000000e6d08210845e801d4ad1a341",
+          "libraryFileId": "libfile_452b3d0338348191ae973ee1c95c18a2",
+          "bytes": 315960,
+          "sha256": "dd3a88da477a5dc3a071b1d53e889f53c51871819d30f0e5f637e096f0a5f2fd"
+        },
+        {
+          "role": "separation_keyframes",
+          "path": "/BharatMode/BM-011/BM-011-stage-separation-V4.jpg",
+          "fileId": "file_00000000028c821092d169b74de3210f",
+          "libraryFileId": "libfile_e88fb7fece388191bf5923e3a70cf68b",
+          "bytes": 132990,
+          "sha256": "39656aaf6b172123650dedb5c1fbd859cf55df76f3460e4a62f08e1624aa2af8"
+        },
+        {
+          "role": "editable_source_and_qa",
+          "path": "/BharatMode/BM-011/BM-011-storyboard-V4-editable-source.zip",
+          "fileId": "file_000000002f5082108472a307aadce56d",
+          "libraryFileId": "libfile_b1eca728e21881919847bff705b0ee51",
+          "bytes": 1721829,
+          "sha256": "4de958fc62bca2535a253cea22be6e097025e0944f251f158efa7c1ddb350696"
+        },
+        {
+          "role": "native_frame_samples",
+          "path": "/BharatMode/BM-011/BM-011-storyboard-V4-native-frames.zip",
+          "fileId": "file_00000000bd64821083f3ed85165105a1",
+          "libraryFileId": "libfile_e64e7cb457608191ad3700dfc3d9420d",
+          "bytes": 16567077,
+          "sha256": "07c01d29147f46643ea46929709ad7cdcddb8d239b923566c229d9992405978d"
         }
       ],
       "plannedDurationSeconds": 53
