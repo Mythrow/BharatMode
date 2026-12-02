@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-012",
   "ideaId": "ID-028",
-  "status": "script_v3_visual_v7_owner_approved_audio_pending",
+  "status": "narration_generated_and_aligned_listening_review_pending",
   "storyTreatment": {
     "approved": true,
     "approvedOn": "2026-12-02",
@@ -26,10 +26,10 @@
   "qa": {
     "pending": [
       "Full-text methodology, exact study scale and safety not independently verified; avoid unsupported claims",
-      "Narration/audio alignment, final video and thumbnail review, rights/device/CI and release gates",
+      "Owner audio review, final video and thumbnail review, rights/device/CI and release gates",
       "Six new episode widget candidates await standalone qualification/catalog promotion",
       "V3 interrupted; exact source/export unavailable, V4 replacement reviewed separately; no inferred owner approval.",
-      "Work Mode verified audio and acoustic alignment; final retimed visual, music, complete native/device/rights/CI QA. Prior V5 review limits retained in history; V7 approval does not certify final QA."
+      "Independent audible narration review; final retimed visual, music, complete native/device/rights/CI QA. Prior V5 review limits retained in history; V7 approval does not certify final QA."
     ]
   },
   "publication": {
@@ -533,7 +533,51 @@
     "path": "production/BM-012-audio-handoff.md",
     "scriptRevision": "V3",
     "visualRevision": "V7",
-    "status": "ready_for_work_mode",
-    "narrationApproved": false
+    "status": "private_bundle_generated_and_acoustically_aligned",
+    "narrationApproved": false,
+    "generated": true,
+    "aligned": true,
+    "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+    "modelRevision": "fd4b254389122332181a7c3db7f27e918eec64e3",
+    "referenceSha256": "0e7f4d17e9d16f3ddb5ded7dbde68a6b774af19cb04a479debedb8811355f94c",
+    "sceneDurationsSeconds": [
+      7.6,
+      8.56,
+      6.0,
+      8.4,
+      8.72,
+      11.34
+    ],
+    "totalDurationSeconds": 50.62,
+    "canonicalWordCount": 114,
+    "qaSummary": {
+      "primaryNormalizedTranscriptMatches": 6,
+      "secondaryNormalizedTranscriptMatches": 1,
+      "thirdNormalizedTranscriptMatches": 6,
+      "wavEncodingPassed": 6,
+      "clippedSamples": 0,
+      "independentListening": "unavailable",
+      "ownerAudioApproved": false
+    },
+    "files": [
+      {
+        "path": "/BM-012-narration.zip",
+        "libraryFileId": "libfile_861edd7ef2c8819197401797464b973c",
+        "sha256": "f153c8100d08a48aa37726735f5fac8e4a6b1194913fd896516ca4f88b4525d3",
+        "fileSizeBytes": 8241831
+      },
+      {
+        "path": "/BM-012-narration-review.html",
+        "libraryFileId": "libfile_7a9182f71f28819191582555f345e2fe",
+        "sha256": "f8ba6e850fa59c45972684bafd2211dab54f9740fe3bf9e3a30cc94acad71378",
+        "fileSizeBytes": 6486354
+      },
+      {
+        "path": "/BM-012-complete-narration.wav",
+        "libraryFileId": "libfile_0a0423eff1f88191b64e1e5743482e07",
+        "sha256": "f78b0236baef5275a7e394eb039c612cc8b70d472639800fdd576319fe316445",
+        "fileSizeBytes": 2429804
+      }
+    ]
   }
 }
