@@ -1415,10 +1415,10 @@
     },
     {
       "id": "ID-028",
-      "productionCode": null,
+      "productionCode": "BM-012",
       "slug": "iit-guwahati-black-soldier-fly-food-waste",
       "title": "IIT Guwahati demonstrates black soldier fly treatment of food waste in 11 days",
-      "stage": "idea",
+      "stage": "in_progress",
       "priority": "high",
       "category": "science",
       "storyKey": "iit-guwahati-black-soldier-fly-food-waste-study-announcement-2026-12-01",
@@ -1437,7 +1437,12 @@
       "sourceUrls": [
         "https://iitg.ac.in/iitg_press_details?p=0252/iit-guwahati-researchers-explore-insect-based-approach-to-convert-food-waste-into-nutrient-rich-resources",
         "https://www.indiatoday.in/amp/education-today/news/story/iit-guwahati-researchers-use-insects-to-convert-food-waste-into-protein-and-fertiliser-in-11-days-3051880-2026-12-02",
-        "https://www.moneycontrol.com/education/iit-guwahati-researchers-use-black-soldier-fly-larvae-to-turn-food-waste-into-45-5-protein-and-cin-11-days-article-14093785.html"
+        "https://www.moneycontrol.com/education/iit-guwahati-researchers-use-black-soldier-fly-larvae-to-turn-food-waste-into-45-5-protein-and-cin-11-days-article-14093785.html",
+        "https://www.sciencedirect.com/science/article/pii/S2589014X26003257",
+        "https://doi.org/10.1016/j.biteb.2026.102867",
+        "https://eurekamag.com/research/107/737/107737835.php",
+        "https://www.researchgate.net/publication/406999871_Black_Soldier_Fly_in_a_biorefinery_approach_Converting_vegetable_waste_into_protein-rich_larvae_and_nutrient-rich_frass",
+        "https://www.unep.org/en/news-and-stories/press-release/world-squanders-over-1-billion-meals-day-un-report"
       ],
       "researchPath": "content/research/ID-028.md",
       "storyPath": null,
@@ -1452,8 +1457,15 @@
           "from": null,
           "to": "idea",
           "note": "Institutional research announcement 1 Dec; reported 2 Dec by India Today and Moneycontrol. Mixed vegetable waste, cow dung and sawdust processed into nutrient-rich frass in 11 days; larvae up to 45.5% crude protein. Research, not commercial deployment. Score 23/25; no matching event in existing registry."
+        },
+        {
+          "at": "2026-12-02",
+          "from": "idea",
+          "to": "in_progress",
+          "note": "Owner explicitly selected ID-028 for BM-012 and requested detailed story research. Story treatment and title approval remain pending."
         }
-      ]
+      ],
+      "productionSelectedAt": "2026-12-02"
     },
     {
       "id": "ID-029",
