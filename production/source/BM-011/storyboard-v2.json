@@ -1,0 +1,159 @@
+{
+  "productionCode": "BM-011",
+  "ideaId": "ID-025",
+  "revision": "V2",
+  "date": "2026-12-02",
+  "approved": false,
+  "status": "source_rendered_storyboard_v2_pending_owner_review",
+  "scriptRevision": "V1",
+  "scriptPath": "production/source/BM-011/script-v1.json",
+  "sourceBaseCommit": "b3b550e19f96f75742c745a29dee902f2fb4e521",
+  "scriptExact": true,
+  "estimatedTimeline": {
+    "seconds": 53,
+    "fps": 60,
+    "frames": 3180,
+    "speechSeconds": 51,
+    "finalIntentionalSilentHoldSeconds": 1,
+    "alignment": "estimated_only",
+    "audioGenerated": false
+  },
+  "sourceMethod": "Exact V1 editable source recovered and checked. Original Python/SVG revision; BM-004 historical thumbnail retrieved and visually inspected as appearance reference, original renderer not located. No copied image pixels. Natural Earth generalized land outlines with orthographic projection and no political borders. Scene 2 native silent 60 fps motion excerpt; full episode remains sampled storyboard.",
+  "scenes": [
+    {
+      "scene": 1,
+      "subject": "Concept stainless-steel rocket in service gantry",
+      "reference": "https://www.astrobase.in/technology",
+      "motion": "Travelling gantry and inspection light, hero visible at frame zero",
+      "fact": "$75M Series A, around INR 700 crore"
+    },
+    {
+      "scene": 2,
+      "subject": "Conceptual reuse cycle",
+      "reference": "https://www.astrobase.in/technology",
+      "motion": "Single concept vehicle launches, returns, touches down and rises again; actual silent MP4",
+      "fact": "Potential launch cost reductions"
+    },
+    {
+      "scene": 3,
+      "subject": "Generalized exterior of Everest engine",
+      "reference": "https://www.astrobase.in/news/indias-first-full-flow-staged-combustion-engine",
+      "additionalReference": "https://www.fortuneindia.com/startups-news/how-a-bengaluru-startup-is-taking-a-leaf-out-of-the-quick-commerce-playbook-to-launch-rockets-on-demand/155337",
+      "motion": "Moving inspection line and indicators, no firing",
+      "fact": "Assembly, testing underway, integrated firing pending"
+    },
+    {
+      "scene": 4,
+      "subject": "Two symbolic payload satellites",
+      "reference": "https://www.astrobase.in/technology",
+      "motion": "Detailed symbolic satellite icons and proportional bars",
+      "fact": "8t expendable / 3t reusable design targets"
+    },
+    {
+      "scene": 5,
+      "subject": "Representative fabrication hall",
+      "reference": "https://www.astrobase.in/news/astrobase-space-technologies-prepares-for-its-next-phase-of-growth-advancing-india-s-reusable",
+      "motion": "Moving original factory crane/conveyor on coherent slab",
+      "fact": "Bengaluru expansion, 40 engines/year planned, testing in Andhra Pradesh"
+    },
+    {
+      "scene": 6,
+      "subject": "Conceptual orbit",
+      "reference": "https://www.astrobase.in/news/astrobase-space-technologies-prepares-for-its-next-phase-of-growth-advancing-india-s-reusable",
+      "motion": "Shaded geographic globe and moving satellites on layered analytic orbital paths",
+      "fact": "Early 2029 launch target; flight/reuse still ahead"
+    }
+  ],
+  "qa": {
+    "nativeDimensions": [
+      1080,
+      1920
+    ],
+    "geometryStates": 3180,
+    "textPlacements": 25008,
+    "nativeSamples": 99,
+    "subjectOnlyLateMotionChangedPixels": [
+      1922,
+      46105,
+      2894,
+      23663,
+      18997,
+      12713
+    ],
+    "sameFixedChromeCaptionBackgroundStates": 3180,
+    "exactScriptTokenFontTimingAvatarFiles": true,
+    "nativeFrameHashesVerified": true,
+    "subjectTextOverlapSampleCount": 0,
+    "captionBackingClearancePx": 44.5,
+    "editorialOffsetY": 64,
+    "reviewedContactSheets": 9,
+    "scene2Clip": {
+      "frames": 504,
+      "fps": 60,
+      "duration": 8.4,
+      "completeDecode": true,
+      "consecutivePts": true,
+      "decodedSamplesReviewed": 18
+    },
+    "qaSHA256": "84edbb8fac57cfc0bf143ea6a764a09d3b4a4a159ce9aab9b4af384889c892c0",
+    "regressionSHA256": "434ca9608b4923898905469f30b6b51cd2d23349cd417e91ebf95d6017ebfe19",
+    "htmlJavaScriptSyntaxPassed": true,
+    "limitations": [
+      "Full episode is sampled storyboard; only scene 2 has continuous MP4.",
+      "Actual narration and real acoustic alignment pending; full font parity, device/rights checks and repository-wide CI unverified.",
+      "Exact BM-004 editable source not recovered; visual reconstruction from inspected historical cover; Natural Earth generalized coastlines, not a political map."
+    ]
+  },
+  "files": [
+    {
+      "role": "review_html",
+      "path": "/BharatMode/BM-011/BM-011-storyboard-V2.html",
+      "fileId": "file_000000008d28821092ece3902d1818de",
+      "libraryFileId": "libfile_4a29e929d64c8191864e50ec307fdea3",
+      "sha256": "41814cacd2581363e81620247dfdff2df73962e9c74f7a3dd28d794fddf1a612",
+      "bytes": 15087793
+    },
+    {
+      "role": "editable_source_and_qa",
+      "path": "/BharatMode/BM-011/BM-011-storyboard-V2-editable-source.zip",
+      "fileId": "file_0000000009948210ad348df377937eb1",
+      "libraryFileId": "libfile_d8c3deec551c81918c5fb367d6eed9cb",
+      "sha256": "76f441e5668e70a0cc284bed0075aed8158e95298ff8be0ec127ea712279121d",
+      "bytes": 1822882
+    },
+    {
+      "role": "native_frame_samples",
+      "path": "/BharatMode/BM-011/BM-011-storyboard-V2-native-frames.zip",
+      "fileId": "file_00000000eed48210973ae9333b24938d",
+      "libraryFileId": "libfile_d25bedda2f548191b1a47f64d23b453e",
+      "sha256": "f64faed0af1ff5f3f7154a9c4e674f30e7248ad031a6b0dba1ff4df23678f9a9",
+      "bytes": 16459972
+    },
+    {
+      "role": "overview",
+      "path": "/BharatMode/BM-011/BM-011-storyboard-V2-overview.jpg",
+      "fileId": "file_000000003d888210a6919f13e4aa0a3e",
+      "libraryFileId": "libfile_137a02d9cab88191b50e18db73db2416",
+      "sha256": "e744b7fb570d31535e0aca5b5e419fca0e0fe709afacc8b7327637d3b45bb5ee",
+      "bytes": 213374
+    },
+    {
+      "role": "scene2_motion_preview",
+      "path": "/BharatMode/BM-011/BM-011-launch-recovery-V2.mp4",
+      "fileId": "file_0000000004988210bfbb57eaffa24d5c",
+      "libraryFileId": "libfile_f7c46ca5ae0c8191b21c30ad48933396",
+      "sha256": "64dacec18aea42a6d8267d082440e263cca146297bd09ead6a59ecbf301070f3",
+      "bytes": 3875203
+    }
+  ],
+  "supersedes": "production/source/BM-011/storyboard-v1.json",
+  "sourceBaseSHA256": "d0fe6baf6200a0d60dde4b99cba36cbe13da3b6b885c65ac333242f826c41d37",
+  "ownerRevisionRequest": "Animate launch and recovery rather than two illustrations; improve satellite, Earth and orbit to prior episode quality; align factory and ground; improve text spacing across scenes.",
+  "changes": [
+    "Scene 2 single conceptual vehicle launch, return, touchdown and relaunch.",
+    "Scene 4 and 6 detailed spacecraft, layered sensor housing and segmented blue solar panels.",
+    "Scene 6 shaded geographic globe, depth-layered orbits and three continuously moving illustrative satellites.",
+    "Scene 5 coherent slab and building perspective; moving factory interior retained.",
+    "All six scenes revised editorial spacing; original script, cue timing, captions, header, background and canonical offset retained."
+  ]
+}
