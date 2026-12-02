@@ -1,0 +1,79 @@
+{
+  "productionCode": "BM-012",
+  "ideaId": "ID-028",
+  "revision": "V7",
+  "scriptRevision": "V3",
+  "approved": true,
+  "approvedOn": "2026-12-02",
+  "approvalEvidence": "Owner: yes now it looks good we can proceed",
+  "baseline": "production/source/BM-012/review-v6.json",
+  "deliverableSlug": "food-waste-recycling",
+  "sourcePath": "production/source/BM-012/review-v7",
+  "changeScope": "Scene 2 soil extends beyond both canvas edges; scale 1.82. V7 visual approval includes previously delivered V5 labels and process artwork; no new visual changes in this approval turn.",
+  "assets": [
+    {
+      "role": "approved_visual_preview",
+      "filename": "BM-012-food-waste-recycling-review-v7.mp4",
+      "fileId": "file_0000000081bc81fa9388732128d3f219",
+      "libraryFileId": "libfile_22679eab7f688191b116a8107a60be00",
+      "bytes": 28095579,
+      "sha256": "31ada7842e48d43a2f80ae0b81b7b4a25cce5203411fcca07b1a21ed825fbe84",
+      "libraryPath": "/BharatMode/BM-012/BM-012-food-waste-recycling-review-v7.mp4",
+      "recoveryVerified": true
+    },
+    {
+      "role": "editable_source_archive_as_delivered",
+      "filename": "BM-012-review-v7-editable-source.zip",
+      "fileId": "file_0000000090e081fa88cdd5c7f00f1e1c",
+      "libraryFileId": "libfile_6becd29376d88191b8db08ffb18cf42f",
+      "bytes": 29370788,
+      "sha256": "333082135e7f264907552a6b53d01d8d3055a1f89f7644ac72f6f81f418bb656",
+      "libraryPath": "/BharatMode/BM-012/BM-012-review-v7-editable-source.zip",
+      "recoveryVerified": true
+    }
+  ],
+  "render": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "frames": 3000,
+    "seconds": 50,
+    "sceneFrames": [
+      450,
+      480,
+      432,
+      504,
+      504,
+      630
+    ],
+    "audio": false,
+    "provisionalCaptions": true
+  },
+  "qa": {
+    "completeFFmpegDecodePassed": true,
+    "opencvDecodedFrames": 3000,
+    "consecutivePTS": true,
+    "sourceGeometryStates": 3000,
+    "decodedContactSheetSamples": 72,
+    "allSixScenesSampledAndInspected": true,
+    "progressThemeStateRasterChecks": 9,
+    "scene2EdgeFramesChecked": 480,
+    "settledEdgeFailures": 0,
+    "settledEdgeInteriorBrownPixelRatioMin": 1,
+    "changedVideoPacketsVersusV6": 480,
+    "changedFrameRangeInclusive": [
+      450,
+      929
+    ],
+    "changedVideoPacketsOutsideScene2": 0,
+    "unchangedPackets": 2520,
+    "privateV6V7RecoveryHashesMatched": true,
+    "exactFontsVerifiedBySource": true
+  },
+  "limitations": [
+    "V7 is silent and provisional, not a final release. No audio, music or acoustic alignment yet; final QA/rights/device and full repository CI pending.",
+    "Original V5–V7 archives retain inherited V4 README/QA and encoded segments; inherited QA is not certification. Git V7 pins exact renderer source. Legacy verify_video.py targets V4; do not run it as V7 certification without adapting to a new explicit target.",
+    "Scene 5 approved ingredient labels use immediate reveal, not typewriter; preserve approved look unless owner requests a change. This is episode-specific, not a new universal rule. Scene 2 bounds exception permits full-width soil in this scene; keep other geometry and text safe margins, verify actual edges after retiming.",
+    "72 chronological contact-sheet images plus complete technical decode and source geometry are not independent real-time human playback or complete native-scale per-cue QA."
+  ]
+}

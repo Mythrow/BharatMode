@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-012",
   "ideaId": "ID-028",
-  "status": "script_v3_approved_visual_review_v5_pending_owner_approval",
+  "status": "script_v3_visual_v7_owner_approved_audio_pending",
   "storyTreatment": {
     "approved": true,
     "approvedOn": "2026-12-02",
@@ -27,10 +27,9 @@
     "pending": [
       "Full-text methodology, exact study scale and safety not independently verified; avoid unsupported claims",
       "Narration/audio alignment, final video and thumbnail review, rights/device/CI and release gates",
-      "Owner review of V5 preview; device and audio QA pending",
       "Six new episode widget candidates await standalone qualification/catalog promotion",
       "V3 interrupted; exact source/export unavailable, V4 replacement reviewed separately; no inferred owner approval.",
-      "V5 full exported QA and source integration still outstanding; no approval inferred from filename correction."
+      "Work Mode verified audio and acoustic alignment; final retimed visual, music, complete native/device/rights/CI QA. Prior V5 review limits retained in history; V7 approval does not certify final QA."
     ]
   },
   "publication": {
@@ -355,41 +354,133 @@
         "Conceptual process and generalized facilities; no commercially verified implementation. Standalone widget qualification pending."
       ],
       "status": "superseded_by_delivered_v5"
+    },
+    {
+      "productionCode": "BM-012",
+      "ideaId": "ID-028",
+      "revision": "V5",
+      "scriptRevision": "V3",
+      "approved": false,
+      "baseline": "production/source/BM-012/review-v4.json",
+      "deliverableSlug": "food-waste-recycling",
+      "changeScope": "Owner requested extended substrate in scene 2, ingredient labels in scenes 4 and 5, full nitrogen/phosphorus/potassium labels. V5 previously delivered in chat; not newly rendered on naming correction. User now requests shortened filenames; copy only, no change in encoded bytes.",
+      "assets": [
+        {
+          "role": "visual_preview",
+          "filename": "BM-012-food-waste-recycling-review-v5.mp4",
+          "originalFilename": "BM-012-iit-guwahati-black-soldier-fly-food-waste-review-v5.mp4",
+          "originalFileId": "file_00000000895881fab6c336dab1af5941",
+          "fileId": "file_00000000a8a481fa9cee432086ad409d",
+          "libraryFileId": "libfile_d7bb8bfe88688191898c7a0c65681022",
+          "libraryPath": "/BharatMode/BM-012/BM-012-food-waste-recycling-review-v5.mp4",
+          "bytes": 28007445,
+          "sha256": "2ee03243cec21414d25e56be9c70c6e1615677e96d5fc5eafea1ad2fcc16e317",
+          "localOriginalAndAliasByteIdentical": true,
+          "recoveryVerified": false
+        },
+        {
+          "role": "editable_source_archive_as_delivered",
+          "filename": "BM-012-review-v5-editable-source.zip",
+          "originalFileId": "file_00000000b7708211a86c991e91555f76",
+          "fileId": "file_0000000043ac82119b692ba6b776ffc9",
+          "libraryFileId": "libfile_1c4052c2d21881918d0851ba4b47622f",
+          "libraryPath": "/BharatMode/BM-012/BM-012-review-v5-editable-source.zip",
+          "bytes": 29296514,
+          "sha256": "55f6de6e5682ff8bb29e712204ca0109c46593fed1048455ea90ae0bdceba3ba",
+          "recoveryVerified": false
+        }
+      ],
+      "render": {
+        "width": 1080,
+        "height": 1920,
+        "fps": 60,
+        "frames": 3000,
+        "seconds": 50,
+        "audio": false,
+        "provisionalCaptions": true
+      },
+      "qa": {
+        "scope": "V5 prior turn source geometry checked all 3000 states; ffprobe reported 3000 frames, 50s, 60fps, 1080x1920; representative frames extracted and visual checks performed. Full V5 decode, all-scene intermediate review, exact revision parity, phone/rights and CI not certified. Archive includes inherited V4 QA/README and encoded segments; inherited QA is not V5 certification. V5 source archive preserved as delivered; Git source integration and clean revision-specific QA outstanding. Current turn verified original and shorter MP4 byte equality via cmp and SHA256; uploaded copies not yet independently materialized."
+      },
+      "limitations": [
+        "Scene 2 substrate widened but retained visible side edges in prior sampled frame; true edge-to-edge correction remains unverified.",
+        "Scene 5 ingredient labels use immediate reveal and offset anchors rather than approved typewriter; review/correct before next visual acceptance.",
+        "No visual approval inferred from naming feedback. No audio generation, thumbnail, publishing, schedule or final render inferred."
+      ],
+      "status": "superseded_by_v6"
+    },
+    {
+      "productionCode": "BM-012",
+      "ideaId": "ID-028",
+      "revision": "V6",
+      "scriptRevision": "V3",
+      "approved": false,
+      "baseline": "production/source/BM-012/review-v5.json",
+      "status": "superseded_defective_soil_width",
+      "changeScope": "Scene 2 substrate width increased to 1.72 scale; still visibly inset, owner requested actual edge-to-edge.",
+      "assets": [
+        {
+          "role": "visual_preview",
+          "filename": "BM-012-food-waste-recycling-review-v6.mp4",
+          "fileId": "file_00000000b76081fabbaf1ba6db7c968c",
+          "libraryFileId": "libfile_e8309c58df58819197f49807b6a45e42",
+          "bytes": 28068191,
+          "sha256": "2e3ef1f6c815e2c7a970c58f88e107fe0474918d823fbaae12d4e79fe898ec30",
+          "libraryPath": "/BharatMode/BM-012/BM-012-food-waste-recycling-review-v6.mp4",
+          "recoveryVerified": true
+        },
+        {
+          "role": "editable_source_as_delivered",
+          "filename": "BM-012-review-v6-editable-source.zip",
+          "fileId": "file_00000000096081fa8a76c210e8211d56",
+          "libraryFileId": "libfile_753d50ba7c048191bb77c1c100e762e6",
+          "bytes": 29350997,
+          "sha256": "af7211883d98c985d4b069b8763f3b09a15555cd819e529f5ab0f6071fa7dc47",
+          "libraryPath": "/BharatMode/BM-012/BM-012-review-v6-editable-source.zip",
+          "recoveryVerified": true
+        }
+      ],
+      "qa": {
+        "packetCount": 3000,
+        "uniformPTS": true,
+        "changedPacketsVersusV5": 480,
+        "changesOutsideScene2": 0,
+        "fullV6DecodeNotCertified": true
+      }
     }
   ],
   "visualReview": {
     "productionCode": "BM-012",
     "ideaId": "ID-028",
-    "revision": "V5",
+    "revision": "V7",
     "scriptRevision": "V3",
-    "approved": false,
-    "baseline": "production/source/BM-012/review-v4.json",
+    "approved": true,
+    "approvedOn": "2026-12-02",
+    "approvalEvidence": "Owner: yes now it looks good we can proceed",
+    "baseline": "production/source/BM-012/review-v6.json",
     "deliverableSlug": "food-waste-recycling",
-    "changeScope": "Owner requested extended substrate in scene 2, ingredient labels in scenes 4 and 5, full nitrogen/phosphorus/potassium labels. V5 previously delivered in chat; not newly rendered on naming correction. User now requests shortened filenames; copy only, no change in encoded bytes.",
+    "sourcePath": "production/source/BM-012/review-v7",
+    "changeScope": "Scene 2 soil extends beyond both canvas edges; scale 1.82. V7 visual approval includes previously delivered V5 labels and process artwork; no new visual changes in this approval turn.",
     "assets": [
       {
-        "role": "visual_preview",
-        "filename": "BM-012-food-waste-recycling-review-v5.mp4",
-        "originalFilename": "BM-012-iit-guwahati-black-soldier-fly-food-waste-review-v5.mp4",
-        "originalFileId": "file_00000000895881fab6c336dab1af5941",
-        "fileId": "file_00000000a8a481fa9cee432086ad409d",
-        "libraryFileId": "libfile_d7bb8bfe88688191898c7a0c65681022",
-        "libraryPath": "/BharatMode/BM-012/BM-012-food-waste-recycling-review-v5.mp4",
-        "bytes": 28007445,
-        "sha256": "2ee03243cec21414d25e56be9c70c6e1615677e96d5fc5eafea1ad2fcc16e317",
-        "localOriginalAndAliasByteIdentical": true,
-        "recoveryVerified": false
+        "role": "approved_visual_preview",
+        "filename": "BM-012-food-waste-recycling-review-v7.mp4",
+        "fileId": "file_0000000081bc81fa9388732128d3f219",
+        "libraryFileId": "libfile_22679eab7f688191b116a8107a60be00",
+        "bytes": 28095579,
+        "sha256": "31ada7842e48d43a2f80ae0b81b7b4a25cce5203411fcca07b1a21ed825fbe84",
+        "libraryPath": "/BharatMode/BM-012/BM-012-food-waste-recycling-review-v7.mp4",
+        "recoveryVerified": true
       },
       {
         "role": "editable_source_archive_as_delivered",
-        "filename": "BM-012-review-v5-editable-source.zip",
-        "originalFileId": "file_00000000b7708211a86c991e91555f76",
-        "fileId": "file_0000000043ac82119b692ba6b776ffc9",
-        "libraryFileId": "libfile_1c4052c2d21881918d0851ba4b47622f",
-        "libraryPath": "/BharatMode/BM-012/BM-012-review-v5-editable-source.zip",
-        "bytes": 29296514,
-        "sha256": "55f6de6e5682ff8bb29e712204ca0109c46593fed1048455ea90ae0bdceba3ba",
-        "recoveryVerified": false
+        "filename": "BM-012-review-v7-editable-source.zip",
+        "fileId": "file_0000000090e081fa88cdd5c7f00f1e1c",
+        "libraryFileId": "libfile_6becd29376d88191b8db08ffb18cf42f",
+        "bytes": 29370788,
+        "sha256": "333082135e7f264907552a6b53d01d8d3055a1f89f7644ac72f6f81f418bb656",
+        "libraryPath": "/BharatMode/BM-012/BM-012-review-v7-editable-source.zip",
+        "recoveryVerified": true
       }
     ],
     "render": {
@@ -398,17 +489,51 @@
       "fps": 60,
       "frames": 3000,
       "seconds": 50,
+      "sceneFrames": [
+        450,
+        480,
+        432,
+        504,
+        504,
+        630
+      ],
       "audio": false,
       "provisionalCaptions": true
     },
     "qa": {
-      "scope": "V5 prior turn source geometry checked all 3000 states; ffprobe reported 3000 frames, 50s, 60fps, 1080x1920; representative frames extracted and visual checks performed. Full V5 decode, all-scene intermediate review, exact revision parity, phone/rights and CI not certified. Archive includes inherited V4 QA/README and encoded segments; inherited QA is not V5 certification. V5 source archive preserved as delivered; Git source integration and clean revision-specific QA outstanding. Current turn verified original and shorter MP4 byte equality via cmp and SHA256; uploaded copies not yet independently materialized."
+      "completeFFmpegDecodePassed": true,
+      "opencvDecodedFrames": 3000,
+      "consecutivePTS": true,
+      "sourceGeometryStates": 3000,
+      "decodedContactSheetSamples": 72,
+      "allSixScenesSampledAndInspected": true,
+      "progressThemeStateRasterChecks": 9,
+      "scene2EdgeFramesChecked": 480,
+      "settledEdgeFailures": 0,
+      "settledEdgeInteriorBrownPixelRatioMin": 1,
+      "changedVideoPacketsVersusV6": 480,
+      "changedFrameRangeInclusive": [
+        450,
+        929
+      ],
+      "changedVideoPacketsOutsideScene2": 0,
+      "unchangedPackets": 2520,
+      "privateV6V7RecoveryHashesMatched": true,
+      "exactFontsVerifiedBySource": true
     },
     "limitations": [
-      "Scene 2 substrate widened but retained visible side edges in prior sampled frame; true edge-to-edge correction remains unverified.",
-      "Scene 5 ingredient labels use immediate reveal and offset anchors rather than approved typewriter; review/correct before next visual acceptance.",
-      "No visual approval inferred from naming feedback. No audio generation, thumbnail, publishing, schedule or final render inferred."
+      "V7 is silent and provisional, not a final release. No audio, music or acoustic alignment yet; final QA/rights/device and full repository CI pending.",
+      "Original V5–V7 archives retain inherited V4 README/QA and encoded segments; inherited QA is not certification. Git V7 pins exact renderer source. Legacy verify_video.py targets V4; do not run it as V7 certification without adapting to a new explicit target.",
+      "Scene 5 approved ingredient labels use immediate reveal, not typewriter; preserve approved look unless owner requests a change. This is episode-specific, not a new universal rule. Scene 2 bounds exception permits full-width soil in this scene; keep other geometry and text safe margins, verify actual edges after retiming.",
+      "72 chronological contact-sheet images plus complete technical decode and source geometry are not independent real-time human playback or complete native-scale per-cue QA."
     ]
   },
-  "deliverableSlug": "food-waste-recycling"
+  "deliverableSlug": "food-waste-recycling",
+  "audioHandoff": {
+    "path": "production/BM-012-audio-handoff.md",
+    "scriptRevision": "V3",
+    "visualRevision": "V7",
+    "status": "ready_for_work_mode",
+    "narrationApproved": false
+  }
 }

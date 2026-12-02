@@ -1,0 +1,39 @@
+{
+  "productionCode": "BM-012",
+  "ideaId": "ID-028",
+  "revision": "V6",
+  "scriptRevision": "V3",
+  "approved": false,
+  "baseline": "production/source/BM-012/review-v5.json",
+  "status": "superseded_defective_soil_width",
+  "changeScope": "Scene 2 substrate width increased to 1.72 scale; still visibly inset, owner requested actual edge-to-edge.",
+  "assets": [
+    {
+      "role": "visual_preview",
+      "filename": "BM-012-food-waste-recycling-review-v6.mp4",
+      "fileId": "file_00000000b76081fabbaf1ba6db7c968c",
+      "libraryFileId": "libfile_e8309c58df58819197f49807b6a45e42",
+      "bytes": 28068191,
+      "sha256": "2e3ef1f6c815e2c7a970c58f88e107fe0474918d823fbaae12d4e79fe898ec30",
+      "libraryPath": "/BharatMode/BM-012/BM-012-food-waste-recycling-review-v6.mp4",
+      "recoveryVerified": true
+    },
+    {
+      "role": "editable_source_as_delivered",
+      "filename": "BM-012-review-v6-editable-source.zip",
+      "fileId": "file_00000000096081fa8a76c210e8211d56",
+      "libraryFileId": "libfile_753d50ba7c048191bb77c1c100e762e6",
+      "bytes": 29350997,
+      "sha256": "af7211883d98c985d4b069b8763f3b09a15555cd819e529f5ab0f6071fa7dc47",
+      "libraryPath": "/BharatMode/BM-012/BM-012-review-v6-editable-source.zip",
+      "recoveryVerified": true
+    }
+  ],
+  "qa": {
+    "packetCount": 3000,
+    "uniformPTS": true,
+    "changedPacketsVersusV5": 480,
+    "changesOutsideScene2": 0,
+    "fullV6DecodeNotCertified": true
+  }
+}
