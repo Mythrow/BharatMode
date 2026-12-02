@@ -111,4 +111,16 @@ test('owner reports are separate from verified publication; queued release remov
   bad(run(d,'move','ID-003','published','--note','No evidence','--published-at','2026-11-25','--youtube-url','https://www.youtube.com/shorts/abcdefghijk','--approved-by-owner'),/verification evidence/);
   good(run(d,'check'));
 });
+test('explicit undated schedule report preserves null dates and rejects missing evidence',d=>{
+  const base=['move','ID-003','scheduled','--note','Owner confirms scheduled; dates not supplied','--reported-on','2026-12-03'];
+  bad(run(d,...base),/upload date required/);
+  bad(run(d,...base,'--upload-date-unknown'),/schedule date required/);
+  bad(run(d,...base,'--upload-date-unknown','--schedule-date-unknown','--schedule-time','10:00'),/conflicts/);
+  good(run(d,...base,'--upload-date-unknown','--schedule-date-unknown'));
+  good(run(d,'check'));
+  const x=JSON.parse(fs.readFileSync(path.join(d,'content/registry.json'))).items[2];
+  assert.equal(x.stage,'scheduled');assert.equal(x.scheduledAt,null);assert.equal(x.uploadedAt,null);assert.equal(x.scheduleDateUnknown,true);assert.equal(x.scheduledReportedOn,'2026-12-03');
+  assert.match(fs.readFileSync(path.join(d,'content/CONTENT_LOG.md'),'utf8'),/Scheduled \(owner reported 2026-12-03; date\/time\/link pending\)/);
+  good(run(d,'move','ID-003','published_owner_reported','--note','Owner confirms live','--reported-on','2026-12-04'));good(run(d,'check'));
+});
 console.log(`Content registry tests passed: ${passed}`);

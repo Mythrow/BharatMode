@@ -3,7 +3,7 @@
   "ideaId": "ID-022",
   "productionCode": "BM-010",
   "name": "India’s 700 MW Nuclear Reactor Reaches First Criticality",
-  "releaseReadiness": "scheduled_owner_reported_remaining_QA_not_certified",
+  "releaseReadiness": "published_owner_reported_remaining_QA_not_certified",
   "fields": {
     "YouTube title": "India’s 700 MW Nuclear Reactor Reaches First Criticality",
     "YouTube description (includes hashtags)": "On 30 November 2026, Rajasthan Atomic Power Project Unit 8 (RAPP-8) at Rawatbhata achieved first criticality — its first controlled, self-sustaining nuclear chain reaction.\n\nOperated by the Nuclear Power Corporation of India Limited (NPCIL), RAPP-8 is the fourth reactor of India's indigenous 700 MW pressurised heavy water reactor (PHWR) design, part of a planned series of 16 units. Three of the four have entered commercial operation; RAPP-8 still requires further commissioning, testing and regulatory clearances before commercial operation.\n\nIndia's installed nuclear power capacity stood at 8.78 GW in July 2026. The national target is 100 GW by 2047. The 700 MW figure is the reactor's rated electrical capacity, not electricity generated at first criticality.\n\nSources:\nPrime Minister's Office — 30 November 2026:\nhttps://www.pmindia.gov.in/en/news_updates/pm-lauds-attainment-of-first-criticality-by-rapp-8-in-rajasthan-as-a-major-milestone-in-indias-nuclear-energy-journey/\n\nDepartment of Atomic Energy / PIB — 20 November 2026:\nhttps://www.pib.gov.in/PressReleasePage.aspx?PRID=2339225&lang=1&reg=3\n\nDepartment of Atomic Energy / PIB — 29 July 2026:\nhttps://www.pib.gov.in/PressReleasePage.aspx?PRID=2291078&lang=1&reg=1\n\n#BharatMode #NuclearEnergy #India #RAPP8 #IndianEngineering #Shorts",
@@ -16,7 +16,7 @@
     "Audience": "No, it is not made for kids",
     "Altered or synthetic content disclosure": "Yes (conservative proposed setting; confirm applicability in Studio)",
     "License": "Standard YouTube License",
-    "Visibility": "Scheduled for 2 December 2026 at 10:00 AM IST (owner reported; time from preceding upload draft)",
+    "Visibility": "Public (owner reported 3 December 2026; actual date/URL independently unverified)",
     "Comments": "Enabled; Basic moderation",
     "Sources and factual caveats": "First criticality is not commercial operation. 700 MW rated electrical capacity; 8.78 GW July 2026 installed capacity, not current generation; 100 GW by 2047 national target. Generalized plant and map illustrations."
   },
@@ -110,10 +110,14 @@
     {
       "label": "Public URL and publication verified",
       "done": false
+    },
+    {
+      "label": "Owner confirms BM-010 public",
+      "done": true
     }
   ],
   "publication": {
-    "ownerConfirmedPublic": false,
+    "ownerConfirmedPublic": true,
     "youtubeUrl": null,
     "publishedAt": null,
     "uploadConfirmedByOwner": true,
@@ -125,6 +129,9 @@
     "scheduleTimezone": "Asia/Kolkata",
     "scheduledReportedOn": "2026-12-01",
     "scheduleTime": "10:00",
-    "scheduleEvidence": "Owner confirms on 1 December 2026 that BM-010 is scheduled for tomorrow, 2 December 2026. 10:00 AM IST inferred from the immediately preceding upload draft; not separately restated. Upload inferred from scheduling. Remaining release QA not certified."
+    "scheduleEvidence": "Owner confirms on 1 December 2026 that BM-010 is scheduled for tomorrow, 2 December 2026. 10:00 AM IST inferred from the immediately preceding upload draft; not separately restated. Upload inferred from scheduling. Remaining release QA not certified.",
+    "reportedOn": "2026-12-03",
+    "publicationReportedOn": "2026-12-03",
+    "evidence": "Owner reports all preceding videos are live on the channel (3 December 2026). BM-010 is owner-confirmed public; previously recorded scheduled date/time retained as historical schedule only. Actual publication date/time and URL not supplied; remaining QA unchanged."
   }
 }

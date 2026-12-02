@@ -4,7 +4,7 @@
   "productionCode": "BM-012",
   "name": "IIT Guwahati Uses Insects to Turn Food Waste Into Useful Resources",
   "deliverableSlug": "food-waste-recycling",
-  "releaseReadiness": "media_owner_approved_publishing_package_prepared_pending_release_authorization_and_QA",
+  "releaseReadiness": "scheduled_owner_reported_date_pending_remaining_QA_not_certified",
   "fields": {
     "YouTube title": "IIT Guwahati Uses Insects to Turn Food Waste Into Useful Resources",
     "YouTube description (includes hashtags)": "Researchers at IIT Guwahati have demonstrated how black soldier fly larvae can convert discarded vegetables into protein-rich insect biomass and nutrient-rich organic residue called frass.\n\nIn three separate experimental treatments, vegetable waste alone achieved 94.1% waste reduction; adding sawdust produced larvae containing up to 45.5% crude protein; and a mixture of vegetable waste, cow dung and sawdust composted in just 11 days.\n\nThe approach could help divert organic waste from landfills, provide alternative protein for fish feed and reduce reliance on synthetic fertilisers. These are research findings from distinct mixtures, not results from one trial or evidence of commercial-scale deployment. Full replacement, feed safety and commercial viability have not been established.\n\nSources:\nIIT Guwahati — research announcement, 1 December 2026:\nhttps://iitg.ac.in/iitg_press_details?p=0252/iit-guwahati-researchers-explore-insect-based-approach-to-convert-food-waste-into-nutrient-rich-resources\n\nBioresource Technology Reports — original study:\nhttps://doi.org/10.1016/j.biteb.2026.102867\n\n#BharatMode #IITGuwahati #FoodWaste #BlackSoldierFly #Sustainability #Shorts",
@@ -18,7 +18,7 @@
     "Audience": "No, it is not made for kids",
     "Altered or synthetic content disclosure": "Yes (conservative proposed setting; confirm applicability in Studio)",
     "License": "Standard YouTube License",
-    "Visibility": "Private initially; owner selects schedule/public after release authorization",
+    "Visibility": "Scheduled (owner reported 3 December 2026; actual date/time pending)",
     "Comments": "Enabled; Basic moderation",
     "Sources and factual caveats": "T0 vegetable-only 94.1%; T1 vegetable+sawdust 45.5% crude protein; T2 vegetable+cow dung+sawdust 11 days. Separate research results; no proven commercial-scale substitution or safety. Institute announcement and DOI in description."
   },
@@ -91,16 +91,23 @@
     {
       "label": "Upload/schedule/publication confirmation",
       "done": false
+    },
+    {
+      "label": "Owner reports uploaded/scheduled; actual date/time pending",
+      "done": true
     }
   ],
   "publication": {
     "ownerConfirmedPublic": false,
-    "uploadConfirmedByOwner": false,
+    "uploadConfirmedByOwner": true,
     "publishApprovedByOwner": false,
     "youtubeUrl": null,
     "publishedAt": null,
     "uploadedAt": null,
     "scheduledAt": null,
-    "scheduleTime": null
+    "scheduleTime": null,
+    "scheduledReportedOn": "2026-12-03",
+    "scheduleDateUnknown": true,
+    "scheduleEvidence": "Owner reports BM-012 has been scheduled (3 December 2026). Upload inferred from scheduling; actual upload date, schedule date/time and URL not supplied. Owner-approved media retained; independent QA and release manifest pending."
   }
 }

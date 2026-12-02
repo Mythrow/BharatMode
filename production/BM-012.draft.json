@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-012",
   "ideaId": "ID-028",
-  "status": "media_owner_approved_publishing_package_prepared_pending_release_authorization_and_QA",
+  "status": "scheduled_owner_reported_date_pending_remaining_QA_not_certified",
   "storyTreatment": {
     "approved": true,
     "approvedOn": "2026-12-02",
@@ -34,7 +34,18 @@
   "publication": {
     "targetDate": null,
     "targetTimeIST": null,
-    "scheduled": false
+    "scheduled": true,
+    "ownerConfirmedPublic": false,
+    "uploadConfirmedByOwner": true,
+    "uploadedAt": null,
+    "scheduledAt": null,
+    "scheduleTime": null,
+    "scheduledReportedOn": "2026-12-03",
+    "publishedAt": null,
+    "youtubeUrl": null,
+    "publishApprovedByOwner": false,
+    "scheduleDateUnknown": true,
+    "scheduleEvidence": "Owner reports BM-012 has been scheduled (3 December 2026). Upload inferred from scheduling; actual upload date, schedule date/time and URL not supplied. Owner-approved media retained; independent QA and release manifest pending."
   },
   "scriptHistory": [
     {

@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-010",
   "ideaId": "ID-022",
-  "status": "scheduled_owner_reported_remaining_QA_not_certified",
+  "status": "published_owner_reported_remaining_QA_not_certified",
   "storyTreatment": {
     "approved": true,
     "approvedOn": "2026-12-01",
@@ -30,14 +30,20 @@
   "publication": {
     "targetDate": "2026-12-02",
     "targetTimeIST": "10:00",
-    "scheduled": true,
+    "scheduled": false,
     "scheduledAt": "2026-12-02",
     "scheduledReportedOn": "2026-12-01",
     "scheduleTime": "10:00",
     "scheduleTimezone": "Asia/Kolkata",
     "uploadConfirmedByOwner": true,
     "uploadedAt": "2026-12-01",
-    "scheduleEvidence": "Owner confirms on 1 December 2026 that BM-010 is scheduled for tomorrow, 2 December 2026. 10:00 AM IST inferred from the immediately preceding upload draft; not separately restated. Upload inferred from scheduling. Remaining release QA not certified."
+    "scheduleEvidence": "Owner confirms on 1 December 2026 that BM-010 is scheduled for tomorrow, 2 December 2026. 10:00 AM IST inferred from the immediately preceding upload draft; not separately restated. Upload inferred from scheduling. Remaining release QA not certified.",
+    "ownerConfirmedPublic": true,
+    "publishedAt": null,
+    "youtubeUrl": null,
+    "publishApprovedByOwner": false,
+    "publicationReportedOn": "2026-12-03",
+    "evidence": "Owner reports all preceding videos are live on the channel (3 December 2026). BM-010 is owner-confirmed public; previously recorded scheduled date/time retained as historical schedule only. Actual publication date/time and URL not supplied; remaining QA unchanged."
   },
   "storyboard": {
     "path": "production/source/BM-010/storyboard-v3.json",

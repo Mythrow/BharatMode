@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "nextSequence": 30,
   "items": [
     {
@@ -1144,12 +1144,12 @@
         "https://www.eia.gov/energyexplained/nuclear/nuclear-power-plants.php",
         "https://www.energy.gov/ne/articles/nuclear-101-how-does-nuclear-reactor-work"
       ],
-      "stage": "scheduled",
+      "stage": "published_owner_reported",
       "priority": "high",
       "eventDate": "2026-11-30",
       "sourceDate": "2026-11-30",
       "discoveredAt": "2026-12-01",
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-03",
       "researchPath": "content/research/ID-022.md",
       "storyPath": null,
       "relatedIds": [],
@@ -1175,6 +1175,12 @@
           "from": "in_progress",
           "to": "scheduled",
           "note": "Owner confirms on 1 December 2026 that BM-010 is scheduled for tomorrow, 2 December 2026. 10:00 AM IST inferred from the immediately preceding upload draft; not separately restated. Upload inferred from scheduling. Remaining release QA not certified."
+        },
+        {
+          "at": "2026-12-03",
+          "from": "scheduled",
+          "to": "published_owner_reported",
+          "note": "Owner reports all preceding videos are live on the channel (3 December 2026). BM-010 is owner-confirmed public; previously recorded scheduled date/time retained as historical schedule only. Actual publication date/time and URL not supplied; remaining QA unchanged."
         }
       ],
       "productionSelectedAt": "2026-12-01",
@@ -1183,7 +1189,9 @@
       "scheduledAt": "2026-12-02",
       "scheduledReportedOn": "2026-12-01",
       "scheduleTime": "10:00",
-      "scheduleTimezone": "Asia/Kolkata"
+      "scheduleTimezone": "Asia/Kolkata",
+      "ownerConfirmedPublic": true,
+      "publicationReportedOn": "2026-12-03"
     },
     {
       "id": "ID-023",
@@ -1418,7 +1426,7 @@
       "productionCode": "BM-012",
       "slug": "iit-guwahati-black-soldier-fly-food-waste",
       "title": "IIT Guwahati demonstrates black soldier fly treatment of food waste in 11 days",
-      "stage": "in_progress",
+      "stage": "scheduled",
       "priority": "high",
       "category": "science",
       "storyKey": "iit-guwahati-black-soldier-fly-food-waste-study-announcement-2026-12-01",
@@ -1433,7 +1441,7 @@
       "eventDate": "2026-12-01",
       "sourceDate": "2026-12-01",
       "discoveredAt": "2026-12-02",
-      "updatedAt": "2026-12-02",
+      "updatedAt": "2026-12-03",
       "sourceUrls": [
         "https://iitg.ac.in/iitg_press_details?p=0252/iit-guwahati-researchers-explore-insect-based-approach-to-convert-food-waste-into-nutrient-rich-resources",
         "https://www.indiatoday.in/amp/education-today/news/story/iit-guwahati-researchers-use-insects-to-convert-food-waste-into-protein-and-fertiliser-in-11-days-3051880-2026-12-02",
@@ -1463,9 +1471,21 @@
           "from": "idea",
           "to": "in_progress",
           "note": "Owner explicitly selected ID-028 for BM-012 and requested detailed story research. Story treatment and title approval remain pending."
+        },
+        {
+          "at": "2026-12-03",
+          "from": "in_progress",
+          "to": "scheduled",
+          "note": "Owner reports BM-012 has been scheduled (3 December 2026). Upload inferred from scheduling; actual upload date, schedule date/time and URL not supplied. Owner-approved media retained; independent QA and release manifest pending."
         }
       ],
-      "productionSelectedAt": "2026-12-02"
+      "productionSelectedAt": "2026-12-02",
+      "uploadConfirmedByOwner": true,
+      "uploadedAt": null,
+      "scheduledAt": null,
+      "scheduleTime": null,
+      "scheduleDateUnknown": true,
+      "scheduledReportedOn": "2026-12-03"
     },
     {
       "id": "ID-029",

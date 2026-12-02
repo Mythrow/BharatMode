@@ -123,7 +123,8 @@ function validate(registry,{files=true,queue=true}={}){
     }
     if(it.stage==='published_owner_reported' && (it.ownerConfirmedPublic!==true || !daysAreValid(it.publicationReportedOn)))err(`${name}: dated owner publication report required`);
     if(it.scheduleTime!=null&&(!/^([01]\d|2[0-3]):[0-5]\d$/.test(it.scheduleTime)||it.scheduleTimezone!=='Asia/Kolkata'))err(`${name}: invalid schedule time/timezone`);
-    if(it.stage==='scheduled' && (it.uploadConfirmedByOwner!==true || !daysAreValid(it.scheduledAt) || !daysAreValid(it.scheduledReportedOn)))err(`${name}: dated owner upload and schedule report required`);
+    if(it.stage==='scheduled' && (it.uploadConfirmedByOwner!==true || (!daysAreValid(it.scheduledAt) && !(it.scheduledAt===null && it.scheduleDateUnknown===true && it.scheduleTime==null)) || !daysAreValid(it.scheduledReportedOn)))err(`${name}: dated owner upload and schedule report required`);
+    if(it.scheduleDateUnknown===true && (it.scheduledAt!==null || it.scheduleTime!=null || !['scheduled','published_owner_reported','published'].includes(it.stage)))err(`${name}: unknown schedule date conflicts with release fields`);
     if(it.stage==='uploaded' && (it.uploadConfirmedByOwner!==true || !daysAreValid(it.uploadedAt)))err(`${name}: dated owner upload report required`);
     if(it.ownerConfirmedPublic===true && !['published_owner_reported','published'].includes(it.stage))err(`${name}: owner publication report conflicts with stage`);
     if(it.scheduledAt && !['scheduled','published_owner_reported','published'].includes(it.stage))err(`${name}: schedule conflicts with stage`);
@@ -200,7 +201,7 @@ function renderLog(registry){
     lines.push('| Idea ID | Production | Title | Event / as-of | Priority | Research | Story draft | Publication |','|---|---|---|---|---|---|---|---|');
     for(const x of rows){
       const story=x.storyPath?`[Draft](../${x.storyPath})`:'—';
-      const published=x.stage==='published'?`[Watch](${x.youtubeUrl}) · ${x.publishedAt}`:x.stage==='published_owner_reported'?`Owner-confirmed published; reported ${x.publicationReportedOn}; URL/date pending`:x.stage==='scheduled'?`Scheduled ${x.scheduledAt}${x.scheduleTime?' '+x.scheduleTime+' IST':''} (owner reported; ${x.scheduleTime?'link pending':'time/link pending'})`:x.stage==='uploaded'?`Uploaded ${x.uploadedAt} (owner reported)`:'—';
+      const published=x.stage==='published'?`[Watch](${x.youtubeUrl}) · ${x.publishedAt}`:x.stage==='published_owner_reported'?`Owner-confirmed published; reported ${x.publicationReportedOn}; URL/date pending`:x.stage==='scheduled'?(x.scheduleDateUnknown?`Scheduled (owner reported ${x.scheduledReportedOn}; date/time/link pending)`:`Scheduled ${x.scheduledAt}${x.scheduleTime?' '+x.scheduleTime+' IST':''} (owner reported; ${x.scheduleTime?'link pending':'time/link pending'})`):x.stage==='uploaded'?`Uploaded ${x.uploadedAt} (owner reported)`:'—';
       lines.push(`| **${x.id}** | ${x.productionCode||'—'} | ${markdownCell(x.title)} | ${displayDate(x.eventDate)} | ${x.priority} | [Research](research/${x.id}.md) | ${story} | ${published} |`);
     }
     lines.push('');
@@ -222,7 +223,7 @@ function parseArgs(args){
   const flags={},pos=[];
   for(let i=0;i<args.length;i++)if(args[i].startsWith('--')){
     const key=args[i].slice(2);
-    if(key==='approved-by-owner'){flags[key]=true;continue}
+    if(['approved-by-owner','schedule-date-unknown','upload-date-unknown'].includes(key)){flags[key]=true;continue}
     if(!args[i+1]||args[i+1].startsWith('--'))die(`Missing value for --${key}`);
     flags[key]=args[++i];
   }else pos.push(args[i]);
@@ -257,12 +258,20 @@ function move(args){
   if(['uploaded','scheduled','published_owner_reported'].includes(target)){
     if(!f['reported-on'] || !daysAreValid(f['reported-on']))die('A dated owner report is required (--reported-on)');
     if(target==='uploaded'||target==='scheduled'){
-      if(!daysAreValid(f['uploaded-at']||item.uploadedAt))die('Owner-reported upload date required');
-      item.uploadConfirmedByOwner=true;item.uploadedAt=f['uploaded-at']||item.uploadedAt;
+      const uploadDate=f['uploaded-at']||item.uploadedAt;
+      if(!daysAreValid(uploadDate) && !(target==='scheduled' && f['upload-date-unknown']===true && uploadDate==null))die('Owner-reported upload date required');
+      if(f['upload-date-unknown'] && uploadDate!=null)die('Unknown upload date conflicts with supplied date');
+      item.uploadConfirmedByOwner=true;item.uploadedAt=uploadDate??null;
     }
     if(target==='scheduled'){
-      if(!daysAreValid(f['scheduled-at']))die('Explicit owner-reported schedule date required');
-      item.scheduledAt=f['scheduled-at'];item.scheduledReportedOn=f['reported-on'];
+      if(f['schedule-date-unknown']){
+        if(f['scheduled-at']||f['schedule-time']||item.scheduledAt)die('Unknown schedule date conflicts with supplied date/time');
+        item.scheduledAt=null;item.scheduleTime=null;item.scheduleDateUnknown=true;
+      }else{
+        if(!daysAreValid(f['scheduled-at']))die('Explicit owner-reported schedule date required (or --schedule-date-unknown)');
+        item.scheduledAt=f['scheduled-at'];delete item.scheduleDateUnknown;
+      }
+      item.scheduledReportedOn=f['reported-on'];
       if(f['schedule-time']){if(!/^([01]\d|2[0-3]):[0-5]\d$/.test(f['schedule-time']))die('Invalid IST schedule time');item.scheduleTime=f['schedule-time'];item.scheduleTimezone='Asia/Kolkata';}
     }
     if(target==='published_owner_reported'){item.ownerConfirmedPublic=true;item.publicationReportedOn=f['reported-on'];}

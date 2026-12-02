@@ -32,7 +32,7 @@ Do not skip or combine gates without owner direction. See [production](PRODUCTIO
 | idea | Registered verified candidate; no production code. |
 | in_progress | Explicit owner selection; production code assigned. |
 | uploaded | Owner reports upload, dated record; not proof of schedule or public visibility. |
-| scheduled | Owner reports upload and explicit schedule date; record exact time only if known (IST). |
+| scheduled | Dated owner report confirms scheduling/upload. Record explicit schedule date and time only if supplied; when absent, retain null date/time and explicit `scheduleDateUnknown: true`, with the dated report. Upload date may remain null only when explicitly unknown. |
 | published_owner_reported | Dated explicit owner report of public visibility; URL and actual publication date may remain null. |
 | published | Real public YouTube video URL, actual publication date, explicit owner sign-off and independent verification evidence/date. |
 
@@ -48,6 +48,8 @@ npm run content:add -- --title "Verified title" --slug unique-slug --story-key u
 npm run content:move -- ID-XXX in_progress --note "Owner selected"
 npm run content:move -- ID-XXX uploaded --reported-on YYYY-MM-DD --uploaded-at YYYY-MM-DD --note "Owner reports upload"
 npm run content:move -- ID-XXX scheduled --reported-on YYYY-MM-DD --uploaded-at YYYY-MM-DD --scheduled-at YYYY-MM-DD --schedule-time HH:MM --note "Owner reports schedule"
+# Owner explicitly confirms scheduling but gives no actual upload/schedule dates:
+npm run content:move -- ID-XXX scheduled --reported-on YYYY-MM-DD --upload-date-unknown --schedule-date-unknown --note "Owner confirms scheduled; actual dates not supplied"
 npm run content:move -- ID-XXX published_owner_reported --reported-on YYYY-MM-DD --note "Owner confirms public"
 npm run content:move -- ID-XXX published --published-at YYYY-MM-DD --youtube-url REAL_URL --approved-by-owner --verified-on YYYY-MM-DD --verification-evidence "Actual independent observation" --note "Evidence reconciled"
 npm run content:sync

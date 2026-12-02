@@ -14,8 +14,8 @@ def load(root):
         published=x['stage']=='published'; reported=x['stage']=='published_owner_reported'
         # Schedule only when a real explicit date exists in registry.
         scheduled=x.get('scheduledAt') if x['stage']=='scheduled' else None
-        status='published' if published else 'reported' if reported else 'scheduled' if scheduled else 'uploaded' if x['stage']=='uploaded' else 'active' if x['stage']=='in_progress' else 'idea'
-        rows.append({**{k:x.get(k) for k in ('id','productionCode','slug','title','stage','priority','category','eventDate','discoveredAt','researchPath','storyPath','youtubeUrl','publishedAt')},'status':status,'reportDate':x.get('publicationReportedOn') if reported else None,'uploadedAt':x.get('uploadedAt'),'scheduledAt':scheduled,'scheduleTime':x.get('scheduleTime') if scheduled else None,'queuePosition':queue.index(x['slug'])+1 if x['slug'] in queue and not (published or reported or scheduled) else None})
+        status='published' if published else 'reported' if reported else 'scheduled' if x['stage']=='scheduled' else 'uploaded' if x['stage']=='uploaded' else 'active' if x['stage']=='in_progress' else 'idea'
+        rows.append({**{k:x.get(k) for k in ('id','productionCode','slug','title','stage','priority','category','eventDate','discoveredAt','researchPath','storyPath','youtubeUrl','publishedAt')},'status':status,'reportDate':x.get('publicationReportedOn') if reported else None,'uploadedAt':x.get('uploadedAt'),'scheduledAt':scheduled,'scheduledReportedOn':x.get('scheduledReportedOn'),'scheduleTime':x.get('scheduleTime') if scheduled else None,'queuePosition':queue.index(x['slug'])+1 if x['slug'] in queue and not (published or reported or x['stage']=='scheduled') else None})
     return rows
 
 def daypart(s):
@@ -39,7 +39,7 @@ def make_page(rows, asof):
         cards.append(f'<section id="{section}"><h2>{title} <small>{len(selected)}</small></h2><p class="muted">{desc}</p>')
         if not selected: cards.append('<p class="empty">No stories in this stage.</p>')
         for r in selected:
-            pubtext= ('Publication date: '+str(r['publishedAt'])) if r['status']=='published' else ('Owner report: '+str(r['reportDate'])+' · actual publication date and link pending') if r['status']=='reported' else ('Scheduled: '+str(r['scheduledAt'])+(' · '+r['scheduleTime']+' IST' if r.get('scheduleTime') else '') if r['scheduledAt'] else ('Uploaded: '+str(r['uploadedAt'])+' · public date not set') if r['status']=='uploaded' else 'Release date: Not set')
+            pubtext= ('Publication date: '+str(r['publishedAt'])) if r['status']=='published' else ('Owner report: '+str(r['reportDate'])+' · actual publication date and link pending') if r['status']=='reported' else ('Scheduled: '+str(r['scheduledAt'])+(' · '+r['scheduleTime']+' IST' if r.get('scheduleTime') else '') if r['scheduledAt'] else ('Schedule confirmed: '+str(r['scheduledReportedOn'])+' · date/time pending') if r['status']=='scheduled' else ('Uploaded: '+str(r['uploadedAt'])+' · public date not set') if r['status']=='uploaded' else 'Release date: Not set')
             q=f" · Queue #{r['queuePosition']}" if r['queuePosition'] else (' · Not queued' if r['status']=='idea' else '')
             links=f'<a href="{REPO}{esc(r["researchPath"])}">Research</a>' if r['researchPath'] else ''
             if r['storyPath']: links+=f' <a href="{REPO}{esc(r["storyPath"])}">Storyboard</a>'
