@@ -39,6 +39,10 @@ const pipeline=read('docs/CONTENT_PIPELINE.md'),editorial=read('docs/EDITORIAL.m
 const thumb=read('docs/THUMBNAIL_AND_EXPORT_DIRECTION.md'),music=json(inv.authorities.music).approvedMix;
 assert.match(production,/## Mandatory production gates/);
 assert.match(production,/First-preview visual gate/);
+assert.match(production,/Mandatory visible-text necessity audit/);
+assert.match(visual,/Do not add redundant descriptive or explanatory labels/);
+assert.match(visual,/Concept vehicle/);
+assert.match(visual,/Engine assembled/);
 assert.match(production,/Subject-only crops\/layer states/);
 assert.match(visual,/BM-010 first-preview visual refinements/);
 assert.match(visual,/Clean cuts between contrasting themes/);
