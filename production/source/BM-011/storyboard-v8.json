@@ -1,0 +1,111 @@
+{
+  "productionCode": "BM-011",
+  "ideaId": "ID-025",
+  "revision": "V8",
+  "date": "2026-12-02",
+  "approved": false,
+  "status": "historical_review_preview_superseded_by_v9",
+  "scriptRevision": "V1",
+  "scriptPath": "production/source/BM-011/script-v1.json",
+  "sourceBaseCommit": "9a7d1c2e5f375f59c3220328a74251168a609402",
+  "scriptExact": true,
+  "estimatedTimeline": {
+    "seconds": 53,
+    "fps": 60,
+    "frames": 3180,
+    "speechSeconds": 51,
+    "finalIntentionalSilentHoldSeconds": 1,
+    "alignment": "estimated_only",
+    "audioGenerated": false
+  },
+  "sourceMethod": "Recovered corrected V7 camera source, V8 engine exterior layer motion; unchanged encoded segments stream copied, no prior video raster input.",
+  "scenes": [
+    {
+      "scene": 1,
+      "subject": "Concept stainless-steel rocket in service gantry",
+      "reference": "https://www.astrobase.in/technology",
+      "motion": "Travelling gantry and inspection light, hero visible at frame zero",
+      "fact": "$75M Series A, around INR 700 crore"
+    },
+    {
+      "scene": 2,
+      "subject": "Conceptual reuse cycle",
+      "reference": "https://www.astrobase.in/technology",
+      "motion": "Owner-accepted corrected V7 camera tracking and zoom: visibly angled ascent, separate upper-stage thrust and exit, curved booster descent, close landing view.",
+      "fact": "Potential launch cost reductions"
+    },
+    {
+      "scene": 3,
+      "subject": "Generalized exterior of Everest engine",
+      "reference": "https://www.astrobase.in/news/indias-first-full-flow-staged-combustion-engine",
+      "additionalReference": "https://www.fortuneindia.com/startups-news/how-a-bengaluru-startup-is-taking-a-leaf-out-of-the-quick-commerce-playbook-to-launch-rockets-on-demand/155337",
+      "motion": "Animated fixture/base entrance and faster sequential smaller exterior component layers; unchanged settled engine sculpture.",
+      "fact": "Assembly, testing underway, integrated firing pending"
+    },
+    {
+      "scene": 4,
+      "subject": "Two symbolic payload satellites",
+      "reference": "https://www.astrobase.in/technology",
+      "motion": "Detailed symbolic satellite icons and proportional bars",
+      "fact": "8t expendable / 3t reusable design targets"
+    },
+    {
+      "scene": 5,
+      "subject": "Representative fabrication hall",
+      "reference": "https://www.astrobase.in/news/astrobase-space-technologies-prepares-for-its-next-phase-of-growth-advancing-india-s-reusable",
+      "motion": "Moving original factory crane/conveyor on coherent slab",
+      "fact": "Bengaluru expansion, 40 engines/year planned, testing in Andhra Pradesh"
+    },
+    {
+      "scene": 6,
+      "subject": "Conceptual orbit",
+      "reference": "https://www.astrobase.in/news/astrobase-space-technologies-prepares-for-its-next-phase-of-growth-advancing-india-s-reusable",
+      "motion": "Geographic land contours rotate continuously while satellites move along neutral layered orbits.",
+      "fact": "Early 2029 launch target; flight/reuse still ahead"
+    }
+  ],
+  "qa": {
+    "framesDecoded": 3180,
+    "consecutivePts": true,
+    "unchangedLaunchFrames": 504,
+    "changedDecodedFrames": 579,
+    "changedOutsideScene3": 63,
+    "changedOutsideScene3Range": [
+      1512,
+      1574
+    ],
+    "sourceLayoutStates": 3180,
+    "textPlacements": 19797,
+    "decodedSamplesReviewed": 144,
+    "limitations": [
+      "V8 was delivered in chat but not committed until V9 handoff. Provisional caption timing; full original font parity and final audio/device/rights/CI pending."
+    ]
+  },
+  "files": [
+    {
+      "role": "silent_preview",
+      "path": "/BharatMode/BM-011/BM-011-silent-preview-V8.mp4",
+      "fileId": "file_00000000d4e08211baae4f0f07a1c55b",
+      "libraryFileId": "libfile_87cd97aa88dc8191a1ddfd42ecf8f853",
+      "bytes": 33115535,
+      "sha256": "97bb1bbaa333b857abc46b8ce375bd440083cf4a96910cf55117b6e121c80836"
+    },
+    {
+      "role": "editable_source_and_qa",
+      "path": "/BharatMode/BM-011/BM-011-V8-editable-source.zip",
+      "fileId": "file_00000000db3482119db7e363870cf4c3",
+      "libraryFileId": "libfile_dc600cab1bb88191bce8cf29e415e74c",
+      "bytes": 3587538,
+      "sha256": "ec348ef412f5831ffeb2fab396ab67a428af7cf336c48027cf30349837cd57f7"
+    }
+  ],
+  "supersedes": "production/source/BM-011/storyboard-v6.json",
+  "sourceBaseSHA256": "038b836ed0cb7776320b102f79bc28eec272ca9a24985a4c5841414e7b7679ba",
+  "ownerRevisionRequest": "Animate first engine component entrance; faster smaller component assembly across scene.",
+  "changes": [
+    "Scene 2 corrected V7 camera tracking and angled launch, upper-stage thrust and booster recovery preserved.",
+    "Scene 3 revised base entrance and sequential smaller decorative exterior component arrivals; settled engine art pixel-identical."
+  ],
+  "intermediateRevision": "Initial V7 export was stale V6 and was withdrawn. Corrected V7 video SHA-256 3d6eaea310788a391ac43d43c06f2c70c12afe62e74278dd06be37675518ee2d, 33147913 bytes, private Library libfile_d88bb65007a8819197f9ba03edf36d1f. Owner accepted launch and landing motion, not the full V7 storyboard. V8 retained exact corrected launch footage and reconstructed source, then revised engine layer animation.",
+  "textRuleCommit": "3f4b07ba07faf5ff6b4c94605be1b7d5cf44b9e5"
+}

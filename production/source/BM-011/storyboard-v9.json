@@ -1,0 +1,139 @@
+{
+  "productionCode": "BM-011",
+  "ideaId": "ID-025",
+  "revision": "V9",
+  "date": "2026-12-02",
+  "approved": false,
+  "status": "source_rendered_storyboard_v9_music_preview_pending_owner_review",
+  "scriptRevision": "V1",
+  "scriptPath": "production/source/BM-011/script-v1.json",
+  "sourceBaseCommit": "9a7d1c2e5f375f59c3220328a74251168a609402",
+  "scriptExact": true,
+  "estimatedTimeline": {
+    "seconds": 53,
+    "fps": 60,
+    "frames": 3180,
+    "speechSeconds": 51,
+    "finalIntentionalSilentHoldSeconds": 1,
+    "alignment": "estimated_only",
+    "audioGenerated": false
+  },
+  "sourceMethod": "Verified V8 source; reverse globe longitude progression only, source-render affected segments, stream copy unaffected encoded segments. Actual approved MUSIC-06 private asset verified and muxed; no prior export raster input.",
+  "scenes": [
+    {
+      "scene": 1,
+      "subject": "Concept stainless-steel rocket in service gantry",
+      "reference": "https://www.astrobase.in/technology",
+      "motion": "Travelling gantry and inspection light, hero visible at frame zero",
+      "fact": "$75M Series A, around INR 700 crore"
+    },
+    {
+      "scene": 2,
+      "subject": "Conceptual reuse cycle",
+      "reference": "https://www.astrobase.in/technology",
+      "motion": "Owner-accepted corrected V7 camera tracking and zoom: visibly angled ascent, separate upper-stage thrust and exit, curved booster descent, close landing view.",
+      "fact": "Potential launch cost reductions"
+    },
+    {
+      "scene": 3,
+      "subject": "Generalized exterior of Everest engine",
+      "reference": "https://www.astrobase.in/news/indias-first-full-flow-staged-combustion-engine",
+      "additionalReference": "https://www.fortuneindia.com/startups-news/how-a-bengaluru-startup-is-taking-a-leaf-out-of-the-quick-commerce-playbook-to-launch-rockets-on-demand/155337",
+      "motion": "Animated fixture/base entrance and faster sequential smaller exterior component layers; unchanged settled engine sculpture.",
+      "fact": "Assembly, testing underway, integrated firing pending"
+    },
+    {
+      "scene": 4,
+      "subject": "Two symbolic payload satellites",
+      "reference": "https://www.astrobase.in/technology",
+      "motion": "Detailed symbolic satellite icons and proportional bars",
+      "fact": "8t expendable / 3t reusable design targets"
+    },
+    {
+      "scene": 5,
+      "subject": "Representative fabrication hall",
+      "reference": "https://www.astrobase.in/news/astrobase-space-technologies-prepares-for-its-next-phase-of-growth-advancing-india-s-reusable",
+      "motion": "Moving original factory crane/conveyor on coherent slab",
+      "fact": "Bengaluru expansion, 40 engines/year planned, testing in Andhra Pradesh"
+    },
+    {
+      "scene": 6,
+      "subject": "Conceptual orbit",
+      "reference": "https://www.astrobase.in/news/astrobase-space-technologies-prepares-for-its-next-phase-of-growth-advancing-india-s-reusable",
+      "motion": "Geographic globe rotation direction reversed relative to V8; original satellite trajectories and neutral orbital colors.",
+      "fact": "Early 2029 launch target; flight/reuse still ahead"
+    }
+  ],
+  "qa": {
+    "baselineSHA256": "97bb1bbaa333b857abc46b8ce375bd440083cf4a96910cf55117b6e121c80836",
+    "framesDecoded": 3180,
+    "consecutivePts": true,
+    "sourceLayoutStates": 3180,
+    "textPlacements": 19797,
+    "changedDecodedFrames": 671,
+    "unchangedDecodedFrames": 2509,
+    "changedOutsideScene6": 0,
+    "unchangedLaunchFrames": 504,
+    "unchangedEngineFrames": 516,
+    "decodedSamplesReviewed": 160,
+    "reviewSheetsInspected": 10,
+    "audioStreams": 1,
+    "decodedAudioPeakDbfs": -6.488782862206088,
+    "decodedTailPeak": 0,
+    "freezeRuns": [],
+    "fontRolesVerified": true,
+    "fontFallback": false,
+    "fullOriginalFontParity": false,
+    "qaSHA256": "12d655dda9743f0d32f721eade7b687be1c92665cac0948a9f956a266508668a",
+    "limitations": [
+      "Music-only review; no real narration or acoustic alignment yet. Preview gain at 55% because voice absent; final 88/55/24 mix follows actual narration.",
+      "Pinned font outline/advance subsets match; full original font parity unverified.",
+      "Generalized conceptual artwork; independent continuous human playback/listening, actual device, rights and full CI unverified."
+    ]
+  },
+  "files": [
+    {
+      "role": "music_preview",
+      "path": "/BharatMode/BM-011/BM-011-preview-V9.mp4",
+      "fileId": "file_00000000e20c82118db96a5789c5211c",
+      "libraryFileId": "libfile_8ffab80552c48191a03a06a0ee7d7620",
+      "bytes": 34228391,
+      "sha256": "7ce0d63d43039529309ffd9e717cf9c0db04b65b88e937cb7836936ce3a31974"
+    },
+    {
+      "role": "editable_source_and_qa",
+      "path": "/BharatMode/BM-011/BM-011-V9-editable-source.zip",
+      "fileId": "file_000000005e6081fa9082b3e25b90f5e6",
+      "libraryFileId": "libfile_4f524810970481919a8ad5d066b855e6",
+      "bytes": 3813006,
+      "sha256": "f7f89873c9e8ee98b2746720aabacbc3c0df33a9be007963b85534e2b3b08bc8"
+    },
+    {
+      "role": "five_second_checkpoints",
+      "path": "/BharatMode/BM-011/BM-011-every-5-seconds-V9.jpg",
+      "fileId": "file_00000000e9488212a6898e4f3e17b1a5",
+      "libraryFileId": "libfile_fcc9b7245cc08191a3536ea59a3b0e67",
+      "bytes": 300163,
+      "sha256": "78e189e4bdb9c05fa6a1a42c5fbae5016034d67b055987e7468100206544d1dc"
+    }
+  ],
+  "supersedes": "production/source/BM-011/storyboard-v8.json",
+  "sourceBaseSHA256": "ec348ef412f5831ffeb2fab396ab67a428af7cf336c48027cf30349837cd57f7",
+  "ownerRevisionRequest": "Reverse Earth rotation, add approved music, verify approved font identities and fix if required.",
+  "changes": [
+    "Scene 6 geographic rotation direction reversed; satellite trajectories and neutral orbital colors unchanged.",
+    "Approved MUSIC-06 music-only bed at 55% linear gain, edit offset 0.65s, fade 50.7–52s; final 1s quiet hold. Actual narration and ducking pending.",
+    "All six approved font roles validated against current canonical tokens and exact pinned recovered outline-subset hashes; no fallback and no font changes required."
+  ],
+  "intermediateRevision": "Initial V7 export was stale V6 and was withdrawn. Corrected V7 video SHA-256 3d6eaea310788a391ac43d43c06f2c70c12afe62e74278dd06be37675518ee2d, 33147913 bytes, private Library libfile_d88bb65007a8819197f9ba03edf36d1f. Owner accepted launch and landing motion, not the full V7 storyboard. V8 retained exact corrected launch footage and reconstructed source, then revised engine layer animation.",
+  "textRuleCommit": "3f4b07ba07faf5ff6b4c94605be1b7d5cf44b9e5",
+  "music": {
+    "id": "MUSIC-06",
+    "sha256": "adb6260d0dd451add9148e0d3ca1d225ab268c2f8fbe3e2010f10337a92755f9",
+    "gain": 0.55,
+    "offsetSeconds": 0.65,
+    "fadeStartSeconds": 50.7,
+    "fadeEndSeconds": 52,
+    "narrationPresent": false
+  }
+}
