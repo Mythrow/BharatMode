@@ -1,0 +1,481 @@
+{
+  "scope": "Original function AST equality (13) or exact selected source vector nodes (1); 3 source-rendered samples per candidate; isolated 480-frame video and 3 full-canvas placement checks per candidate; no production approval",
+  "models": [
+    {
+      "id": "bm001-server-rack",
+      "technical": {
+        "id": "bm001-server-rack",
+        "frames": 480,
+        "fps": 60,
+        "panelSize": [
+          500,
+          390
+        ],
+        "uniqueSourceFrames": 1,
+        "changedAdjacentSourceFrames": 0,
+        "edgeTouchFrames": 0,
+        "emptyFrames": 0,
+        "allFramesDecoded": true,
+        "sha256": "9be117cfd1b8df19346c94ce55125f4818d83cc92f70dc5b83b65f48c4b7ef4f",
+        "bounds": [
+          172,
+          24,
+          327,
+          360
+        ],
+        "consecutivePTS": true,
+        "classification": "static-primitive",
+        "edgeTouchInterpretation": "none",
+        "emptyInterpretation": "none",
+        "reviewFrameIndices": [
+          0,
+          210,
+          450
+        ],
+        "origin": "BM-001 approved music-fixed source"
+      }
+    },
+    {
+      "id": "bm002-microscope",
+      "technical": {
+        "id": "bm002-microscope",
+        "frames": 480,
+        "fps": 60,
+        "panelSize": [
+          500,
+          390
+        ],
+        "uniqueSourceFrames": 1,
+        "changedAdjacentSourceFrames": 0,
+        "edgeTouchFrames": 0,
+        "emptyFrames": 0,
+        "allFramesDecoded": true,
+        "sha256": "330dff760f0d6772465aedf1673c66b91e1d5a23ba2d6fba0ab93efa51d2477b",
+        "bounds": [
+          110,
+          13,
+          383,
+          361
+        ],
+        "consecutivePTS": true,
+        "classification": "static-primitive",
+        "edgeTouchInterpretation": "none",
+        "emptyInterpretation": "none",
+        "reviewFrameIndices": [
+          0,
+          210,
+          450
+        ],
+        "origin": "BM-002 narrated source"
+      }
+    },
+    {
+      "id": "bm002-vial",
+      "technical": {
+        "id": "bm002-vial",
+        "frames": 480,
+        "fps": 60,
+        "panelSize": [
+          500,
+          390
+        ],
+        "uniqueSourceFrames": 1,
+        "changedAdjacentSourceFrames": 0,
+        "edgeTouchFrames": 0,
+        "emptyFrames": 0,
+        "allFramesDecoded": true,
+        "sha256": "2d5f3fb381940776873d3c59d33fd4d7fe19242a1f437eb82ba4d35139efb910",
+        "bounds": [
+          171,
+          45,
+          329,
+          348
+        ],
+        "consecutivePTS": true,
+        "classification": "static-primitive",
+        "edgeTouchInterpretation": "none",
+        "emptyInterpretation": "none",
+        "reviewFrameIndices": [
+          0,
+          210,
+          450
+        ],
+        "origin": "BM-002 narrated source"
+      }
+    },
+    {
+      "id": "bm002-diagnostic-kit",
+      "technical": {
+        "id": "bm002-diagnostic-kit",
+        "frames": 480,
+        "fps": 60,
+        "panelSize": [
+          500,
+          390
+        ],
+        "uniqueSourceFrames": 1,
+        "changedAdjacentSourceFrames": 0,
+        "edgeTouchFrames": 0,
+        "emptyFrames": 0,
+        "allFramesDecoded": true,
+        "sha256": "e4835ccb07ffae7bf509ef59e5c3cd0b26070bae392eb8f898cde0767dc5d762",
+        "bounds": [
+          45,
+          99,
+          455,
+          291
+        ],
+        "consecutivePTS": true,
+        "classification": "static-primitive",
+        "edgeTouchInterpretation": "none",
+        "emptyInterpretation": "none",
+        "reviewFrameIndices": [
+          0,
+          210,
+          450
+        ],
+        "origin": "BM-002 narrated source"
+      }
+    },
+    {
+      "id": "bm002-cell",
+      "technical": {
+        "id": "bm002-cell",
+        "frames": 480,
+        "fps": 60,
+        "panelSize": [
+          500,
+          390
+        ],
+        "uniqueSourceFrames": 171,
+        "changedAdjacentSourceFrames": 445,
+        "edgeTouchFrames": 0,
+        "emptyFrames": 0,
+        "allFramesDecoded": true,
+        "sha256": "b853cf0a506c2a4fe54e4bf9252357f6bc8865fbd3468141ddd5a343a1c17bd8",
+        "bounds": [
+          107,
+          52,
+          393,
+          338
+        ],
+        "consecutivePTS": true,
+        "classification": "animated-source",
+        "edgeTouchInterpretation": "none",
+        "emptyInterpretation": "none",
+        "reviewFrameIndices": [
+          0,
+          210,
+          450
+        ],
+        "origin": "BM-002 narrated source"
+      }
+    },
+    {
+      "id": "bm004-propulsion-satellite",
+      "technical": {
+        "id": "bm004-propulsion-satellite",
+        "frames": 480,
+        "fps": 60,
+        "panelSize": [
+          500,
+          390
+        ],
+        "uniqueSourceFrames": 1,
+        "changedAdjacentSourceFrames": 0,
+        "edgeTouchFrames": 0,
+        "emptyFrames": 0,
+        "allFramesDecoded": true,
+        "sha256": "d42e5fbfea26f25c245fd9559ad1718ce6888e5e450f0616096abcb60b64abfa",
+        "bounds": [
+          32,
+          90,
+          468,
+          303
+        ],
+        "consecutivePTS": true,
+        "classification": "static-primitive",
+        "edgeTouchInterpretation": "none",
+        "emptyInterpretation": "none",
+        "reviewFrameIndices": [
+          0,
+          210,
+          450
+        ],
+        "origin": "BM-004 V6"
+      }
+    },
+    {
+      "id": "bm005-tunnel-boring-machine",
+      "technical": {
+        "id": "bm005-tunnel-boring-machine",
+        "frames": 480,
+        "fps": 60,
+        "panelSize": [
+          500,
+          390
+        ],
+        "uniqueSourceFrames": 459,
+        "changedAdjacentSourceFrames": 479,
+        "edgeTouchFrames": 0,
+        "emptyFrames": 0,
+        "allFramesDecoded": true,
+        "sha256": "b14fc4e0d762d34eee6d1e604484f3c05ce8863b7257c5cce1d91cf13eecc122",
+        "bounds": [
+          70,
+          32,
+          434,
+          358
+        ],
+        "consecutivePTS": true,
+        "classification": "animated-source",
+        "edgeTouchInterpretation": "none",
+        "emptyInterpretation": "none",
+        "reviewFrameIndices": [
+          0,
+          210,
+          450
+        ],
+        "origin": "BM-005 V7"
+      }
+    },
+    {
+      "id": "bm005-excavator",
+      "technical": {
+        "id": "bm005-excavator",
+        "frames": 480,
+        "fps": 60,
+        "panelSize": [
+          500,
+          390
+        ],
+        "uniqueSourceFrames": 480,
+        "changedAdjacentSourceFrames": 479,
+        "edgeTouchFrames": 0,
+        "emptyFrames": 0,
+        "allFramesDecoded": true,
+        "sha256": "596940ed9b94a2631fb2d762ecb539ce62c3eaedd269efab07eb3caeecf3656d",
+        "bounds": [
+          38,
+          83,
+          389,
+          313
+        ],
+        "consecutivePTS": true,
+        "classification": "animated-source",
+        "edgeTouchInterpretation": "none",
+        "emptyInterpretation": "none",
+        "reviewFrameIndices": [
+          0,
+          210,
+          450
+        ],
+        "origin": "BM-005 V7"
+      }
+    },
+    {
+      "id": "bm005-heavy-truck",
+      "technical": {
+        "id": "bm005-heavy-truck",
+        "frames": 480,
+        "fps": 60,
+        "panelSize": [
+          500,
+          390
+        ],
+        "uniqueSourceFrames": 480,
+        "changedAdjacentSourceFrames": 479,
+        "edgeTouchFrames": 0,
+        "emptyFrames": 0,
+        "allFramesDecoded": true,
+        "sha256": "a324a6e9e06bd885239a2c872a9deebfc55e120d5fc5c9cd4104fdf0599c153d",
+        "bounds": [
+          50,
+          80,
+          459,
+          292
+        ],
+        "consecutivePTS": true,
+        "classification": "animated-source",
+        "edgeTouchInterpretation": "none",
+        "emptyInterpretation": "none",
+        "reviewFrameIndices": [
+          0,
+          210,
+          450
+        ],
+        "origin": "BM-005 V7"
+      }
+    },
+    {
+      "id": "bm005-port-crane",
+      "technical": {
+        "id": "bm005-port-crane",
+        "frames": 480,
+        "fps": 60,
+        "panelSize": [
+          500,
+          390
+        ],
+        "uniqueSourceFrames": 480,
+        "changedAdjacentSourceFrames": 479,
+        "edgeTouchFrames": 0,
+        "emptyFrames": 0,
+        "allFramesDecoded": true,
+        "sha256": "033c874b47be36069bfca9d0caf3f1956b0abdfd83175b2dd256d5855c352b39",
+        "bounds": [
+          46,
+          30,
+          458,
+          359
+        ],
+        "consecutivePTS": true,
+        "classification": "animated-source",
+        "edgeTouchInterpretation": "none",
+        "emptyInterpretation": "none",
+        "reviewFrameIndices": [
+          0,
+          210,
+          450
+        ],
+        "origin": "BM-005 V7"
+      }
+    },
+    {
+      "id": "bm005-gear",
+      "technical": {
+        "id": "bm005-gear",
+        "frames": 480,
+        "fps": 60,
+        "panelSize": [
+          500,
+          390
+        ],
+        "uniqueSourceFrames": 480,
+        "changedAdjacentSourceFrames": 479,
+        "edgeTouchFrames": 0,
+        "emptyFrames": 0,
+        "allFramesDecoded": true,
+        "sha256": "0cec34c4869ea36902bef897b33e65af1a6fa61826c6ff18e3ac2f0171120394",
+        "bounds": [
+          93,
+          38,
+          407,
+          352
+        ],
+        "consecutivePTS": true,
+        "classification": "animated-source",
+        "edgeTouchInterpretation": "none",
+        "emptyInterpretation": "none",
+        "reviewFrameIndices": [
+          0,
+          210,
+          450
+        ],
+        "origin": "BM-005 V7"
+      }
+    },
+    {
+      "id": "bm005-hydraulic",
+      "technical": {
+        "id": "bm005-hydraulic",
+        "frames": 480,
+        "fps": 60,
+        "panelSize": [
+          500,
+          390
+        ],
+        "uniqueSourceFrames": 477,
+        "changedAdjacentSourceFrames": 477,
+        "edgeTouchFrames": 0,
+        "emptyFrames": 0,
+        "allFramesDecoded": true,
+        "sha256": "92659b4229da7c2f25c4ae32d9c1b34d2a40b7cae365caa73b350ee5cdcdec3f",
+        "bounds": [
+          102,
+          162,
+          458,
+          228
+        ],
+        "consecutivePTS": true,
+        "classification": "animated-source",
+        "edgeTouchInterpretation": "none",
+        "emptyInterpretation": "none",
+        "reviewFrameIndices": [
+          0,
+          210,
+          450
+        ],
+        "origin": "BM-005 V7"
+      }
+    },
+    {
+      "id": "bm005-engine",
+      "technical": {
+        "id": "bm005-engine",
+        "frames": 480,
+        "fps": 60,
+        "panelSize": [
+          500,
+          390
+        ],
+        "uniqueSourceFrames": 1,
+        "changedAdjacentSourceFrames": 0,
+        "edgeTouchFrames": 0,
+        "emptyFrames": 0,
+        "allFramesDecoded": true,
+        "sha256": "865642e4d477342183d72f54c9e19492c3ca2b492bd6b8d3195b9e0cc69a34e5",
+        "bounds": [
+          110,
+          73,
+          405,
+          280
+        ],
+        "consecutivePTS": true,
+        "classification": "static-primitive",
+        "edgeTouchInterpretation": "none",
+        "emptyInterpretation": "none",
+        "reviewFrameIndices": [
+          0,
+          210,
+          450
+        ],
+        "origin": "BM-005 V7"
+      }
+    },
+    {
+      "id": "bm007-frigate",
+      "technical": {
+        "id": "bm007-frigate",
+        "frames": 480,
+        "fps": 60,
+        "panelSize": [
+          500,
+          390
+        ],
+        "uniqueSourceFrames": 370,
+        "changedAdjacentSourceFrames": 479,
+        "edgeTouchFrames": 0,
+        "emptyFrames": 0,
+        "allFramesDecoded": true,
+        "sha256": "2f38a027e1273d1c446e3a2ade279a9360898f35677764f83d7a7e23a9ea4744",
+        "bounds": [
+          16,
+          109,
+          484,
+          284
+        ],
+        "consecutivePTS": true,
+        "classification": "animated-source",
+        "edgeTouchInterpretation": "none",
+        "emptyInterpretation": "none",
+        "reviewFrameIndices": [
+          0,
+          210,
+          450
+        ],
+        "origin": "BM-007 V8"
+      }
+    }
+  ]
+}

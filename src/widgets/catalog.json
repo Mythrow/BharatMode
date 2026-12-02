@@ -41,13 +41,90 @@
         "fullNativeMotion": false,
         "parameterRanges": false,
         "rendererCertified": false,
+        "ownerWidgetApproval": false,
+        "isolatedPanelMotionFrames": 10080,
+        "isolatedPanelDimensions": [
+          500,
+          390
+        ],
+        "fps": 60,
+        "decodedPTSVerified": true,
+        "nativePlacementCases": 63
+      }
+    },
+    {
+      "version": 2,
+      "status": "candidate_library",
+      "manifest": "src/widgets/v2/manifest.json",
+      "source": "src/widgets/v2",
+      "count": 14,
+      "archive": {
+        "filename": "BharatMode-widget-backfill-v2.zip",
+        "libraryPath": "/BharatMode/Widgets/BharatMode-widget-backfill-v2.zip",
+        "fileId": "file_0000000006dc81f5aa758022afa98247",
+        "libraryFileId": "libfile_c3386c9befdc8191ba8479c4b1f00ac9",
+        "sha256": "469bd5dd9e78814baf672118d2792266116e35b12f1c1695a0edd62035c338f2",
+        "bytes": 231439,
+        "recoveryVerified": true
+      },
+      "privateDependencies": [],
+      "qualification": {
+        "approvedCount": 0,
+        "isolatedPanelMotionFrames": 6720,
+        "isolatedPanelDimensions": [
+          500,
+          390
+        ],
+        "fps": 60,
+        "decodedPTSVerified": true,
+        "nativePlacementCases": 42,
+        "parameterRanges": false,
+        "rendererCertified": false,
         "ownerWidgetApproval": false
       }
     }
   ],
   "backfillPending": [
-    "BM-001–005",
-    "BM-007",
-    "additional useful BM-006/008/010 models"
-  ]
+    "BM-003 editable rendering source unavailable in recovered release archive",
+    "additional useful distinct models only when exact source and story need justify extraction"
+  ],
+  "technicalScreen": {
+    "date": "2026-12-02",
+    "status": "technical_screen_passed_candidate_qualification_incomplete",
+    "summary": "src/widgets/qualification-2026-12-02.json",
+    "modelCount": 35,
+    "episodesCovered": 10,
+    "animatedSources": 26,
+    "staticPrimitives": 9,
+    "framesDecoded": 16800,
+    "consecutivePTS": true,
+    "decodedSamplesReviewed": 105,
+    "nativePlacementCases": 105,
+    "archive": {
+      "filename": "BharatMode-widget-qualification-v1.zip",
+      "libraryPath": "/BharatMode/Widgets/BharatMode-widget-qualification-v1.zip",
+      "fileId": "file_000000003bc881fb8c908e77b01e8f84",
+      "libraryFileId": "libfile_1a3f6d6cd1848191b1eca3ba8d9cf865",
+      "sha256": "138b5f3910c53cdacccb5672fdc01d2f94669c21c4a14059e480762b5d2cc304",
+      "bytes": 6922762,
+      "recoveryVerified": true
+    },
+    "gallery": {
+      "filename": "BharatMode-widget-motion-review.html",
+      "libraryPath": "/BharatMode/Widgets/BharatMode-widget-motion-review.html",
+      "fileId": "file_00000000fcec81f5b8e8be5ab4e7722d",
+      "libraryFileId": "libfile_509cee6b82288191bb08c8a3c43def83",
+      "sha256": "b551e99612ac304396108c2ebbab13a8c78d66bf01d207ca7be81eeb95ddc441",
+      "bytes": 5476631,
+      "recoveryVerified": true,
+      "embeddedClipsVerified": 35,
+      "browserInteractionVerified": false
+    },
+    "ownerApprovalScope": "Owner approved proceeding with qualification/backfill; exact standalone motion review and individual production reuse approval remain separate. No approval inferred for newly recovered models.",
+    "limitations": [
+      "Review panels are standalone 500x390 renders; three native 1080x1920 placement cases per model, not a complete native episode or generic renderer certificate.",
+      "Four older archive checksums observed on recovery, not compared to previously recorded source-archive digests; BM-007 source Git blob verified.",
+      "Legacy appearance and physical representation must fit the exact new story, independent rights, further parameter cases, actual episode integration and device checks remain pending."
+    ]
+  }
 }

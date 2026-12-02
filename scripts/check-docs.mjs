@@ -60,6 +60,20 @@ for(const version of widgetCatalog.versions){
  assert.match(version.archive.sha256,/^[a-f0-9]{64}$/);
 }
 
+// Standalone widget technical evidence is not approval.
+if(widgetCatalog.technicalScreen){
+ const screen=widgetCatalog.technicalScreen, qa=json(screen.summary);
+ assert.equal(screen.modelCount,widgetKeys.size);
+ assert.equal(qa.counts.models,screen.modelCount);
+ assert.equal(qa.results.length,screen.modelCount);
+ assert.equal(new Set(qa.results.map(r=>r.id)).size,screen.modelCount);
+ assert.equal(qa.counts.staticPrimitives+qa.counts.animatedSources,screen.modelCount);
+ assert.equal(qa.counts.framesDecoded,screen.framesDecoded);
+ assert.equal(qa.counts.nativePlacementCases,screen.nativePlacementCases);
+ assert.equal(qa.results.reduce((s,r)=>s+r.frames,0),screen.framesDecoded);
+ assert.ok(qa.results.every(r=>r.consecutivePTS&&r.placementCasesPassed===3));
+ assert.match(screen.archive.sha256,/^[a-f0-9]{64}$/);
+}
 // Owner-approved BM-011 motion, artifact and revision QA contracts.
 assert.match(production,/### Mandatory process and motion fidelity/);
 for(const rule of ['Physical process continuity','Purpose-driven camera choreography','Complete constructive animation','Directional accuracy'])assert.ok(production.includes('**'+rule+':**'),'Missing approved motion rule: '+rule);

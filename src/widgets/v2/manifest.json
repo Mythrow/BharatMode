@@ -1,0 +1,1080 @@
+{
+  "schemaVersion": 1,
+  "batch": 2,
+  "status": "candidate_library",
+  "originArchives": [
+    {
+      "episode": "BM-001",
+      "filename": "BM-001-music-fixed-source.zip",
+      "libraryId": "libfile_2b8341d02ebc8191936373157348dc3b",
+      "sha256": "2bdbd5e63c705ed17ee6c1f0cfaffa77d4f6134272072e5a5984fa811f4ad965",
+      "verification": "Exact recorded Library identifier retrieved; current archive hash recorded, no historical archive hash located"
+    },
+    {
+      "episode": "BM-002",
+      "filename": "BM-002-narrated-render-source.zip",
+      "libraryId": "libfile_ad17fc0a6a848191a7ab0e50855dadf6",
+      "sha256": "1e92ca61e2a90e8b922b2f2adca0a3493277b23fa5516648889066a66d175480",
+      "verification": "Exact recorded Library identifier retrieved; current archive hash recorded, no historical archive hash located"
+    },
+    {
+      "episode": "BM-003",
+      "filename": "BM-0003-lt-chennai-ai-cluster-order-release.zip",
+      "libraryId": "libfile_ac72d80e1a408191bd6ae782fa0f6231",
+      "sha256": "40cec26e7643c4ed34f92d8d8ac7ce58ca31393c3a51c97f4e1eafdc3b4d7f3e",
+      "verification": "Exact recorded Library identifier retrieved; current archive hash recorded, no historical archive hash located"
+    },
+    {
+      "episode": "BM-004",
+      "filename": "BM-004-V6-review-source.zip",
+      "libraryId": "libfile_33a854f145988191a6a4cf15e4f352cf",
+      "sha256": "8eb04172808cb6cd429430e09a27003a85a4e8511a47e5e4805cb91083526a95",
+      "verification": "Exact recorded Library identifier retrieved; current archive hash recorded, no historical archive hash located"
+    },
+    {
+      "episode": "BM-005",
+      "filename": "BM-005-V7-release-source.zip",
+      "libraryId": "libfile_115042e2caf0819199ec25d4bf8e2783",
+      "sha256": "4f13d30098592c12b7cfc878c6015c7fe432b41b2d117640e3de223308297afe",
+      "verification": "Exact recorded Library identifier retrieved; current archive hash recorded, no historical archive hash located"
+    },
+    {
+      "episode": "BM-007",
+      "filename": "BM-007-V8-source-transfer.txt",
+      "libraryId": "libfile_e02aba7cd6cc8191b50b88713caafa40",
+      "sha256": "07bda2eed32689a20d8b9f212f69cb5241635145076849f32d00a871f69eb493",
+      "sourceGitBlob": "7dc796dacd57b2054a1c082354387e457adc43a4",
+      "verification": "Exact renderer file Git blob matched current main"
+    }
+  ],
+  "items": [
+    {
+      "id": "bm001-server-rack",
+      "version": 1,
+      "origin": "BM-001 approved music-fixed source",
+      "package": "bm001-server-rack.svg",
+      "entry": "SVG viewBox",
+      "status": "candidate",
+      "description": "Static seven-unit illustrative server rack; original individual source nodes, not prior video pixels",
+      "sourceMember": "bm001_storyboard/BM-001-02s.svg",
+      "sourceMemberSHA256": "46e7339efb090665ce06401a4722dd6777e8c369dac0b6b8a3080465ba7a9d74",
+      "sourceNodeRange": [
+        25,
+        67
+      ],
+      "reviewViewBox": [
+        372,
+        874,
+        75,
+        143
+      ],
+      "qa": {
+        "sourceNodeCount": 43,
+        "staticPrimitive": true,
+        "nativeSamples": 3,
+        "sampleBounds": [
+          [
+            119,
+            11,
+            191,
+            166
+          ],
+          [
+            119,
+            11,
+            191,
+            166
+          ],
+          [
+            119,
+            11,
+            191,
+            166
+          ]
+        ],
+        "standaloneMotionNotYetQualified": false,
+        "isolatedPanelTechnicalCheck": {
+          "frames": 480,
+          "fps": 60,
+          "decodeAndPTSPassed": true,
+          "classification": "static-primitive",
+          "edgeTouchFrames": 0,
+          "qualificationStatus": "candidate; tested exact default panel and placement samples only"
+        },
+        "placementCasesPassed": 3
+      },
+      "rights": "Original vector source, standalone rights/representation confirmation pending"
+    },
+    {
+      "id": "bm002-microscope",
+      "version": 1,
+      "origin": "BM-002 narrated source",
+      "package": "bm002_models.py",
+      "entry": "microscope",
+      "status": "candidate",
+      "sourceFunctionSha256": "ed2f4871df8a901e9a6ecee9e1748856847ababf78346164eeff8fc56594c676",
+      "parameters": "(x, y, s=1)",
+      "description": "static instrument",
+      "defaultTestArgs": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "reviewViewBox": [
+        -190,
+        -200,
+        385,
+        450
+      ],
+      "qa": {
+        "sourceDefinitionExact": true,
+        "standaloneMotionNotYetQualified": false,
+        "nativeSamples": 3,
+        "sampleBounds": [
+          [
+            90,
+            6,
+            217,
+            167
+          ],
+          [
+            90,
+            6,
+            217,
+            167
+          ],
+          [
+            90,
+            6,
+            217,
+            167
+          ]
+        ],
+        "exactASTMatch": true,
+        "isolatedPanelTechnicalCheck": {
+          "frames": 480,
+          "fps": 60,
+          "decodeAndPTSPassed": true,
+          "classification": "static-primitive",
+          "edgeTouchFrames": 0,
+          "qualificationStatus": "candidate; tested exact default panel and placement samples only"
+        },
+        "placementCasesPassed": 3
+      },
+      "rights": "Original editorial vectors from recorded source; standalone reuse rights/representation verification pending; no third-party raster media included"
+    },
+    {
+      "id": "bm002-vial",
+      "version": 1,
+      "origin": "BM-002 narrated source",
+      "package": "bm002_models.py",
+      "entry": "vial",
+      "status": "candidate",
+      "sourceFunctionSha256": "d646b6e917ace4a1b4037ae43dff62c478adbae9565d8811287f4c0ee085760d",
+      "parameters": "(x, y, s=1, c='#70D3CC')",
+      "description": "static specimen/vial illustration",
+      "defaultTestArgs": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "reviewViewBox": [
+        -60,
+        -100,
+        120,
+        215
+      ],
+      "qa": {
+        "sourceDefinitionExact": true,
+        "standaloneMotionNotYetQualified": false,
+        "nativeSamples": 3,
+        "sampleBounds": [
+          [
+            118,
+            20,
+            192,
+            161
+          ],
+          [
+            118,
+            20,
+            192,
+            161
+          ],
+          [
+            118,
+            20,
+            192,
+            161
+          ]
+        ],
+        "exactASTMatch": true,
+        "isolatedPanelTechnicalCheck": {
+          "frames": 480,
+          "fps": 60,
+          "decodeAndPTSPassed": true,
+          "classification": "static-primitive",
+          "edgeTouchFrames": 0,
+          "qualificationStatus": "candidate; tested exact default panel and placement samples only"
+        },
+        "placementCasesPassed": 3
+      },
+      "rights": "Original editorial vectors from recorded source; standalone reuse rights/representation verification pending; no third-party raster media included"
+    },
+    {
+      "id": "bm002-diagnostic-kit",
+      "version": 1,
+      "origin": "BM-002 narrated source",
+      "package": "bm002_models.py",
+      "entry": "kit",
+      "status": "candidate",
+      "sourceFunctionSha256": "e418c68e826e1c7a4304226a417db88f160a64118193365f89c7475b4a80b9cf",
+      "parameters": "(x, y, s=1)",
+      "description": "static diagnostic illustration; no actual test result",
+      "defaultTestArgs": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "reviewViewBox": [
+        -130,
+        -75,
+        260,
+        150
+      ],
+      "qa": {
+        "sourceDefinitionExact": true,
+        "standaloneMotionNotYetQualified": false,
+        "nativeSamples": 3,
+        "sampleBounds": [
+          [
+            28,
+            31,
+            282,
+            149
+          ],
+          [
+            28,
+            31,
+            282,
+            149
+          ],
+          [
+            28,
+            31,
+            282,
+            149
+          ]
+        ],
+        "exactASTMatch": true,
+        "isolatedPanelTechnicalCheck": {
+          "frames": 480,
+          "fps": 60,
+          "decodeAndPTSPassed": true,
+          "classification": "static-primitive",
+          "edgeTouchFrames": 0,
+          "qualificationStatus": "candidate; tested exact default panel and placement samples only"
+        },
+        "placementCasesPassed": 3
+      },
+      "rights": "Original editorial vectors from recorded source; standalone reuse rights/representation verification pending; no third-party raster media included"
+    },
+    {
+      "id": "bm002-cell",
+      "version": 1,
+      "origin": "BM-002 narrated source",
+      "package": "bm002_models.py",
+      "entry": "cell",
+      "status": "candidate",
+      "sourceFunctionSha256": "97cf6431d6180277f22fd908e31bcda7654250b27a546edf0ea4e979c404325a",
+      "parameters": "(x, y, r, c='#70D3CC', t=0)",
+      "description": "stylized cell with illustrative pulse",
+      "defaultTestArgs": [
+        [
+          0,
+          0,
+          75,
+          "#70D3CC",
+          0
+        ],
+        [
+          0,
+          0,
+          75,
+          "#70D3CC",
+          3.5
+        ],
+        [
+          0,
+          0,
+          75,
+          "#70D3CC",
+          7.5
+        ]
+      ],
+      "reviewViewBox": [
+        -105,
+        -105,
+        210,
+        210
+      ],
+      "qa": {
+        "sourceDefinitionExact": true,
+        "standaloneMotionNotYetQualified": false,
+        "nativeSamples": 3,
+        "sampleBounds": [
+          [
+            89,
+            24,
+            221,
+            156
+          ],
+          [
+            89,
+            24,
+            221,
+            156
+          ],
+          [
+            89,
+            24,
+            221,
+            156
+          ]
+        ],
+        "exactASTMatch": true,
+        "isolatedPanelTechnicalCheck": {
+          "frames": 480,
+          "fps": 60,
+          "decodeAndPTSPassed": true,
+          "classification": "animated-source",
+          "edgeTouchFrames": 0,
+          "qualificationStatus": "candidate; tested exact default panel and placement samples only"
+        },
+        "placementCasesPassed": 3
+      },
+      "rights": "Original editorial vectors from recorded source; standalone reuse rights/representation verification pending; no third-party raster media included"
+    },
+    {
+      "id": "bm004-propulsion-satellite",
+      "version": 1,
+      "origin": "BM-004 V6",
+      "package": "bm004_models.py",
+      "entry": "satellite",
+      "status": "candidate",
+      "sourceFunctionSha256": "8172a3009bcf214b7f2ef9221907470f93509523007b911f2bcef0127759ed3a",
+      "parameters": "(x, y, s=1, rotation=0, active=False)",
+      "description": "generic spacecraft variant with conceptual active exhaust; static pose, not actual hardware",
+      "defaultTestArgs": [
+        [
+          0,
+          0,
+          1,
+          0,
+          true
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          true
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          true
+        ]
+      ],
+      "reviewViewBox": [
+        -225,
+        -90,
+        450,
+        275
+      ],
+      "qa": {
+        "sourceDefinitionExact": true,
+        "standaloneMotionNotYetQualified": false,
+        "nativeSamples": 3,
+        "sampleBounds": [
+          [
+            26,
+            28,
+            284,
+            153
+          ],
+          [
+            26,
+            28,
+            284,
+            153
+          ],
+          [
+            26,
+            28,
+            284,
+            153
+          ]
+        ],
+        "exactASTMatch": true,
+        "isolatedPanelTechnicalCheck": {
+          "frames": 480,
+          "fps": 60,
+          "decodeAndPTSPassed": true,
+          "classification": "static-primitive",
+          "edgeTouchFrames": 0,
+          "qualificationStatus": "candidate; tested exact default panel and placement samples only"
+        },
+        "placementCasesPassed": 3
+      },
+      "rights": "Original editorial vectors from recorded source; standalone reuse rights/representation verification pending; no third-party raster media included"
+    },
+    {
+      "id": "bm005-tunnel-boring-machine",
+      "version": 1,
+      "origin": "BM-005 V7",
+      "package": "bm005_models.py",
+      "entry": "tbm",
+      "status": "candidate",
+      "sourceFunctionSha256": "265377f783bb4ed7d473badc75d3e1cd620a30eb3daceeff8815513cc25ff413",
+      "parameters": "(x, y, r, t)",
+      "description": "animated cutter-face illustration",
+      "defaultTestArgs": [
+        [
+          0,
+          0,
+          120,
+          0
+        ],
+        [
+          0,
+          0,
+          120,
+          3.5
+        ],
+        [
+          0,
+          0,
+          120,
+          7.5
+        ]
+      ],
+      "reviewViewBox": [
+        -155,
+        -150,
+        340,
+        300
+      ],
+      "qa": {
+        "sourceDefinitionExact": true,
+        "standaloneMotionNotYetQualified": false,
+        "nativeSamples": 3,
+        "sampleBounds": [
+          [
+            72,
+            15,
+            240,
+            165
+          ],
+          [
+            72,
+            15,
+            240,
+            165
+          ],
+          [
+            72,
+            15,
+            240,
+            165
+          ]
+        ],
+        "exactASTMatch": true,
+        "isolatedPanelTechnicalCheck": {
+          "frames": 480,
+          "fps": 60,
+          "decodeAndPTSPassed": true,
+          "classification": "animated-source",
+          "edgeTouchFrames": 0,
+          "qualificationStatus": "candidate; tested exact default panel and placement samples only"
+        },
+        "placementCasesPassed": 3
+      },
+      "rights": "Original editorial vectors from recorded source; standalone reuse rights/representation verification pending; no third-party raster media included"
+    },
+    {
+      "id": "bm005-excavator",
+      "version": 1,
+      "origin": "BM-005 V7",
+      "package": "bm005_models.py",
+      "entry": "excavator",
+      "status": "candidate",
+      "sourceFunctionSha256": "e1f98bfc6d34c88e1ec938b7c0d363ac80c46e77666854bc146fbaa097e58c5b",
+      "parameters": "(x, y, s, t)",
+      "description": "articulating generic excavator",
+      "defaultTestArgs": [
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          3.5
+        ],
+        [
+          0,
+          0,
+          1,
+          7.5
+        ]
+      ],
+      "reviewViewBox": [
+        -175,
+        -190,
+        500,
+        310
+      ],
+      "qa": {
+        "sourceDefinitionExact": true,
+        "standaloneMotionNotYetQualified": false,
+        "nativeSamples": 3,
+        "sampleBounds": [
+          [
+            31,
+            28,
+            230,
+            159
+          ],
+          [
+            31,
+            30,
+            236,
+            159
+          ],
+          [
+            31,
+            26,
+            230,
+            159
+          ]
+        ],
+        "exactASTMatch": true,
+        "isolatedPanelTechnicalCheck": {
+          "frames": 480,
+          "fps": 60,
+          "decodeAndPTSPassed": true,
+          "classification": "animated-source",
+          "edgeTouchFrames": 0,
+          "qualificationStatus": "candidate; tested exact default panel and placement samples only"
+        },
+        "placementCasesPassed": 3
+      },
+      "rights": "Original editorial vectors from recorded source; standalone reuse rights/representation verification pending; no third-party raster media included"
+    },
+    {
+      "id": "bm005-heavy-truck",
+      "version": 1,
+      "origin": "BM-005 V7",
+      "package": "bm005_models.py",
+      "entry": "truck",
+      "status": "candidate",
+      "sourceFunctionSha256": "d5e151ad6563e9e09052833661fbb30783016f7a22c18d46cab94b383e552411",
+      "parameters": "(x, y, s, t)",
+      "description": "generic truck with animated wheels",
+      "defaultTestArgs": [
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          3.5
+        ],
+        [
+          0,
+          0,
+          1,
+          7.5
+        ]
+      ],
+      "reviewViewBox": [
+        -200,
+        -110,
+        400,
+        235
+      ],
+      "qa": {
+        "sourceDefinitionExact": true,
+        "standaloneMotionNotYetQualified": false,
+        "nativeSamples": 3,
+        "sampleBounds": [
+          [
+            32,
+            19,
+            283,
+            149
+          ],
+          [
+            32,
+            19,
+            283,
+            149
+          ],
+          [
+            32,
+            19,
+            283,
+            149
+          ]
+        ],
+        "exactASTMatch": true,
+        "isolatedPanelTechnicalCheck": {
+          "frames": 480,
+          "fps": 60,
+          "decodeAndPTSPassed": true,
+          "classification": "animated-source",
+          "edgeTouchFrames": 0,
+          "qualificationStatus": "candidate; tested exact default panel and placement samples only"
+        },
+        "placementCasesPassed": 3
+      },
+      "rights": "Original editorial vectors from recorded source; standalone reuse rights/representation verification pending; no third-party raster media included"
+    },
+    {
+      "id": "bm005-port-crane",
+      "version": 1,
+      "origin": "BM-005 V7",
+      "package": "bm005_models.py",
+      "entry": "crane",
+      "status": "candidate",
+      "sourceFunctionSha256": "0404d09491c1860c598e4425f5f514687a46d94f7bb67ee983c21f08bd36eb39",
+      "parameters": "(x, y, s, t)",
+      "description": "generic crane with moving hoist",
+      "defaultTestArgs": [
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          3.5
+        ],
+        [
+          0,
+          0,
+          1,
+          7.5
+        ]
+      ],
+      "reviewViewBox": [
+        -205,
+        -205,
+        410,
+        350
+      ],
+      "qa": {
+        "sourceDefinitionExact": true,
+        "standaloneMotionNotYetQualified": false,
+        "nativeSamples": 3,
+        "sampleBounds": [
+          [
+            61,
+            14,
+            251,
+            166
+          ],
+          [
+            61,
+            14,
+            251,
+            166
+          ],
+          [
+            61,
+            14,
+            251,
+            166
+          ]
+        ],
+        "exactASTMatch": true,
+        "isolatedPanelTechnicalCheck": {
+          "frames": 480,
+          "fps": 60,
+          "decodeAndPTSPassed": true,
+          "classification": "animated-source",
+          "edgeTouchFrames": 0,
+          "qualificationStatus": "candidate; tested exact default panel and placement samples only"
+        },
+        "placementCasesPassed": 3
+      },
+      "rights": "Original editorial vectors from recorded source; standalone reuse rights/representation verification pending; no third-party raster media included"
+    },
+    {
+      "id": "bm005-gear",
+      "version": 1,
+      "origin": "BM-005 V7",
+      "package": "bm005_models.py",
+      "entry": "gear",
+      "status": "candidate",
+      "sourceFunctionSha256": "3754a2bddc137ba63c1af2fcf7232a9b108d9c38533d5f8f4d3bf2b3e5d7b698",
+      "parameters": "(x, y, r, t)",
+      "description": "rotating mechanical gear illustration",
+      "defaultTestArgs": [
+        [
+          0,
+          0,
+          85,
+          0
+        ],
+        [
+          0,
+          0,
+          85,
+          3.5
+        ],
+        [
+          0,
+          0,
+          85,
+          7.5
+        ]
+      ],
+      "reviewViewBox": [
+        -120,
+        -120,
+        240,
+        240
+      ],
+      "qa": {
+        "sourceDefinitionExact": true,
+        "standaloneMotionNotYetQualified": false,
+        "nativeSamples": 3,
+        "sampleBounds": [
+          [
+            82,
+            17,
+            228,
+            163
+          ],
+          [
+            83,
+            18,
+            227,
+            162
+          ],
+          [
+            82,
+            17,
+            228,
+            163
+          ]
+        ],
+        "exactASTMatch": true,
+        "isolatedPanelTechnicalCheck": {
+          "frames": 480,
+          "fps": 60,
+          "decodeAndPTSPassed": true,
+          "classification": "animated-source",
+          "edgeTouchFrames": 0,
+          "qualificationStatus": "candidate; tested exact default panel and placement samples only"
+        },
+        "placementCasesPassed": 3
+      },
+      "rights": "Original editorial vectors from recorded source; standalone reuse rights/representation verification pending; no third-party raster media included"
+    },
+    {
+      "id": "bm005-hydraulic",
+      "version": 1,
+      "origin": "BM-005 V7",
+      "package": "bm005_models.py",
+      "entry": "hydraulic",
+      "status": "candidate",
+      "sourceFunctionSha256": "89d17c05359ddbe67720d9a96c4488fb706c18800bfa5f1a295c2815ef537282",
+      "parameters": "(x, y, s, t)",
+      "description": "illustrative hydraulic component",
+      "defaultTestArgs": [
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          3.5
+        ],
+        [
+          0,
+          0,
+          1,
+          7.5
+        ]
+      ],
+      "reviewViewBox": [
+        -230,
+        -150,
+        460,
+        300
+      ],
+      "qa": {
+        "sourceDefinitionExact": true,
+        "standaloneMotionNotYetQualified": false,
+        "nativeSamples": 3,
+        "sampleBounds": [
+          [
+            73,
+            72,
+            264,
+            108
+          ],
+          [
+            73,
+            72,
+            266,
+            108
+          ],
+          [
+            73,
+            72,
+            262,
+            108
+          ]
+        ],
+        "exactASTMatch": true,
+        "isolatedPanelTechnicalCheck": {
+          "frames": 480,
+          "fps": 60,
+          "decodeAndPTSPassed": true,
+          "classification": "animated-source",
+          "edgeTouchFrames": 0,
+          "qualificationStatus": "candidate; tested exact default panel and placement samples only"
+        },
+        "placementCasesPassed": 3
+      },
+      "rights": "Original editorial vectors from recorded source; standalone reuse rights/representation verification pending; no third-party raster media included"
+    },
+    {
+      "id": "bm005-engine",
+      "version": 1,
+      "origin": "BM-005 V7",
+      "package": "bm005_models.py",
+      "entry": "engine",
+      "status": "candidate",
+      "sourceFunctionSha256": "8d621da347c00d124c8bf93fe29c74beacde4a99bae7dd7b5b0b1f3f7d477971",
+      "parameters": "(x, y, s=1)",
+      "description": "static industrial engine, distinct from BM-011",
+      "defaultTestArgs": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "reviewViewBox": [
+        -190,
+        -170,
+        380,
+        350
+      ],
+      "qa": {
+        "sourceDefinitionExact": true,
+        "standaloneMotionNotYetQualified": false,
+        "nativeSamples": 3,
+        "sampleBounds": [
+          [
+            90,
+            33,
+            227,
+            130
+          ],
+          [
+            90,
+            33,
+            227,
+            130
+          ],
+          [
+            90,
+            33,
+            227,
+            130
+          ]
+        ],
+        "exactASTMatch": true,
+        "isolatedPanelTechnicalCheck": {
+          "frames": 480,
+          "fps": 60,
+          "decodeAndPTSPassed": true,
+          "classification": "static-primitive",
+          "edgeTouchFrames": 0,
+          "qualificationStatus": "candidate; tested exact default panel and placement samples only"
+        },
+        "placementCasesPassed": 3
+      },
+      "rights": "Original editorial vectors from recorded source; standalone reuse rights/representation verification pending; no third-party raster media included"
+    },
+    {
+      "id": "bm007-frigate",
+      "version": 1,
+      "origin": "BM-007 V8",
+      "package": "bm007_models.py",
+      "entry": "ship",
+      "status": "candidate",
+      "sourceFunctionSha256": "33ced59f622d562ab66423718ba690b31da2badbe73e0dd5a735ef2157376706",
+      "parameters": "(x, y, w, t=0, dark=False)",
+      "description": "generalized ship silhouette with deck lighting; not verified exact vessel or technical plan",
+      "defaultTestArgs": [
+        [
+          0,
+          0,
+          800,
+          0,
+          true
+        ],
+        [
+          0,
+          0,
+          800,
+          3.5,
+          true
+        ],
+        [
+          0,
+          0,
+          800,
+          7.5,
+          true
+        ]
+      ],
+      "reviewViewBox": [
+        -30,
+        -50,
+        860,
+        350
+      ],
+      "qa": {
+        "sourceDefinitionExact": true,
+        "standaloneMotionNotYetQualified": false,
+        "nativeSamples": 3,
+        "sampleBounds": [
+          [
+            10,
+            37,
+            300,
+            145
+          ],
+          [
+            10,
+            37,
+            300,
+            145
+          ],
+          [
+            10,
+            37,
+            300,
+            145
+          ]
+        ],
+        "exactASTMatch": true,
+        "isolatedPanelTechnicalCheck": {
+          "frames": 480,
+          "fps": 60,
+          "decodeAndPTSPassed": true,
+          "classification": "animated-source",
+          "edgeTouchFrames": 0,
+          "qualificationStatus": "candidate; tested exact default panel and placement samples only"
+        },
+        "placementCasesPassed": 3
+      },
+      "rights": "Original editorial vectors from recorded source; standalone reuse rights/representation verification pending; no third-party raster media included"
+    }
+  ],
+  "exclusions": [
+    {
+      "episode": "BM-003",
+      "reason": "Release ZIP contains finished video/thumbnail and metadata only, no editable renderer; no conversion from pixels."
+    },
+    {
+      "episode": "BM-004",
+      "reason": "Exclude optical and radar figures, unresolved figure-specific rights; newer BM-011 Earth preferred for equivalent model."
+    }
+  ],
+  "files": {
+    "QA.json": "b919c5cea96987ac8d19697382d14678b6f93f7459194461382d1c2a2f56920b",
+    "README.md": "ac48f47157f3620ce3af2c300085b0b0d718becac408c0f2954308920dc7e999",
+    "bm001-server-rack.svg": "46585b47c2798ddb56990ae1c102a2ceeb052fac71f98888a74c6448d8918209",
+    "bm002_models.py": "68fc1f7c9a00cc9ad5b5458f382bffa0ca77709e6a13ea09b1fa3b35b3f29cc9",
+    "bm004_models.py": "74f326b7c31b03a79612c31c2d17a7bddfc813ae487d2c821568d565308d8845",
+    "bm005_models.py": "942d3130a23a35786c240e054423da57bd1bd09c4314636f81a35166b4f43e58",
+    "bm007_models.py": "8288786faeab4733b39b7da69ddf40bf93a2be5bc78618bc7bb07e60bd33afc4"
+  },
+  "pending": [
+    "Owner model approval and standalone visual motion acceptance",
+    "Rights/factual suitability and actual new episode integration",
+    "Further supported parameter/range qualification when needed",
+    "BM-003 editable source recovery"
+  ]
+}
