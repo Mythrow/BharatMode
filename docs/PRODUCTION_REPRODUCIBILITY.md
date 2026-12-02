@@ -6,6 +6,10 @@ For every delivered revision (including silent reviews), retain an immutable bas
 
 Use `production/BM-###.draft.json` during story/storyboard/audio preparation to register real evidence and explicitly pending fields. The canonical `production/BM-###.json` is created only when all required final manifest evidence exists; never bypass or weaken the release validator. The draft is not release evidence.
 
+## Revision history and delivered media
+
+Apply the [complete revision traceability gate](PRODUCTION.md#complete-revision-traceability-owner-approved-2-december-2026) and [delivered artifact verification](PRODUCTION.md#delivered-artifact-verification-owner-approved-2-december-2026) to every delivered revision, including intermediate, withdrawn and defective previews. Maintain individually identifiable revision records with baseline, authorized and actual changes, original output hash/filename, recoverable editable source, QA and approval status; retain historical records and replacement references. Explain and measure necessary changes outside the authorized scope; unresolved differences or missing evidence must remain explicit and cannot be certified as resolved.
+
 ## Recovery in a new chat
 
 1. Read latest registry and matching research/release records. Locate private source bundle/asset by Library ID or exact filename/path recorded in manifest. Use authorized Library/file lookup; do not assume a prior sandbox path exists.

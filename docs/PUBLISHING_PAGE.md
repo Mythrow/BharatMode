@@ -10,7 +10,7 @@ Descriptions are editorial-only: actual news, verified facts, significance, mate
 
 ## Final checks and authorization
 
-Verify exact media hashes, native dimensions, completed QA and owner acceptance of final video/thumbnail, source and rights evidence, device/platform checks and approved metadata. Owner controls upload and publication; record only actual reports/evidence in registry and release page, never auto-promote a scheduled date. No re-encoding approved media. Preserve private source, review and output. No new publication or modification without explicit authorization.
+Verify exact media hashes, native dimensions, completed QA and owner acceptance of final video/thumbnail, source and rights evidence, device/platform checks and approved metadata. Apply [delivered artifact verification](PRODUCTION.md#delivered-artifact-verification-owner-approved-2-december-2026) to the actual linked canonical files and [complete revision traceability](PRODUCTION.md#complete-revision-traceability-owner-approved-2-december-2026) to the approved source/history. Verify the canonical copy hash against the exact approved revision, not a prior preview. Owner controls upload and publication; record only actual reports/evidence in registry and release page, never auto-promote a scheduled date. No re-encoding approved media. Preserve private source, review and output. No new publication or modification without explicit authorization.
 
 ## Optional offline package
 

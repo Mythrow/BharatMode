@@ -40,6 +40,19 @@ const thumb=read('docs/THUMBNAIL_AND_EXPORT_DIRECTION.md'),music=json(inv.author
 assert.match(production,/## Mandatory production gates/);
 assert.match(production,/First-preview visual gate/);
 assert.match(production,/Mandatory visible-text necessity audit/);
+// Owner-approved BM-011 motion, artifact and revision QA contracts.
+assert.match(production,/### Mandatory process and motion fidelity/);
+for(const rule of ['Physical process continuity','Purpose-driven camera choreography','Complete constructive animation','Directional accuracy'])assert.ok(production.includes('**'+rule+':**'),'Missing approved motion rule: '+rule);
+assert.match(production,/### Delivered artifact verification/);
+assert.match(production,/### Complete revision traceability/);
+assert.match(production,/\| Physical process continuity, purpose-driven camera choreography, complete constructive animation, directional accuracy \|/);
+assert.match(production,/\| Delivered artifact verification and complete revision traceability \|/);
+assert.ok(visual.includes('PRODUCTION.md#mandatory-process-and-motion-fidelity-owner-approved-2-december-2026'),'Missing motion fidelity reference');
+for(const doc of ['docs/PRODUCTION_REPRODUCIBILITY.md','docs/PUBLISHING_PAGE.md']){
+ const s=read(doc);
+ assert.ok(s.includes('PRODUCTION.md#delivered-artifact-verification-owner-approved-2-december-2026'),'Missing artifact verification reference: '+doc);
+ assert.ok(s.includes('PRODUCTION.md#complete-revision-traceability-owner-approved-2-december-2026'),'Missing revision traceability reference: '+doc);
+}
 assert.match(visual,/Do not add redundant descriptive or explanatory labels/);
 assert.match(visual,/Concept vehicle/);
 assert.match(visual,/Engine assembled/);

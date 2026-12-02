@@ -26,7 +26,9 @@
       "Owner review narrated V2 and thumbnail V2",
       "Independent audio listening and remaining ASR discrepancy adjudication",
       "Reference/rights, device/platform, final manifest and full CI",
-      "Explicit publication approval"
+      "Explicit publication approval",
+      "Historical V8 audit: 63 changed decoded frames outside scene 3 (1512–1574) lack a documented cause; do not infer resolution",
+      "Narrated V2 has not been separately certified against the owner-approved spatial composition QA gate"
     ]
   },
   "publication": {
