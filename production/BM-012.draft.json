@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-012",
   "ideaId": "ID-028",
-  "status": "script_v3_approved_storyboard_v1_pending_owner_review",
+  "status": "script_v3_approved_storyboard_v2_pending_owner_review",
   "storyTreatment": {
     "approved": true,
     "approvedOn": "2026-12-02",
@@ -27,7 +27,7 @@
     "pending": [
       "Full-text methodology, exact study scale and safety not independently verified; avoid unsupported claims",
       "Narration/audio alignment, final video and thumbnail review, rights/device/CI and release gates",
-      "Owner review of actual storyboard V1; full continuous video and device QA pending",
+      "Owner review of corrected storyboard V2; full continuous video and device QA pending",
       "Six new episode widget candidates await standalone qualification/catalog promotion"
     ]
   },
@@ -65,40 +65,40 @@
   "storyboard": {
     "productionCode": "BM-012",
     "ideaId": "ID-028",
-    "revision": "V1",
+    "revision": "V2",
     "scriptRevision": "V3",
     "approved": false,
-    "sourcePath": "production/source/BM-012/storyboard-v1",
-    "sourceManifest": "production/source/BM-012/storyboard-v1/manifest.json",
+    "sourcePath": "production/source/BM-012/storyboard-v2",
+    "sourceManifest": "production/source/BM-012/storyboard-v2/manifest.json",
     "assets": [
       {
         "role": "editable_source_and_qa",
-        "filename": "BM-012-storyboard-v1-source.zip",
-        "fileId": "file_00000000f2c881f59951a232255fa7d0",
-        "libraryFileId": "libfile_a1c7b43fb52c81919a2e7afd8ec23c09",
-        "sha256": "3ca14d5182af429c8de1ec1a235bb18cdd6d01525d7622787edf38e441bee7a4",
-        "bytes": 1404914,
-        "libraryPath": "/BharatMode/BM-012/BM-012-storyboard-v1-source.zip",
+        "filename": "BM-012-storyboard-v2-source.zip",
+        "fileId": "file_00000000831481f596b3b5fd6b5303b7",
+        "libraryFileId": "libfile_88aacc77ce1c8191831c77510e283c8a",
+        "sha256": "3d33d502850bfcce6d1efadbc524fcaa219d0f116f2e24db2d267243c031d95d",
+        "bytes": 1409526,
+        "libraryPath": "/BharatMode/BM-012/BM-012-storyboard-v2-source.zip",
         "recoveryVerified": true
       },
       {
         "role": "native_review_frames",
-        "filename": "BM-012-storyboard-v1-native-frames.zip",
-        "fileId": "file_000000005dcc81fb97621ca5728b7006",
-        "libraryFileId": "libfile_ea6c330de82c8191a8907c37e5ab529e",
-        "sha256": "131a1671b7f8b457f798b7830ea033f292c1e806d342c2dc3543c35b4104544b",
-        "bytes": 16652521,
-        "libraryPath": "/BharatMode/BM-012/BM-012-storyboard-v1-native-frames.zip",
+        "filename": "BM-012-storyboard-v2-native-frames.zip",
+        "fileId": "file_00000000c4cc81f5893c022233cacd46",
+        "libraryFileId": "libfile_d4ada406d9b48191a8e0bedf80159951",
+        "sha256": "d5303035a5678a9c7534f5fa0471434b8f36d0444d1d6c2210da255e453fba82",
+        "bytes": 16640290,
+        "libraryPath": "/BharatMode/BM-012/BM-012-storyboard-v2-native-frames.zip",
         "recoveryVerified": true
       },
       {
         "role": "sampled_frame_review",
-        "filename": "BM-012-storyboard-v1.html",
-        "fileId": "file_00000000474881f5b17e9b542862f148",
-        "libraryFileId": "libfile_c90f1837d5948191a4a9ec833058f39e",
-        "sha256": "899bcee61f4309ab5e7890bafd65c230274bd32288c550d8f7b82a1457f95b65",
-        "bytes": 13498704,
-        "libraryPath": "/BharatMode/BM-012/BM-012-storyboard-v1.html",
+        "filename": "BM-012-storyboard-v2.html",
+        "fileId": "file_00000000c8c881f5a5a49037f799357e",
+        "libraryFileId": "libfile_c53fb6ac178c81919d4aa92738fe65d1",
+        "sha256": "9dec19d050cf2fe36ed6e33b9a9751cae3fb970df453fe23f591d8b994ef9ef8",
+        "bytes": 13487824,
+        "libraryPath": "/BharatMode/BM-012/BM-012-storyboard-v2.html",
         "recoveryVerified": true
       }
     ],
@@ -136,9 +136,27 @@
         11261
       ],
       "exactFontHashesVerified": true,
-      "sourceFilesVerified": 9,
+      "sourceFilesVerified": 11,
       "nativeFrameHashesVerified": 90,
-      "allPrivateAssetsRecoveredAndHashMatched": true
+      "allPrivateAssetsRecoveredAndHashMatched": true,
+      "progressColorAuthorityCommit": "6a93ba4b559b40fae1f48c0b6a2341f79bc58b0b",
+      "tokenSHA256": "e98381b8c6315566ef29de5156f6e461409fafe4e85cb59f2bd4d36e9dc7ce0c",
+      "themeStateRasterChecks": 9,
+      "alternateUnderlyingColorPassed": true,
+      "invalidInputsRejected": 2,
+      "actualFrameInteriorColorChecks": 13481,
+      "baselineNativeFramesCompared": 90,
+      "changedFrames": 89,
+      "changedPixelTotal": 671924,
+      "allowedBoundsInclusive": [
+        84,
+        1721,
+        996,
+        1734
+      ],
+      "allPixelsOutsideProgressIdentical": true,
+      "unchangedTextAndArtBounds": true,
+      "subjectMotionParity": true
     },
     "candidateWidgets": [
       "bm012-black-soldier-fly-larva",
@@ -152,7 +170,107 @@
     "limitations": [
       "Sampled storyboard rather than complete video export; 60fps source geometry, 90 native sampled states, contact-sheet visual inspection only. Browser interaction and phone playback unverified.",
       "No measured acoustic alignment, voice/music, full video decode, full CI or owner visual approval.",
-      "Illustrative anatomy and generalized process; full paper methods, commercial-scale impact, safety and rights checks pending. No replacement quantities inferred."
-    ]
-  }
+      "Illustrative anatomy and generalized process; full paper methods, commercial-scale impact, safety and rights checks pending. No replacement quantities inferred.",
+      "Full Remotion/browser raster QA and repository CI not executed; exact shared JS export values verified in connector runtime. Python source renderer passed three-theme raster and sampled episode pixel tests."
+    ],
+    "baseline": "production/source/BM-012/storyboard-v1.json",
+    "changeScope": "Correct progress fills and tracks only; all other sampled pixels identical. Shared style token consumption and fail-closed raster validation added."
+  },
+  "storyboardHistory": [
+    {
+      "productionCode": "BM-012",
+      "ideaId": "ID-028",
+      "revision": "V1",
+      "scriptRevision": "V3",
+      "approved": false,
+      "sourcePath": "production/source/BM-012/storyboard-v1",
+      "sourceManifest": "production/source/BM-012/storyboard-v1/manifest.json",
+      "assets": [
+        {
+          "role": "editable_source_and_qa",
+          "filename": "BM-012-storyboard-v1-source.zip",
+          "fileId": "file_00000000f2c881f59951a232255fa7d0",
+          "libraryFileId": "libfile_a1c7b43fb52c81919a2e7afd8ec23c09",
+          "sha256": "3ca14d5182af429c8de1ec1a235bb18cdd6d01525d7622787edf38e441bee7a4",
+          "bytes": 1404914,
+          "libraryPath": "/BharatMode/BM-012/BM-012-storyboard-v1-source.zip",
+          "recoveryVerified": true
+        },
+        {
+          "role": "native_review_frames",
+          "filename": "BM-012-storyboard-v1-native-frames.zip",
+          "fileId": "file_000000005dcc81fb97621ca5728b7006",
+          "libraryFileId": "libfile_ea6c330de82c8191a8907c37e5ab529e",
+          "sha256": "131a1671b7f8b457f798b7830ea033f292c1e806d342c2dc3543c35b4104544b",
+          "bytes": 16652521,
+          "libraryPath": "/BharatMode/BM-012/BM-012-storyboard-v1-native-frames.zip",
+          "recoveryVerified": true
+        },
+        {
+          "role": "sampled_frame_review",
+          "filename": "BM-012-storyboard-v1.html",
+          "fileId": "file_00000000474881f5b17e9b542862f148",
+          "libraryFileId": "libfile_c90f1837d5948191a4a9ec833058f39e",
+          "sha256": "899bcee61f4309ab5e7890bafd65c230274bd32288c550d8f7b82a1457f95b65",
+          "bytes": 13498704,
+          "libraryPath": "/BharatMode/BM-012/BM-012-storyboard-v1.html",
+          "recoveryVerified": true
+        }
+      ],
+      "render": {
+        "width": 1080,
+        "height": 1920,
+        "plannedFps": 60,
+        "provisionalSeconds": 50,
+        "sceneDurationsSeconds": [
+          7.5,
+          8,
+          7.2,
+          8.4,
+          8.4,
+          10.5
+        ],
+        "sampleFrames": 90,
+        "continuousVideoRendered": false,
+        "actualAcousticAlignment": false,
+        "audioGenerated": false
+      },
+      "qa": {
+        "provisionalGeometryStates": 3000,
+        "textPlacements": 20068,
+        "nativeSampleRasterChecks": 90,
+        "sampleSheetsReviewed": 6,
+        "minimumSampledHeadingArtGapPx": 109,
+        "captionBackingProgressGapPx": 44.5,
+        "subjectMotionChangedPixels": [
+          23336,
+          67857,
+          8704,
+          46224,
+          7093,
+          11261
+        ],
+        "exactFontHashesVerified": true,
+        "sourceFilesVerified": 9,
+        "nativeFrameHashesVerified": 90,
+        "allPrivateAssetsRecoveredAndHashMatched": true
+      },
+      "candidateWidgets": [
+        "bm012-black-soldier-fly-larva",
+        "bm012-vegetable-scraps",
+        "bm012-feedstock-frass-pile",
+        "bm012-compost-tray",
+        "bm012-fish",
+        "bm012-soil-seedling"
+      ],
+      "widgetStatus": "Episode-specific editable candidates retained; no existing exact qualified model fit; standalone qualification and promotion pending.",
+      "limitations": [
+        "Sampled storyboard rather than complete video export; 60fps source geometry, 90 native sampled states, contact-sheet visual inspection only. Browser interaction and phone playback unverified.",
+        "No measured acoustic alignment, voice/music, full video decode, full CI or owner visual approval.",
+        "Illustrative anatomy and generalized process; full paper methods, commercial-scale impact, safety and rights checks pending. No replacement quantities inferred."
+      ],
+      "status": "superseded_defective_progress_colors",
+      "withdrawalReason": "Incorrect ivory teal fill and noncanonical track colors. Retained immutable."
+    }
+  ]
 }
