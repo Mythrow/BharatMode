@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-011",
   "ideaId": "ID-025",
-  "status": "narrated_preview_v1_pending_owner_review",
+  "status": "narrated_preview_v2_and_thumbnail_v1_pending_owner_review",
   "storyTreatment": {
     "approved": true,
     "approvedOn": "2026-12-02",
@@ -23,11 +23,10 @@
   },
   "qa": {
     "pending": [
-      "Owner review of narrated preview V1",
-      "Independent audio listening and remaining ASR discrepancy adjudication; owner audio approval already recorded",
-      "Full original-font parity, reference/rights, device/platform, final manifest and full CI",
-      "Thumbnail and explicit publication approval",
-      "Recover approved font dependencies before source-rendering thumbnail; V9 and V1 source bundles deliberately exclude font binaries; direct upstream download failed."
+      "Owner review narrated V2 and thumbnail V1",
+      "Independent audio listening and remaining ASR discrepancy adjudication",
+      "Reference/rights, device/platform, final manifest and full CI",
+      "Explicit publication approval"
     ]
   },
   "publication": {
@@ -357,33 +356,25 @@
     "approvalEvidence": "Owner: Narration is approved, you can use this and show me the final preview after that we can prepare the final upload draft"
   },
   "narratedPreview": {
-    "path": "production/source/BM-011/narrated-preview-v1.json",
-    "revision": "V1",
+    "revision": "V2",
     "approved": false,
+    "baseline": "V1",
+    "changeScope": "Complete original approved fonts only; all original artwork, timing and AAC packets retained.",
     "assets": [
       {
         "role": "narrated_preview",
-        "path": "/BharatMode/BM-011/BM-011-narrated-preview-V1.mp4",
-        "fileId": "file_00000000a9a481fbab69f26d62cefe42",
-        "libraryFileId": "libfile_7eaef6519f6c8191923675205d24a3d6",
-        "bytes": 28656280,
-        "sha256": "630949aeb226c982a11ee7f424b6da17cd3b27c2e479aa09f288a1bf9af72eb4"
+        "path": "/BharatMode/BM-011/BM-011-astrobase-reusable-rocket-series-a-review-v2.mp4",
+        "fileId": "file_00000000536481fbb79dc5aa60ac7f81",
+        "libraryFileId": "libfile_b8395e3d7bb48191a1a32399bf5f1bb2",
+        "bytes": 28887309,
+        "sha256": "1063ac901b10fab4d28a9a3a289ff7e73699615047c31daccecbfaa9bd89b4df"
       },
       {
         "role": "editable_source_and_qa",
-        "path": "/BharatMode/BM-011/BM-011-narrated-V1-editable-source.zip",
-        "fileId": "file_00000000992881f5a22b0269b6cd5682",
-        "libraryFileId": "libfile_fbc68827ce088191b1eca48f3ea0ceef",
-        "bytes": 4989569,
-        "sha256": "06c0c8a661cd72bac8b1c6a8dcf0de8a80fc48ca40ec174bd5eb84021fe20d69"
-      },
-      {
-        "role": "five_second_checkpoints",
-        "path": "/BharatMode/BM-011/BM-011-narrated-every-5-seconds.jpg",
-        "fileId": "file_00000000f46881f5bbcb3bc197412d0a",
-        "libraryFileId": "libfile_b3c7ff98c6e08191ba73a8aff953e63e",
-        "bytes": 260833,
-        "sha256": "47f96ece075e949fc245248be171d9aa3e38f4b77800ef7b91e119547ffd07c0"
+        "path": "/BharatMode/BM-011/BM-011-astrobase-reusable-rocket-series-a-review-v2-source.zip",
+        "fileId": "file_00000000832c81f5b7ce8663a37bd25b",
+        "libraryFileId": "libfile_c0ef6c06ec2c8191a632db3f3b41d809",
+        "sha256": "9db3e850c9b231fc9ac82fc812c0f2c1bd041ce46c87fb49e1e60266131e7d23"
       }
     ],
     "video": {
@@ -411,15 +402,13 @@
       ],
       "audio": "AAC stereo 48kHz"
     },
-    "recoveryVerification": {
-      "date": "2026-12-02",
-      "videoSourceAndCheckpointHashesMatched": true,
-      "fullVideoAndAudioDecodePassed": true,
-      "videoFrames": 2805,
-      "consecutiveVideoPts": true,
-      "decodedCheckpointsInspected": 72,
-      "sceneCount": 6,
-      "notes": "Exact existing V1 recovered without re-encoding; no new render. Owner narrated-video review still pending. Independent continuous playback/listening, phone/rights, full font parity and CI not certified."
+    "qa": {
+      "fullDecodeFrames": 2805,
+      "consecutivePTS": true,
+      "fullFrameGeometryPassed": true,
+      "decodedSamplesInspected": 223,
+      "audioPacketHashMatchesV1": true,
+      "originalFontFilesVerified": true
     }
   },
   "uploadMetadataDraft": {
@@ -452,5 +441,88 @@
       "proposedConcept": "Dark charcoal, prominent original rocket artwork, Astrobase headline, $75M dominant figure, canonical SPACE header and top-safe geometry; not rendered or approved."
     },
     "publicationAuthorized": false
+  },
+  "narratedPreviewHistory": [
+    {
+      "path": "production/source/BM-011/narrated-preview-v1.json",
+      "revision": "V1",
+      "approved": false,
+      "assets": [
+        {
+          "role": "narrated_preview",
+          "path": "/BharatMode/BM-011/BM-011-narrated-preview-V1.mp4",
+          "fileId": "file_00000000a9a481fbab69f26d62cefe42",
+          "libraryFileId": "libfile_7eaef6519f6c8191923675205d24a3d6",
+          "bytes": 28656280,
+          "sha256": "630949aeb226c982a11ee7f424b6da17cd3b27c2e479aa09f288a1bf9af72eb4"
+        },
+        {
+          "role": "editable_source_and_qa",
+          "path": "/BharatMode/BM-011/BM-011-narrated-V1-editable-source.zip",
+          "fileId": "file_00000000992881f5a22b0269b6cd5682",
+          "libraryFileId": "libfile_fbc68827ce088191b1eca48f3ea0ceef",
+          "bytes": 4989569,
+          "sha256": "06c0c8a661cd72bac8b1c6a8dcf0de8a80fc48ca40ec174bd5eb84021fe20d69"
+        },
+        {
+          "role": "five_second_checkpoints",
+          "path": "/BharatMode/BM-011/BM-011-narrated-every-5-seconds.jpg",
+          "fileId": "file_00000000f46881f5bbcb3bc197412d0a",
+          "libraryFileId": "libfile_b3c7ff98c6e08191ba73a8aff953e63e",
+          "bytes": 260833,
+          "sha256": "47f96ece075e949fc245248be171d9aa3e38f4b77800ef7b91e119547ffd07c0"
+        }
+      ],
+      "video": {
+        "width": 1080,
+        "height": 1920,
+        "fps": 60,
+        "frames": 2805,
+        "durationSeconds": 46.75,
+        "narrationSeconds": 44.94,
+        "sceneDurationsSeconds": [
+          8,
+          6.64,
+          8,
+          6.72,
+          7.76,
+          7.82
+        ],
+        "sceneStartsSeconds": [
+          0,
+          8,
+          14.64,
+          22.64,
+          29.36,
+          37.12
+        ],
+        "audio": "AAC stereo 48kHz"
+      },
+      "recoveryVerification": {
+        "date": "2026-12-02",
+        "videoSourceAndCheckpointHashesMatched": true,
+        "fullVideoAndAudioDecodePassed": true,
+        "videoFrames": 2805,
+        "consecutiveVideoPts": true,
+        "decodedCheckpointsInspected": 72,
+        "sceneCount": 6,
+        "notes": "Exact existing V1 recovered without re-encoding; no new render. Owner narrated-video review still pending. Independent continuous playback/listening, phone/rights, full font parity and CI not certified."
+      }
+    }
+  ],
+  "thumbnail": {
+    "revision": "V1",
+    "approved": false,
+    "asset": {
+      "path": "/BharatMode/BM-011/BM-011-astrobase-reusable-rocket-series-a-thumbnail.png",
+      "fileId": "file_0000000098f481f5afdb9e8c5f2b39eb",
+      "libraryFileId": "libfile_d1cf5540e92c8191a02b3902e8550bd3",
+      "sha256": "45f7112d9fff59a9e65b4543a70870ea5dc41d756815f33e228401b557d1e1ce"
+    },
+    "width": 1080,
+    "height": 1920,
+    "theme": "midnight",
+    "source": "V2 editable source package, src/thumbnail.py",
+    "platformCropVerified": false
   }
 }
