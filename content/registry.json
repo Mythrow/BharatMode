@@ -1529,10 +1529,10 @@
     },
     {
       "id": "ID-030",
-      "productionCode": null,
+      "productionCode": "BM-013",
       "slug": "bengaluru-airport-terminal-2-phase-2",
       "title": "L&T wins Bengaluru Airport Terminal 2 Phase II expansion order targeting 45 million annual passengers",
-      "stage": "idea",
+      "stage": "in_progress",
       "priority": "high",
       "category": "infrastructure",
       "storyKey": "bengaluru-airport-t2-phase-2-lt-order-2026-12-02",
@@ -1566,8 +1566,15 @@
           "from": null,
           "to": "idea",
           "note": "2 Dec L&T exchange filing and company release announce EPC award from BIAL to expand T2 to 45 million passenger handling capacity per year; structural works, finishes, MEP, airport systems and apron. Major order category denotes ₹5,000–10,000 crore range, not disclosed exact contract value. New award, not a completed terminal or actual passenger count. Score 22/25 (4 surprise,5 sourcing,4 significance,4 explanation,5 visuals). Distinct from BM-003 L&T Chennai AI order and BM-008 rail. Company page indexed; filing text read, PDF screenshot access failed. Verify original terminal baseline, schedule, currency and scope in detailed research. New idea only."
+        },
+        {
+          "at": "2026-12-03",
+          "from": "idea",
+          "to": "in_progress",
+          "note": "Owner explicitly selected Bengaluru Airport Terminal 2 Phase II for BM-013 on 3 December 2026 IST. Story treatment and later production and publication approvals are separate."
         }
-      ]
+      ],
+      "productionSelectedAt": "2026-12-03"
     },
     {
       "id": "ID-031",
