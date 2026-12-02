@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "updatedAt": "2026-12-02",
-  "nextSequence": 28,
+  "nextSequence": 30,
   "items": [
     {
       "id": "ID-001",
@@ -1295,7 +1295,7 @@
         "https://www.rbi.org.in/?id=22675",
         "https://lawnut.com/usd-inr-reference-rate-today/"
       ],
-      "stage": "in_progress",
+      "stage": "published_owner_reported",
       "priority": "high",
       "sourceDate": "2026-11-30",
       "discoveredAt": "2026-12-02",
@@ -1319,9 +1319,18 @@
           "from": "idea",
           "to": "in_progress",
           "note": "Owner explicitly selected ID-025 — Astrobase reusable rockets for BM-011 and requested detailed story research on 2 December 2026. Story treatment/title awaiting approval."
+        },
+        {
+          "at": "2026-12-02",
+          "from": "in_progress",
+          "to": "published_owner_reported",
+          "note": "Owner: BM-011 both approved and video has been uploaded and its live. Reported 2 December 2026; latest narrated V2 and thumbnail V2 approved. Exact upload/publication timestamps and public URL unverified; remaining independent QA retained."
         }
       ],
-      "productionSelectedAt": "2026-12-02"
+      "productionSelectedAt": "2026-12-02",
+      "ownerConfirmedPublic": true,
+      "publicationReportedOn": "2026-12-02",
+      "uploadConfirmedByOwner": true
     },
     {
       "id": "ID-026",
@@ -1401,6 +1410,88 @@
           "from": null,
           "to": "idea",
           "note": "MoD statement 1 Dec 18:13 IST and TOI 1 Dec 22:27 confirm inauguration of ASI centre for local maintenance and engineering support. Inauguration, not independently measured readiness improvement. High-level industrial support story only, no detailed weapon operation or facility layouts. Score 20/25 (3,5,4,4,4). Distinct from BM-007 frigate delivery."
+        }
+      ]
+    },
+    {
+      "id": "ID-028",
+      "productionCode": null,
+      "slug": "iit-guwahati-black-soldier-fly-food-waste",
+      "title": "IIT Guwahati demonstrates black soldier fly treatment of food waste in 11 days",
+      "stage": "idea",
+      "priority": "high",
+      "category": "science",
+      "storyKey": "iit-guwahati-black-soldier-fly-food-waste-study-announcement-2026-12-01",
+      "topicKey": "insect-based-organic-waste-recovery",
+      "aliases": [
+        "IIT Guwahati",
+        "black soldier fly",
+        "BSF larvae",
+        "Meena Khwairakpam",
+        "frass"
+      ],
+      "eventDate": "2026-12-01",
+      "sourceDate": "2026-12-01",
+      "discoveredAt": "2026-12-02",
+      "updatedAt": "2026-12-02",
+      "sourceUrls": [
+        "https://iitg.ac.in/iitg_press_details?p=0252/iit-guwahati-researchers-explore-insect-based-approach-to-convert-food-waste-into-nutrient-rich-resources",
+        "https://www.indiatoday.in/amp/education-today/news/story/iit-guwahati-researchers-use-insects-to-convert-food-waste-into-protein-and-fertiliser-in-11-days-3051880-2026-12-02",
+        "https://www.moneycontrol.com/education/iit-guwahati-researchers-use-black-soldier-fly-larvae-to-turn-food-waste-into-45-5-protein-and-cin-11-days-article-14093785.html"
+      ],
+      "researchPath": "content/research/ID-028.md",
+      "storyPath": null,
+      "relatedIds": [],
+      "distinguishingUpdate": null,
+      "publishedAt": null,
+      "youtubeUrl": null,
+      "publishApprovedByOwner": false,
+      "stageHistory": [
+        {
+          "at": "2026-12-02",
+          "from": null,
+          "to": "idea",
+          "note": "Institutional research announcement 1 Dec; reported 2 Dec by India Today and Moneycontrol. Mixed vegetable waste, cow dung and sawdust processed into nutrient-rich frass in 11 days; larvae up to 45.5% crude protein. Research, not commercial deployment. Score 23/25; no matching event in existing registry."
+        }
+      ]
+    },
+    {
+      "id": "ID-029",
+      "productionCode": null,
+      "slug": "piramal-digwal-api-capacity-expansion",
+      "title": "Piramal Pharma announces $50 million API manufacturing expansion at Digwal",
+      "stage": "idea",
+      "priority": "medium",
+      "category": "manufacturing",
+      "storyKey": "piramal-digwal-api-investment-2026-12-02",
+      "topicKey": "digwal-api-manufacturing-expansion",
+      "aliases": [
+        "Piramal Pharma Solutions",
+        "Digwal",
+        "API manufacturing",
+        "243 KL"
+      ],
+      "eventDate": "2026-12-02",
+      "sourceDate": "2026-12-02",
+      "discoveredAt": "2026-12-02",
+      "updatedAt": "2026-12-02",
+      "sourceUrls": [
+        "https://nsearchives.nseindia.com/corporate/PIRAMALPHARMA_02122026125230_SignedSE.pdf",
+        "https://www.bazaarwatch.com/announcement/356391/piramal-pharma-ltd-please-refer-attached-file"
+      ],
+      "researchPath": "content/research/ID-029.md",
+      "storyPath": null,
+      "relatedIds": [],
+      "distinguishingUpdate": null,
+      "publishedAt": null,
+      "youtubeUrl": null,
+      "publishApprovedByOwner": false,
+      "stageHistory": [
+        {
+          "at": "2026-12-02",
+          "from": null,
+          "to": "idea",
+          "note": "Company exchange announcement 2 Dec: approximately USD 50 million multi-year, multi-phase investment for 243 KL additional drug substance manufacturing capacity. Approval/announcement, not commissioned capacity. Score 19/25; no matching event in existing registry."
         }
       ]
     }

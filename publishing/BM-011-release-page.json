@@ -1,0 +1,130 @@
+{
+  "id": "BM-011",
+  "ideaId": "ID-025",
+  "productionCode": "BM-011",
+  "name": "India’s Astrobase Raises $75 Million for Reusable Rockets",
+  "releaseReadiness": "published_owner_reported_remaining_QA_not_certified",
+  "fields": {
+    "YouTube title": "India’s Astrobase Raises $75 Million for Reusable Rockets",
+    "YouTube description (includes hashtags)": "Bengaluru-based Astrobase announced a $75 million Series A funding round (approximately ₹700 crore, as stated by the company) on 30 November 2026 to advance its reusable space launch vehicle programme.\n\nIts domestically developed Everest engine has been assembled, with component testing underway and full-scale integrated firing still ahead as of the cited reporting. Its proposed vehicle is designed to carry 8 tonnes to orbit without booster recovery or 3 tonnes with booster recovery. Reusing costly hardware could reduce launch costs, but successful flight and reuse have not yet been demonstrated.\n\nAstrobase plans to expand manufacturing in Bengaluru, targeting 40 engines a year, while testing continues in Andhra Pradesh. Its first orbital launch is targeted for early 2029; the payload, production and launch figures are plans and design targets, not achieved operational milestones.\n\nSources:\nAstrobase — 30 November 2026:\nhttps://www.astrobase.in/news/astrobase-space-technologies-prepares-for-its-next-phase-of-growth-advancing-india-s-reusable\n\nPeak XV — 30 November 2026:\nhttps://www.peakxv.com/insight/astrobase-indias-ambitions-approach-liftoff\n\nAstrobase — Technology:\nhttps://www.astrobase.in/technology\n\nTechCrunch — 29 November 2026 (30 November IST):\nhttps://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/\n\n#BharatMode #Astrobase #ReusableRockets #IndianSpace #SpaceTechnology #Shorts",
+    "Hashtags": "#BharatMode #Astrobase #ReusableRockets #IndianSpace #SpaceTechnology #Shorts",
+    "Tags": "Bharat Mode, India, Astrobase, reusable rockets, Indian space startups, space technology, private space industry, Everest engine, Bengaluru startups, rocket booster recovery, Indian engineering, space launch, Indian innovation, Series A funding, India news",
+    "Playlist": "Space & Exploration",
+    "Additional playlist": "Technology & Innovation",
+    "Category": "Science & Technology",
+    "Video language": "English",
+    "Title and description language": "English",
+    "Audience": "No, it is not made for kids",
+    "Altered or synthetic content disclosure": "Yes (conservative proposed setting; confirm applicability in Studio)",
+    "License": "Standard YouTube License",
+    "Visibility": "Public (owner reported 2 December 2026; independent verification pending)",
+    "Comments": "Enabled; Basic moderation",
+    "Sources and factual caveats": "Company/lead investor funding denominations; planned capacities and dates, no demonstrated reuse or completed integrated firing as of cited reporting. Original conceptual artwork."
+  },
+  "fieldsEvidence": "Previously prepared upload metadata; actual YouTube settings not independently checked.",
+  "media": {
+    "video": {
+      "filename": "BM-011-astrobase-reusable-rocket-series-a.mp4",
+      "libraryId": "libfile_b8395e3d7bb48191a1a32399bf5f1bb2",
+      "retainedReviewPath": "/BharatMode/BM-011/BM-011-astrobase-reusable-rocket-series-a-review-v2.mp4",
+      "sha256": "1063ac901b10fab4d28a9a3a289ff7e73699615047c31daccecbfaa9bd89b4df",
+      "ownerApproved": true,
+      "approvalDate": "2026-12-02",
+      "revision": "V2",
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "frames": 2805,
+      "durationSeconds": 46.75,
+      "narrationSeconds": 44.94,
+      "sceneDurationsSeconds": [
+        8,
+        6.64,
+        8,
+        6.72,
+        7.76,
+        7.82
+      ],
+      "sceneStartsSeconds": [
+        0,
+        8,
+        14.64,
+        22.64,
+        29.36,
+        37.12
+      ],
+      "audio": "AAC stereo 48kHz"
+    },
+    "thumbnail": {
+      "filename": "BM-011-astrobase-reusable-rocket-series-a-thumbnail.png",
+      "libraryId": "libfile_6be74e5930888191932f2d1cecfa11a4",
+      "retainedReviewPath": "/BharatMode/BM-011/BM-011-astrobase-reusable-rocket-series-a-thumbnail-v2.png",
+      "sha256": "1d5537cf439b165ebb4b2920af63aa8448f1f911a742b9aba5acd3e954235851",
+      "ownerApproved": true,
+      "approvalDate": "2026-12-02",
+      "revision": "V2",
+      "width": 1080,
+      "height": 1920
+    }
+  },
+  "source": {
+    "videoBundle": {
+      "filename": "BM-011-astrobase-reusable-rocket-series-a-review-v2-source.zip",
+      "libraryId": "libfile_c0ef6c06ec2c8191a632db3f3b41d809",
+      "sha256": "9db3e850c9b231fc9ac82fc812c0f2c1bd041ce46c87fb49e1e60266131e7d23"
+    },
+    "thumbnailBundle": {
+      "filename": "BM-011-thumbnail-v2-editable-source.zip",
+      "libraryId": "libfile_81e0288e16088191b5ef394c74ec3ea1",
+      "sha256": "8ef11bff93cbdce896fe85610ce601642b660262767d2001c2f50e8ffdd75419"
+    }
+  },
+  "approvalEvidence": "Owner: BM-011 both approved and video has been uploaded and its live. Reported 2 December 2026; latest narrated V2 and thumbnail V2 approved. Exact upload/publication timestamps and public URL unverified; remaining independent QA retained.",
+  "checklist": [
+    {
+      "label": "V2 video and V2 thumbnail owner-approved",
+      "done": true
+    },
+    {
+      "label": "Upload and public visibility owner-reported",
+      "done": true
+    },
+    {
+      "label": "Actual YouTube URL/date and uploaded media independently verified",
+      "done": false
+    },
+    {
+      "label": "Independent audio listening and remaining ASR discrepancy adjudication",
+      "done": false
+    },
+    {
+      "label": "Reference/rights, device/platform, final manifest and full CI",
+      "done": false
+    },
+    {
+      "label": "Historical V8 audit: 63 changed decoded frames outside scene 3 (1512–1574) lack a documented cause; do not infer resolution",
+      "done": false
+    },
+    {
+      "label": "Narrated V2 has not been separately certified against the owner-approved spatial composition QA gate",
+      "done": false
+    },
+    {
+      "label": "Separate prior publication authorization not recorded; owner now explicitly reports uploaded and live. Actual public URL/date and exact YouTube media bytes independently unverified.",
+      "done": false
+    }
+  ],
+  "publication": {
+    "ownerConfirmedPublic": true,
+    "uploadConfirmedByOwner": true,
+    "reportedOn": "2026-12-02",
+    "publicationReportedOn": "2026-12-02",
+    "uploadedAt": null,
+    "publishedAt": null,
+    "youtubeUrl": null,
+    "scheduledAt": null,
+    "scheduleTime": null,
+    "publishApprovedByOwner": false,
+    "evidence": "Owner: BM-011 both approved and video has been uploaded and its live. Reported 2 December 2026; latest narrated V2 and thumbnail V2 approved. Exact upload/publication timestamps and public URL unverified; remaining independent QA retained."
+  }
+}

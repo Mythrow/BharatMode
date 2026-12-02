@@ -2,17 +2,18 @@
 
 **Canonical register:** [`registry.json`](registry.json) · **Story research:** [`research/`](research/) · **Workflow:** [`docs/CONTENT_PIPELINE.md`](../docs/CONTENT_PIPELINE.md)
 
-Updated: 2026-12-02 (IST) · Permanent IDs: 27 · **Never reassign or delete an ID.**
+Updated: 2026-12-02 (IST) · Permanent IDs: 29 · **Never reassign or delete an ID.**
 
 > This document is generated from `content/registry.json`. Use the registry command to add and move content; run `npm run content:check` before committing. An idea is not a published video.
 
-## Idea (16)
+## Idea (18)
 
 | Idea ID | Production | Title | Event / as-of | Priority | Research | Story draft | Publication |
 |---|---|---|---|---|---|---|---|
 | **ID-024** | — | India reports 89.1% decline in AIDS-related deaths and 60.6% decline in new HIV infections since 2010 | 2026-12-01 | high | [Research](research/ID-024.md) | — | — |
 | **ID-026** | — | Dalmia Cement commences commercial production at Rewa facility | 2026-12-01 | high | [Research](research/ID-026.md) | — | — |
 | **ID-027** | — | Aerospace Services India inaugurates air defence maintenance and innovation centre | 2026-12-01 | high | [Research](research/ID-027.md) | — | — |
+| **ID-028** | — | IIT Guwahati demonstrates black soldier fly treatment of food waste in 11 days | 2026-12-01 | high | [Research](research/ID-028.md) | — | — |
 | **ID-020** | — | India's industrial production rises 13.2% in October 2026 | 2026-11-30 | high | [Research](research/ID-020.md) | — | — |
 | **ID-023** | — | IIT Gandhinagar awards order for 200 kW methanol-to-power fuel cell research plant | 2026-11-30 | high | [Research](research/ID-023.md) | — | — |
 | **ID-018** | — | Alpex Solar begins commercial production at 2.2 GW TOPCon solar-cell factory | 2026-11-28 | high | [Research](research/ID-018.md) | — | — |
@@ -21,17 +22,16 @@ Updated: 2026-12-02 (IST) · Permanent IDs: 27 · **Never reassign or delete an 
 | **ID-010** | — | India reports 253.81 million tonnes of milk and dedicates new dairy infrastructure | 2026-11-26 | high | [Research](research/ID-010.md) | — | — |
 | **ID-007** | — | L&T wins 300 MW / 900 MWh battery storage order in Gujarat | 2026-11-25 | high | [Research](research/ID-007.md) | — | — |
 | **ID-011** | — | ACME commissions 255.12 MWh of battery discharge capacity in Rajasthan | 2026-11-25 | high | [Research](research/ID-011.md) | — | — |
+| **ID-029** | — | Piramal Pharma announces $50 million API manufacturing expansion at Digwal | 2026-12-02 | medium | [Research](research/ID-029.md) | — | — |
 | **ID-015** | — | CSIR-CDRI inaugurates advanced infectious disease research facility in Lucknow | 2026-11-27 | medium | [Research](research/ID-015.md) | — | — |
 | **ID-016** | — | CSIR-CRRI earns waste-to-worth award for steel slag roads and ECOFIX | 2026-11-26 | medium | [Research](research/ID-016.md) | — | — |
 | **ID-008** | — | IIT Kanpur and Rolls-Royce launch aircraft cabin noise research | 2026-11-25 | medium | [Research](research/ID-008.md) | — | — |
 | **ID-004** | — | IIT Madras inaugurates sleep and autism research facilities | 2026-11-22 | medium | [Research](research/ID-004.md) | — | — |
 | **ID-012** | — | Hindustan Zinc and IIT Madras demonstrate zinc-air range extender in electric three-wheeler | 2026-11 | medium | [Research](research/ID-012.md) | — | — |
 
-## In Progress (1)
+## In Progress (0)
 
-| Idea ID | Production | Title | Event / as-of | Priority | Research | Story draft | Publication |
-|---|---|---|---|---|---|---|---|
-| **ID-025** | BM-011 | Astrobase raises $75 million to develop reusable space launch vehicles | 2026-11-30 | high | [Research](research/ID-025.md) | — | — |
+_No content in this stage._
 
 ## Uploaded (owner reported) (0)
 
@@ -43,11 +43,12 @@ _No content in this stage._
 |---|---|---|---|---|---|---|---|
 | **ID-022** | BM-010 | India's fourth indigenous 700 MW nuclear reactor RAPP-8 attains first criticality | 2026-11-30 | high | [Research](research/ID-022.md) | — | Scheduled 2026-12-02 10:00 IST (owner reported; link pending) |
 
-## Published (owner reported) (9)
+## Published (owner reported) (10)
 
 | Idea ID | Production | Title | Event / as-of | Priority | Research | Story draft | Publication |
 |---|---|---|---|---|---|---|---|
 | **ID-021** | BM-009 | India records 7.9% real GDP growth in July–September 2026 | 2026-11-30 | high | [Research](research/ID-021.md) | — | Owner-confirmed published; reported 2026-12-01; URL/date pending |
+| **ID-025** | BM-011 | Astrobase raises $75 million to develop reusable space launch vehicles | 2026-11-30 | high | [Research](research/ID-025.md) | — | Owner-confirmed published; reported 2026-12-02; URL/date pending |
 | **ID-013** | BM-007 | Indian Navy receives final Project 17A frigate Vindhyagiri | 2026-11-27 | high | [Research](research/ID-013.md) | [Draft](../stories/vindhyagiri-project-17a-delivery.json) | Owner-confirmed published; reported 2026-11-30; URL/date pending |
 | **ID-017** | BM-008 | Indian Railways completes excavation of all 14 Sivok–Rangpo railway tunnels | 2026-11-27 | high | [Research](research/ID-017.md) | — | Owner-confirmed published; reported 2026-12-01; URL/date pending |
 | **ID-006** | BM-005 | India approves ₹11,000 crore construction equipment manufacturing scheme | 2026-11-25 | high | [Research](research/ID-006.md) | — | Owner-confirmed published; reported 2026-12-01; URL/date pending |
