@@ -126,5 +126,24 @@
       "Four older archive checksums observed on recovery, not compared to previously recorded source-archive digests; BM-007 source Git blob verified.",
       "Legacy appearance and physical representation must fit the exact new story, independent rights, further parameter cases, actual episode integration and device checks remain pending."
     ]
+  },
+  "adapter": {
+    "version": 1,
+    "status": "implemented_source_adapter_review_qualified",
+    "source": "src/widgets/adapter/loader.py",
+    "documentation": "src/widgets/adapter/README.md",
+    "qa": "src/widgets/adapter/QA-summary.json",
+    "modelLookups": 35,
+    "reviewStates": 175,
+    "pixelExactComparisons": 105,
+    "candidateProductionRejections": 35,
+    "corruptionRejected": true,
+    "defaultsOnly": true,
+    "theme": "midnight",
+    "localTimeSeconds": {
+      "minInclusive": 0,
+      "maxExclusive": 8
+    },
+    "limitations": "Not a complete production renderer; no model promoted. Owner acceptance, rights, wider parameter cases and actual episode integration are distinct gates."
   }
 }
