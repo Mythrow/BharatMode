@@ -40,16 +40,15 @@ Updated: 2026-12-03 (IST) · Permanent IDs: 33 · **Never reassign or delete an 
 
 _No content in this stage._
 
-## Scheduled (owner reported) (1)
+## Scheduled (owner reported) (0)
+
+_No content in this stage._
+
+## Published (owner reported) (13)
 
 | Idea ID | Production | Title | Event / as-of | Priority | Research | Story draft | Publication |
 |---|---|---|---|---|---|---|---|
-| **ID-030** | BM-013 | L&T wins Bengaluru Airport Terminal 2 Phase II expansion order targeting 45 million annual passengers | 2026-12-02 | high | [Research](research/ID-030.md) | — | Scheduled 2026-12-03 19:00 IST (owner reported; link pending) |
-
-## Published (owner reported) (12)
-
-| Idea ID | Production | Title | Event / as-of | Priority | Research | Story draft | Publication |
-|---|---|---|---|---|---|---|---|
+| **ID-030** | BM-013 | L&T wins Bengaluru Airport Terminal 2 Phase II expansion order targeting 45 million annual passengers | 2026-12-02 | high | [Research](research/ID-030.md) | — | Owner-confirmed published; reported 2026-12-03; [Watch](https://www.youtube.com/shorts/5LdXye0exr8); publication date pending |
 | **ID-028** | BM-012 | IIT Guwahati demonstrates black soldier fly treatment of food waste in 11 days | 2026-12-01 | high | [Research](research/ID-028.md) | — | Owner-confirmed published; reported 2026-12-03; URL/date pending |
 | **ID-021** | BM-009 | India records 7.9% real GDP growth in July–September 2026 | 2026-11-30 | high | [Research](research/ID-021.md) | — | Owner-confirmed published; reported 2026-12-01; URL/date pending |
 | **ID-022** | BM-010 | India's fourth indigenous 700 MW nuclear reactor RAPP-8 attains first criticality | 2026-11-30 | high | [Research](research/ID-022.md) | — | Owner-confirmed published; reported 2026-12-03; URL/date pending |

@@ -33,7 +33,7 @@
     "targetDate": "2026-12-03",
     "targetTimeIST": "19:00",
     "scheduled": true,
-    "ownerConfirmedPublic": false,
+    "ownerConfirmedPublic": true,
     "publishedAt": null,
     "youtubeUrl": null,
     "publishApprovedByOwner": false,
@@ -44,7 +44,14 @@
     "scheduleTime": "19:00",
     "scheduleTimezone": "Asia/Kolkata",
     "scheduledReportedOn": "2026-12-03",
-    "scheduleEvidence": "Owner reported BM-013 scheduled for 7:00 p.m. IST on 3 December 2026. Upload date and YouTube URL were not supplied; public visibility has not been verified."
+    "scheduleEvidence": "Owner reported BM-013 scheduled for 7:00 p.m. IST on 3 December 2026. Upload date and YouTube URL were not supplied; public visibility has not been verified.",
+    "publicationReportedOn": "2026-12-03",
+    "publicVisibilityObservation": {
+      "verifiedOn": "2026-12-03",
+      "observedPublicUrl": "https://www.youtube.com/shorts/5LdXye0exr8",
+      "observedPublicTitle": "Bengaluru Airport T2 Major Expansion",
+      "evidence": "At 19:48 IST, opened the logged-out @BharatMode public Shorts listing and played/opened the matching Short. Public description matched the draft’s L&T Phase II award, 25M original capacity and 45M target. Owner subsequently confirmed live. Exact YouTube publication timestamp was not independently checked."
+    }
   },
   "storyboard": {
     "revision": "V1",

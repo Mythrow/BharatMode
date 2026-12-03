@@ -201,7 +201,7 @@ function renderLog(registry){
     lines.push('| Idea ID | Production | Title | Event / as-of | Priority | Research | Story draft | Publication |','|---|---|---|---|---|---|---|---|');
     for(const x of rows){
       const story=x.storyPath?`[Draft](../${x.storyPath})`:'—';
-      const published=x.stage==='published'?`[Watch](${x.youtubeUrl}) · ${x.publishedAt}`:x.stage==='published_owner_reported'?`Owner-confirmed published; reported ${x.publicationReportedOn}; URL/date pending`:x.stage==='scheduled'?(x.scheduleDateUnknown?`Scheduled (owner reported ${x.scheduledReportedOn}; date/time/link pending)`:`Scheduled ${x.scheduledAt}${x.scheduleTime?' '+x.scheduleTime+' IST':''} (owner reported; ${x.scheduleTime?'link pending':'time/link pending'})`):x.stage==='uploaded'?`Uploaded ${x.uploadedAt} (owner reported)`:'—';
+      const published=x.stage==='published'?`[Watch](${x.youtubeUrl}) · ${x.publishedAt}`:x.stage==='published_owner_reported'?`Owner-confirmed published; reported ${x.publicationReportedOn}; ${videoId(x.publicVisibilityObservation?.observedPublicUrl)?`[Watch](${x.publicVisibilityObservation.observedPublicUrl}); publication date pending`:'URL/date pending'}`:x.stage==='scheduled'?(x.scheduleDateUnknown?`Scheduled (owner reported ${x.scheduledReportedOn}; date/time/link pending)`:`Scheduled ${x.scheduledAt}${x.scheduleTime?' '+x.scheduleTime+' IST':''} (owner reported; ${x.scheduleTime?'link pending':'time/link pending'})`):x.stage==='uploaded'?`Uploaded ${x.uploadedAt} (owner reported)`:'—';
       lines.push(`| **${x.id}** | ${x.productionCode||'—'} | ${markdownCell(x.title)} | ${displayDate(x.eventDate)} | ${x.priority} | [Research](research/${x.id}.md) | ${story} | ${published} |`);
     }
     lines.push('');

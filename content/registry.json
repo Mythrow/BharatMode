@@ -1547,7 +1547,7 @@
       "productionCode": "BM-013",
       "slug": "bengaluru-airport-terminal-2-phase-2",
       "title": "L&T wins Bengaluru Airport Terminal 2 Phase II expansion order targeting 45 million annual passengers",
-      "stage": "scheduled",
+      "stage": "published_owner_reported",
       "priority": "high",
       "category": "infrastructure",
       "storyKey": "bengaluru-airport-t2-phase-2-lt-order-2026-12-02",
@@ -1593,6 +1593,12 @@
           "from": "in_progress",
           "to": "scheduled",
           "note": "Owner reported BM-013 scheduled for 7 p.m. IST on 3 December. Upload date and YouTube URL not supplied; public visibility not verified."
+        },
+        {
+          "at": "2026-12-03",
+          "from": "scheduled",
+          "to": "published_owner_reported",
+          "note": "Owner confirms live; independently observed on @BharatMode as “Bengaluru Airport T2 Major Expansion” at https://www.youtube.com/shorts/5LdXye0exr8. The prior 19:00 IST schedule is retained; exact release date/time has not been independently established."
         }
       ],
       "productionSelectedAt": "2026-12-03",
@@ -1601,7 +1607,15 @@
       "scheduledAt": "2026-12-03",
       "scheduledReportedOn": "2026-12-03",
       "scheduleTime": "19:00",
-      "scheduleTimezone": "Asia/Kolkata"
+      "scheduleTimezone": "Asia/Kolkata",
+      "ownerConfirmedPublic": true,
+      "publicationReportedOn": "2026-12-03",
+      "publicVisibilityObservation": {
+        "verifiedOn": "2026-12-03",
+        "observedPublicUrl": "https://www.youtube.com/shorts/5LdXye0exr8",
+        "observedPublicTitle": "Bengaluru Airport T2 Major Expansion",
+        "evidence": "At 19:48 IST, opened the logged-out @BharatMode public Shorts listing and played/opened the matching Short. Public description matched the draft’s L&T Phase II award, 25M original capacity and 45M target. Owner subsequently confirmed live. Exact YouTube publication timestamp was not independently checked."
+      }
     },
     {
       "id": "ID-031",
