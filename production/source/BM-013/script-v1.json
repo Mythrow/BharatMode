@@ -3,10 +3,10 @@
   "ideaId": "ID-030",
   "revision": "V1",
   "title": "Bengaluru Airport’s Terminal 2 Targets 45 Million a Year",
-  "status": "script_v1_pending_owner_approval",
+  "status": "script_v1_owner_approved",
   "storyTreatmentApprovedOn": "2026-12-03",
   "storyTreatmentApprovalEvidence": "Owner replied “Yes it does you can proceed” to the request to approve the angle and working title before narration drafting.",
-  "scriptApproved": false,
+  "scriptApproved": true,
   "wordCount": 110,
   "estimatedDurationSeconds": [
     44,
@@ -42,6 +42,8 @@
     "claimLedger": "content/research/ID-030.md",
     "figures": "25 million original Phase I design capacity; 45 million post-expansion capacity target for Terminal 2 only. About 44.5 million is the rounded airport-wide actual of 44.47 million in FY2025–26. Keep scope, time and capacity versus actual labels distinct. No exact opening date or contract amount in narration.",
     "pronunciation": "Verify Bengaluru and Kempegowda with accurate Indian pronunciation; read L and T as two letters, twenty twenty-six naturally. No spoken tagline.",
-    "visualEvidenceStatus": "No storyboard, imagery, audio or render produced. Exact Phase II geometry not established; use clearly schematic expansion visuals after script approval."
-  }
+    "visualEvidenceStatus": "Storyboard and visuals are not yet approved. Exact Phase II geometry is not established; depict the expansion schematically."
+  },
+  "scriptApprovedOn": "2026-12-03",
+  "scriptApprovalEvidence": "Owner explicitly approved the exact displayed narration V1: “Yes I approve the wording.”"
 }

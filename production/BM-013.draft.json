@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-013",
   "ideaId": "ID-030",
-  "status": "script_v1_pending_owner_approval",
+  "status": "script_v1_owner_approved_storyboard_pending",
   "storyTreatment": {
     "approved": true,
     "approvedOn": "2026-12-03",
@@ -12,16 +12,18 @@
   "script": {
     "path": "production/source/BM-013/script-v1.json",
     "revision": "V1",
-    "approved": false,
+    "approved": true,
     "wordCount": 110,
     "estimatedDurationSeconds": [
       44,
       50
-    ]
+    ],
+    "approvedOn": "2026-12-03",
+    "approvalEvidence": "Owner explicitly approved the exact displayed narration V1: “Yes I approve the wording.”"
   },
   "qa": {
     "pending": [
-      "Owner review of V1 narration; visual, audio, rights, release and QA gates have not started."
+      "Source-rendered silent storyboard and owner review; no audio, music, visual or release approval."
     ]
   },
   "publication": {
