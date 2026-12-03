@@ -40,6 +40,24 @@
     "continuousVideoRendered": false,
     "audioGenerated": false,
     "archiveFilename": "BM-014-storyboard-v1-source.zip",
-    "archiveSha256": "fc55d535018d7c58b2c80c93d7f2f80b921adde1289295cd61010c9f5a365a10"
+    "archiveSha256": "fc55d535018d7c58b2c80c93d7f2f80b921adde1289295cd61010c9f5a365a10",
+    "ownerReviewPresentation": {
+      "intervalSeconds": 5,
+      "checkpointCount": 9,
+      "timestampsSeconds": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        35,
+        40
+      ],
+      "sourceUnchanged": true,
+      "verificationPath": "production/source/BM-014/storyboard-v1/regular-review.json",
+      "qaCheckpointCount": 81
+    }
   }
 }

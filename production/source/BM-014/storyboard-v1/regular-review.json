@@ -1,0 +1,47 @@
+{
+  "frameIndices": [
+    0,
+    300,
+    600,
+    900,
+    1200,
+    1500,
+    1800,
+    2100,
+    2400
+  ],
+  "timestampSeconds": [
+    0.0,
+    5.0,
+    10.0,
+    15.0,
+    20.0,
+    25.0,
+    30.0,
+    35.0,
+    40.0
+  ],
+  "frameCount": 2700,
+  "checkpointCount": 9,
+  "frameSha256": [
+    "25c5800808c766adcbef01cbfa763a8bba7898146575a6b10413a26276c79ea1",
+    "f6f44a7ca5a585b43b7bbe3a6361312ea064008c452a05ef4afc1a1e7a35cd41",
+    "2b43aef0850743901c2349a3b5737238b35795e8c4557f27ce863b75aee73515",
+    "c87d1c99f53b40a704c2b7ff0ed9056fcff9e8d25e4c8e5fbd19aea13fea3bd7",
+    "e55075f17db6df4c78c7c9604fb1e97a41432e8af34898ad25a1cf9784052568",
+    "d42c6976e18606d6fbcdec9cf6d94f6c06a28bd5f3b1f2a2328369498a0a12f8",
+    "372181cb970bb28218e84e76953bf48afc071c1e3febbe672671ee1c706abe0e",
+    "9c56d9608fec55a5c88185f9cbd3a063c521fabea1f2dc3fdba9c6e6d446405c",
+    "350d2cd25542cba11ee1a3ccf36f86817f47381f48e891ade90a2e6edaf55b6b"
+  ],
+  "sourceUnchanged": true,
+  "provisional": true,
+  "BM-014-storyboard-every-5-seconds.jpg": {
+    "sha256": "0ea4f42ff40c3a3b8dbbe8966d05f23ff2fc9ccbe80ff9cabddb5a763d209bac",
+    "bytes": 255175
+  },
+  "BM-014-storyboard-every-5-seconds.html": {
+    "sha256": "3dd22133b14232257c6a9ad474efa4ab655e923e091258bf8b16993863e0198e",
+    "bytes": 963927
+  }
+}
