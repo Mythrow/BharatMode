@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-014",
   "ideaId": "ID-024",
-  "status": "storyboard_remainder_approved_ivory_care_silent_preview_v2_for_review",
+  "status": "silent_preview_v3_opening_and_chart_entrances_for_review",
   "storyTreatment": {
     "approved": true,
     "approvedOn": "2026-12-03",
@@ -67,10 +67,10 @@
     }
   },
   "silentPreview": {
-    "revision": "V2",
+    "revision": "V3",
     "scriptRevision": "V1",
-    "sourceManifest": "production/source/BM-014/visual-preview-v2/manifest.json",
     "approved": false,
+    "sourceManifest": "production/source/BM-014/visual-preview-v3/manifest.json",
     "continuousVideoRendered": true,
     "audioGenerated": false,
     "provisionalTiming": true,
@@ -79,13 +79,34 @@
     "height": 1920,
     "fps": 60,
     "frameCount": 2760,
-    "filename": "BM-014-ivory-care-silent-preview-v2.mp4",
-    "sha256": "731ac62f9e076e15e256879597c02b6e10945155ba5439a2d8143a5aca710748",
-    "archiveFilename": "BM-014-ivory-care-preview-v2-source.zip",
-    "archiveSha256": "0640b2c58db5a6440bb15599d3c08e5fb4156eabe709e0092dc7368842d64bd2"
+    "filename": "BM-014-silent-preview-v3.mp4",
+    "sha256": "339efa0c8f243a1d658cc87dbab96e9de34339b29bd6ac7a61c2c4d6a7f70e12",
+    "archiveFilename": "BM-014-silent-preview-v3-source.zip",
+    "archiveSha256": "e6ca0cb9ad6312a5724c24e1a8830430cc380d98d2d6de145e8c439d53320d3e",
+    "changes": "Opening title fully readable on frame one. Supporting text rises and fades in. Scene 5 target rows, labels and markers enter before their original data fill cues."
   },
   "audioHandoff": {
     "path": "production/BM-014-audio-handoff.md",
     "status": "prepared_not_started"
-  }
+  },
+  "silentPreviewHistory": [
+    {
+      "revision": "V2",
+      "scriptRevision": "V1",
+      "sourceManifest": "production/source/BM-014/visual-preview-v2/manifest.json",
+      "approved": false,
+      "continuousVideoRendered": true,
+      "audioGenerated": false,
+      "provisionalTiming": true,
+      "durationSeconds": 46,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "frameCount": 2760,
+      "filename": "BM-014-ivory-care-silent-preview-v2.mp4",
+      "sha256": "731ac62f9e076e15e256879597c02b6e10945155ba5439a2d8143a5aca710748",
+      "archiveFilename": "BM-014-ivory-care-preview-v2-source.zip",
+      "archiveSha256": "0640b2c58db5a6440bb15599d3c08e5fb4156eabe709e0092dc7368842d64bd2"
+    }
+  ]
 }

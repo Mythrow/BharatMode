@@ -1,0 +1,576 @@
+{
+  "sha256": "339efa0c8f243a1d658cc87dbab96e9de34339b29bd6ac7a61c2c4d6a7f70e12",
+  "bytes": 1922799,
+  "fps": 60,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "durationSeconds": 46,
+  "decodedFrames": 2760,
+  "uniqueHoldFramesAfterEncode": 1,
+  "longestUnintendedDuplicateRun": 4,
+  "audioGenerated": false,
+  "captionTiming": "provisional",
+  "geometryStates": 2700,
+  "fontEvidence": {
+    "display": {
+      "family": "Sora",
+      "weight": 800,
+      "sha256": "2b2522064ff47e780d404fdc7e83bfffca82cfdf0377d9be7eff43598026b926",
+      "glyphs": 378
+    },
+    "body": {
+      "family": "Manrope",
+      "weight": 600,
+      "sha256": "f43edb46a08e1538413ea2383ef01ed93cdab191a2c57d2489d9590985858cf7",
+      "glyphs": 678
+    },
+    "topic": {
+      "family": "Manrope",
+      "weight": 500,
+      "sha256": "502ee33a6e140ad6ef10ef8b762a8e5cf01f33316f318800795725f4cfd539d9",
+      "glyphs": 678
+    }
+  },
+  "progressColorChecks": {
+    "themeStateChecks": [
+      {
+        "theme": "midnight",
+        "state": "empty",
+        "interiorRGB": [
+          [
+            59,
+            70,
+            79
+          ],
+          [
+            59,
+            70,
+            79
+          ]
+        ],
+        "expectedRGB": [
+          [
+            59,
+            70,
+            79
+          ],
+          [
+            59,
+            70,
+            79
+          ]
+        ]
+      },
+      {
+        "theme": "midnight",
+        "state": "partial",
+        "interiorRGB": [
+          [
+            232,
+            117,
+            46
+          ],
+          [
+            59,
+            70,
+            79
+          ]
+        ],
+        "expectedRGB": [
+          [
+            232,
+            117,
+            46
+          ],
+          [
+            59,
+            70,
+            79
+          ]
+        ]
+      },
+      {
+        "theme": "midnight",
+        "state": "complete",
+        "interiorRGB": [
+          [
+            232,
+            117,
+            46
+          ],
+          [
+            232,
+            117,
+            46
+          ]
+        ],
+        "expectedRGB": [
+          [
+            232,
+            117,
+            46
+          ],
+          [
+            232,
+            117,
+            46
+          ]
+        ]
+      },
+      {
+        "theme": "ivory",
+        "state": "empty",
+        "interiorRGB": [
+          [
+            217,
+            212,
+            207
+          ],
+          [
+            217,
+            212,
+            207
+          ]
+        ],
+        "expectedRGB": [
+          [
+            217,
+            212,
+            207
+          ],
+          [
+            217,
+            212,
+            207
+          ]
+        ]
+      },
+      {
+        "theme": "ivory",
+        "state": "partial",
+        "interiorRGB": [
+          [
+            232,
+            117,
+            46
+          ],
+          [
+            217,
+            212,
+            207
+          ]
+        ],
+        "expectedRGB": [
+          [
+            232,
+            117,
+            46
+          ],
+          [
+            217,
+            212,
+            207
+          ]
+        ]
+      },
+      {
+        "theme": "ivory",
+        "state": "complete",
+        "interiorRGB": [
+          [
+            232,
+            117,
+            46
+          ],
+          [
+            232,
+            117,
+            46
+          ]
+        ],
+        "expectedRGB": [
+          [
+            232,
+            117,
+            46
+          ],
+          [
+            232,
+            117,
+            46
+          ]
+        ]
+      },
+      {
+        "theme": "saffron",
+        "state": "empty",
+        "interiorRGB": [
+          [
+            179,
+            93,
+            41
+          ],
+          [
+            179,
+            93,
+            41
+          ]
+        ],
+        "expectedRGB": [
+          [
+            179,
+            93,
+            41
+          ],
+          [
+            179,
+            93,
+            41
+          ]
+        ]
+      },
+      {
+        "theme": "saffron",
+        "state": "partial",
+        "interiorRGB": [
+          [
+            255,
+            247,
+            235
+          ],
+          [
+            179,
+            93,
+            41
+          ]
+        ],
+        "expectedRGB": [
+          [
+            255,
+            247,
+            235
+          ],
+          [
+            179,
+            93,
+            41
+          ]
+        ]
+      },
+      {
+        "theme": "saffron",
+        "state": "complete",
+        "interiorRGB": [
+          [
+            255,
+            247,
+            235
+          ],
+          [
+            255,
+            247,
+            235
+          ]
+        ],
+        "expectedRGB": [
+          [
+            255,
+            247,
+            235
+          ],
+          [
+            255,
+            247,
+            235
+          ]
+        ]
+      }
+    ],
+    "alternateUnderlyingColorPassed": true,
+    "invalidInputsRejected": 2
+  },
+  "preFillChartEntrances": [
+    {
+      "secondsIntoScene": 0.05,
+      "rasterCoverageByRow": [
+        0,
+        0,
+        0
+      ],
+      "rowsVisible": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "secondsIntoScene": 0.23,
+      "rasterCoverageByRow": [
+        17185,
+        0,
+        0
+      ],
+      "rowsVisible": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "secondsIntoScene": 0.48,
+      "rasterCoverageByRow": [
+        17913,
+        17903,
+        0
+      ],
+      "rowsVisible": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "secondsIntoScene": 0.72,
+      "rasterCoverageByRow": [
+        17186,
+        17914,
+        17183
+      ],
+      "rowsVisible": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "secondsIntoScene": 1.15,
+      "rasterCoverageByRow": [
+        17186,
+        17186,
+        17186
+      ],
+      "rowsVisible": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "supportingTextEntrances": [
+    {
+      "scene": 1,
+      "label": "2010 baseline",
+      "cueSeconds": 0,
+      "topPositions": [
+        822.1524274675609,
+        815.4565534334452,
+        814.5
+      ]
+    },
+    {
+      "scene": 2,
+      "label": "2026 estimate",
+      "cueSeconds": 4.025211179656942,
+      "topPositions": [
+        1023.152427467561,
+        1016.4565534334452,
+        1015.5
+      ]
+    },
+    {
+      "scene": 3,
+      "label": "FY 2014–15",
+      "cueSeconds": 0,
+      "topPositions": [
+        1312.152427467561,
+        1305.4565534334452,
+        1304.5
+      ]
+    },
+    {
+      "scene": 4,
+      "label": "Treatment",
+      "cueSeconds": 2.9934660552142605,
+      "topPositions": [
+        1259.6524274675608,
+        1252.9565534334452,
+        1252.0
+      ]
+    },
+    {
+      "scene": 5,
+      "label": "Suppressed · of those on treatment",
+      "cueSeconds": 0.6,
+      "topPositions": [
+        1260.652427467561,
+        1253.9565534334452,
+        1253.0
+      ]
+    }
+  ],
+  "decodedSampleComparison": [
+    {
+      "frame": 0,
+      "seconds": 0.0,
+      "decodedMeanAbsoluteRGBError": 1.4524979102366256
+    },
+    {
+      "frame": 6,
+      "seconds": 0.1,
+      "decodedMeanAbsoluteRGBError": 1.483336066100823
+    },
+    {
+      "frame": 12,
+      "seconds": 0.2,
+      "decodedMeanAbsoluteRGBError": 1.5072704475308643
+    },
+    {
+      "frame": 28,
+      "seconds": 0.4666666666666667,
+      "decodedMeanAbsoluteRGBError": 1.497747556584362
+    },
+    {
+      "frame": 300,
+      "seconds": 5.0,
+      "decodedMeanAbsoluteRGBError": 1.5464359889403292
+    },
+    {
+      "frame": 570,
+      "seconds": 9.5,
+      "decodedMeanAbsoluteRGBError": 1.4125327932098766
+    },
+    {
+      "frame": 600,
+      "seconds": 10.0,
+      "decodedMeanAbsoluteRGBError": 1.496163515946502
+    },
+    {
+      "frame": 900,
+      "seconds": 15.0,
+      "decodedMeanAbsoluteRGBError": 1.573193158436214
+    },
+    {
+      "frame": 960,
+      "seconds": 16.0,
+      "decodedMeanAbsoluteRGBError": 0.5506037808641975
+    },
+    {
+      "frame": 1200,
+      "seconds": 20.0,
+      "decodedMeanAbsoluteRGBError": 0.7609767232510288
+    },
+    {
+      "frame": 1500,
+      "seconds": 25.0,
+      "decodedMeanAbsoluteRGBError": 0.7639284336419753
+    },
+    {
+      "frame": 1620,
+      "seconds": 27.0,
+      "decodedMeanAbsoluteRGBError": 1.4423858667695473
+    },
+    {
+      "frame": 1800,
+      "seconds": 30.0,
+      "decodedMeanAbsoluteRGBError": 1.5824083719135802
+    },
+    {
+      "frame": 2069,
+      "seconds": 34.483333333333334,
+      "decodedMeanAbsoluteRGBError": 1.5093512088477365
+    },
+    {
+      "frame": 2070,
+      "seconds": 34.5,
+      "decodedMeanAbsoluteRGBError": 1.4176517489711935
+    },
+    {
+      "frame": 2073,
+      "seconds": 34.55,
+      "decodedMeanAbsoluteRGBError": 1.4169193672839506
+    },
+    {
+      "frame": 2084,
+      "seconds": 34.733333333333334,
+      "decodedMeanAbsoluteRGBError": 1.4832855902777777
+    },
+    {
+      "frame": 2099,
+      "seconds": 34.983333333333334,
+      "decodedMeanAbsoluteRGBError": 1.5329150591563785
+    },
+    {
+      "frame": 2100,
+      "seconds": 35.0,
+      "decodedMeanAbsoluteRGBError": 1.5252893518518518
+    },
+    {
+      "frame": 2113,
+      "seconds": 35.21666666666667,
+      "decodedMeanAbsoluteRGBError": 1.56421875
+    },
+    {
+      "frame": 2139,
+      "seconds": 35.65,
+      "decodedMeanAbsoluteRGBError": 1.5800567451131686
+    },
+    {
+      "frame": 2200,
+      "seconds": 36.666666666666664,
+      "decodedMeanAbsoluteRGBError": 1.5761379565329219
+    },
+    {
+      "frame": 2228,
+      "seconds": 37.13333333333333,
+      "decodedMeanAbsoluteRGBError": 1.6005213155864197
+    },
+    {
+      "frame": 2400,
+      "seconds": 40.0,
+      "decodedMeanAbsoluteRGBError": 1.556459458590535
+    },
+    {
+      "frame": 2570,
+      "seconds": 42.833333333333336,
+      "decodedMeanAbsoluteRGBError": 1.608076774691358
+    },
+    {
+      "frame": 2700,
+      "seconds": 45.0,
+      "decodedMeanAbsoluteRGBError": 1.6297029320987655
+    },
+    {
+      "frame": 2759,
+      "seconds": 45.983333333333334,
+      "decodedMeanAbsoluteRGBError": 1.6297029320987655
+    }
+  ],
+  "ownerNotes": [
+    "Opening title and date readable at 0:00; apply eased position only.",
+    "Supporting text and numbers ease in at existing cues, preserving actual count animation.",
+    "Scene 5 rails and 95% ticks visibly enter in sequence before the first percentage fill.",
+    "Scene 4 ivory art, charts, script, color tokens and final data are otherwise retained."
+  ],
+  "revision": "V3",
+  "scriptRevision": "V1",
+  "previousRevision": "V2",
+  "status": "pending_visual_review",
+  "sourceBase": "fc9056f4004b55679e3baf76747a7fefaf1917ad",
+  "scriptHash": "a227b5c2f1f200059b6d84a7890b1a91150e2d23450dd45bea142ec5de507289",
+  "implementation": {
+    "README.md": "fa1228fb65918dc8bfa76a9e017f8d6ebb600c0d73347634fcd355db2cf209d3",
+    "art.py": "f6819a43d36905c5146ac062a4d8b1c7266fde7ec0f21675ab3085264e9e0b35",
+    "avatar.svg": "0a608f57cb93033a36bce5bd2a7a45bc15bfc3dd26d58478fbf7134d981f818a",
+    "fastsvg.py": "5af251f8173257164054689436508464528667b2cd48360916055ead6223777c",
+    "progress_style.py": "606be99cd41950f276647963752d2aebd6018ec3bceef1241af2d49cafd68cef",
+    "qa.py": "dc530756d36271a05047b33345fcabbad7701f8d945210ed4ff17a11538b262a",
+    "render.py": "7cfab0667a8e2c50aed8bf9bc7552ca8eabf18327cb193d57d9a27d98ed414a7",
+    "test_progress_style.py": "6136d175322faeba053fb4b0ea83bb0b0eec8f7b2da6f3664189cc5824b13735",
+    "tokens.json": "acb6e7d62389319cee99565997b64eb9d9ab5a541202fb373e20b09408f47b00",
+    "video.py": "b8dbc1d397e8188a749b110840cb29548eaa76ee599fdeb50de38c82df68bd28"
+  },
+  "reviewedDecodedProof": "Opening and final-scene row entrances visually inspected at mobile size.",
+  "physicalDevicePlayback": false
+}
