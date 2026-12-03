@@ -1,0 +1,580 @@
+{
+  "storyboardSourceCommit": "2ddd4feec7f0e74110d098ff14cd28c151f3f9a9",
+  "narrationRevision": "R2",
+  "narrationZipSha256": "641e5bb4c765d3bbffd426c20eb18e3229286ead0176ca9654a42105ed83c8ec",
+  "narrationOwnerApproved": true,
+  "approvedScriptSha256": "62172f6145bc828cc80e501a256e60366db3042cecc3a83477f06e68dec19191",
+  "fontArchiveSha256": "a550af97074a81ffb4cd16062408ddd7932ab6f44998ec106bbbf4cfa7b338b1",
+  "tokensSha256": "acb6e7d62389319cee99565997b64eb9d9ab5a541202fb373e20b09408f47b00",
+  "durationSeconds": 45.05,
+  "sceneFrameStarts": [
+    0,
+    365,
+    845,
+    1364,
+    1815,
+    2155
+  ],
+  "sceneSpeechFrameCounts": [
+    365,
+    480,
+    519,
+    451,
+    340,
+    440
+  ],
+  "acousticWordCoverage": 110,
+  "revision": "V3",
+  "status": "owner_review_pending",
+  "productionCode": "BM-013",
+  "deliverableSlug": "terminal-2-expansion",
+  "baselinePreviewCommit": "fe8d1498d5cdc24f73bbc901786dcd2ae24fd6c1",
+  "sourceFiles": {
+    "README.md": "d9ddf3f10b875ab65a84983c6e9a20fe5e1413ce89e70e7dcdfd2e4d3ed53dc8",
+    "expansion.py": "b8e1074e039f6f45c08485d3206c95a708629914b63eea789f5c2a43eec1fac4",
+    "takeoff.py": "b519df31e9910ceb8461b5d6a4cc6b9d27fb0cece681c97d26b7f6d0a65e77a1",
+    "render_preview.py": "531264b67dbaec80a0ec882c10b2826c12c52c611a476f7745cd33c5c90b714d",
+    "render_changed.py": "71e57a19ba4df271f4ea90d5741a512475ade3f2ad8dbcee04938c6462658948",
+    "assemble_v3.py": "31ce8f503813fd611cf390970f92f92a264898d0ba301f92d8dba869969b5cf3",
+    "preflight.py": "56e040c9561ed1bc45e5edcfdd507e2981ebdb78a154981bcf0ec33635123675",
+    "test_capacity_motion.py": "e57c57aed60320c512d650792b060902b61352b3b0f7391c50e8edec009d6fbe"
+  },
+  "scope": "Scene 2 construction proceeds immediately beside the existing terminal; Scene 3 shows passengers and the new concourse/services; scenes 5 and 6 count upward; scenes 1 and 4 and all audio unchanged.",
+  "visualReview": "Native decoded and mobile-sized checkpoints inspected across scenes, construction stages, passenger flow, cutaway, progressive comparison and cuts. Unchanged scenes matched to exact V2 on all decoded frames. No physical phone or Shorts overlay review.",
+  "fileVerification": {
+    "BM-013-terminal-2-expansion-review-v3.mp4": {
+      "sha256": "26d4afbd2e6b879892b8967e8e05a7c60542472620e94c30b93019c90da7ef83",
+      "bytes": 19750660
+    }
+  },
+  "qa": {
+    "revision": "V3",
+    "baselineSha256": "453f833dae68349735fe9b62f488e810123b28d44c803c2a8796e0b18899e215",
+    "video": {
+      "name": "BM-013-terminal-2-expansion-review-v3.mp4",
+      "sha256": "26d4afbd2e6b879892b8967e8e05a7c60542472620e94c30b93019c90da7ef83",
+      "bytes": 19750660
+    },
+    "frames": 2703,
+    "durationSeconds": 45.05,
+    "fps": 60,
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "changedScenes": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "verifiedPixelIdenticalScenes": [
+      1,
+      4
+    ],
+    "sameAacPacketsAndAudioPcm": true,
+    "fullDecode": true,
+    "exactConsecutivePts": true,
+    "maximumUnintendedRepeatRun": 1,
+    "holdFrames": 60,
+    "holdPixelDriftMax": 3,
+    "holdPixelDriftMean": 0.001063207304526749,
+    "nativeDecodeSamples": 44,
+    "authoredSpatialSamples": 114,
+    "countUpBarWidthChecks": [
+      {
+        "scene": 5,
+        "frame": 0,
+        "widthExpected": [
+          0,
+          0
+        ],
+        "widthObserved": [
+          0,
+          0
+        ]
+      },
+      {
+        "scene": 5,
+        "frame": 24,
+        "widthExpected": [
+          86,
+          0
+        ],
+        "widthObserved": [
+          87,
+          0
+        ]
+      },
+      {
+        "scene": 5,
+        "frame": 54,
+        "widthExpected": [
+          304,
+          0
+        ],
+        "widthObserved": [
+          304,
+          0
+        ]
+      },
+      {
+        "scene": 5,
+        "frame": 85,
+        "widthExpected": [
+          411,
+          0
+        ],
+        "widthObserved": [
+          411,
+          0
+        ]
+      },
+      {
+        "scene": 5,
+        "frame": 199,
+        "widthExpected": [
+          411,
+          411
+        ],
+        "widthObserved": [
+          411,
+          409
+        ]
+      },
+      {
+        "scene": 5,
+        "frame": 229,
+        "widthExpected": [
+          411,
+          545
+        ],
+        "widthObserved": [
+          411,
+          544
+        ]
+      },
+      {
+        "scene": 5,
+        "frame": 277,
+        "widthExpected": [
+          411,
+          740
+        ],
+        "widthObserved": [
+          411,
+          738
+        ]
+      },
+      {
+        "scene": 5,
+        "frame": 339,
+        "widthExpected": [
+          411,
+          740
+        ],
+        "widthObserved": [
+          411,
+          738
+        ]
+      },
+      {
+        "scene": 6,
+        "frame": 0,
+        "widthExpected": [
+          0,
+          0
+        ],
+        "widthObserved": [
+          0,
+          0
+        ]
+      },
+      {
+        "scene": 6,
+        "frame": 24,
+        "widthExpected": [
+          156,
+          0
+        ],
+        "widthObserved": [
+          156,
+          0
+        ]
+      },
+      {
+        "scene": 6,
+        "frame": 60,
+        "widthExpected": [
+          616,
+          0
+        ],
+        "widthObserved": [
+          616,
+          0
+        ]
+      },
+      {
+        "scene": 6,
+        "frame": 85,
+        "widthExpected": [
+          740,
+          0
+        ],
+        "widthObserved": [
+          740,
+          0
+        ]
+      },
+      {
+        "scene": 6,
+        "frame": 148,
+        "widthExpected": [
+          740,
+          0
+        ],
+        "widthObserved": [
+          740,
+          0
+        ]
+      },
+      {
+        "scene": 6,
+        "frame": 175,
+        "widthExpected": [
+          740,
+          210
+        ],
+        "widthObserved": [
+          740,
+          209
+        ]
+      },
+      {
+        "scene": 6,
+        "frame": 224,
+        "widthExpected": [
+          740,
+          731
+        ],
+        "widthObserved": [
+          740,
+          729
+        ]
+      },
+      {
+        "scene": 6,
+        "frame": 260,
+        "widthExpected": [
+          740,
+          731
+        ],
+        "widthObserved": [
+          740,
+          730
+        ]
+      },
+      {
+        "scene": 6,
+        "frame": 450,
+        "widthExpected": [
+          740,
+          731
+        ],
+        "widthObserved": [
+          740,
+          730
+        ]
+      },
+      {
+        "scene": 6,
+        "frame": 487,
+        "widthExpected": [
+          740,
+          731
+        ],
+        "widthObserved": [
+          740,
+          730
+        ]
+      },
+      {
+        "scene": 6,
+        "frame": 547,
+        "widthExpected": [
+          740,
+          731
+        ],
+        "widthObserved": [
+          740,
+          730
+        ]
+      }
+    ],
+    "progressRaster": {
+      "themeStateChecks": [
+        {
+          "theme": "midnight",
+          "state": "empty",
+          "interiorRGB": [
+            [
+              59,
+              70,
+              79
+            ],
+            [
+              59,
+              70,
+              79
+            ]
+          ],
+          "expectedRGB": [
+            [
+              59,
+              70,
+              79
+            ],
+            [
+              59,
+              70,
+              79
+            ]
+          ]
+        },
+        {
+          "theme": "midnight",
+          "state": "partial",
+          "interiorRGB": [
+            [
+              232,
+              117,
+              46
+            ],
+            [
+              59,
+              70,
+              79
+            ]
+          ],
+          "expectedRGB": [
+            [
+              232,
+              117,
+              46
+            ],
+            [
+              59,
+              70,
+              79
+            ]
+          ]
+        },
+        {
+          "theme": "midnight",
+          "state": "complete",
+          "interiorRGB": [
+            [
+              232,
+              117,
+              46
+            ],
+            [
+              232,
+              117,
+              46
+            ]
+          ],
+          "expectedRGB": [
+            [
+              232,
+              117,
+              46
+            ],
+            [
+              232,
+              117,
+              46
+            ]
+          ]
+        },
+        {
+          "theme": "ivory",
+          "state": "empty",
+          "interiorRGB": [
+            [
+              217,
+              212,
+              207
+            ],
+            [
+              217,
+              212,
+              207
+            ]
+          ],
+          "expectedRGB": [
+            [
+              217,
+              212,
+              207
+            ],
+            [
+              217,
+              212,
+              207
+            ]
+          ]
+        },
+        {
+          "theme": "ivory",
+          "state": "partial",
+          "interiorRGB": [
+            [
+              232,
+              117,
+              46
+            ],
+            [
+              217,
+              212,
+              207
+            ]
+          ],
+          "expectedRGB": [
+            [
+              232,
+              117,
+              46
+            ],
+            [
+              217,
+              212,
+              207
+            ]
+          ]
+        },
+        {
+          "theme": "ivory",
+          "state": "complete",
+          "interiorRGB": [
+            [
+              232,
+              117,
+              46
+            ],
+            [
+              232,
+              117,
+              46
+            ]
+          ],
+          "expectedRGB": [
+            [
+              232,
+              117,
+              46
+            ],
+            [
+              232,
+              117,
+              46
+            ]
+          ]
+        },
+        {
+          "theme": "saffron",
+          "state": "empty",
+          "interiorRGB": [
+            [
+              179,
+              93,
+              41
+            ],
+            [
+              179,
+              93,
+              41
+            ]
+          ],
+          "expectedRGB": [
+            [
+              179,
+              93,
+              41
+            ],
+            [
+              179,
+              93,
+              41
+            ]
+          ]
+        },
+        {
+          "theme": "saffron",
+          "state": "partial",
+          "interiorRGB": [
+            [
+              255,
+              247,
+              235
+            ],
+            [
+              179,
+              93,
+              41
+            ]
+          ],
+          "expectedRGB": [
+            [
+              255,
+              247,
+              235
+            ],
+            [
+              179,
+              93,
+              41
+            ]
+          ]
+        },
+        {
+          "theme": "saffron",
+          "state": "complete",
+          "interiorRGB": [
+            [
+              255,
+              247,
+              235
+            ],
+            [
+              255,
+              247,
+              235
+            ]
+          ],
+          "expectedRGB": [
+            [
+              255,
+              247,
+              235
+            ],
+            [
+              255,
+              247,
+              235
+            ]
+          ]
+        }
+      ],
+      "alternateUnderlyingColorPassed": true,
+      "invalidInputsRejected": 2
+    },
+    "limitations": "Private review only; device listening and Shorts overlay/playback are not asserted."
+  },
+  "repositoryChecks": {
+    "docs": "passed",
+    "content": "passed",
+    "spatial": "passed",
+    "aggregate": "Pre-existing aligned-caption regex excludes the approved .75 backing; upstream also has an unrelated BM-006 manifest check failure."
+  }
+}

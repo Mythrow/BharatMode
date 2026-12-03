@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-013",
   "ideaId": "ID-030",
-  "status": "narrated_preview_v2_pending_owner_review",
+  "status": "narrated_preview_v3_pending_owner_review",
   "storyTreatment": {
     "approved": true,
     "approvedOn": "2026-12-03",
@@ -23,7 +23,7 @@
   },
   "qa": {
     "pending": [
-      "Owner to review the revised opening in narrated preview V2. Phone/Shorts overlay review, final render/thumbnail and publication approval remain separate."
+      "Owner to review narrated preview V3. Phone/Shorts overlay review, final render/thumbnail and publication approval remain separate."
     ]
   },
   "publication": {
@@ -65,26 +65,22 @@
     "ownerScope": "Only audio. Scene 2 pronunciation corrected; other five scenes unchanged."
   },
   "narratedPreview": {
-    "revision": "V2",
+    "revision": "V3",
     "narrationRevision": "R2",
     "storyboardRevision": "V1",
     "approved": false,
-    "sourceManifest": "production/source/BM-013/narrated-preview-v2/manifest.json",
+    "sourceManifest": "production/source/BM-013/narrated-preview-v3/manifest.json",
     "durationSeconds": 45.05,
     "frames": 2703,
     "files": {
-      "BM-013-narrated-preview-v2.mp4": {
-        "sha256": "453f833dae68349735fe9b62f488e810123b28d44c803c2a8796e0b18899e215",
-        "bytes": 15680189
-      },
-      "BM-013-narrated-preview-v2-opening.jpg": {
-        "sha256": "ae77cbdcc44c6eedcda73003e75a52885c32ad4e01d60e3041808d871fa9ddf1",
-        "bytes": 417899
+      "BM-013-terminal-2-expansion-review-v3.mp4": {
+        "sha256": "26d4afbd2e6b879892b8967e8e05a7c60542472620e94c30b93019c90da7ef83",
+        "bytes": 19750660
       }
     },
-    "privateRecoveryFilename": "BM-013-narrated-preview-v2-source.zip",
-    "privateRecoverySha256": "b1a153367f469e48ee5c3960b166f1dbefbc7faabf93fb40e16ca63cb6b0cc0b",
-    "scope": "Correct only the opening airplane; audio and scenes 2–6 unchanged."
+    "privateRecoveryFilename": "BM-013-terminal-2-expansion-review-v3-source.zip",
+    "privateRecoverySha256": "953737fb37cf954cc4b1ea512c88dfe1710693635ebf955ed43e3648a4ee1e1a",
+    "scope": "Scene 2 construction proceeds immediately beside the existing terminal; Scene 3 shows passengers and the new concourse/services; scenes 5 and 6 count upward; scenes 1 and 4 and all audio unchanged."
   },
   "narratedPreviewHistory": [
     {
@@ -131,6 +127,30 @@
       "privateRecoverySha256": "ca322f2f169c6d7e616a478ebfaf64e44eaacbc2a0102c4486cf1cac2f9c0bbc",
       "scope": "Correct only the opening airplane; audio and scenes 2–6 unchanged.",
       "status": "superseded_by_visual_revision"
+    },
+    {
+      "revision": "V2",
+      "narrationRevision": "R2",
+      "storyboardRevision": "V1",
+      "approved": false,
+      "sourceManifest": "production/source/BM-013/narrated-preview-v2/manifest.json",
+      "durationSeconds": 45.05,
+      "frames": 2703,
+      "files": {
+        "BM-013-narrated-preview-v2.mp4": {
+          "sha256": "453f833dae68349735fe9b62f488e810123b28d44c803c2a8796e0b18899e215",
+          "bytes": 15680189
+        },
+        "BM-013-narrated-preview-v2-opening.jpg": {
+          "sha256": "ae77cbdcc44c6eedcda73003e75a52885c32ad4e01d60e3041808d871fa9ddf1",
+          "bytes": 417899
+        }
+      },
+      "privateRecoveryFilename": "BM-013-narrated-preview-v2-source.zip",
+      "privateRecoverySha256": "b1a153367f469e48ee5c3960b166f1dbefbc7faabf93fb40e16ca63cb6b0cc0b",
+      "scope": "Correct only the opening airplane; audio and scenes 2–6 unchanged.",
+      "status": "superseded_by_visual_revision"
     }
-  ]
+  ],
+  "deliverableSlug": "terminal-2-expansion"
 }
