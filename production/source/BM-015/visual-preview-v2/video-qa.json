@@ -1,0 +1,28 @@
+{
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "frameCount": 3300,
+  "durationSeconds": 55,
+  "silentNoAudioStream": true,
+  "sha256": "853ef2a19b93992a6e8779711c00d50858859564f4f801ee726d80f25280329a",
+  "bytes": 11114811,
+  "filename": "BM-015-human-development-visual-preview-v2.mp4",
+  "longestIdenticalRunBeforeFinalHoldFrames": 5,
+  "fullDecode": true,
+  "consecutiveFrameTimestamps": true,
+  "finalHoldFrames": 60,
+  "status": "for_owner_visual_review",
+  "baseline": "visual-preview-v1",
+  "baselineSha256": "9e65cdef0e20285f8d61efcf3b79a0482beaa46e1401f916c90ff315ba348611",
+  "focusChanges": [
+    "Opening threshold magnification and date-only decade bridge",
+    "Independently animated chart, icons, figures and gauge",
+    "Right-to-left Silk Sweep on palette changes and Diagonal Reveal on dark-to-dark"
+  ],
+  "captionTiming": "provisional",
+  "scriptRevision": "V2",
+  "spatialStates": 53,
+  "decodeCheckpoints": 35,
+  "separateMotionAndTransitionCheckpoints": 50
+}

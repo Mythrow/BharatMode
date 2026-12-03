@@ -1,0 +1,183 @@
+{
+  "reviewFrames": 50,
+  "salientEvidencePixelsByBeat": [
+    [
+      1910,
+      1532,
+      1145,
+      169,
+      3479,
+      372
+    ],
+    [
+      111,
+      170,
+      285,
+      21
+    ],
+    [
+      476,
+      397,
+      715,
+      892,
+      459,
+      474,
+      396
+    ],
+    [
+      1418,
+      764,
+      695
+    ],
+    [
+      501,
+      245,
+      1447,
+      2177,
+      0
+    ]
+  ],
+  "workingNotes": "Threshold marker and line chart / icon strokes, count-up and arrow / threshold and rank reveal / honest gap gauge. Settled labels hold for reading.",
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "kind": "Silk Sweep",
+      "firstFrame": 530,
+      "direction": "right-to-left",
+      "frames": 20,
+      "anchors": [
+        {
+          "frame": 532,
+          "leftAnchorChange": 0.667,
+          "rightAnchorChange": 0.674
+        },
+        {
+          "frame": 535,
+          "leftAnchorChange": 1.0,
+          "rightAnchorChange": 130.923
+        },
+        {
+          "frame": 540,
+          "leftAnchorChange": 1.667,
+          "rightAnchorChange": 225.333
+        },
+        {
+          "frame": 545,
+          "leftAnchorChange": 85.197,
+          "rightAnchorChange": 226.333
+        },
+        {
+          "frame": 548,
+          "leftAnchorChange": 227.662,
+          "rightAnchorChange": 227.667
+        }
+      ]
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "kind": "Silk Sweep",
+      "firstFrame": 1280,
+      "direction": "right-to-left",
+      "frames": 20,
+      "anchors": [
+        {
+          "frame": 1282,
+          "leftAnchorChange": 1.0,
+          "rightAnchorChange": 1.005
+        },
+        {
+          "frame": 1285,
+          "leftAnchorChange": 2.333,
+          "rightAnchorChange": 143.469
+        },
+        {
+          "frame": 1290,
+          "leftAnchorChange": 3.333,
+          "rightAnchorChange": 227.0
+        },
+        {
+          "frame": 1295,
+          "leftAnchorChange": 97.744,
+          "rightAnchorChange": 227.667
+        },
+        {
+          "frame": 1298,
+          "leftAnchorChange": 227.992,
+          "rightAnchorChange": 228.0
+        }
+      ]
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "kind": "Diagonal Reveal",
+      "firstFrame": 2010,
+      "direction": "right-to-left",
+      "frames": 20,
+      "anchors": [
+        {
+          "frame": 2012,
+          "leftAnchorChange": 0.0,
+          "rightAnchorChange": 0.0
+        },
+        {
+          "frame": 2015,
+          "leftAnchorChange": 0.0,
+          "rightAnchorChange": 0.0
+        },
+        {
+          "frame": 2020,
+          "leftAnchorChange": 0.0,
+          "rightAnchorChange": 0.0
+        },
+        {
+          "frame": 2025,
+          "leftAnchorChange": 4.156,
+          "rightAnchorChange": 0.0
+        },
+        {
+          "frame": 2028,
+          "leftAnchorChange": 0.278,
+          "rightAnchorChange": 0.0
+        }
+      ]
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "kind": "Silk Sweep",
+      "firstFrame": 2630,
+      "direction": "right-to-left",
+      "frames": 20,
+      "anchors": [
+        {
+          "frame": 2632,
+          "leftAnchorChange": 0.667,
+          "rightAnchorChange": 0.674
+        },
+        {
+          "frame": 2635,
+          "leftAnchorChange": 1.0,
+          "rightAnchorChange": 130.923
+        },
+        {
+          "frame": 2640,
+          "leftAnchorChange": 1.667,
+          "rightAnchorChange": 225.333
+        },
+        {
+          "frame": 2645,
+          "leftAnchorChange": 85.197,
+          "rightAnchorChange": 226.333
+        },
+        {
+          "frame": 2648,
+          "leftAnchorChange": 227.662,
+          "rightAnchorChange": 227.667
+        }
+      ]
+    }
+  ]
+}
