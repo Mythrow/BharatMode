@@ -6,7 +6,7 @@ Updated: 2026-12-03 (IST) · Permanent IDs: 40 · **Never reassign or delete an 
 
 > This document is generated from `content/registry.json`. Use the registry command to add and move content; run `npm run content:check` before committing. An idea is not a published video.
 
-## Idea (26)
+## Idea (25)
 
 | Idea ID | Production | Title | Event / as-of | Priority | Research | Story draft | Publication |
 |---|---|---|---|---|---|---|---|
@@ -15,7 +15,6 @@ Updated: 2026-12-03 (IST) · Permanent IDs: 40 · **Never reassign or delete an 
 | **ID-026** | — | Dalmia Cement commences commercial production at Rewa facility | 2026-12-01 | high | [Research](research/ID-026.md) | — | — |
 | **ID-027** | — | Aerospace Services India inaugurates air defence maintenance and innovation centre | 2026-12-01 | high | [Research](research/ID-027.md) | — | — |
 | **ID-034** | — | BIRAC signs ₹485.2 crore in first biotech scale-up agreements | 2026-12-01 | high | [Research](research/ID-034.md) | — | — |
-| **ID-036** | — | India enters UNDP’s high human development category | 2026-12-01 | high | [Research](research/ID-036.md) | — | — |
 | **ID-020** | — | India's industrial production rises 13.2% in October 2026 | 2026-11-30 | high | [Research](research/ID-020.md) | — | — |
 | **ID-023** | — | IIT Gandhinagar awards order for 200 kW methanol-to-power fuel cell research plant | 2026-11-30 | high | [Research](research/ID-023.md) | — | — |
 | **ID-018** | — | Alpex Solar begins commercial production at 2.2 GW TOPCon solar-cell factory | 2026-11-28 | high | [Research](research/ID-018.md) | — | — |
@@ -37,11 +36,12 @@ Updated: 2026-12-03 (IST) · Permanent IDs: 40 · **Never reassign or delete an 
 | **ID-004** | — | IIT Madras inaugurates sleep and autism research facilities | 2026-11-22 | medium | [Research](research/ID-004.md) | — | — |
 | **ID-012** | — | Hindustan Zinc and IIT Madras demonstrate zinc-air range extender in electric three-wheeler | 2026-11 | medium | [Research](research/ID-012.md) | — | — |
 
-## In Progress (1)
+## In Progress (2)
 
 | Idea ID | Production | Title | Event / as-of | Priority | Research | Story draft | Publication |
 |---|---|---|---|---|---|---|---|
 | **ID-024** | BM-014 | India reports 89.1% decline in AIDS-related deaths and 60.6% decline in new HIV infections since 2010 | 2026-12-01 | high | [Research](research/ID-024.md) | — | — |
+| **ID-036** | BM-015 | India enters UNDP’s high human development category | 2026-12-01 | high | [Research](research/ID-036.md) | — | — |
 
 ## Uploaded (owner reported) (0)
 
