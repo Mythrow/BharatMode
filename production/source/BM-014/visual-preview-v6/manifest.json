@@ -1,0 +1,290 @@
+{
+  "previewSha256": "905d6def61808e2099025b12d486649ab27babdff4637eb42fb084ef2bf32c85",
+  "bytes": 8174040,
+  "decodedFrames": 2760,
+  "durationSeconds": 46,
+  "fps": 60,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "firstFrameBackgroundOnly": true,
+  "laterChromeAnchoredAtEverySceneCut": true,
+  "numericAndCaptionMotionPreserved": true,
+  "laterSettledCompositionsMatchV5": true,
+  "provisionalCaptionTiming": true,
+  "audioGenerated": false,
+  "chartEntranceChecks": [
+    {
+      "scene": 1,
+      "secondsInScene": 0.45,
+      "typedPrefixes": [
+        "E"
+      ],
+      "completeLabels": [
+        "ESTIMATED ANNUAL TOTALS"
+      ]
+    },
+    {
+      "scene": 2,
+      "secondsInScene": 0.2,
+      "typedPrefixes": [
+        "ESTI",
+        "2010"
+      ],
+      "completeLabels": [
+        "ESTIMATED ANNUAL TOTALS",
+        "2010 baseline"
+      ]
+    },
+    {
+      "scene": 3,
+      "secondsInScene": 0.2,
+      "typedPrefixes": [
+        "FY 2",
+        "FY 2"
+      ],
+      "completeLabels": [
+        "FY 2014–15",
+        "FY 2025–26"
+      ]
+    },
+    {
+      "scene": 4,
+      "secondsInScene": 0.2,
+      "typedPrefixes": [
+        "Test",
+        "Know"
+      ],
+      "completeLabels": [
+        "Test",
+        "Know your status"
+      ]
+    },
+    {
+      "scene": 5,
+      "secondsInScene": 0.2,
+      "typedPrefixes": [
+        "95",
+        "Kn"
+      ],
+      "completeLabels": [
+        "95% TARGET",
+        "Know their HIV status"
+      ]
+    }
+  ],
+  "approvedMotionValues": {
+    "schemaVersion": 1,
+    "approvedOn": "2026-12-03",
+    "scope": "All new Bharat Mode Shorts and active unpublished work; not retroactive to published videos",
+    "reference": "BM-014 approved first-scene chart typewriter study",
+    "initialFrame": "background_only",
+    "replayAtSceneCuts": false,
+    "editorialCursorlessCharactersPerSecond": 19,
+    "pillCursorlessCharactersPerSecond": 36,
+    "logo": {
+      "direction": "from_left",
+      "startSeconds": 0.035,
+      "travelPx": 64,
+      "frequency": 30,
+      "damping": 15,
+      "settleSeconds": 0.44
+    },
+    "pill": {
+      "direction": "from_right",
+      "startSeconds": 0.105,
+      "travelPx": 112,
+      "expansionPx": 153,
+      "frequency": 27,
+      "damping": 15,
+      "settleSeconds": 0.45,
+      "baselineRightPx": 1008,
+      "referenceWidthPx": 260,
+      "referenceLabelStartSeconds": 0.39,
+      "additionalPerSidePaddingPx": 14
+    },
+    "chapterRail": {
+      "direction": "from_below",
+      "stagger": false,
+      "startSeconds": 0.23,
+      "travelPx": 38,
+      "frequency": 31,
+      "damping": 17,
+      "settleSeconds": 0.43,
+      "fillTiming": "elapsed_narration_timeline"
+    },
+    "numberAnimation": "existing_count_or_proportional_fill",
+    "captionAnimation": "existing_acoustically_aligned_word_pop"
+  },
+  "decodedSamples": [
+    {
+      "frame": 0,
+      "seconds": 0.0,
+      "meanRGBError": 1.3369910622427983
+    },
+    {
+      "frame": 12,
+      "seconds": 0.2,
+      "meanRGBError": 1.3592224472736625
+    },
+    {
+      "frame": 27,
+      "seconds": 0.45,
+      "meanRGBError": 1.3601120434670781
+    },
+    {
+      "frame": 45,
+      "seconds": 0.75,
+      "meanRGBError": 1.37915139531893
+    },
+    {
+      "frame": 105,
+      "seconds": 1.75,
+      "meanRGBError": 1.4098681841563785
+    },
+    {
+      "frame": 150,
+      "seconds": 2.5,
+      "meanRGBError": 1.44020608281893
+    },
+    {
+      "frame": 215,
+      "seconds": 3.5833333333333335,
+      "meanRGBError": 1.4476993312757203
+    },
+    {
+      "frame": 300,
+      "seconds": 5.0,
+      "meanRGBError": 1.4341407857510289
+    },
+    {
+      "frame": 570,
+      "seconds": 9.5,
+      "meanRGBError": 1.35321389531893
+    },
+    {
+      "frame": 582,
+      "seconds": 9.7,
+      "meanRGBError": 1.3720757780349795
+    },
+    {
+      "frame": 600,
+      "seconds": 10.0,
+      "meanRGBError": 1.3870818865740742
+    },
+    {
+      "frame": 620,
+      "seconds": 10.333333333333334,
+      "meanRGBError": 1.3959338027263375
+    },
+    {
+      "frame": 900,
+      "seconds": 15.0,
+      "meanRGBError": 1.4678226273148147
+    },
+    {
+      "frame": 960,
+      "seconds": 16.0,
+      "meanRGBError": 0.5096887860082304
+    },
+    {
+      "frame": 972,
+      "seconds": 16.2,
+      "meanRGBError": 0.5976453189300411
+    },
+    {
+      "frame": 1002,
+      "seconds": 16.7,
+      "meanRGBError": 0.6060511509773663
+    },
+    {
+      "frame": 1200,
+      "seconds": 20.0,
+      "meanRGBError": 0.621777745627572
+    },
+    {
+      "frame": 1500,
+      "seconds": 25.0,
+      "meanRGBError": 0.6366972093621399
+    },
+    {
+      "frame": 1620,
+      "seconds": 27.0,
+      "meanRGBError": 1.3897550154320988
+    },
+    {
+      "frame": 1632,
+      "seconds": 27.2,
+      "meanRGBError": 1.4281825488683129
+    },
+    {
+      "frame": 1662,
+      "seconds": 27.7,
+      "meanRGBError": 1.4312625385802469
+    },
+    {
+      "frame": 1800,
+      "seconds": 30.0,
+      "meanRGBError": 1.4383122749485597
+    },
+    {
+      "frame": 2070,
+      "seconds": 34.5,
+      "meanRGBError": 1.3916520383230453
+    },
+    {
+      "frame": 2082,
+      "seconds": 34.7,
+      "meanRGBError": 1.4027473958333334
+    },
+    {
+      "frame": 2100,
+      "seconds": 35.0,
+      "meanRGBError": 1.41516026877572
+    },
+    {
+      "frame": 2110,
+      "seconds": 35.166666666666664,
+      "meanRGBError": 1.4123492155349795
+    },
+    {
+      "frame": 2400,
+      "seconds": 40.0,
+      "meanRGBError": 1.4474969457304527
+    },
+    {
+      "frame": 2645,
+      "seconds": 44.083333333333336,
+      "meanRGBError": 1.5366835455246914
+    },
+    {
+      "frame": 2700,
+      "seconds": 45.0,
+      "meanRGBError": 1.5176273148148147
+    },
+    {
+      "frame": 2759,
+      "seconds": 45.983333333333334,
+      "meanRGBError": 1.5176273148148147
+    }
+  ],
+  "revision": "V6",
+  "scriptRevision": "V1",
+  "status": "full_silent_preview_awaiting_visual_review",
+  "introStyleApproved": true,
+  "sourceBase": "e1bd2d39c8b41db5ab471d7d89c8d71da0fa5f95",
+  "approvedSourceStudy": "BM-014 first-scene chart-typewriter preview",
+  "sourceFiles": {
+    "render_full.py": "a756a4b18bd80e72ec701adffea7c8d580aa7a577b1842a27cd914a8ffdddf76",
+    "README.md": "dfeafc649b8f36e3e454322f8dc14c2371240ffe6f576b19d8b44d9bb7b992a2",
+    "variant_c_together.py": "ec9c1f89b17dffb6153ea86e9767e9861f368604cf64c2fba49337dc6b7e6406",
+    "variant_c.py": "75ba3f3814e1d3237e1dfdb51fd55d34f2769d80f2e4a5237e5c38ba0e1ca1ba",
+    "variant_c_chart_typewriter.py": "147b8e65142f1eadc2014d5d529badbffb94361f36473416d5870cc5a91cf31e",
+    "qa.py": "63fef18032d507425d53d0bae3e43268f77cdad67159d72e85611cf995f27065",
+    "variant_c_revised.py": "040ed5f6a16073909728c1b3a0bc26e0bb3bd2a9214b606d6fb9c98d2c4bcf8d",
+    "study.py": "c637bec728dd9cfe7d391b22b08d516552a1b07638fb95f0dc73751316c5c54e"
+  },
+  "scriptHash": "a227b5c2f1f200059b6d84a7890b1a91150e2d23450dd45bea142ec5de507289",
+  "visualInspection": "Reviewed actual decoded first-frame, entrances, later scene labels and settled chapter tracks."
+}

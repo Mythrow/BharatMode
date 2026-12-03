@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-014",
   "ideaId": "ID-024",
-  "status": "silent_preview_v5_clean_opening_and_padded_subject_pill_for_review",
+  "status": "approved_intro_style_integrated_full_silent_v6_for_review",
   "storyTreatment": {
     "approved": true,
     "approvedOn": "2026-12-03",
@@ -67,10 +67,10 @@
     }
   },
   "silentPreview": {
-    "revision": "V5",
+    "revision": "V6",
     "scriptRevision": "V1",
     "approved": false,
-    "sourceManifest": "production/source/BM-014/visual-preview-v5/manifest.json",
+    "sourceManifest": "production/source/BM-014/visual-preview-v6/manifest.json",
     "continuousVideoRendered": true,
     "audioGenerated": false,
     "provisionalTiming": true,
@@ -79,11 +79,11 @@
     "height": 1920,
     "fps": 60,
     "frameCount": 2760,
-    "filename": "BM-014-silent-preview-v5.mp4",
-    "sha256": "dd664276094b8ed00c54388e3ac1f3b262004217ddd2d08bdf2a9223fe07710d",
-    "archiveFilename": "BM-014-silent-preview-v5-source.zip",
-    "archiveSha256": "555e3fb4b48e1bb1197c144d365facbb1fe67314af2ccab42973220a9747863f",
-    "changes": "Frame zero is background only. Branding, title, labels and chart ease in; subject pill gained 14 px padding per side without changing font size or right edge."
+    "filename": "BM-014-silent-preview-v6.mp4",
+    "sha256": "905d6def61808e2099025b12d486649ab27babdff4637eb42fb084ef2bf32c85",
+    "archiveFilename": "BM-014-silent-preview-v6-source.zip",
+    "archiveSha256": "2f79031fa1e47e38c03f6d5931ab2930fa1ff8f3a208810931143907c4aaf7df",
+    "changes": "Integrates the owner-approved opening and cursorless supporting text into all five scenes. Preserves visual data, scene timing, captions, numeric animation and final hold."
   },
   "audioHandoff": {
     "path": "production/BM-014-audio-handoff.md",
@@ -145,6 +145,31 @@
       "archiveFilename": "BM-014-silent-preview-v4-source.zip",
       "changes": "Opening reveals complete words in stages. The two 2010 baseline bars fill from left to right with the decorative edge tick removed. Bottom chapter progress and scenes 3–5 remain unchanged.",
       "archiveSha256": "fb6c6821c7335a0eea283b5d6e5305c2bb135e266c8846857a5fb0330a3b2ce7"
+    },
+    {
+      "revision": "V5",
+      "scriptRevision": "V1",
+      "approved": false,
+      "sourceManifest": "production/source/BM-014/visual-preview-v5/manifest.json",
+      "continuousVideoRendered": true,
+      "audioGenerated": false,
+      "provisionalTiming": true,
+      "durationSeconds": 46,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "frameCount": 2760,
+      "filename": "BM-014-silent-preview-v5.mp4",
+      "sha256": "dd664276094b8ed00c54388e3ac1f3b262004217ddd2d08bdf2a9223fe07710d",
+      "archiveFilename": "BM-014-silent-preview-v5-source.zip",
+      "archiveSha256": "555e3fb4b48e1bb1197c144d365facbb1fe67314af2ccab42973220a9747863f",
+      "changes": "Frame zero is background only. Branding, title, labels and chart ease in; subject pill gained 14 px padding per side without changing font size or right edge."
     }
-  ]
+  ],
+  "approvedOpeningMotion": {
+    "approvedOn": "2026-12-03",
+    "scope": "Motion treatment approved for all new Bharat Mode videos; not approval of the full BM-014 visual preview or publication.",
+    "configuration": "src/opening-motion-standard.json",
+    "sourceClip": "BM-014-scene-1-C-chart-typewriter.mp4"
+  }
 }
