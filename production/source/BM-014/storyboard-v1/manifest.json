@@ -1,0 +1,370 @@
+{
+  "productionCode": "BM-014",
+  "ideaId": "ID-024",
+  "revision": "V1",
+  "scriptRevision": "V1",
+  "status": "pending_owner_visual_review",
+  "sourceBase": "95532c07ec9df2dce10d6468fba56527bc837756",
+  "approvedScriptSha256": "a227b5c2f1f200059b6d84a7890b1a91150e2d23450dd45bea142ec5de507289",
+  "sourceFiles": {
+    "README.md": "b5fbec4a7c8056c10ded9b831e60588bb4f229cf2138196fe0e18f4811de11ba",
+    "art.py": "1a13ff76ab13d1600046c7a0458e0db5ff129d14ae58f323fd2f50edf3945c46",
+    "avatar.svg": "0a608f57cb93033a36bce5bd2a7a45bc15bfc3dd26d58478fbf7134d981f818a",
+    "fastsvg.py": "5af251f8173257164054689436508464528667b2cd48360916055ead6223777c",
+    "progress_style.py": "606be99cd41950f276647963752d2aebd6018ec3bceef1241af2d49cafd68cef",
+    "render.py": "c19af86c77ab25306eca1d7f13734cb31d386bbdcd89102bf3096948916cf2ad",
+    "review.py": "391220838cadb00fbce8f8c615d7f37766154d8cfcc6471e8c14064303503023",
+    "test_progress_style.py": "6136d175322faeba053fb4b0ea83bb0b0eec8f7b2da6f3664189cc5824b13735",
+    "tokens.json": "acb6e7d62389319cee99565997b64eb9d9ab5a541202fb373e20b09408f47b00",
+    "viewer.html": "ce06766b56369b7063acc38b95a632da757b5a0ab17a9fb1224cadb2161143ac"
+  },
+  "art": "Original schematic icons and native proportional chart graphics. No third-party media used.",
+  "nativeCheckpoints": 81,
+  "provisionalFrames": 2700,
+  "frameSize": [
+    1080,
+    1920
+  ],
+  "fps": 60,
+  "durationSeconds": 45,
+  "fonts": {
+    "display": {
+      "family": "Sora",
+      "weight": 800,
+      "sha256": "2b2522064ff47e780d404fdc7e83bfffca82cfdf0377d9be7eff43598026b926",
+      "glyphs": 378
+    },
+    "body": {
+      "family": "Manrope",
+      "weight": 600,
+      "sha256": "f43edb46a08e1538413ea2383ef01ed93cdab191a2c57d2489d9590985858cf7",
+      "glyphs": 678
+    },
+    "topic": {
+      "family": "Manrope",
+      "weight": 500,
+      "sha256": "502ee33a6e140ad6ef10ef8b762a8e5cf01f33316f318800795725f4cfd539d9",
+      "glyphs": 678
+    }
+  },
+  "progressColorChecks": {
+    "themeStateChecks": [
+      {
+        "theme": "midnight",
+        "state": "empty",
+        "interiorRGB": [
+          [
+            59,
+            70,
+            79
+          ],
+          [
+            59,
+            70,
+            79
+          ]
+        ],
+        "expectedRGB": [
+          [
+            59,
+            70,
+            79
+          ],
+          [
+            59,
+            70,
+            79
+          ]
+        ]
+      },
+      {
+        "theme": "midnight",
+        "state": "partial",
+        "interiorRGB": [
+          [
+            232,
+            117,
+            46
+          ],
+          [
+            59,
+            70,
+            79
+          ]
+        ],
+        "expectedRGB": [
+          [
+            232,
+            117,
+            46
+          ],
+          [
+            59,
+            70,
+            79
+          ]
+        ]
+      },
+      {
+        "theme": "midnight",
+        "state": "complete",
+        "interiorRGB": [
+          [
+            232,
+            117,
+            46
+          ],
+          [
+            232,
+            117,
+            46
+          ]
+        ],
+        "expectedRGB": [
+          [
+            232,
+            117,
+            46
+          ],
+          [
+            232,
+            117,
+            46
+          ]
+        ]
+      },
+      {
+        "theme": "ivory",
+        "state": "empty",
+        "interiorRGB": [
+          [
+            217,
+            212,
+            207
+          ],
+          [
+            217,
+            212,
+            207
+          ]
+        ],
+        "expectedRGB": [
+          [
+            217,
+            212,
+            207
+          ],
+          [
+            217,
+            212,
+            207
+          ]
+        ]
+      },
+      {
+        "theme": "ivory",
+        "state": "partial",
+        "interiorRGB": [
+          [
+            232,
+            117,
+            46
+          ],
+          [
+            217,
+            212,
+            207
+          ]
+        ],
+        "expectedRGB": [
+          [
+            232,
+            117,
+            46
+          ],
+          [
+            217,
+            212,
+            207
+          ]
+        ]
+      },
+      {
+        "theme": "ivory",
+        "state": "complete",
+        "interiorRGB": [
+          [
+            232,
+            117,
+            46
+          ],
+          [
+            232,
+            117,
+            46
+          ]
+        ],
+        "expectedRGB": [
+          [
+            232,
+            117,
+            46
+          ],
+          [
+            232,
+            117,
+            46
+          ]
+        ]
+      },
+      {
+        "theme": "saffron",
+        "state": "empty",
+        "interiorRGB": [
+          [
+            179,
+            93,
+            41
+          ],
+          [
+            179,
+            93,
+            41
+          ]
+        ],
+        "expectedRGB": [
+          [
+            179,
+            93,
+            41
+          ],
+          [
+            179,
+            93,
+            41
+          ]
+        ]
+      },
+      {
+        "theme": "saffron",
+        "state": "partial",
+        "interiorRGB": [
+          [
+            255,
+            247,
+            235
+          ],
+          [
+            179,
+            93,
+            41
+          ]
+        ],
+        "expectedRGB": [
+          [
+            255,
+            247,
+            235
+          ],
+          [
+            179,
+            93,
+            41
+          ]
+        ]
+      },
+      {
+        "theme": "saffron",
+        "state": "complete",
+        "interiorRGB": [
+          [
+            255,
+            247,
+            235
+          ],
+          [
+            255,
+            247,
+            235
+          ]
+        ],
+        "expectedRGB": [
+          [
+            255,
+            247,
+            235
+          ],
+          [
+            255,
+            247,
+            235
+          ]
+        ]
+      }
+    ],
+    "alternateUnderlyingColorPassed": true,
+    "invalidInputsRejected": 2
+  },
+  "subjectMotion": [
+    {
+      "scene": 1,
+      "times": [
+        2.5399548904756437,
+        3.3599548904756436
+      ],
+      "changedSubjectPixels": 9125
+    },
+    {
+      "scene": 2,
+      "times": [
+        4.255211179656943,
+        5.075211179656942
+      ],
+      "changedSubjectPixels": 6220
+    },
+    {
+      "scene": 3,
+      "times": [
+        6.0907984721702935,
+        6.910798472170293
+      ],
+      "changedSubjectPixels": 39896
+    },
+    {
+      "scene": 4,
+      "times": [
+        3.2234660552142604,
+        4.04346605521426
+      ],
+      "changedSubjectPixels": 3818
+    },
+    {
+      "scene": 5,
+      "times": [
+        2.7578322149062657,
+        3.577832214906266
+      ],
+      "changedSubjectPixels": 4982
+    }
+  ],
+  "spatialQaPassed": true,
+  "textAndGraphics": "All quantized 60 fps frame states checked for geometry; actual alpha and spatial bands checked at all 81 native review checkpoints; settled and representative transitions inspected at mobile size.",
+  "viewerControlsQa": "Script tested with a local DOM harness for scene jumps, slider, next/previous and play/pause; static JPEG fallback included.",
+  "audioGenerated": false,
+  "continuousVideoRendered": false,
+  "acousticAlignment": false,
+  "files": {
+    "BM-014-storyboard-v1.html": {
+      "sha256": "70727d34237dd0456d80ac3296a82ab99d9de95d737f82b1369105d75e1a44ec",
+      "size": 8540100
+    },
+    "BM-014-storyboard-v1-overview.jpg": {
+      "sha256": "dcd2a8e2ee35a3bed18ddbbd3d2544e9c163aed483944c61fc0200d504a36a42",
+      "size": 173505
+    }
+  },
+  "provenance": {
+    "typography": "Verified exact project font hashes. Private font binaries excluded; use approved existing assets.",
+    "sharedSpatialValidatorSha256": "4ebce39ac186e899dd109c44a50bdf0581b4eefc66b353778f2dbed3f501d1da"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-014",
   "ideaId": "ID-024",
-  "status": "narration_v1_approved_storyboard_in_progress",
+  "status": "narration_v1_approved_storyboard_v1_pending_owner_review",
   "storyTreatment": {
     "approved": true,
     "approvedOn": "2026-12-03",
@@ -29,5 +29,17 @@
     "publishedAt": null,
     "youtubeUrl": null,
     "publishApprovedByOwner": false
+  },
+  "storyboard": {
+    "revision": "V1",
+    "scriptRevision": "V1",
+    "approved": false,
+    "sourceManifest": "production/source/BM-014/storyboard-v1/manifest.json",
+    "checkpointCount": 81,
+    "provisionalDurationSeconds": 45,
+    "continuousVideoRendered": false,
+    "audioGenerated": false,
+    "archiveFilename": "BM-014-storyboard-v1-source.zip",
+    "archiveSha256": "fc55d535018d7c58b2c80c93d7f2f80b921adde1289295cd61010c9f5a365a10"
   }
 }
