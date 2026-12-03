@@ -1,0 +1,43 @@
+{
+  "productionCode": "BM-015",
+  "ideaId": "ID-036",
+  "revision": "V2",
+  "title": "India’s Human Development Milestone",
+  "status": "script_v2_for_owner_review",
+  "storyTreatmentApprovedOn": "2026-12-03",
+  "storyTreatmentApprovalEvidence": "Owner accepted the story angle with the instruction to show the last decade’s progress and how India reached the high human development category. V1 incorporates that direction.",
+  "scriptApproved": false,
+  "wordCount": 121,
+  "estimatedDurationSeconds": [
+    49,
+    57
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "narration": "For the first time, India is in the United Nations’ high human development category. Here’s how far it came in a decade."
+    },
+    {
+      "scene": 2,
+      "narration": "In twenty fifteen, India’s Human Development Index was zero point six three two. By twenty twenty-five, it had reached zero point seven zero."
+    },
+    {
+      "scene": 3,
+      "narration": "The index combines health, education and income. Over that same decade, life expectancy at birth rose from sixty-nine point three years to seventy-two point five."
+    },
+    {
+      "scene": 4,
+      "narration": "That twenty twenty-five score is the cutoff for the high category. India entered it for the first time, while its global rank stayed at one hundred and twenty-seventh."
+    },
+    {
+      "scene": 5,
+      "narration": "The national score shows real progress. The next milestone is a score of zero point eight zero, where very high human development begins."
+    }
+  ],
+  "notes": {
+    "claimLedger": "content/research/ID-036.md",
+    "visualEvidenceStatus": "Storyboard not started. Pending exact narration approval.",
+    "graphicsDirection": "Show date-spaced points for 2015 0.632, 2020 0.652, 2022 0.676, 2023 0.692, 2024 0.699 and 2025 0.700 (UNDP 2026 edition). Mark 0.700 as the first value in the high category. Missing years are not plotted as observed; never present 0.700 as a percentage. Show 127 of 193 unchanged from 2024 to 2025. For life expectancy use two labeled endpoints, 69.3 and 72.5 years, not invented intermediate points. Attribute index and report year to UNDP. Speak the owner’s shortened decimal forms but retain the published precision 0.700 and 0.800 on screen. Label 0.800 as the next UNDP category threshold, not as a projection or target date.",
+    "veryHighThresholdSource": "https://hdr.undp.org/system/files/documents/global-report-document/hdr26fullreporten.pdf#page=18"
+  }
+}
