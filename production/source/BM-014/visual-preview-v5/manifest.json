@@ -1,0 +1,762 @@
+{
+  "sha256": "dd664276094b8ed00c54388e3ac1f3b262004217ddd2d08bdf2a9223fe07710d",
+  "bytes": 1966994,
+  "fps": 60,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "durationSeconds": 46,
+  "decodedFrames": 2760,
+  "uniqueHoldFramesAfterEncode": 1,
+  "longestUnintendedDuplicateRun": 4,
+  "audioGenerated": false,
+  "captionTiming": "provisional",
+  "geometryStates": 2700,
+  "fontEvidence": {
+    "display": {
+      "family": "Sora",
+      "weight": 800,
+      "sha256": "2b2522064ff47e780d404fdc7e83bfffca82cfdf0377d9be7eff43598026b926",
+      "glyphs": 378
+    },
+    "body": {
+      "family": "Manrope",
+      "weight": 600,
+      "sha256": "f43edb46a08e1538413ea2383ef01ed93cdab191a2c57d2489d9590985858cf7",
+      "glyphs": 678
+    },
+    "topic": {
+      "family": "Manrope",
+      "weight": 500,
+      "sha256": "502ee33a6e140ad6ef10ef8b762a8e5cf01f33316f318800795725f4cfd539d9",
+      "glyphs": 678
+    }
+  },
+  "progressColorChecks": {
+    "themeStateChecks": [
+      {
+        "theme": "midnight",
+        "state": "empty",
+        "interiorRGB": [
+          [
+            59,
+            70,
+            79
+          ],
+          [
+            59,
+            70,
+            79
+          ]
+        ],
+        "expectedRGB": [
+          [
+            59,
+            70,
+            79
+          ],
+          [
+            59,
+            70,
+            79
+          ]
+        ]
+      },
+      {
+        "theme": "midnight",
+        "state": "partial",
+        "interiorRGB": [
+          [
+            232,
+            117,
+            46
+          ],
+          [
+            59,
+            70,
+            79
+          ]
+        ],
+        "expectedRGB": [
+          [
+            232,
+            117,
+            46
+          ],
+          [
+            59,
+            70,
+            79
+          ]
+        ]
+      },
+      {
+        "theme": "midnight",
+        "state": "complete",
+        "interiorRGB": [
+          [
+            232,
+            117,
+            46
+          ],
+          [
+            232,
+            117,
+            46
+          ]
+        ],
+        "expectedRGB": [
+          [
+            232,
+            117,
+            46
+          ],
+          [
+            232,
+            117,
+            46
+          ]
+        ]
+      },
+      {
+        "theme": "ivory",
+        "state": "empty",
+        "interiorRGB": [
+          [
+            217,
+            212,
+            207
+          ],
+          [
+            217,
+            212,
+            207
+          ]
+        ],
+        "expectedRGB": [
+          [
+            217,
+            212,
+            207
+          ],
+          [
+            217,
+            212,
+            207
+          ]
+        ]
+      },
+      {
+        "theme": "ivory",
+        "state": "partial",
+        "interiorRGB": [
+          [
+            232,
+            117,
+            46
+          ],
+          [
+            217,
+            212,
+            207
+          ]
+        ],
+        "expectedRGB": [
+          [
+            232,
+            117,
+            46
+          ],
+          [
+            217,
+            212,
+            207
+          ]
+        ]
+      },
+      {
+        "theme": "ivory",
+        "state": "complete",
+        "interiorRGB": [
+          [
+            232,
+            117,
+            46
+          ],
+          [
+            232,
+            117,
+            46
+          ]
+        ],
+        "expectedRGB": [
+          [
+            232,
+            117,
+            46
+          ],
+          [
+            232,
+            117,
+            46
+          ]
+        ]
+      },
+      {
+        "theme": "saffron",
+        "state": "empty",
+        "interiorRGB": [
+          [
+            179,
+            93,
+            41
+          ],
+          [
+            179,
+            93,
+            41
+          ]
+        ],
+        "expectedRGB": [
+          [
+            179,
+            93,
+            41
+          ],
+          [
+            179,
+            93,
+            41
+          ]
+        ]
+      },
+      {
+        "theme": "saffron",
+        "state": "partial",
+        "interiorRGB": [
+          [
+            255,
+            247,
+            235
+          ],
+          [
+            179,
+            93,
+            41
+          ]
+        ],
+        "expectedRGB": [
+          [
+            255,
+            247,
+            235
+          ],
+          [
+            179,
+            93,
+            41
+          ]
+        ]
+      },
+      {
+        "theme": "saffron",
+        "state": "complete",
+        "interiorRGB": [
+          [
+            255,
+            247,
+            235
+          ],
+          [
+            255,
+            247,
+            235
+          ]
+        ],
+        "expectedRGB": [
+          [
+            255,
+            247,
+            235
+          ],
+          [
+            255,
+            247,
+            235
+          ]
+        ]
+      }
+    ],
+    "alternateUnderlyingColorPassed": true,
+    "invalidInputsRejected": 2
+  },
+  "preFillChartEntrances": [
+    {
+      "secondsIntoScene": 0.05,
+      "rasterCoverageByRow": [
+        0,
+        0,
+        0
+      ],
+      "rowsVisible": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "secondsIntoScene": 0.23,
+      "rasterCoverageByRow": [
+        17185,
+        0,
+        0
+      ],
+      "rowsVisible": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "secondsIntoScene": 0.48,
+      "rasterCoverageByRow": [
+        17913,
+        17903,
+        0
+      ],
+      "rowsVisible": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "secondsIntoScene": 0.72,
+      "rasterCoverageByRow": [
+        17186,
+        17914,
+        17183
+      ],
+      "rowsVisible": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "secondsIntoScene": 1.15,
+      "rasterCoverageByRow": [
+        17186,
+        17186,
+        17186
+      ],
+      "rowsVisible": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "supportingTextEntrances": [
+    {
+      "scene": 1,
+      "label": "2010 baseline",
+      "cueSeconds": 0.53,
+      "topPositions": [
+        825.3381844087115,
+        815.407592102585,
+        814.5
+      ]
+    },
+    {
+      "scene": 2,
+      "label": "2026 estimate",
+      "cueSeconds": 4.025211179656942,
+      "topPositions": [
+        1023.152427467561,
+        1016.4565534334452,
+        1015.5
+      ]
+    },
+    {
+      "scene": 3,
+      "label": "FY 2014–15",
+      "cueSeconds": 0,
+      "topPositions": [
+        1312.152427467561,
+        1305.4565534334452,
+        1304.5
+      ]
+    },
+    {
+      "scene": 4,
+      "label": "Treatment",
+      "cueSeconds": 2.9934660552142605,
+      "topPositions": [
+        1259.6524274675608,
+        1252.9565534334452,
+        1252.0
+      ]
+    },
+    {
+      "scene": 5,
+      "label": "Suppressed · of those on treatment",
+      "cueSeconds": 0.6,
+      "topPositions": [
+        1260.652427467561,
+        1253.9565534334452,
+        1253.0
+      ]
+    }
+  ],
+  "decodedSampleComparison": [
+    {
+      "frame": 0,
+      "seconds": 0.0,
+      "decodedMeanAbsoluteRGBError": 1.339477237654321
+    },
+    {
+      "frame": 3,
+      "seconds": 0.05,
+      "decodedMeanAbsoluteRGBError": 1.3357687114197532
+    },
+    {
+      "frame": 8,
+      "seconds": 0.13333333333333333,
+      "decodedMeanAbsoluteRGBError": 1.385769675925926
+    },
+    {
+      "frame": 13,
+      "seconds": 0.21666666666666667,
+      "decodedMeanAbsoluteRGBError": 1.4459530928497943
+    },
+    {
+      "frame": 18,
+      "seconds": 0.3,
+      "decodedMeanAbsoluteRGBError": 1.4631926761831275
+    },
+    {
+      "frame": 23,
+      "seconds": 0.38333333333333336,
+      "decodedMeanAbsoluteRGBError": 1.473112461419753
+    },
+    {
+      "frame": 29,
+      "seconds": 0.48333333333333334,
+      "decodedMeanAbsoluteRGBError": 1.4873255851337448
+    },
+    {
+      "frame": 33,
+      "seconds": 0.55,
+      "decodedMeanAbsoluteRGBError": 1.5003277713477365
+    },
+    {
+      "frame": 37,
+      "seconds": 0.6166666666666667,
+      "decodedMeanAbsoluteRGBError": 1.515320055298354
+    },
+    {
+      "frame": 39,
+      "seconds": 0.65,
+      "decodedMeanAbsoluteRGBError": 1.526474408436214
+    },
+    {
+      "frame": 45,
+      "seconds": 0.75,
+      "decodedMeanAbsoluteRGBError": 1.526354809670782
+    },
+    {
+      "frame": 52,
+      "seconds": 0.8666666666666667,
+      "decodedMeanAbsoluteRGBError": 1.5298739711934157
+    },
+    {
+      "frame": 60,
+      "seconds": 1.0,
+      "decodedMeanAbsoluteRGBError": 1.5296764081790124
+    },
+    {
+      "frame": 81,
+      "seconds": 1.35,
+      "decodedMeanAbsoluteRGBError": 1.5520724022633745
+    },
+    {
+      "frame": 111,
+      "seconds": 1.85,
+      "decodedMeanAbsoluteRGBError": 1.5570605066872427
+    },
+    {
+      "frame": 120,
+      "seconds": 2.0,
+      "decodedMeanAbsoluteRGBError": 1.557828414351852
+    },
+    {
+      "frame": 300,
+      "seconds": 5.0,
+      "decodedMeanAbsoluteRGBError": 1.5462194573045267
+    },
+    {
+      "frame": 570,
+      "seconds": 9.5,
+      "decodedMeanAbsoluteRGBError": 1.3911924511316873
+    },
+    {
+      "frame": 576,
+      "seconds": 9.6,
+      "decodedMeanAbsoluteRGBError": 1.4283240097736625
+    },
+    {
+      "frame": 591,
+      "seconds": 9.85,
+      "decodedMeanAbsoluteRGBError": 1.4692015496399178
+    },
+    {
+      "frame": 600,
+      "seconds": 10.0,
+      "decodedMeanAbsoluteRGBError": 1.4747244727366255
+    },
+    {
+      "frame": 612,
+      "seconds": 10.2,
+      "decodedMeanAbsoluteRGBError": 1.493188175154321
+    },
+    {
+      "frame": 642,
+      "seconds": 10.7,
+      "decodedMeanAbsoluteRGBError": 1.5103795331790124
+    },
+    {
+      "frame": 649,
+      "seconds": 10.816666666666666,
+      "decodedMeanAbsoluteRGBError": 1.5249562757201647
+    },
+    {
+      "frame": 900,
+      "seconds": 15.0,
+      "decodedMeanAbsoluteRGBError": 1.572774241255144
+    },
+    {
+      "frame": 960,
+      "seconds": 16.0,
+      "decodedMeanAbsoluteRGBError": 0.5536067708333333
+    },
+    {
+      "frame": 1200,
+      "seconds": 20.0,
+      "decodedMeanAbsoluteRGBError": 0.7645952289094651
+    },
+    {
+      "frame": 1500,
+      "seconds": 25.0,
+      "decodedMeanAbsoluteRGBError": 0.7654102366255144
+    },
+    {
+      "frame": 1620,
+      "seconds": 27.0,
+      "decodedMeanAbsoluteRGBError": 1.441827578446502
+    },
+    {
+      "frame": 1800,
+      "seconds": 30.0,
+      "decodedMeanAbsoluteRGBError": 1.583442644032922
+    },
+    {
+      "frame": 2069,
+      "seconds": 34.483333333333334,
+      "decodedMeanAbsoluteRGBError": 1.5096370241769548
+    },
+    {
+      "frame": 2070,
+      "seconds": 34.5,
+      "decodedMeanAbsoluteRGBError": 1.4172037358539096
+    },
+    {
+      "frame": 2073,
+      "seconds": 34.55,
+      "decodedMeanAbsoluteRGBError": 1.416933191872428
+    },
+    {
+      "frame": 2084,
+      "seconds": 34.733333333333334,
+      "decodedMeanAbsoluteRGBError": 1.4832458847736625
+    },
+    {
+      "frame": 2099,
+      "seconds": 34.983333333333334,
+      "decodedMeanAbsoluteRGBError": 1.5328136252572016
+    },
+    {
+      "frame": 2100,
+      "seconds": 35.0,
+      "decodedMeanAbsoluteRGBError": 1.5251763438786008
+    },
+    {
+      "frame": 2113,
+      "seconds": 35.21666666666667,
+      "decodedMeanAbsoluteRGBError": 1.564105742026749
+    },
+    {
+      "frame": 2139,
+      "seconds": 35.65,
+      "decodedMeanAbsoluteRGBError": 1.5799437371399176
+    },
+    {
+      "frame": 2200,
+      "seconds": 36.666666666666664,
+      "decodedMeanAbsoluteRGBError": 1.5760662615740741
+    },
+    {
+      "frame": 2228,
+      "seconds": 37.13333333333333,
+      "decodedMeanAbsoluteRGBError": 1.600213638117284
+    },
+    {
+      "frame": 2400,
+      "seconds": 40.0,
+      "decodedMeanAbsoluteRGBError": 1.5567541152263376
+    },
+    {
+      "frame": 2570,
+      "seconds": 42.833333333333336,
+      "decodedMeanAbsoluteRGBError": 1.6076972415123456
+    },
+    {
+      "frame": 2700,
+      "seconds": 45.0,
+      "decodedMeanAbsoluteRGBError": 1.629886992026749
+    },
+    {
+      "frame": 2759,
+      "seconds": 45.983333333333334,
+      "decodedMeanAbsoluteRGBError": 1.629886992026749
+    }
+  ],
+  "observedBaselineFill": [
+    {
+      "frames": [
+        45,
+        60,
+        81,
+        111,
+        120
+      ],
+      "decodedTealFillWidthPx": [
+        16,
+        151,
+        452,
+        750,
+        752
+      ]
+    },
+    {
+      "frames": [
+        576,
+        591,
+        612,
+        642,
+        649
+      ],
+      "decodedTealFillWidthPx": [
+        14,
+        144,
+        444,
+        748,
+        752
+      ]
+    }
+  ],
+  "openingBackgroundOnlySourcePixelExact": true,
+  "openingEntranceStates": [
+    {
+      "frame": 0,
+      "headingParts": []
+    },
+    {
+      "frame": 8,
+      "headingParts": [
+        "INDIA · 2010–2026"
+      ]
+    },
+    {
+      "frame": 13,
+      "headingParts": [
+        "INDIA · 2010–2026",
+        "AIDS-related"
+      ]
+    },
+    {
+      "frame": 23,
+      "headingParts": [
+        "INDIA · 2010–2026",
+        "AIDS-related",
+        "deaths"
+      ]
+    },
+    {
+      "frame": 33,
+      "baselineVisible": false
+    },
+    {
+      "frame": 37,
+      "baselineVisible": false
+    },
+    {
+      "frame": 39,
+      "baselineVisible": true
+    },
+    {
+      "frame": 52,
+      "baselineVisible": true
+    }
+  ],
+  "pillOnlySourceDifferenceLaterSamples": [
+    570,
+    632,
+    900,
+    960,
+    1200,
+    1560,
+    1620,
+    1800,
+    2069,
+    2070,
+    2100,
+    2400,
+    2699
+  ],
+  "subjectPill": {
+    "bounds": [
+      748,
+      100,
+      1008,
+      166
+    ],
+    "computedTextSidePaddingPx": 23.0,
+    "addedHorizontalPaddingPerSidePx": 14
+  },
+  "ownerNotes": [
+    "Frame zero contains only the existing background.",
+    "Branding, title, labels and chart stage in; the baseline has no cursor.",
+    "Pill text size and right edge are unchanged. Later samples differ only inside the subject pill."
+  ],
+  "revision": "V5",
+  "previousRevision": "V4",
+  "scriptRevision": "V1",
+  "status": "pending_visual_review",
+  "sourceBase": "6684f04e058d9ac84e97198bc919d3ef92b2220e",
+  "scriptHash": "a227b5c2f1f200059b6d84a7890b1a91150e2d23450dd45bea142ec5de507289",
+  "sourceFiles": {
+    "video.py": "9d629f421eb6130f96d469026e08e0e551b8ec357e1c03a928516685ab0cab6b",
+    "avatar.svg": "0a608f57cb93033a36bce5bd2a7a45bc15bfc3dd26d58478fbf7134d981f818a",
+    "tokens.json": "acb6e7d62389319cee99565997b64eb9d9ab5a541202fb373e20b09408f47b00",
+    "render.py": "393f51d8c6d69aece89d0a46ac11a895500622ead32471fc9a7a3352be484cf0",
+    "art.py": "f6819a43d36905c5146ac062a4d8b1c7266fde7ec0f21675ab3085264e9e0b35",
+    "README.md": "0dd2e311d0faa04c2f2bef79622ee10130fecbd3812be5c238c276ac84029dd5",
+    "test_progress_style.py": "6136d175322faeba053fb4b0ea83bb0b0eec8f7b2da6f3664189cc5824b13735",
+    "progress_style.py": "606be99cd41950f276647963752d2aebd6018ec3bceef1241af2d49cafd68cef",
+    "fastsvg.py": "5af251f8173257164054689436508464528667b2cd48360916055ead6223777c",
+    "qa.py": "e387fd17d809b4a88e4917e1d5d87961cfacecc351c50f0ca931594c56cbf4c1"
+  },
+  "decodedVisualReview": "Visually checked blank first frame and progressive appearance of all opening elements; verified wider pill."
+}

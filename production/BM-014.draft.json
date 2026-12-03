@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-014",
   "ideaId": "ID-024",
-  "status": "silent_preview_v4_opening_and_baseline_motion_for_review",
+  "status": "silent_preview_v5_clean_opening_and_padded_subject_pill_for_review",
   "storyTreatment": {
     "approved": true,
     "approvedOn": "2026-12-03",
@@ -67,10 +67,10 @@
     }
   },
   "silentPreview": {
-    "revision": "V4",
+    "revision": "V5",
     "scriptRevision": "V1",
     "approved": false,
-    "sourceManifest": "production/source/BM-014/visual-preview-v4/manifest.json",
+    "sourceManifest": "production/source/BM-014/visual-preview-v5/manifest.json",
     "continuousVideoRendered": true,
     "audioGenerated": false,
     "provisionalTiming": true,
@@ -79,11 +79,11 @@
     "height": 1920,
     "fps": 60,
     "frameCount": 2760,
-    "filename": "BM-014-silent-preview-v4.mp4",
-    "sha256": "4990ee8bb0639099b018e184960e3e24565763a5a743c641d7d812f6c482b952",
-    "archiveFilename": "BM-014-silent-preview-v4-source.zip",
-    "changes": "Opening reveals complete words in stages. The two 2010 baseline bars fill from left to right with the decorative edge tick removed. Bottom chapter progress and scenes 3–5 remain unchanged.",
-    "archiveSha256": "fb6c6821c7335a0eea283b5d6e5305c2bb135e266c8846857a5fb0330a3b2ce7"
+    "filename": "BM-014-silent-preview-v5.mp4",
+    "sha256": "dd664276094b8ed00c54388e3ac1f3b262004217ddd2d08bdf2a9223fe07710d",
+    "archiveFilename": "BM-014-silent-preview-v5-source.zip",
+    "archiveSha256": "555e3fb4b48e1bb1197c144d365facbb1fe67314af2ccab42973220a9747863f",
+    "changes": "Frame zero is background only. Branding, title, labels and chart ease in; subject pill gained 14 px padding per side without changing font size or right edge."
   },
   "audioHandoff": {
     "path": "production/BM-014-audio-handoff.md",
@@ -126,6 +126,25 @@
       "archiveFilename": "BM-014-silent-preview-v3-source.zip",
       "archiveSha256": "e6ca0cb9ad6312a5724c24e1a8830430cc380d98d2d6de145e8c439d53320d3e",
       "changes": "Opening title fully readable on frame one. Supporting text rises and fades in. Scene 5 target rows, labels and markers enter before their original data fill cues."
+    },
+    {
+      "revision": "V4",
+      "scriptRevision": "V1",
+      "approved": false,
+      "sourceManifest": "production/source/BM-014/visual-preview-v4/manifest.json",
+      "continuousVideoRendered": true,
+      "audioGenerated": false,
+      "provisionalTiming": true,
+      "durationSeconds": 46,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "frameCount": 2760,
+      "filename": "BM-014-silent-preview-v4.mp4",
+      "sha256": "4990ee8bb0639099b018e184960e3e24565763a5a743c641d7d812f6c482b952",
+      "archiveFilename": "BM-014-silent-preview-v4-source.zip",
+      "changes": "Opening reveals complete words in stages. The two 2010 baseline bars fill from left to right with the decorative edge tick removed. Bottom chapter progress and scenes 3–5 remain unchanged.",
+      "archiveSha256": "fb6c6821c7335a0eea283b5d6e5305c2bb135e266c8846857a5fb0330a3b2ce7"
     }
   ]
 }
