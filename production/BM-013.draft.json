@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-013",
   "ideaId": "ID-030",
-  "status": "video_v3_approved_thumbnail_v1_and_upload_copy_pending_review",
+  "status": "video_v3_approved_thumbnail_v2_and_upload_copy_pending_review",
   "storyTreatment": {
     "approved": true,
     "approvedOn": "2026-12-03",
@@ -176,16 +176,33 @@
     "copyWithoutReencoding": true
   },
   "thumbnail": {
-    "filename": "BM-013-terminal-2-expansion-thumbnail.png",
-    "libraryId": "libfile_3545d3e85e1c8191a565171a06a8a78b",
-    "libraryPath": "/BM-013-terminal-2-expansion-thumbnail.png",
-    "sha256": "8cacae45036eae3c7a2692991fbffeadc79c474232bd865ae714a1436f9396ca",
+    "filename": "BM-013-terminal-2-expansion-thumbnail-review-v2.png",
+    "libraryId": "libfile_7f834468939c8191bf7576cf4e380877",
+    "libraryPath": "/BM-013-terminal-2-expansion-thumbnail-review-v2.png",
+    "sha256": "e85856903f4ef0103ba273a4fc54bf372120712ce7bc5f9768cd384f0c2c7249",
     "bytes": 238670,
     "ownerApproved": false,
-    "revision": "V1",
+    "revision": "V2",
     "width": 1080,
     "height": 1920,
-    "platformCropVerified": false
+    "platformCropVerified": false,
+    "headline": "Terminal 2 Expansion",
+    "canonicalExportPendingApproval": true
   },
-  "publishingDraft": "publishing/BM-013-release-page.json"
+  "publishingDraft": "publishing/BM-013-release-page.json",
+  "thumbnailHistory": [
+    {
+      "filename": "BM-013-terminal-2-expansion-thumbnail.png",
+      "libraryId": "libfile_3545d3e85e1c8191a565171a06a8a78b",
+      "libraryPath": "/BM-013-terminal-2-expansion-thumbnail.png",
+      "sha256": "8cacae45036eae3c7a2692991fbffeadc79c474232bd865ae714a1436f9396ca",
+      "bytes": 238670,
+      "ownerApproved": false,
+      "revision": "V1",
+      "width": 1080,
+      "height": 1920,
+      "platformCropVerified": false,
+      "status": "superseded_by_V2"
+    }
+  ]
 }

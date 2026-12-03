@@ -1,0 +1,192 @@
+{
+  "revision": "V2",
+  "png": {
+    "filename": "BM-013-terminal-2-expansion-thumbnail-review-v2.png",
+    "bytes": 242083,
+    "sha256": "e85856903f4ef0103ba273a4fc54bf372120712ce7bc5f9768cd384f0c2c7249"
+  },
+  "fontEvidence": {
+    "display": {
+      "family": "Sora",
+      "weight": 800,
+      "sha256": "2b2522064ff47e780d404fdc7e83bfffca82cfdf0377d9be7eff43598026b926",
+      "glyphs": 378
+    },
+    "body": {
+      "family": "Manrope",
+      "weight": 600,
+      "sha256": "f43edb46a08e1538413ea2383ef01ed93cdab191a2c57d2489d9590985858cf7",
+      "glyphs": 678
+    },
+    "topic": {
+      "family": "Manrope",
+      "weight": 500,
+      "sha256": "502ee33a6e140ad6ef10ef8b762a8e5cf01f33316f318800795725f4cfd539d9",
+      "glyphs": 678
+    }
+  },
+  "avatarVerified": true,
+  "avatarAndPillCenterDeltaPx": 0.5,
+  "sourceAssets": "BM-013 original terminal vectors, generic takeoff vector, original brand avatar and approved fonts; no third-party imagery or generated raster artwork.",
+  "nativeDimensions": [
+    1080,
+    1920
+  ],
+  "textBounds": {
+    "topic": [
+      778,
+      180,
+      992,
+      198
+    ],
+    "kicker": [
+      339,
+      344,
+      741,
+      375
+    ],
+    "headline": [
+      100,
+      431,
+      981,
+      510
+    ],
+    "figure": [
+      154,
+      1228,
+      925,
+      1328
+    ],
+    "unit": [
+      308,
+      1376,
+      771,
+      1419
+    ]
+  },
+  "spatial": {
+    "elements": [
+      {
+        "id": "heading",
+        "band": "heading",
+        "bounds": [
+          100,
+          344,
+          981,
+          510
+        ]
+      },
+      {
+        "id": "terminal",
+        "band": "terminal",
+        "bounds": [
+          129,
+          618,
+          958,
+          1063
+        ]
+      },
+      {
+        "id": "stat",
+        "band": "stat",
+        "bounds": [
+          154,
+          1228,
+          925,
+          1419
+        ]
+      }
+    ],
+    "lane": [
+      296,
+      1616
+    ],
+    "context": "BM-013 cover V2 decoded art and actual font bounds"
+  },
+  "spatialResult": {
+    "context": "BM-013 cover V2 decoded art and actual font bounds",
+    "lane": [
+      296,
+      1616
+    ],
+    "elementGapsPx": [
+      {
+        "from": "heading",
+        "to": "terminal",
+        "px": 108,
+        "withinBand": false
+      },
+      {
+        "from": "terminal",
+        "to": "stat",
+        "px": 165,
+        "withinBand": false
+      }
+    ],
+    "bands": [
+      {
+        "id": "heading",
+        "top": 344,
+        "bottom": 510
+      },
+      {
+        "id": "terminal",
+        "top": 618,
+        "bottom": 1063
+      },
+      {
+        "id": "stat",
+        "top": 1228,
+        "bottom": 1419
+      }
+    ],
+    "bandGapsPx": [
+      {
+        "from": "heading",
+        "to": "terminal",
+        "px": 108
+      },
+      {
+        "from": "terminal",
+        "to": "stat",
+        "px": 165
+      }
+    ],
+    "outerSlackPx": {
+      "top": 48,
+      "bottom": 197
+    },
+    "reservedOutsideLaneExcluded": true,
+    "medianBandGapPx": 136.5,
+    "hardErrors": [],
+    "flags": [],
+    "exceptions": {},
+    "unresolved": [],
+    "passed": true
+  },
+  "ownerApproved": false,
+  "platformCropVerified": false,
+  "isolation": {
+    "baselineSha256": "8cacae45036eae3c7a2692991fbffeadc79c474232bd865ae714a1436f9396ca",
+    "headline": "Terminal 2 Expansion",
+    "changedPixelBounds": [
+      101,
+      427,
+      977,
+      514
+    ],
+    "allowedBounds": [
+      100,
+      427,
+      981,
+      514
+    ],
+    "allOtherPixelsVerifiedIdentical": true
+  },
+  "sourceFiles": {
+    "takeoff.py": "b519df31e9910ceb8461b5d6a4cc6b9d27fb0cece681c97d26b7f6d0a65e77a1",
+    "cover-tokens.json": "acf6edd48c120ed835bee3ae69656ff7b0ce2cbc50c28467e1687ceddefd82ff",
+    "README.md": "42c93647115dce908745d207e061bee57890d604b1167663396252a10584bbc1",
+    "cover.py": "43f850bf7b50b071cada71c0c8b145b44f85c381ca34fba11beef7c214dd1428"
+  }
+}
