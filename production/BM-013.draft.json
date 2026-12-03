@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-013",
   "ideaId": "ID-030",
-  "status": "storyboard_v1_owner_approved_narration_generation_pending",
+  "status": "narration_r2_owner_approved_narrated_preview_pending",
   "storyTreatment": {
     "approved": true,
     "approvedOn": "2026-12-03",
@@ -23,7 +23,7 @@
   },
   "qa": {
     "pending": [
-      "Generate and review final approved-script narration with genuine WhisperX alignment. Continuous production render, device/platform review, release and publication remain separate."
+      "Narrated video preview from approved storyboard and R2 audio. Visual, device/platform and release approvals are separate."
     ]
   },
   "publication": {
@@ -50,6 +50,18 @@
   },
   "audioHandoff": {
     "path": "production/BM-013-audio-handoff.md",
-    "status": "prepared_not_started"
+    "status": "completed_owner_approved"
+  },
+  "narration": {
+    "revision": "R2",
+    "approved": true,
+    "approvedOn": "2026-12-03",
+    "approvalEvidence": "Owner: “Yup it sounds good now we can use this version”",
+    "archiveFilename": "BM-013-narration-R2.zip",
+    "archiveSha256": "641e5bb4c765d3bbffd426c20eb18e3229286ead0176ca9654a42105ed83c8ec",
+    "scene2WavSha256": "4d1afae54f4c7d796f17dcf548d17dc7b39079d79b181d451bad5013d4820c6d",
+    "durationSeconds": 43.2,
+    "acousticallyAlignedWords": 110,
+    "ownerScope": "Only audio. Scene 2 pronunciation corrected; other five scenes unchanged."
   }
 }
