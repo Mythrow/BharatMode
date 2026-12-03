@@ -29,19 +29,19 @@ Updated: 2026-12-03 (IST) · Permanent IDs: 31 · **Never reassign or delete an 
 | **ID-004** | — | IIT Madras inaugurates sleep and autism research facilities | 2026-11-22 | medium | [Research](research/ID-004.md) | — | — |
 | **ID-012** | — | Hindustan Zinc and IIT Madras demonstrate zinc-air range extender in electric three-wheeler | 2026-11 | medium | [Research](research/ID-012.md) | — | — |
 
-## In Progress (1)
+## In Progress (0)
 
-| Idea ID | Production | Title | Event / as-of | Priority | Research | Story draft | Publication |
-|---|---|---|---|---|---|---|---|
-| **ID-030** | BM-013 | L&T wins Bengaluru Airport Terminal 2 Phase II expansion order targeting 45 million annual passengers | 2026-12-02 | high | [Research](research/ID-030.md) | — | — |
+_No content in this stage._
 
 ## Uploaded (owner reported) (0)
 
 _No content in this stage._
 
-## Scheduled (owner reported) (0)
+## Scheduled (owner reported) (1)
 
-_No content in this stage._
+| Idea ID | Production | Title | Event / as-of | Priority | Research | Story draft | Publication |
+|---|---|---|---|---|---|---|---|
+| **ID-030** | BM-013 | L&T wins Bengaluru Airport Terminal 2 Phase II expansion order targeting 45 million annual passengers | 2026-12-02 | high | [Research](research/ID-030.md) | — | Scheduled 2026-12-03 19:00 IST (owner reported; link pending) |
 
 ## Published (owner reported) (12)
 

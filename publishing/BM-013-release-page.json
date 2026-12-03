@@ -4,7 +4,7 @@
   "productionCode": "BM-013",
   "name": "Bengaluru Airport T2 Targets 45M a Year",
   "deliverableSlug": "terminal-2-expansion",
-  "releaseReadiness": "video_v3_and_cover_v4_owner_approved_upload_pending",
+  "releaseReadiness": "video_v3_and_cover_v4_owner_approved_scheduled_owner_reported",
   "fields": {
     "YouTube title": "Bengaluru Airport T2 Targets 45M a Year",
     "YouTube description (includes hashtags)": "Bengaluru’s garden terminal is set to expand. On 2 December 2026, L&T announced it had won the contract for Phase II of Terminal 2 at Kempegowda International Airport. The expansion targets an annual capacity of 45 million passengers, up from the original design capacity of 25 million.\n\nThe contract covers more terminal space, building services, airport systems and work on the apron, where aircraft park and are serviced. For scale, the whole airport handled 44.47 million passengers in FY 2025–26. The 45 million figure is a future capacity target for Terminal 2 alone, and the announcement did not set an opening date.\n\nSources:\nL&T contract announcement: https://www.larsentoubro.com/pressreleases/2026/2026-12-02-lt-wins-major-order-for-bengaluru-airport-expansion\nPIB on the first phase: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1875214&lang=2&reg=48\nAirport FY 2025–26 traffic figures via ACI: https://www.aci-asiapac.aero/media-centre/news/blr-airport-records-strong-growth-in-fy-2025-26-driven-by-surge-in-international-traffic-and-cargo-momentum\n\n#BharatMode #BengaluruAirport #Terminal2 #Infrastructure #Shorts",
@@ -18,11 +18,11 @@
     "Audience": "No, it is not made for kids",
     "Altered or synthetic content disclosure": "Yes (AI-generated soundtrack; use Studio’s AI disclosure control)",
     "License": "Standard YouTube License",
-    "Visibility": "Private until explicit publication approval; no schedule set",
+    "Visibility": "Scheduled for 3 December 2026 at 7:00 p.m. IST (owner reported)",
     "Comments": "Enabled; Basic moderation",
     "Sources and factual caveats": "L&T announced a contract award on 2 December. 45 million is the future annual T2 design capacity, not actual traffic or an opening date; 44.47 million is whole-airport actual traffic in FY 2025–26. Visuals are original explanatory diagrams."
   },
-  "fieldsEvidence": "Proposed copy and settings only; no Studio changes applied.",
+  "fieldsEvidence": "Upload copy and other settings are proposed and not verified in Studio. Visibility reflects the owner-reported schedule.",
   "media": {
     "video": {
       "filename": "BM-013-terminal-2-expansion.mp4",
@@ -181,13 +181,17 @@
   ],
   "publication": {
     "ownerConfirmedPublic": false,
-    "uploadConfirmedByOwner": false,
+    "uploadConfirmedByOwner": true,
     "publishApprovedByOwner": false,
     "youtubeUrl": null,
     "publishedAt": null,
     "uploadedAt": null,
-    "scheduledAt": null,
-    "scheduleTime": null
+    "scheduledAt": "2026-12-03",
+    "scheduleTime": "19:00",
+    "uploadDateUnknown": true,
+    "scheduleTimezone": "Asia/Kolkata",
+    "scheduledReportedOn": "2026-12-03",
+    "scheduleEvidence": "Owner reported BM-013 scheduled for 7:00 p.m. IST on 3 December 2026. Upload date and YouTube URL were not supplied; public visibility has not been verified."
   },
   "titleFitReview": {
     "previousTitle": "Bengaluru Airport’s Terminal 2 Targets 45 Million a Year",
