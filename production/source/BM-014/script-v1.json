@@ -3,10 +3,10 @@
   "ideaId": "ID-024",
   "revision": "V1",
   "title": "AIDS-Related Deaths in India Fall 89%",
-  "status": "script_v1_pending_owner_review",
+  "status": "script_v1_owner_approved",
   "storyTreatmentApprovedOn": "2026-12-03",
   "storyTreatmentApprovalEvidence": "Owner replied “Yes it works” on 3 December 2026 to the displayed BM-014 story treatment, before narration was drafted.",
-  "scriptApproved": false,
+  "scriptApproved": true,
   "wordCount": 96,
   "estimatedDurationSeconds": [
     44,
@@ -39,5 +39,7 @@
     "figures": "MoHFW mid-term estimates: comparative annual outcomes 2010–2026; AIDS-related deaths −89.1%; new HIV infections −60.6%. Source reports 26.7 million HIV tests in FY 2014–15 and 63.9 million in FY 2025–26. Narration rounds the totals; visuals show exact numbers and both fiscal-year labels. Tests are not unique people. Visual target labels and national values: 94.3% know status, 91.5% of those diagnosed are on treatment, 96.4% of those on treatment have viral suppression; 95% is the target at each step. Do not imply these numbers mean elimination or attribute the full declines to one programme.",
     "pronunciation": "HIV spoken as letters; AIDS as one word. No spoken tagline.",
     "visualEvidenceStatus": "Storyboard not started. No year-by-year trend implied by the two endpoints."
-  }
+  },
+  "scriptApprovedOn": "2026-12-03",
+  "scriptApprovalEvidence": "Owner replied “eys” to the exact wording approval question, an unambiguous transposition of “yes” in context."
 }

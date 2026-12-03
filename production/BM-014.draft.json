@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-014",
   "ideaId": "ID-024",
-  "status": "story_treatment_approved_narration_v1_prepared",
+  "status": "narration_v1_approved_storyboard_in_progress",
   "storyTreatment": {
     "approved": true,
     "approvedOn": "2026-12-03",
@@ -12,12 +12,14 @@
   "script": {
     "path": "production/source/BM-014/script-v1.json",
     "revision": "V1",
-    "approved": false,
+    "approved": true,
     "wordCount": 96,
     "estimatedDurationSeconds": [
       44,
       51
-    ]
+    ],
+    "approvedOn": "2026-12-03",
+    "approvalEvidence": "Owner replied “eys” to the exact wording approval question, an unambiguous transposition of “yes” in context."
   },
   "publication": {
     "targetDate": null,
