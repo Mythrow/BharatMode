@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-014",
   "ideaId": "ID-024",
-  "status": "approved_intro_style_integrated_full_silent_v6_for_review",
+  "status": "narrated_v6_owner_approved_upload_package_for_review",
   "storyTreatment": {
     "approved": true,
     "approvedOn": "2026-12-03",
@@ -69,7 +69,7 @@
   "silentPreview": {
     "revision": "V6",
     "scriptRevision": "V1",
-    "approved": false,
+    "approved": true,
     "sourceManifest": "production/source/BM-014/visual-preview-v6/manifest.json",
     "continuousVideoRendered": true,
     "audioGenerated": false,
@@ -87,7 +87,7 @@
   },
   "audioHandoff": {
     "path": "production/BM-014-audio-handoff.md",
-    "status": "prepared_not_started"
+    "status": "complete_five_approved_narration_takes"
   },
   "silentPreviewHistory": [
     {
@@ -171,5 +171,37 @@
     "scope": "Motion treatment approved for all new Bharat Mode videos; not approval of the full BM-014 visual preview or publication.",
     "configuration": "src/opening-motion-standard.json",
     "sourceClip": "BM-014-scene-1-C-chart-typewriter.mp4"
-  }
+  },
+  "narratedPreview": {
+    "revision": "V6",
+    "ownerApproved": true,
+    "approvedOn": "2026-12-03",
+    "file": {
+      "filename": "BM-014-india-hiv-progress.mp4",
+      "sha256": "823b4e9606258c083e56fb52c09bf53d078db2917b8d6d9b0cd8fd868c4cce93",
+      "bytes": 9591548,
+      "revision": "V6",
+      "ownerApproved": true,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "durationSeconds": 39.4,
+      "copyWithoutReencoding": true
+    },
+    "transitions": {
+      "durationFrames": 20,
+      "direction": "right-to-left",
+      "sameColor": [
+        "1 → 2: diagonal reveal",
+        "4 → 5: diagonal reveal"
+      ],
+      "paletteChange": [
+        "2 → 3: Silk sweep",
+        "3 → 4: Silk sweep"
+      ]
+    },
+    "check": "production/source/BM-014/narrated-preview-v6-qa.json",
+    "audio": "All five approved takes; verified acoustic caption timing and approved soundtrack mix. Only transition direction changed from V5."
+  },
+  "releaseDraft": "publishing/BM-014-release-page.json"
 }

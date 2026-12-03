@@ -1,0 +1,66 @@
+{
+  "states": [
+    {
+      "context": "BM-014 cover native glyph and artwork bounds",
+      "lane": [
+        296,
+        1616
+      ],
+      "elementGapsPx": [
+        {
+          "from": "heading",
+          "to": "care-art",
+          "px": 141,
+          "withinBand": false
+        },
+        {
+          "from": "care-art",
+          "to": "outcome",
+          "px": 124,
+          "withinBand": false
+        }
+      ],
+      "bands": [
+        {
+          "id": "heading",
+          "top": 356,
+          "bottom": 661
+        },
+        {
+          "id": "hero",
+          "top": 802,
+          "bottom": 1224
+        },
+        {
+          "id": "metric",
+          "top": 1348,
+          "bottom": 1588
+        }
+      ],
+      "bandGapsPx": [
+        {
+          "from": "heading",
+          "to": "hero",
+          "px": 141
+        },
+        {
+          "from": "hero",
+          "to": "metric",
+          "px": 124
+        }
+      ],
+      "outerSlackPx": {
+        "top": 60,
+        "bottom": 28
+      },
+      "reservedOutsideLaneExcluded": true,
+      "medianBandGapPx": 132.5,
+      "hardErrors": [],
+      "flags": [],
+      "exceptions": {},
+      "unresolved": [],
+      "passed": true
+    }
+  ],
+  "passed": true
+}

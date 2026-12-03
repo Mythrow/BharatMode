@@ -1,0 +1,54 @@
+{
+  "id": "BM-014",
+  "ideaId": "ID-024",
+  "productionCode": "BM-014",
+  "name": "India’s AIDS-Related Deaths Fall 89%",
+  "deliverableSlug": "india-hiv-progress",
+  "releaseReadiness": "video_v6_owner_approved_cover_v1_and_upload_copy_for_review",
+  "fields": {
+    "YouTube title": "India’s AIDS-Related Deaths Fall 89%",
+    "YouTube description (includes hashtags)": "India’s estimated annual AIDS-related deaths fell 89.1% from 2010 to 2026. Estimated annual new HIV infections fell 60.6% over the same period.\n\nAnnual HIV tests rose from 26.7 million in FY 2014–15 to 63.9 million in FY 2025–26. Those figures count tests, not unique people. India met the UNAIDS benchmark for viral suppression among people on treatment, but remained below the benchmarks for diagnosis and treatment coverage.\n\nSources:\nMinistry of Health and Family Welfare, India HIV Mid-Term Estimates 2026: https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2344250&lang=1&reg=3\nUNAIDS, how the 95–95–95 targets are measured: https://unaids.org/en/resources/documents/2024/progress-towards-95-95-95\n\n#BharatMode #HIV #PublicHealth #India #Shorts",
+    "Hashtags": "#BharatMode #HIV #PublicHealth #India #Shorts",
+    "Tags": "Bharat Mode, HIV India, AIDS-related deaths, India HIV Mid-Term Estimates 2026, HIV testing India, UNAIDS 95-95-95, NACO, public health India, viral suppression",
+    "Playlist": "Healthcare & Medicine",
+    "Additional playlists": "None",
+    "Category": "Science & Technology",
+    "Video language": "English",
+    "Title and description language": "English",
+    "Audience": "No, not made for kids",
+    "Altered or synthetic content disclosure": "Yes, generated soundtrack",
+    "License": "Standard YouTube License",
+    "Visibility": "Private while reviewing in Studio, no schedule set",
+    "Comments": "Enabled; Basic moderation",
+    "Sources and factual caveats": "Mortality and incidence are estimates for annual outcomes, not elimination. Tests are not people; the UNAIDS thresholds use successive denominators."
+  },
+  "fieldsEvidence": "Proposed settings only. No Studio upload or scheduling; actual Shorts title fit and cover crop not verified.",
+  "media": {
+    "video": {
+      "filename": "BM-014-india-hiv-progress.mp4",
+      "sha256": "823b4e9606258c083e56fb52c09bf53d078db2917b8d6d9b0cd8fd868c4cce93",
+      "bytes": 9591548,
+      "revision": "V6",
+      "ownerApproved": true,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "durationSeconds": 39.4,
+      "copyWithoutReencoding": true
+    },
+    "thumbnail": {
+      "filename": "BM-014-india-hiv-progress-thumbnail.png",
+      "sha256": "773827efc3d2154ae49d2d6ac80ee6819ae86b7c1fc8b81022905a45c0837726",
+      "bytes": 89678,
+      "revision": "V1",
+      "ownerApproved": false,
+      "platformCropVerified": false
+    }
+  },
+  "publication": {
+    "uploaded": false,
+    "scheduled": false,
+    "published": false,
+    "approvalGranted": false
+  }
+}

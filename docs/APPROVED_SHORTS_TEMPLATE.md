@@ -45,7 +45,7 @@ Owner approved V6 on 23 Nov and BM-003 Revision 5 open-canvas direction on 24 No
 
 Only A–F are approved; the Cascade and Tone Bridge demos are excluded. Aim for about one third of a second (20 frames at 60 fps). Animate only the background; preserve outgoing artwork and text until the hard editorial cut and start the incoming content entrances immediately. Do not fade the whole composition, overlap editorial layers, or replay chrome entrances. The logo, topic pill, captions and chapter progress retain their established motion, synchronization and placement. Confirm contrast throughout the effect and inspect decoded before, during and after frames. Apply prospectively; leave published videos unchanged.
 
-**BM-014 preview application:** A on scenes 1→2 and 4→5; clean cuts on 2→3 and 3→4; no accent.
+**BM-014 example (approved narrated V6):** Right-to-left Diagonal reveal for same-colour changes (1→2 and 4→5); right-to-left Silk sweep across palette changes (2→3 and 3→4). This is an episode-specific selection, not a new default.
 
 ## Universal caption appearance and typography — owner correction, 30 November 2026 (BM-008 onward)
 

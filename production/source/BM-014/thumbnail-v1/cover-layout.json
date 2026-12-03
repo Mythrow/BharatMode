@@ -1,0 +1,43 @@
+{
+  "states": [
+    {
+      "context": "BM-014 cover native glyph and artwork bounds",
+      "lane": [
+        296,
+        1616
+      ],
+      "elements": [
+        {
+          "id": "heading",
+          "band": "heading",
+          "bounds": [
+            275,
+            356,
+            805,
+            661
+          ]
+        },
+        {
+          "id": "care-art",
+          "band": "hero",
+          "bounds": [
+            232,
+            802,
+            854,
+            1224
+          ]
+        },
+        {
+          "id": "outcome",
+          "band": "metric",
+          "bounds": [
+            254,
+            1348,
+            825,
+            1588
+          ]
+        }
+      ]
+    }
+  ]
+}

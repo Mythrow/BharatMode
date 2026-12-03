@@ -1,0 +1,77 @@
+{
+  "filename": "BM-014-india-hiv-progress-thumbnail.png",
+  "sha256": "773827efc3d2154ae49d2d6ac80ee6819ae86b7c1fc8b81022905a45c0837726",
+  "bytes": 89678,
+  "ownerApproved": false,
+  "platformCropVerified": false,
+  "textBounds": {
+    "pill": [
+      768,
+      168,
+      989,
+      190
+    ],
+    "kicker": [
+      483,
+      356,
+      597,
+      388
+    ],
+    "title_1": [
+      424,
+      441,
+      656,
+      531
+    ],
+    "title_2": [
+      275,
+      552,
+      805,
+      661
+    ],
+    "stat": [
+      308,
+      1348,
+      771,
+      1469
+    ],
+    "qualifier": [
+      254,
+      1512,
+      825,
+      1543
+    ],
+    "baseline": [
+      464,
+      1567,
+      615,
+      1588
+    ]
+  },
+  "heroBounds": [
+    232,
+    802,
+    854,
+    1224
+  ],
+  "fonts": {
+    "display": {
+      "family": "Sora",
+      "weight": 800,
+      "sha256": "2b2522064ff47e780d404fdc7e83bfffca82cfdf0377d9be7eff43598026b926",
+      "glyphs": 378
+    },
+    "body": {
+      "family": "Manrope",
+      "weight": 600,
+      "sha256": "f43edb46a08e1538413ea2383ef01ed93cdab191a2c57d2489d9590985858cf7",
+      "glyphs": 678
+    },
+    "topic": {
+      "family": "Manrope",
+      "weight": 500,
+      "sha256": "502ee33a6e140ad6ef10ef8b762a8e5cf01f33316f318800795725f4cfd539d9",
+      "glyphs": 678
+    }
+  }
+}

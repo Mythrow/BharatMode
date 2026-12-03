@@ -1,0 +1,73 @@
+{
+  "frames": 2364,
+  "audioPacketDataAndTimingUnchanged": true,
+  "reviewedTransitionWindows": [
+    530,
+    839,
+    1481,
+    1852
+  ],
+  "rightToLeftEdgePositions": [
+    [
+      1068.0,
+      246.5
+    ],
+    [
+      906.5,
+      194.5
+    ],
+    [
+      886.0,
+      172.5
+    ],
+    [
+      1068.5,
+      246.0
+    ]
+  ],
+  "changedFrames": 1016,
+  "onlyModifiedGops": [
+    [
+      530,
+      1099
+    ],
+    [
+      1349,
+      1741
+    ],
+    [
+      1852,
+      2102
+    ]
+  ],
+  "originalFramesOutsideGopsVerified": 1153,
+  "effectFrames": [
+    [
+      530,
+      550
+    ],
+    [
+      839,
+      859
+    ],
+    [
+      1481,
+      1501
+    ],
+    [
+      1852,
+      1872
+    ]
+  ],
+  "sampleMeanPixelErrorsAfterEffect": {
+    "552": 0.06300733024691359,
+    "800": 0.0,
+    "861": 0.04448575745884774,
+    "1100": 0.0,
+    "1503": 0.052688400205761314,
+    "1680": 0.043214056069958845,
+    "1874": 0.042909111368312755,
+    "2099": 0.04157728909465021
+  },
+  "reviewOnlySha256": "823b4e9606258c083e56fb52c09bf53d078db2917b8d6d9b0cd8fd868c4cce93"
+}
