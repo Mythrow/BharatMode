@@ -1,0 +1,31 @@
+{
+  "productionCode": "BM-014",
+  "ideaId": "ID-024",
+  "status": "story_treatment_approved_narration_v1_prepared",
+  "storyTreatment": {
+    "approved": true,
+    "approvedOn": "2026-12-03",
+    "title": "AIDS-Related Deaths in India Fall 89%",
+    "evidence": "Owner replied “Yes it works” on 3 December 2026 to the displayed BM-014 story treatment, before narration was drafted.",
+    "researchPath": "content/research/ID-024.md"
+  },
+  "script": {
+    "path": "production/source/BM-014/script-v1.json",
+    "revision": "V1",
+    "approved": false,
+    "wordCount": 96,
+    "estimatedDurationSeconds": [
+      44,
+      51
+    ]
+  },
+  "publication": {
+    "targetDate": null,
+    "targetTimeIST": null,
+    "scheduled": false,
+    "ownerConfirmedPublic": false,
+    "publishedAt": null,
+    "youtubeUrl": null,
+    "publishApprovedByOwner": false
+  }
+}

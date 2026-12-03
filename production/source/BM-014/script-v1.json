@@ -1,0 +1,43 @@
+{
+  "productionCode": "BM-014",
+  "ideaId": "ID-024",
+  "revision": "V1",
+  "title": "AIDS-Related Deaths in India Fall 89%",
+  "status": "script_v1_pending_owner_review",
+  "storyTreatmentApprovedOn": "2026-12-03",
+  "storyTreatmentApprovalEvidence": "Owner replied “Yes it works” on 3 December 2026 to the displayed BM-014 story treatment, before narration was drafted.",
+  "scriptApproved": false,
+  "wordCount": 96,
+  "estimatedDurationSeconds": [
+    44,
+    51
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "narration": "India’s annual AIDS-related deaths fell by eighty-nine point one percent between twenty ten and twenty twenty-six, according to new government estimates."
+    },
+    {
+      "scene": 2,
+      "narration": "Over the same period, annual new HIV infections fell by sixty point six percent."
+    },
+    {
+      "scene": 3,
+      "narration": "HIV testing also expanded. India went from about twenty-seven million tests a year to nearly sixty-four million in the financial year ending March twenty twenty-six."
+    },
+    {
+      "scene": 4,
+      "narration": "Testing helps people learn their HIV status. Staying on treatment can keep the virus under control."
+    },
+    {
+      "scene": 5,
+      "narration": "India met the national target for viral suppression among people on treatment, but fell short on diagnosis and treatment coverage."
+    }
+  ],
+  "notes": {
+    "claimLedger": "content/research/ID-024.md",
+    "figures": "MoHFW mid-term estimates: comparative annual outcomes 2010–2026; AIDS-related deaths −89.1%; new HIV infections −60.6%. Source reports 26.7 million HIV tests in FY 2014–15 and 63.9 million in FY 2025–26. Narration rounds the totals; visuals show exact numbers and both fiscal-year labels. Tests are not unique people. Visual target labels and national values: 94.3% know status, 91.5% of those diagnosed are on treatment, 96.4% of those on treatment have viral suppression; 95% is the target at each step. Do not imply these numbers mean elimination or attribute the full declines to one programme.",
+    "pronunciation": "HIV spoken as letters; AIDS as one word. No spoken tagline.",
+    "visualEvidenceStatus": "Storyboard not started. No year-by-year trend implied by the two endpoints."
+  }
+}
