@@ -6,12 +6,11 @@ Updated: 2026-12-03 (IST) · Permanent IDs: 33 · **Never reassign or delete an 
 
 > This document is generated from `content/registry.json`. Use the registry command to add and move content; run `npm run content:check` before committing. An idea is not a published video.
 
-## Idea (20)
+## Idea (19)
 
 | Idea ID | Production | Title | Event / as-of | Priority | Research | Story draft | Publication |
 |---|---|---|---|---|---|---|---|
 | **ID-031** | — | BEML begins prototype manufacturing for Chennai Metro Phase II driverless train order | 2026-12-02 | high | [Research](research/ID-031.md) | — | — |
-| **ID-024** | — | India reports 89.1% decline in AIDS-related deaths and 60.6% decline in new HIV infections since 2010 | 2026-12-01 | high | [Research](research/ID-024.md) | — | — |
 | **ID-026** | — | Dalmia Cement commences commercial production at Rewa facility | 2026-12-01 | high | [Research](research/ID-026.md) | — | — |
 | **ID-027** | — | Aerospace Services India inaugurates air defence maintenance and innovation centre | 2026-12-01 | high | [Research](research/ID-027.md) | — | — |
 | **ID-020** | — | India's industrial production rises 13.2% in October 2026 | 2026-11-30 | high | [Research](research/ID-020.md) | — | — |
@@ -31,9 +30,11 @@ Updated: 2026-12-03 (IST) · Permanent IDs: 33 · **Never reassign or delete an 
 | **ID-004** | — | IIT Madras inaugurates sleep and autism research facilities | 2026-11-22 | medium | [Research](research/ID-004.md) | — | — |
 | **ID-012** | — | Hindustan Zinc and IIT Madras demonstrate zinc-air range extender in electric three-wheeler | 2026-11 | medium | [Research](research/ID-012.md) | — | — |
 
-## In Progress (0)
+## In Progress (1)
 
-_No content in this stage._
+| Idea ID | Production | Title | Event / as-of | Priority | Research | Story draft | Publication |
+|---|---|---|---|---|---|---|---|
+| **ID-024** | BM-014 | India reports 89.1% decline in AIDS-related deaths and 60.6% decline in new HIV infections since 2010 | 2026-12-01 | high | [Research](research/ID-024.md) | — | — |
 
 ## Uploaded (owner reported) (0)
 

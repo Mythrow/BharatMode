@@ -1237,7 +1237,7 @@
     },
     {
       "id": "ID-024",
-      "productionCode": null,
+      "productionCode": "BM-014",
       "title": "India reports 89.1% decline in AIDS-related deaths and 60.6% decline in new HIV infections since 2010",
       "slug": "india-hiv-estimates-2026",
       "storyKey": "india-hiv-midterm-estimates-2026-12-01",
@@ -1255,11 +1255,11 @@
         "https://indianexpress.com/article/india/india-makes-strides-in-hiv-fight-but-challenges-remain-10987502/",
         "https://timesofindia.indiatimes.com/india/50k-new-hiv-infections-18k-deaths-in-26-report/amp_articleshow/136347225.cms"
       ],
-      "stage": "idea",
+      "stage": "in_progress",
       "priority": "high",
       "sourceDate": "2026-12-01",
       "discoveredAt": "2026-12-02",
-      "updatedAt": "2026-12-02",
+      "updatedAt": "2026-12-03",
       "researchPath": "content/research/ID-024.md",
       "storyPath": null,
       "relatedIds": [],
@@ -1273,8 +1273,15 @@
           "from": null,
           "to": "idea",
           "note": "MoHFW announcement 1 Dec 15:20 IST on World AIDS Day; reporting 2 Dec including TOI 01:31 IST. India HIV Mid-Term Estimates 2026 reports AIDS-related mortality down 89.1% and annual new infections down 60.6% since 2010; 10 states and 250 districts meet three UNAIDS targets; national cascade 94.3/91.5/96.4, not all targets achieved. Government estimates, not eradication. Approximately 50,000 new infections and 18,000 deaths estimated in 2026; avoid stigmatizing language and claims of cure. Score 24/25 (surprise 5, sourcing 5, significance 5, explanatory 5, visuals 4). Recommended for owner review; distinct from ICMR transfer agreements."
+        },
+        {
+          "at": "2026-12-03",
+          "from": "idea",
+          "to": "in_progress",
+          "note": "Owner selected ID-024 for BM-014 on 3 December 2026. Story treatment and narration are separate reviews."
         }
-      ]
+      ],
+      "productionSelectedAt": "2026-12-03"
     },
     {
       "id": "ID-025",
