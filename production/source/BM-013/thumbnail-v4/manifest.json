@@ -1,0 +1,309 @@
+{
+  "revision": "V4",
+  "png": {
+    "filename": "BM-013-terminal-2-expansion-thumbnail-review-v4.png",
+    "bytes": 256375,
+    "sha256": "8d98fd5932932f209a5a34ff0b992027dc92a2697092908c777a891ffc316797"
+  },
+  "fontEvidence": {
+    "display": {
+      "family": "Sora",
+      "weight": 800,
+      "sha256": "2b2522064ff47e780d404fdc7e83bfffca82cfdf0377d9be7eff43598026b926",
+      "glyphs": 378
+    },
+    "body": {
+      "family": "Manrope",
+      "weight": 600,
+      "sha256": "f43edb46a08e1538413ea2383ef01ed93cdab191a2c57d2489d9590985858cf7",
+      "glyphs": 678
+    },
+    "topic": {
+      "family": "Manrope",
+      "weight": 500,
+      "sha256": "502ee33a6e140ad6ef10ef8b762a8e5cf01f33316f318800795725f4cfd539d9",
+      "glyphs": 678
+    }
+  },
+  "avatarVerified": true,
+  "avatarAndPillCenterDeltaPx": 0.5,
+  "sourceAssets": "BM-013 original terminal vectors, generic takeoff vector, original brand avatar and approved fonts; no third-party imagery or generated raster artwork.",
+  "nativeDimensions": [
+    1080,
+    1920
+  ],
+  "textBounds": {
+    "topic": [
+      778,
+      180,
+      992,
+      198
+    ],
+    "kicker": [
+      339,
+      362,
+      741,
+      393
+    ],
+    "headline_1": [
+      237,
+      447,
+      843,
+      536
+    ],
+    "headline_2": [
+      238,
+      551,
+      842,
+      660
+    ],
+    "figure": [
+      127,
+      1372,
+      953,
+      1478
+    ],
+    "unit": [
+      308,
+      1542,
+      771,
+      1585
+    ]
+  },
+  "spatial": {
+    "elements": [
+      {
+        "id": "heading",
+        "band": "heading",
+        "bounds": [
+          237,
+          362,
+          843,
+          660
+        ]
+      },
+      {
+        "id": "terminal",
+        "band": "terminal",
+        "bounds": [
+          99,
+          783,
+          989,
+          1252
+        ]
+      },
+      {
+        "id": "stat",
+        "band": "stat",
+        "bounds": [
+          127,
+          1372,
+          953,
+          1585
+        ]
+      }
+    ],
+    "lane": [
+      296,
+      1616
+    ],
+    "context": "BM-013 cover V4 decoded art and actual font bounds"
+  },
+  "spatialResult": {
+    "context": "BM-013 cover V4 decoded art and actual font bounds",
+    "lane": [
+      296,
+      1616
+    ],
+    "elementGapsPx": [
+      {
+        "from": "heading",
+        "to": "terminal",
+        "px": 123,
+        "withinBand": false
+      },
+      {
+        "from": "terminal",
+        "to": "stat",
+        "px": 120,
+        "withinBand": false
+      }
+    ],
+    "bands": [
+      {
+        "id": "heading",
+        "top": 362,
+        "bottom": 660
+      },
+      {
+        "id": "terminal",
+        "top": 783,
+        "bottom": 1252
+      },
+      {
+        "id": "stat",
+        "top": 1372,
+        "bottom": 1585
+      }
+    ],
+    "bandGapsPx": [
+      {
+        "from": "heading",
+        "to": "terminal",
+        "px": 123
+      },
+      {
+        "from": "terminal",
+        "to": "stat",
+        "px": 120
+      }
+    ],
+    "outerSlackPx": {
+      "top": 66,
+      "bottom": 31
+    },
+    "reservedOutsideLaneExcluded": true,
+    "medianBandGapPx": 121.5,
+    "hardErrors": [],
+    "flags": [],
+    "exceptions": {},
+    "unresolved": [],
+    "passed": true
+  },
+  "ownerApproved": false,
+  "platformCropVerified": false,
+  "visibleCoverBounds": {
+    "avatar": [
+      72,
+      120,
+      210,
+      258
+    ],
+    "pill": [
+      761,
+      156,
+      1008,
+      221
+    ],
+    "artwork": [
+      99,
+      783,
+      989,
+      1252
+    ],
+    "topic": [
+      778,
+      180,
+      992,
+      198
+    ],
+    "kicker": [
+      339,
+      362,
+      741,
+      393
+    ],
+    "headline_1": [
+      237,
+      447,
+      843,
+      536
+    ],
+    "headline_2": [
+      238,
+      551,
+      842,
+      660
+    ],
+    "figure": [
+      127,
+      1372,
+      953,
+      1478
+    ],
+    "unit": [
+      308,
+      1542,
+      771,
+      1585
+    ]
+  },
+  "simulatedGridCrops": [
+    {
+      "label": "Grid-style 360px scale; light top/bottom crop",
+      "yCrop": [
+        108,
+        1836
+      ],
+      "checkedElements": [
+        "avatar",
+        "pill",
+        "artwork",
+        "topic",
+        "kicker",
+        "headline_1",
+        "headline_2",
+        "figure",
+        "unit"
+      ],
+      "contentTopClearPx": 12,
+      "contentBottomClearPx": 251
+    },
+    {
+      "label": "Body-only crop stress test",
+      "yCrop": [
+        240,
+        1635
+      ],
+      "checkedElements": [
+        "artwork",
+        "kicker",
+        "headline_1",
+        "headline_2",
+        "figure",
+        "unit"
+      ],
+      "contentTopClearPx": 122,
+      "contentBottomClearPx": 50
+    },
+    {
+      "label": "Body-only higher crop stress test",
+      "yCrop": [
+        261,
+        1611
+      ],
+      "checkedElements": [
+        "artwork",
+        "kicker",
+        "headline_1",
+        "headline_2",
+        "figure",
+        "unit"
+      ],
+      "contentTopClearPx": 101,
+      "contentBottomClearPx": 26
+    }
+  ],
+  "bottomSpaceFullCanvasPx": 335,
+  "headerRegression": {
+    "matchedBaselineRevision": "V2",
+    "baselineSha256": "e85856903f4ef0103ba273a4fc54bf372120712ce7bc5f9768cd384f0c2c7249",
+    "exactUnchangedStrip": [
+      0,
+      0,
+      1080,
+      278
+    ]
+  },
+  "sourceFiles": {
+    "README.md": "c4b7df9c05634d2bfbd54417944923b8380825e0574b81100776b4a57b724117",
+    "cover-tokens.json": "acf6edd48c120ed835bee3ae69656ff7b0ce2cbc50c28467e1687ceddefd82ff",
+    "cover.py": "9269c35f97fddd4f5e8b46c93f2c3b4f9c5e97a15f1d78ab9d06b945e5b28a3c",
+    "takeoff.py": "b519df31e9910ceb8461b5d6a4cc6b9d27fb0cece681c97d26b7f6d0a65e77a1"
+  },
+  "baseline": {
+    "previousCoverRevision": "V3",
+    "sha256": "d6b91b85985dbffaf97b4064c78dbd1350e997cb2cfec9fc5746a1878ac4f044",
+    "scope": "Restore V2 header pixel for pixel; change headline wrapping, art placement/scale and capacity group spacing only."
+  }
+}
