@@ -1,0 +1,130 @@
+{
+  "productionCode": "BM-015",
+  "revision": "V1",
+  "scriptRevision": "V2",
+  "approved": false,
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "provisionalDurationSeconds": 54,
+  "intervalSeconds": 5,
+  "frames": [
+    {
+      "time": 0,
+      "frame": 0,
+      "scene": 1,
+      "file": "BM-015-00s.png",
+      "sha256": "8c2f9b3d23501c6a9a4edb3bcdaf209e25df9610bf9a43f217adadf20c655302"
+    },
+    {
+      "time": 5,
+      "frame": 300,
+      "scene": 1,
+      "file": "BM-015-05s.png",
+      "sha256": "7db51a7c54c02f987871be0e74aee501fe88caa8003d16e5ce1fa2742267f052"
+    },
+    {
+      "time": 10,
+      "frame": 600,
+      "scene": 2,
+      "file": "BM-015-10s.png",
+      "sha256": "a9ff52e2b8a061bc7cd1897e70d10c7de7fa3c14da75aba02e7724cd8bb7a03e"
+    },
+    {
+      "time": 15,
+      "frame": 900,
+      "scene": 2,
+      "file": "BM-015-15s.png",
+      "sha256": "16a168b6b453ff5908c099a369fe88551014146be159944e5ca9a60c1066a1f4"
+    },
+    {
+      "time": 20,
+      "frame": 1200,
+      "scene": 2,
+      "file": "BM-015-20s.png",
+      "sha256": "e15593664ed7eff4a52ffec719773bfdcc60f7e3dd6f94a3b42273832b79c6df"
+    },
+    {
+      "time": 25,
+      "frame": 1500,
+      "scene": 3,
+      "file": "BM-015-25s.png",
+      "sha256": "33beb9ec0fd7f8ba765897438c6521ed600a70a1fe5b279cf0db4a9871f980b6"
+    },
+    {
+      "time": 30,
+      "frame": 1800,
+      "scene": 3,
+      "file": "BM-015-30s.png",
+      "sha256": "9d93fec4dbc9463adfb25c850336f525eaf3066c7fa967aae7bf43529f6cff96"
+    },
+    {
+      "time": 35,
+      "frame": 2100,
+      "scene": 4,
+      "file": "BM-015-35s.png",
+      "sha256": "8882332b7eab5cf906da610834b35a17c47069f9873a36e44b1de00879098c2b"
+    },
+    {
+      "time": 40,
+      "frame": 2400,
+      "scene": 4,
+      "file": "BM-015-40s.png",
+      "sha256": "6df38881d7a6830d3c2c9e62c0bf1441366aca837016904aa40b460c4385daef"
+    },
+    {
+      "time": 45,
+      "frame": 2700,
+      "scene": 5,
+      "file": "BM-015-45s.png",
+      "sha256": "7e5953f3aee3fd5f89df756914816629a81acf495ac5c4cdd7be6765189bde46"
+    },
+    {
+      "time": 50,
+      "frame": 3000,
+      "scene": 5,
+      "file": "BM-015-50s.png",
+      "sha256": "136ce47168f6b5ad88eaadeb52bda4374866087079c277e39fa89b49b5274263"
+    }
+  ],
+  "sceneStartsSeconds": [
+    0,
+    9,
+    21.5,
+    33.5,
+    44
+  ],
+  "noAudio": true,
+  "sampledLayoutChecks": 178,
+  "fontSha256": {
+    "display": "2b2522064ff47e780d404fdc7e83bfffca82cfdf0377d9be7eff43598026b926",
+    "body": "f43edb46a08e1538413ea2383ef01ed93cdab191a2c57d2489d9590985858cf7",
+    "topic": "502ee33a6e140ad6ef10ef8b762a8e5cf01f33316f318800795725f4cfd539d9"
+  },
+  "hdiValues": [
+    [
+      2015,
+      0.632
+    ],
+    [
+      2020,
+      0.652
+    ],
+    [
+      2022,
+      0.676
+    ],
+    [
+      2023,
+      0.692
+    ],
+    [
+      2024,
+      0.699
+    ],
+    [
+      2025,
+      0.7
+    ]
+  ]
+}
