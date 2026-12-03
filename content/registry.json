@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "updatedAt": "2026-12-03",
-  "nextSequence": 34,
+  "nextSequence": 36,
   "items": [
     {
       "id": "ID-001",
@@ -1638,6 +1638,7 @@
       "discoveredAt": "2026-12-03",
       "updatedAt": "2026-12-03",
       "sourceUrls": [
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344956&lang=2&reg=48",
         "https://www.psuconnect.in/psu-news/beml-commences-prototype-train-manufacturing-for-chennai-metro-phase-ii-advancing-next-generation-urban-mobility",
         "https://wcag.chennaimetrorail.org/wp-content/uploads/2024/12/Press-Release-23.12.2024-English.pdf"
       ],
@@ -1730,6 +1731,78 @@
           "from": null,
           "to": "idea",
           "note": "Launched in Mumbai on 1 Dec and announced by PIB on 2 Dec. The first round selected ten teams from 299 submissions; those teams are undergoing clinical validation or piloting with hospitals. The angle is what it takes to test cancer-care AI in real hospitals. This is a new grant call, not a proven diagnostic breakthrough or nationwide deployment."
+        }
+      ]
+    },
+    {
+      "id": "ID-034",
+      "slug": "birac-rdi-first-agreements",
+      "title": "BIRAC signs ₹485.2 crore in first biotech scale-up agreements",
+      "stage": "idea",
+      "priority": "high",
+      "category": "science",
+      "storyKey": "birac-rdi-first-definitive-agreements-2026-12-01",
+      "topicKey": "birac-biotech-rdi-co-investment",
+      "aliases": [
+        "BIRAC-RDI first cohort",
+        "Biotech scale-up agreements"
+      ],
+      "eventDate": "2026-12-01",
+      "sourceDate": "2026-12-03",
+      "discoveredAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "sourceUrls": [
+        "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2345259&reg=48&lang=2"
+      ],
+      "researchPath": "content/research/ID-034.md",
+      "storyPath": null,
+      "relatedIds": [],
+      "distinguishingUpdate": null,
+      "publishedAt": null,
+      "youtubeUrl": null,
+      "publishApprovedByOwner": false,
+      "stageHistory": [
+        {
+          "at": "2026-12-03",
+          "from": null,
+          "to": "idea",
+          "note": "The Department of Biotechnology reports five definitive agreements signed on 1 Dec, committing ₹485.2 crore; the announcement was issued 3 Dec. Separate ₹70.5 crore term sheets are indicative and excluded. Tell the lab-to-market story, using seaweed farming as a safe illustrative example. Commitment is not disbursement or evidence of commercial outcomes. Distinct from ICMR technology transfers and the CATCH 2.0 grant call."
+        }
+      ]
+    },
+    {
+      "id": "ID-035",
+      "slug": "inox-gujarat-space-manufacturing-mou",
+      "title": "INOX India signs ₹500 crore Gujarat space manufacturing MoU",
+      "stage": "idea",
+      "priority": "medium",
+      "category": "manufacturing",
+      "storyKey": "inox-gujarat-space-manufacturing-mou-2026-12-03",
+      "topicKey": "gujarat-civil-space-ground-infrastructure-manufacturing",
+      "aliases": [
+        "INOXCVA Gujarat space manufacturing",
+        "Gujarat INOX India MoU"
+      ],
+      "eventDate": "2026-12-03",
+      "sourceDate": "2026-12-03",
+      "discoveredAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "sourceUrls": [
+        "https://nsearchives.nseindia.com/corporate/KAMLESHS_03122026161934_SEPressReleaseIntimationIIL03122026.pdf"
+      ],
+      "researchPath": "content/research/ID-035.md",
+      "storyPath": null,
+      "relatedIds": [],
+      "distinguishingUpdate": null,
+      "publishedAt": null,
+      "youtubeUrl": null,
+      "publishApprovedByOwner": false,
+      "stageHistory": [
+        {
+          "at": "2026-12-03",
+          "from": null,
+          "to": "idea",
+          "note": "INOX India’s exchange filing reports the 3 Dec signing of an MoU outlining a proposed ₹500 crore investment across Savli and Kandla for advanced manufacturing with a civilian space-sector focus. This is a proposal, not expenditure, a factory opening, or realized employment. Distinct from satellite orders and launch-company fundraising. If selected, cover the industrial milestone without technical detail."
         }
       ]
     }

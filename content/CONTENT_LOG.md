@@ -2,15 +2,16 @@
 
 **Canonical register:** [`registry.json`](registry.json) · **Story research:** [`research/`](research/) · **Workflow:** [`docs/CONTENT_PIPELINE.md`](../docs/CONTENT_PIPELINE.md)
 
-Updated: 2026-12-03 (IST) · Permanent IDs: 33 · **Never reassign or delete an ID.**
+Updated: 2026-12-03 (IST) · Permanent IDs: 35 · **Never reassign or delete an ID.**
 
 > This document is generated from `content/registry.json`. Use the registry command to add and move content; run `npm run content:check` before committing. An idea is not a published video.
 
-## Idea (19)
+## Idea (21)
 
 | Idea ID | Production | Title | Event / as-of | Priority | Research | Story draft | Publication |
 |---|---|---|---|---|---|---|---|
 | **ID-031** | — | BEML begins prototype manufacturing for Chennai Metro Phase II driverless train order | 2026-12-02 | high | [Research](research/ID-031.md) | — | — |
+| **ID-034** | — | BIRAC signs ₹485.2 crore in first biotech scale-up agreements | 2026-12-01 | high | [Research](research/ID-034.md) | — | — |
 | **ID-026** | — | Dalmia Cement commences commercial production at Rewa facility | 2026-12-01 | high | [Research](research/ID-026.md) | — | — |
 | **ID-027** | — | Aerospace Services India inaugurates air defence maintenance and innovation centre | 2026-12-01 | high | [Research](research/ID-027.md) | — | — |
 | **ID-020** | — | India's industrial production rises 13.2% in October 2026 | 2026-11-30 | high | [Research](research/ID-020.md) | — | — |
@@ -22,6 +23,7 @@ Updated: 2026-12-03 (IST) · Permanent IDs: 33 · **Never reassign or delete an 
 | **ID-007** | — | L&T wins 300 MW / 900 MWh battery storage order in Gujarat | 2026-11-25 | high | [Research](research/ID-007.md) | — | — |
 | **ID-011** | — | ACME commissions 255.12 MWh of battery discharge capacity in Rajasthan | 2026-11-25 | high | [Research](research/ID-011.md) | — | — |
 | **ID-032** | — | Coimbatore factory begins commercial production of large-engine castings in Phase II | 2026-12-03 | medium | [Research](research/ID-032.md) | — | — |
+| **ID-035** | — | INOX India signs ₹500 crore Gujarat space manufacturing MoU | 2026-12-03 | medium | [Research](research/ID-035.md) | — | — |
 | **ID-029** | — | Piramal Pharma announces $50 million API manufacturing expansion at Digwal | 2026-12-02 | medium | [Research](research/ID-029.md) | — | — |
 | **ID-033** | — | IndiaAI and National Cancer Grid launch second cancer-care AI validation challenge | 2026-12-01 | medium | [Research](research/ID-033.md) | — | — |
 | **ID-015** | — | CSIR-CDRI inaugurates advanced infectious disease research facility in Lucknow | 2026-11-27 | medium | [Research](research/ID-015.md) | — | — |
