@@ -1426,7 +1426,7 @@
       "productionCode": "BM-012",
       "slug": "iit-guwahati-black-soldier-fly-food-waste",
       "title": "IIT Guwahati demonstrates black soldier fly treatment of food waste in 11 days",
-      "stage": "scheduled",
+      "stage": "published_owner_reported",
       "priority": "high",
       "category": "science",
       "storyKey": "iit-guwahati-black-soldier-fly-food-waste-study-announcement-2026-12-01",
@@ -1477,6 +1477,12 @@
           "from": "in_progress",
           "to": "scheduled",
           "note": "Owner reports BM-012 has been scheduled (3 December 2026). Upload inferred from scheduling; actual upload date, schedule date/time and URL not supplied. Owner-approved media retained; independent QA and release manifest pending."
+        },
+        {
+          "at": "2026-12-03",
+          "from": "scheduled",
+          "to": "published_owner_reported",
+          "note": "Owner reported BM-012 is live and supplied a screenshot of its Shorts playback; exact public URL and publication timestamp were not provided."
         }
       ],
       "productionSelectedAt": "2026-12-02",
@@ -1485,7 +1491,9 @@
       "scheduledAt": null,
       "scheduleTime": null,
       "scheduleDateUnknown": true,
-      "scheduledReportedOn": "2026-12-03"
+      "scheduledReportedOn": "2026-12-03",
+      "ownerConfirmedPublic": true,
+      "publicationReportedOn": "2026-12-03"
     },
     {
       "id": "ID-029",

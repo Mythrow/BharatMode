@@ -39,16 +39,15 @@ Updated: 2026-12-03 (IST) · Permanent IDs: 31 · **Never reassign or delete an 
 
 _No content in this stage._
 
-## Scheduled (owner reported) (1)
+## Scheduled (owner reported) (0)
+
+_No content in this stage._
+
+## Published (owner reported) (12)
 
 | Idea ID | Production | Title | Event / as-of | Priority | Research | Story draft | Publication |
 |---|---|---|---|---|---|---|---|
-| **ID-028** | BM-012 | IIT Guwahati demonstrates black soldier fly treatment of food waste in 11 days | 2026-12-01 | high | [Research](research/ID-028.md) | — | Scheduled (owner reported 2026-12-03; date/time/link pending) |
-
-## Published (owner reported) (11)
-
-| Idea ID | Production | Title | Event / as-of | Priority | Research | Story draft | Publication |
-|---|---|---|---|---|---|---|---|
+| **ID-028** | BM-012 | IIT Guwahati demonstrates black soldier fly treatment of food waste in 11 days | 2026-12-01 | high | [Research](research/ID-028.md) | — | Owner-confirmed published; reported 2026-12-03; URL/date pending |
 | **ID-021** | BM-009 | India records 7.9% real GDP growth in July–September 2026 | 2026-11-30 | high | [Research](research/ID-021.md) | — | Owner-confirmed published; reported 2026-12-01; URL/date pending |
 | **ID-022** | BM-010 | India's fourth indigenous 700 MW nuclear reactor RAPP-8 attains first criticality | 2026-11-30 | high | [Research](research/ID-022.md) | — | Owner-confirmed published; reported 2026-12-03; URL/date pending |
 | **ID-025** | BM-011 | Astrobase raises $75 million to develop reusable space launch vehicles | 2026-11-30 | high | [Research](research/ID-025.md) | — | Owner-confirmed published; reported 2026-12-02; URL/date pending |
