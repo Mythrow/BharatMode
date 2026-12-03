@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "approvedOn": "2026-12-03",
+  "scope": "All new Bharat Mode Shorts and active unpublished work; not retroactive to published videos",
+  "reference": "BM-014 approved first-scene chart typewriter study",
+  "initialFrame": "background_only",
+  "replayAtSceneCuts": false,
+  "editorialCursorlessCharactersPerSecond": 19,
+  "pillCursorlessCharactersPerSecond": 36,
+  "logo": {
+    "direction": "from_left",
+    "startSeconds": 0.035,
+    "travelPx": 64,
+    "frequency": 30,
+    "damping": 15,
+    "settleSeconds": 0.44
+  },
+  "pill": {
+    "direction": "from_right",
+    "startSeconds": 0.105,
+    "travelPx": 112,
+    "expansionPx": 153,
+    "frequency": 27,
+    "damping": 15,
+    "settleSeconds": 0.45,
+    "baselineRightPx": 1008,
+    "referenceWidthPx": 260,
+    "referenceLabelStartSeconds": 0.39,
+    "additionalPerSidePaddingPx": 14
+  },
+  "chapterRail": {
+    "direction": "from_below",
+    "stagger": false,
+    "startSeconds": 0.23,
+    "travelPx": 38,
+    "frequency": 31,
+    "damping": 17,
+    "settleSeconds": 0.43,
+    "fillTiming": "elapsed_narration_timeline"
+  },
+  "numberAnimation": "existing_count_or_proportional_fill",
+  "captionAnimation": "existing_acoustically_aligned_word_pop"
+}
