@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-014",
   "ideaId": "ID-024",
-  "status": "narration_v1_approved_storyboard_v1_pending_owner_review",
+  "status": "storyboard_remainder_approved_ivory_care_silent_preview_v2_for_review",
   "storyTreatment": {
     "approved": true,
     "approvedOn": "2026-12-03",
@@ -58,6 +58,34 @@
       "sourceUnchanged": true,
       "verificationPath": "production/source/BM-014/storyboard-v1/regular-review.json",
       "qaCheckpointCount": 81
+    },
+    "reviewDecision": {
+      "approvedExceptScene": 4,
+      "requestedArtworkChange": "Replace teal illustration strokes with Warm Ivory while retaining the dark background.",
+      "approvalEvidence": "Owner approved all other storyboard scenes and directed that the HIV Care illustrations become ivory on the dark background, followed by a playable visual preview.",
+      "requestedOn": "2026-12-03"
     }
+  },
+  "silentPreview": {
+    "revision": "V2",
+    "scriptRevision": "V1",
+    "sourceManifest": "production/source/BM-014/visual-preview-v2/manifest.json",
+    "approved": false,
+    "continuousVideoRendered": true,
+    "audioGenerated": false,
+    "provisionalTiming": true,
+    "durationSeconds": 46,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "frameCount": 2760,
+    "filename": "BM-014-ivory-care-silent-preview-v2.mp4",
+    "sha256": "731ac62f9e076e15e256879597c02b6e10945155ba5439a2d8143a5aca710748",
+    "archiveFilename": "BM-014-ivory-care-preview-v2-source.zip",
+    "archiveSha256": "0640b2c58db5a6440bb15599d3c08e5fb4156eabe709e0092dc7368842d64bd2"
+  },
+  "audioHandoff": {
+    "path": "production/BM-014-audio-handoff.md",
+    "status": "prepared_not_started"
   }
 }

@@ -1,0 +1,676 @@
+{
+  "preview": "V2",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 60,
+  "decodedFrames": 2760,
+  "timeBasePtsConsecutive": true,
+  "durationSeconds": 46.0,
+  "plannedVisualSeconds": 45,
+  "silentHoldFrames": 60,
+  "silentHoldDecodedUniqueHashes": 1,
+  "maximumDuplicateRunBeforeHold": 4,
+  "streams": [
+    "h264"
+  ],
+  "audioGenerated": false,
+  "captionTiming": "Provisional storyboard timing; not acoustically aligned.",
+  "sourceChange": "Scene 4 care artwork strokes only: approved brand Warm Ivory, #FFF7EB, in place of teal. Background, original saffron pulse, text, wording, timings and other scenes unchanged.",
+  "sha256": "731ac62f9e076e15e256879597c02b6e10945155ba5439a2d8143a5aca710748",
+  "bytes": 1809411,
+  "scopeCheckpointsUnchanged": [
+    0,
+    6,
+    12,
+    30,
+    90,
+    136,
+    149,
+    182,
+    211,
+    285,
+    300,
+    540,
+    569,
+    570,
+    576,
+    582,
+    600,
+    660,
+    765,
+    809,
+    822,
+    855,
+    884,
+    900,
+    930,
+    959,
+    960,
+    966,
+    972,
+    990,
+    1050,
+    1142,
+    1155,
+    1189,
+    1200,
+    1217,
+    1290,
+    1309,
+    1322,
+    1355,
+    1384,
+    1500,
+    1590,
+    1619,
+    2070,
+    2076,
+    2082,
+    2100,
+    2160,
+    2219,
+    2232,
+    2265,
+    2294,
+    2385,
+    2400,
+    2514,
+    2528,
+    2561,
+    2577,
+    2589,
+    2590,
+    2624,
+    2652,
+    2670,
+    2699
+  ],
+  "scopeCheckpointsCareArtworkChanges": [
+    {
+      "frame": 1620,
+      "seconds": 27.0,
+      "changedPixels": 29137,
+      "bounds": [
+        182,
+        898,
+        901,
+        1149
+      ]
+    },
+    {
+      "frame": 1626,
+      "seconds": 27.1,
+      "changedPixels": 30353,
+      "bounds": [
+        182,
+        886,
+        901,
+        1138
+      ]
+    },
+    {
+      "frame": 1630,
+      "seconds": 27.166666666666668,
+      "changedPixels": 30507,
+      "bounds": [
+        182,
+        881,
+        901,
+        1133
+      ]
+    },
+    {
+      "frame": 1632,
+      "seconds": 27.2,
+      "changedPixels": 30391,
+      "bounds": [
+        182,
+        879,
+        901,
+        1131
+      ]
+    },
+    {
+      "frame": 1650,
+      "seconds": 27.5,
+      "changedPixels": 30785,
+      "bounds": [
+        182,
+        875,
+        901,
+        1126
+      ]
+    },
+    {
+      "frame": 1664,
+      "seconds": 27.733333333333334,
+      "changedPixels": 30787,
+      "bounds": [
+        182,
+        875,
+        901,
+        1126
+      ]
+    },
+    {
+      "frame": 1692,
+      "seconds": 28.2,
+      "changedPixels": 30793,
+      "bounds": [
+        182,
+        875,
+        901,
+        1126
+      ]
+    },
+    {
+      "frame": 1710,
+      "seconds": 28.5,
+      "changedPixels": 30793,
+      "bounds": [
+        182,
+        875,
+        901,
+        1126
+      ]
+    },
+    {
+      "frame": 1797,
+      "seconds": 29.95,
+      "changedPixels": 30814,
+      "bounds": [
+        182,
+        875,
+        901,
+        1126
+      ]
+    },
+    {
+      "frame": 1800,
+      "seconds": 30.0,
+      "changedPixels": 30806,
+      "bounds": [
+        182,
+        875,
+        901,
+        1126
+      ]
+    },
+    {
+      "frame": 1810,
+      "seconds": 30.166666666666668,
+      "changedPixels": 30807,
+      "bounds": [
+        182,
+        875,
+        901,
+        1126
+      ]
+    },
+    {
+      "frame": 1843,
+      "seconds": 30.716666666666665,
+      "changedPixels": 30805,
+      "bounds": [
+        182,
+        875,
+        901,
+        1126
+      ]
+    },
+    {
+      "frame": 1845,
+      "seconds": 30.75,
+      "changedPixels": 30796,
+      "bounds": [
+        182,
+        875,
+        901,
+        1126
+      ]
+    },
+    {
+      "frame": 1872,
+      "seconds": 31.2,
+      "changedPixels": 30800,
+      "bounds": [
+        182,
+        875,
+        901,
+        1126
+      ]
+    },
+    {
+      "frame": 2040,
+      "seconds": 34.0,
+      "changedPixels": 30788,
+      "bounds": [
+        182,
+        875,
+        901,
+        1126
+      ]
+    },
+    {
+      "frame": 2069,
+      "seconds": 34.483333333333334,
+      "changedPixels": 30781,
+      "bounds": [
+        182,
+        875,
+        901,
+        1126
+      ]
+    }
+  ],
+  "decodedVisualSamples": [
+    {
+      "frame": 0,
+      "seconds": 0.0,
+      "decodedMeanAbsoluteRGBError": 1.420556841563786
+    },
+    {
+      "frame": 300,
+      "seconds": 5.0,
+      "decodedMeanAbsoluteRGBError": 1.5464359889403292
+    },
+    {
+      "frame": 570,
+      "seconds": 9.5,
+      "decodedMeanAbsoluteRGBError": 1.4257105195473252
+    },
+    {
+      "frame": 600,
+      "seconds": 10.0,
+      "decodedMeanAbsoluteRGBError": 1.4911400462962963
+    },
+    {
+      "frame": 900,
+      "seconds": 15.0,
+      "decodedMeanAbsoluteRGBError": 1.56983297968107
+    },
+    {
+      "frame": 960,
+      "seconds": 16.0,
+      "decodedMeanAbsoluteRGBError": 0.5650276491769547
+    },
+    {
+      "frame": 1200,
+      "seconds": 20.0,
+      "decodedMeanAbsoluteRGBError": 0.7542222865226338
+    },
+    {
+      "frame": 1500,
+      "seconds": 25.0,
+      "decodedMeanAbsoluteRGBError": 0.7639284336419753
+    },
+    {
+      "frame": 1620,
+      "seconds": 27.0,
+      "decodedMeanAbsoluteRGBError": 1.451336484053498
+    },
+    {
+      "frame": 1626,
+      "seconds": 27.1,
+      "decodedMeanAbsoluteRGBError": 1.4876149369855967
+    },
+    {
+      "frame": 1710,
+      "seconds": 28.5,
+      "decodedMeanAbsoluteRGBError": 1.5751440329218107
+    },
+    {
+      "frame": 1764,
+      "seconds": 29.4,
+      "decodedMeanAbsoluteRGBError": 1.5570108346193416
+    },
+    {
+      "frame": 1800,
+      "seconds": 30.0,
+      "decodedMeanAbsoluteRGBError": 1.583519000771605
+    },
+    {
+      "frame": 1908,
+      "seconds": 31.8,
+      "decodedMeanAbsoluteRGBError": 1.5486075745884773
+    },
+    {
+      "frame": 2010,
+      "seconds": 33.5,
+      "decodedMeanAbsoluteRGBError": 1.5543053948045267
+    },
+    {
+      "frame": 2069,
+      "seconds": 34.483333333333334,
+      "decodedMeanAbsoluteRGBError": 1.5093512088477365
+    },
+    {
+      "frame": 2070,
+      "seconds": 34.5,
+      "decodedMeanAbsoluteRGBError": 1.4795953896604939
+    },
+    {
+      "frame": 2100,
+      "seconds": 35.0,
+      "decodedMeanAbsoluteRGBError": 1.5465036651234567
+    },
+    {
+      "frame": 2400,
+      "seconds": 40.0,
+      "decodedMeanAbsoluteRGBError": 1.556459458590535
+    },
+    {
+      "frame": 2640,
+      "seconds": 44.0,
+      "decodedMeanAbsoluteRGBError": 1.683106674382716
+    },
+    {
+      "frame": 2700,
+      "seconds": 45.0,
+      "decodedMeanAbsoluteRGBError": 1.6311051633230453
+    },
+    {
+      "frame": 2759,
+      "seconds": 45.983333333333334,
+      "decodedMeanAbsoluteRGBError": 1.6311051633230453
+    }
+  ],
+  "fonts": {
+    "display": {
+      "family": "Sora",
+      "weight": 800,
+      "sha256": "2b2522064ff47e780d404fdc7e83bfffca82cfdf0377d9be7eff43598026b926",
+      "glyphs": 378
+    },
+    "body": {
+      "family": "Manrope",
+      "weight": 600,
+      "sha256": "f43edb46a08e1538413ea2383ef01ed93cdab191a2c57d2489d9590985858cf7",
+      "glyphs": 678
+    },
+    "topic": {
+      "family": "Manrope",
+      "weight": 500,
+      "sha256": "502ee33a6e140ad6ef10ef8b762a8e5cf01f33316f318800795725f4cfd539d9",
+      "glyphs": 678
+    }
+  },
+  "progressColorChecks": {
+    "themeStateChecks": [
+      {
+        "theme": "midnight",
+        "state": "empty",
+        "interiorRGB": [
+          [
+            59,
+            70,
+            79
+          ],
+          [
+            59,
+            70,
+            79
+          ]
+        ],
+        "expectedRGB": [
+          [
+            59,
+            70,
+            79
+          ],
+          [
+            59,
+            70,
+            79
+          ]
+        ]
+      },
+      {
+        "theme": "midnight",
+        "state": "partial",
+        "interiorRGB": [
+          [
+            232,
+            117,
+            46
+          ],
+          [
+            59,
+            70,
+            79
+          ]
+        ],
+        "expectedRGB": [
+          [
+            232,
+            117,
+            46
+          ],
+          [
+            59,
+            70,
+            79
+          ]
+        ]
+      },
+      {
+        "theme": "midnight",
+        "state": "complete",
+        "interiorRGB": [
+          [
+            232,
+            117,
+            46
+          ],
+          [
+            232,
+            117,
+            46
+          ]
+        ],
+        "expectedRGB": [
+          [
+            232,
+            117,
+            46
+          ],
+          [
+            232,
+            117,
+            46
+          ]
+        ]
+      },
+      {
+        "theme": "ivory",
+        "state": "empty",
+        "interiorRGB": [
+          [
+            217,
+            212,
+            207
+          ],
+          [
+            217,
+            212,
+            207
+          ]
+        ],
+        "expectedRGB": [
+          [
+            217,
+            212,
+            207
+          ],
+          [
+            217,
+            212,
+            207
+          ]
+        ]
+      },
+      {
+        "theme": "ivory",
+        "state": "partial",
+        "interiorRGB": [
+          [
+            232,
+            117,
+            46
+          ],
+          [
+            217,
+            212,
+            207
+          ]
+        ],
+        "expectedRGB": [
+          [
+            232,
+            117,
+            46
+          ],
+          [
+            217,
+            212,
+            207
+          ]
+        ]
+      },
+      {
+        "theme": "ivory",
+        "state": "complete",
+        "interiorRGB": [
+          [
+            232,
+            117,
+            46
+          ],
+          [
+            232,
+            117,
+            46
+          ]
+        ],
+        "expectedRGB": [
+          [
+            232,
+            117,
+            46
+          ],
+          [
+            232,
+            117,
+            46
+          ]
+        ]
+      },
+      {
+        "theme": "saffron",
+        "state": "empty",
+        "interiorRGB": [
+          [
+            179,
+            93,
+            41
+          ],
+          [
+            179,
+            93,
+            41
+          ]
+        ],
+        "expectedRGB": [
+          [
+            179,
+            93,
+            41
+          ],
+          [
+            179,
+            93,
+            41
+          ]
+        ]
+      },
+      {
+        "theme": "saffron",
+        "state": "partial",
+        "interiorRGB": [
+          [
+            255,
+            247,
+            235
+          ],
+          [
+            179,
+            93,
+            41
+          ]
+        ],
+        "expectedRGB": [
+          [
+            255,
+            247,
+            235
+          ],
+          [
+            179,
+            93,
+            41
+          ]
+        ]
+      },
+      {
+        "theme": "saffron",
+        "state": "complete",
+        "interiorRGB": [
+          [
+            255,
+            247,
+            235
+          ],
+          [
+            255,
+            247,
+            235
+          ]
+        ],
+        "expectedRGB": [
+          [
+            255,
+            247,
+            235
+          ],
+          [
+            255,
+            247,
+            235
+          ]
+        ]
+      }
+    ],
+    "alternateUnderlyingColorPassed": true,
+    "invalidInputsRejected": 2
+  },
+  "sourceDependencies": {
+    "art.py": "f6819a43d36905c5146ac062a4d8b1c7266fde7ec0f21675ab3085264e9e0b35",
+    "avatar.svg": "0a608f57cb93033a36bce5bd2a7a45bc15bfc3dd26d58478fbf7134d981f818a",
+    "fastsvg.py": "5af251f8173257164054689436508464528667b2cd48360916055ead6223777c",
+    "progress_style.py": "606be99cd41950f276647963752d2aebd6018ec3bceef1241af2d49cafd68cef",
+    "qa.py": "304ebc8071101b2f9b985eeec47f9bfaf530d208610a1bbd3dee6cfc81e7e5da",
+    "render.py": "c19af86c77ab25306eca1d7f13734cb31d386bbdcd89102bf3096948916cf2ad",
+    "test_progress_style.py": "6136d175322faeba053fb4b0ea83bb0b0eec8f7b2da6f3664189cc5824b13735",
+    "tokens.json": "acb6e7d62389319cee99565997b64eb9d9ab5a541202fb373e20b09408f47b00",
+    "video.py": "838ccdccde700d82393998a9e3372fc965571368e23b7bee7f11913116255c1b"
+  },
+  "scriptSha256": "a227b5c2f1f200059b6d84a7890b1a91150e2d23450dd45bea142ec5de507289",
+  "sourceBase": "49df89a06ec70ec1e90c557386d02e817da3986d",
+  "priorStoryboard": "production/source/BM-014/storyboard-v1/manifest.json",
+  "ffmpegVersion": "ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+  "visualReview": "Inspected the decoded scene 4 entrances, holds, cut and regular five-second checkpoints at mobile scale. Physical device playback and actual acoustic captions remain pending.",
+  "scriptApproved": true,
+  "videoApproval": "pending owner preview review"
+}
