@@ -2,18 +2,20 @@
 
 **Canonical register:** [`registry.json`](registry.json) · **Story research:** [`research/`](research/) · **Workflow:** [`docs/CONTENT_PIPELINE.md`](../docs/CONTENT_PIPELINE.md)
 
-Updated: 2026-12-03 (IST) · Permanent IDs: 35 · **Never reassign or delete an ID.**
+Updated: 2026-12-03 (IST) · Permanent IDs: 40 · **Never reassign or delete an ID.**
 
 > This document is generated from `content/registry.json`. Use the registry command to add and move content; run `npm run content:check` before committing. An idea is not a published video.
 
-## Idea (21)
+## Idea (26)
 
 | Idea ID | Production | Title | Event / as-of | Priority | Research | Story draft | Publication |
 |---|---|---|---|---|---|---|---|
 | **ID-031** | — | BEML begins prototype manufacturing for Chennai Metro Phase II driverless train order | 2026-12-02 | high | [Research](research/ID-031.md) | — | — |
-| **ID-034** | — | BIRAC signs ₹485.2 crore in first biotech scale-up agreements | 2026-12-01 | high | [Research](research/ID-034.md) | — | — |
+| **ID-037** | — | First Toda embroidery cluster opens in the Nilgiris | 2026-12-02 | high | [Research](research/ID-037.md) | — | — |
 | **ID-026** | — | Dalmia Cement commences commercial production at Rewa facility | 2026-12-01 | high | [Research](research/ID-026.md) | — | — |
 | **ID-027** | — | Aerospace Services India inaugurates air defence maintenance and innovation centre | 2026-12-01 | high | [Research](research/ID-027.md) | — | — |
+| **ID-034** | — | BIRAC signs ₹485.2 crore in first biotech scale-up agreements | 2026-12-01 | high | [Research](research/ID-034.md) | — | — |
+| **ID-036** | — | India enters UNDP’s high human development category | 2026-12-01 | high | [Research](research/ID-036.md) | — | — |
 | **ID-020** | — | India's industrial production rises 13.2% in October 2026 | 2026-11-30 | high | [Research](research/ID-020.md) | — | — |
 | **ID-023** | — | IIT Gandhinagar awards order for 200 kW methanol-to-power fuel cell research plant | 2026-11-30 | high | [Research](research/ID-023.md) | — | — |
 | **ID-018** | — | Alpex Solar begins commercial production at 2.2 GW TOPCon solar-cell factory | 2026-11-28 | high | [Research](research/ID-018.md) | — | — |
@@ -25,7 +27,10 @@ Updated: 2026-12-03 (IST) · Permanent IDs: 35 · **Never reassign or delete an 
 | **ID-032** | — | Coimbatore factory begins commercial production of large-engine castings in Phase II | 2026-12-03 | medium | [Research](research/ID-032.md) | — | — |
 | **ID-035** | — | INOX India signs ₹500 crore Gujarat space manufacturing MoU | 2026-12-03 | medium | [Research](research/ID-035.md) | — | — |
 | **ID-029** | — | Piramal Pharma announces $50 million API manufacturing expansion at Digwal | 2026-12-02 | medium | [Research](research/ID-029.md) | — | — |
+| **ID-040** | — | GScale and Schneider sign AI data-centre power equipment MoU | 2026-12-02 | medium | [Research](research/ID-040.md) | — | — |
 | **ID-033** | — | IndiaAI and National Cancer Grid launch second cancer-care AI validation challenge | 2026-12-01 | medium | [Research](research/ID-033.md) | — | — |
+| **ID-038** | — | Trichy government hospital opens a specialist treatment block | 2026-12-01 | medium | [Research](research/ID-038.md) | — | — |
+| **ID-039** | — | Noida utility awards 300 MW of round-the-clock renewable supply | 2026-11-30 | medium | [Research](research/ID-039.md) | — | — |
 | **ID-015** | — | CSIR-CDRI inaugurates advanced infectious disease research facility in Lucknow | 2026-11-27 | medium | [Research](research/ID-015.md) | — | — |
 | **ID-016** | — | CSIR-CRRI earns waste-to-worth award for steel slag roads and ECOFIX | 2026-11-26 | medium | [Research](research/ID-016.md) | — | — |
 | **ID-008** | — | IIT Kanpur and Rolls-Royce launch aircraft cabin noise research | 2026-11-25 | medium | [Research](research/ID-008.md) | — | — |

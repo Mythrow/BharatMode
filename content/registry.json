@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "updatedAt": "2026-12-03",
-  "nextSequence": 36,
+  "nextSequence": 41,
   "items": [
     {
       "id": "ID-001",
@@ -1768,7 +1768,8 @@
           "to": "idea",
           "note": "The Department of Biotechnology reports five definitive agreements signed on 1 Dec, committing ₹485.2 crore; the announcement was issued 3 Dec. Separate ₹70.5 crore term sheets are indicative and excluded. Tell the lab-to-market story, using seaweed farming as a safe illustrative example. Commitment is not disbursement or evidence of commercial outcomes. Distinct from ICMR technology transfers and the CATCH 2.0 grant call."
         }
-      ]
+      ],
+      "productionCode": null
     },
     {
       "id": "ID-035",
@@ -1804,7 +1805,192 @@
           "to": "idea",
           "note": "INOX India’s exchange filing reports the 3 Dec signing of an MoU outlining a proposed ₹500 crore investment across Savli and Kandla for advanced manufacturing with a civilian space-sector focus. This is a proposal, not expenditure, a factory opening, or realized employment. Distinct from satellite orders and launch-company fundraising. If selected, cover the industrial milestone without technical detail."
         }
-      ]
+      ],
+      "productionCode": null
+    },
+    {
+      "id": "ID-036",
+      "slug": "india-undp-high-human-development-2026",
+      "title": "India enters UNDP’s high human development category",
+      "stage": "idea",
+      "priority": "high",
+      "category": "economy",
+      "storyKey": "india-undp-high-human-development-2026-2026-12-01",
+      "topicKey": "india-undp-high-human-development-2026",
+      "aliases": [
+        "India enters UNDP’s high human development category"
+      ],
+      "eventDate": "2026-12-01",
+      "sourceDate": "2026-12-01",
+      "discoveredAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "sourceUrls": [
+        "https://www.undp.org/india/news/india-enters-high-human-development-category-first-time-ranks-127-out-193-countries",
+        "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf"
+      ],
+      "researchPath": "content/research/ID-036.md",
+      "storyPath": null,
+      "relatedIds": [],
+      "distinguishingUpdate": null,
+      "publishedAt": null,
+      "youtubeUrl": null,
+      "publishApprovedByOwner": false,
+      "stageHistory": [
+        {
+          "at": "2026-12-03",
+          "from": null,
+          "to": "idea",
+          "note": "Added in expanded editorial search; owner selection pending."
+        }
+      ],
+      "productionCode": null
+    },
+    {
+      "id": "ID-037",
+      "slug": "nilgiris-toda-embroidery-cluster",
+      "title": "First Toda embroidery cluster opens in the Nilgiris",
+      "stage": "idea",
+      "priority": "high",
+      "category": "culture",
+      "storyKey": "nilgiris-toda-embroidery-cluster-2026-12-02",
+      "topicKey": "nilgiris-toda-embroidery-cluster",
+      "aliases": [
+        "First Toda embroidery cluster opens in the Nilgiris"
+      ],
+      "eventDate": "2026-12-02",
+      "sourceDate": "2026-12-02",
+      "discoveredAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "sourceUrls": [
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344890&lang=1&reg=3"
+      ],
+      "researchPath": "content/research/ID-037.md",
+      "storyPath": null,
+      "relatedIds": [],
+      "distinguishingUpdate": null,
+      "publishedAt": null,
+      "youtubeUrl": null,
+      "publishApprovedByOwner": false,
+      "stageHistory": [
+        {
+          "at": "2026-12-03",
+          "from": null,
+          "to": "idea",
+          "note": "Added in expanded editorial search; owner selection pending."
+        }
+      ],
+      "productionCode": null
+    },
+    {
+      "id": "ID-038",
+      "slug": "trichy-mgm-speciality-treatment-block",
+      "title": "Trichy government hospital opens a specialist treatment block",
+      "stage": "idea",
+      "priority": "medium",
+      "category": "health",
+      "storyKey": "trichy-mgm-speciality-treatment-block-2026-12-01",
+      "topicKey": "trichy-mgm-speciality-treatment-block",
+      "aliases": [
+        "Trichy government hospital opens a specialist treatment block"
+      ],
+      "eventDate": "2026-12-01",
+      "sourceDate": "2026-12-01",
+      "discoveredAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "sourceUrls": [
+        "https://tiruchirappalli.nic.in/honble-cm-inauguration-of-trichy-mgmgmh-general-specialty-treatment-building-and-equipments-01-12-2026/"
+      ],
+      "researchPath": "content/research/ID-038.md",
+      "storyPath": null,
+      "relatedIds": [],
+      "distinguishingUpdate": null,
+      "publishedAt": null,
+      "youtubeUrl": null,
+      "publishApprovedByOwner": false,
+      "stageHistory": [
+        {
+          "at": "2026-12-03",
+          "from": null,
+          "to": "idea",
+          "note": "Added in expanded editorial search; owner selection pending."
+        }
+      ],
+      "productionCode": null
+    },
+    {
+      "id": "ID-039",
+      "slug": "noida-round-the-clock-renewables",
+      "title": "Noida utility awards 300 MW of round-the-clock renewable supply",
+      "stage": "idea",
+      "priority": "medium",
+      "category": "energy",
+      "storyKey": "noida-round-the-clock-renewables-2026-11-30",
+      "topicKey": "noida-round-the-clock-renewables",
+      "aliases": [
+        "Noida utility awards 300 MW of round-the-clock renewable supply"
+      ],
+      "eventDate": "2026-11-30",
+      "sourceDate": "2026-12-02",
+      "discoveredAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "sourceUrls": [
+        "https://nsearchives.nseindia.in/corporate/CESC_01122026193054_1.pdf",
+        "https://bazaarwatch.com/announcement/358352/cesc-ltd-noida-power-company-limited-a-cesc-subsidiary-has-issued-loa-to-renew-private-limited"
+      ],
+      "researchPath": "content/research/ID-039.md",
+      "storyPath": null,
+      "relatedIds": [],
+      "distinguishingUpdate": null,
+      "publishedAt": null,
+      "youtubeUrl": null,
+      "publishApprovedByOwner": false,
+      "stageHistory": [
+        {
+          "at": "2026-12-03",
+          "from": null,
+          "to": "idea",
+          "note": "Added in expanded editorial search; owner selection pending."
+        }
+      ],
+      "productionCode": null
+    },
+    {
+      "id": "ID-040",
+      "slug": "gscale-schneider-ai-data-centre-power",
+      "title": "GScale and Schneider sign AI data-centre power equipment MoU",
+      "stage": "idea",
+      "priority": "medium",
+      "category": "ai-infrastructure",
+      "storyKey": "gscale-schneider-ai-data-centre-power-2026-12-02",
+      "topicKey": "gscale-schneider-ai-data-centre-power",
+      "aliases": [
+        "GScale and Schneider sign AI data-centre power equipment MoU"
+      ],
+      "eventDate": "2026-12-02",
+      "sourceDate": "2026-12-03",
+      "discoveredAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "sourceUrls": [
+        "https://nsearchives.nseindia.com/corporate/SGLTPL_03122026111051_2_SETL_Reg30_Intimation_Announcement_GScale_SchneiderF.pdf"
+      ],
+      "researchPath": "content/research/ID-040.md",
+      "storyPath": null,
+      "relatedIds": [
+        "ID-003"
+      ],
+      "distinguishingUpdate": "Manufacturing proposal for power equipment rather than the Chennai GPU infrastructure order.",
+      "publishedAt": null,
+      "youtubeUrl": null,
+      "publishApprovedByOwner": false,
+      "stageHistory": [
+        {
+          "at": "2026-12-03",
+          "from": null,
+          "to": "idea",
+          "note": "Added in expanded editorial search; owner selection pending."
+        }
+      ],
+      "productionCode": null
     }
   ]
 }
