@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-013",
   "ideaId": "ID-030",
-  "status": "video_v3_approved_thumbnail_v4_and_upload_copy_pending_review",
+  "status": "video_v3_and_thumbnail_v4_approved_upload_draft_prepared_not_uploaded",
   "storyTreatment": {
     "approved": true,
     "approvedOn": "2026-12-03",
@@ -23,7 +23,7 @@
   },
   "qa": {
     "pending": [
-      "Owner cover and copy approval.",
+      "Confirm upload copy and proposed Studio settings.",
       "Physical phone/Shorts crop and playback checks.",
       "Verify soundtrack generation-plan rights for commercial sync before public release.",
       "Separate publication authorization and confirmation."
@@ -176,18 +176,28 @@
     "copyWithoutReencoding": true
   },
   "thumbnail": {
-    "filename": "BM-013-terminal-2-expansion-thumbnail-review-v4.png",
-    "libraryId": "libfile_3c7879a41fd481919eb6bd2ea9abb90a",
-    "libraryPath": "/BM-013-terminal-2-expansion-thumbnail-review-v4.png",
+    "filename": "BM-013-terminal-2-expansion-thumbnail.png",
+    "libraryId": "libfile_4c63237c17bc8191b9836876e17b45bd",
+    "libraryPath": "/BharatMode/BM-013/BM-013-terminal-2-expansion-thumbnail.png",
     "sha256": "8d98fd5932932f209a5a34ff0b992027dc92a2697092908c777a891ffc316797",
     "bytes": 256375,
-    "ownerApproved": false,
+    "ownerApproved": true,
     "revision": "V4",
     "width": 1080,
     "height": 1920,
     "platformCropVerified": false,
     "headline": "Terminal 2 Expansion",
-    "canonicalExportPendingApproval": true
+    "canonicalExportPendingApproval": false,
+    "approvalDate": "2026-12-03",
+    "approvalEvidence": "Owner approved thumbnail V4 on 3 December 2026 and selected its alignment as the prospective reference.",
+    "exactApprovedPreview": {
+      "filename": "BM-013-terminal-2-expansion-thumbnail-review-v4.png",
+      "libraryId": "libfile_3c7879a41fd481919eb6bd2ea9abb90a",
+      "libraryPath": "/BM-013-terminal-2-expansion-thumbnail-review-v4.png",
+      "sha256": "8d98fd5932932f209a5a34ff0b992027dc92a2697092908c777a891ffc316797",
+      "revision": "V4"
+    },
+    "copyWithoutReencoding": true
   },
   "publishingDraft": "publishing/BM-013-release-page.json",
   "thumbnailHistory": [

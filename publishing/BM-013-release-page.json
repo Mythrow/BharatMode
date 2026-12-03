@@ -4,7 +4,7 @@
   "productionCode": "BM-013",
   "name": "Bengaluru Airport T2 Targets 45M a Year",
   "deliverableSlug": "terminal-2-expansion",
-  "releaseReadiness": "video_approved_thumbnail_and_metadata_pending_not_uploaded",
+  "releaseReadiness": "video_v3_and_cover_v4_owner_approved_upload_pending",
   "fields": {
     "YouTube title": "Bengaluru Airport T2 Targets 45M a Year",
     "YouTube description (includes hashtags)": "Bengaluru’s garden terminal is set to expand. On 2 December 2026, L&T announced it had won the contract for Phase II of Terminal 2 at Kempegowda International Airport. The expansion targets an annual capacity of 45 million passengers, up from the original design capacity of 25 million.\n\nThe contract covers more terminal space, building services, airport systems and work on the apron, where aircraft park and are serviced. For scale, the whole airport handled 44.47 million passengers in FY 2025–26. The 45 million figure is a future capacity target for Terminal 2 alone, and the announcement did not set an opening date.\n\nSources:\nL&T contract announcement: https://www.larsentoubro.com/pressreleases/2026/2026-12-02-lt-wins-major-order-for-bengaluru-airport-expansion\nPIB on the first phase: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1875214&lang=2&reg=48\nAirport FY 2025–26 traffic figures via ACI: https://www.aci-asiapac.aero/media-centre/news/blr-airport-records-strong-growth-in-fy-2025-26-driven-by-surge-in-international-traffic-and-cargo-momentum\n\n#BharatMode #BengaluruAirport #Terminal2 #Infrastructure #Shorts",
@@ -42,18 +42,28 @@
       "copyWithoutReencoding": true
     },
     "thumbnail": {
-      "filename": "BM-013-terminal-2-expansion-thumbnail-review-v4.png",
-      "libraryId": "libfile_3c7879a41fd481919eb6bd2ea9abb90a",
-      "libraryPath": "/BM-013-terminal-2-expansion-thumbnail-review-v4.png",
+      "filename": "BM-013-terminal-2-expansion-thumbnail.png",
+      "libraryId": "libfile_4c63237c17bc8191b9836876e17b45bd",
+      "libraryPath": "/BharatMode/BM-013/BM-013-terminal-2-expansion-thumbnail.png",
       "sha256": "8d98fd5932932f209a5a34ff0b992027dc92a2697092908c777a891ffc316797",
       "bytes": 256375,
-      "ownerApproved": false,
+      "ownerApproved": true,
       "revision": "V4",
       "width": 1080,
       "height": 1920,
       "platformCropVerified": false,
       "headline": "Terminal 2 Expansion",
-      "canonicalExportPendingApproval": true
+      "canonicalExportPendingApproval": false,
+      "approvalDate": "2026-12-03",
+      "approvalEvidence": "Owner approved thumbnail V4 on 3 December 2026 and selected its alignment as the prospective reference.",
+      "exactApprovedPreview": {
+        "filename": "BM-013-terminal-2-expansion-thumbnail-review-v4.png",
+        "libraryId": "libfile_3c7879a41fd481919eb6bd2ea9abb90a",
+        "libraryPath": "/BM-013-terminal-2-expansion-thumbnail-review-v4.png",
+        "sha256": "8d98fd5932932f209a5a34ff0b992027dc92a2697092908c777a891ffc316797",
+        "revision": "V4"
+      },
+      "copyWithoutReencoding": true
     },
     "thumbnailHistory": [
       {
@@ -134,7 +144,7 @@
       }
     ]
   },
-  "approvalEvidence": "Owner approved narrated preview V3 on 3 December 2026 IST after reviewing the revised construction, terminal and counter animations. Exact approved render bytes preserved.",
+  "approvalEvidence": "Owner approved narrated preview V3 on 3 December 2026 IST after reviewing the revised construction, terminal and counter animations. Exact approved render bytes preserved. Owner approved thumbnail V4 on 3 December 2026 and selected its alignment as the prospective reference.",
   "checklist": [
     {
       "label": "Owner approved exact V3 video and canonical copy matches it",
@@ -145,8 +155,8 @@
       "done": true
     },
     {
-      "label": "Owner approved cover and copy",
-      "done": false
+      "label": "Owner approved cover V4; canonical PNG matches the approved proof",
+      "done": true
     },
     {
       "label": "Physical phone and Shorts crop/playback checked",
@@ -162,6 +172,10 @@
     },
     {
       "label": "Upload, schedule, and publication independently recorded",
+      "done": false
+    },
+    {
+      "label": "Upload title, description and Studio settings remain proposed",
       "done": false
     }
   ],
