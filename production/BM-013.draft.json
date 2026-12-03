@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-013",
   "ideaId": "ID-030",
-  "status": "video_v3_approved_thumbnail_v2_and_upload_copy_pending_review",
+  "status": "video_v3_approved_thumbnail_v3_and_upload_copy_pending_review",
   "storyTreatment": {
     "approved": true,
     "approvedOn": "2026-12-03",
@@ -176,13 +176,13 @@
     "copyWithoutReencoding": true
   },
   "thumbnail": {
-    "filename": "BM-013-terminal-2-expansion-thumbnail-review-v2.png",
-    "libraryId": "libfile_7f834468939c8191bf7576cf4e380877",
-    "libraryPath": "/BM-013-terminal-2-expansion-thumbnail-review-v2.png",
-    "sha256": "e85856903f4ef0103ba273a4fc54bf372120712ce7bc5f9768cd384f0c2c7249",
-    "bytes": 238670,
+    "filename": "BM-013-terminal-2-expansion-thumbnail-review-v3.png",
+    "libraryId": "libfile_f635ceba9c6081918a44425bd09687fa",
+    "libraryPath": "/BM-013-terminal-2-expansion-thumbnail-review-v3.png",
+    "sha256": "d6b91b85985dbffaf97b4064c78dbd1350e997cb2cfec9fc5746a1878ac4f044",
+    "bytes": 243067,
     "ownerApproved": false,
-    "revision": "V2",
+    "revision": "V3",
     "width": 1080,
     "height": 1920,
     "platformCropVerified": false,
@@ -203,6 +203,21 @@
       "height": 1920,
       "platformCropVerified": false,
       "status": "superseded_by_V2"
+    },
+    {
+      "filename": "BM-013-terminal-2-expansion-thumbnail-review-v2.png",
+      "libraryId": "libfile_7f834468939c8191bf7576cf4e380877",
+      "libraryPath": "/BM-013-terminal-2-expansion-thumbnail-review-v2.png",
+      "sha256": "e85856903f4ef0103ba273a4fc54bf372120712ce7bc5f9768cd384f0c2c7249",
+      "bytes": 238670,
+      "ownerApproved": false,
+      "revision": "V2",
+      "width": 1080,
+      "height": 1920,
+      "platformCropVerified": false,
+      "headline": "Terminal 2 Expansion",
+      "canonicalExportPendingApproval": true,
+      "status": "superseded_by_V3"
     }
   ],
   "uploadTitle": "Bengaluru Airport T2 Targets 45M a Year"

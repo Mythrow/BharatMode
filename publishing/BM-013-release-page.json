@@ -42,13 +42,13 @@
       "copyWithoutReencoding": true
     },
     "thumbnail": {
-      "filename": "BM-013-terminal-2-expansion-thumbnail-review-v2.png",
-      "libraryId": "libfile_7f834468939c8191bf7576cf4e380877",
-      "libraryPath": "/BM-013-terminal-2-expansion-thumbnail-review-v2.png",
-      "sha256": "e85856903f4ef0103ba273a4fc54bf372120712ce7bc5f9768cd384f0c2c7249",
-      "bytes": 238670,
+      "filename": "BM-013-terminal-2-expansion-thumbnail-review-v3.png",
+      "libraryId": "libfile_f635ceba9c6081918a44425bd09687fa",
+      "libraryPath": "/BM-013-terminal-2-expansion-thumbnail-review-v3.png",
+      "sha256": "d6b91b85985dbffaf97b4064c78dbd1350e997cb2cfec9fc5746a1878ac4f044",
+      "bytes": 243067,
       "ownerApproved": false,
-      "revision": "V2",
+      "revision": "V3",
       "width": 1080,
       "height": 1920,
       "platformCropVerified": false,
@@ -68,6 +68,21 @@
         "height": 1920,
         "platformCropVerified": false,
         "status": "superseded_by_V2"
+      },
+      {
+        "filename": "BM-013-terminal-2-expansion-thumbnail-review-v2.png",
+        "libraryId": "libfile_7f834468939c8191bf7576cf4e380877",
+        "libraryPath": "/BM-013-terminal-2-expansion-thumbnail-review-v2.png",
+        "sha256": "e85856903f4ef0103ba273a4fc54bf372120712ce7bc5f9768cd384f0c2c7249",
+        "bytes": 238670,
+        "ownerApproved": false,
+        "revision": "V2",
+        "width": 1080,
+        "height": 1920,
+        "platformCropVerified": false,
+        "headline": "Terminal 2 Expansion",
+        "canonicalExportPendingApproval": true,
+        "status": "superseded_by_V3"
       }
     ]
   },
@@ -78,10 +93,10 @@
       "sha256": "953737fb37cf954cc4b1ea512c88dfe1710693635ebf955ed43e3648a4ee1e1a"
     },
     "thumbnailBundle": {
-      "filename": "BM-013-terminal-2-expansion-thumbnail-v2-source.zip",
-      "libraryId": "libfile_3cd92f8c3d8c8191b3a74de07d2240c2",
-      "sha256": "0d9fa3ad0034247c589745921540475abd1343eb358245ecf65f6d859f633d8e",
-      "sourceManifest": "production/source/BM-013/thumbnail-v2/manifest.json"
+      "filename": "BM-013-terminal-2-expansion-thumbnail-v3-source.zip",
+      "libraryId": "libfile_0abcc4f80ce881918c3b3ddf47cff464",
+      "sha256": "497835341ddf2bdbda6b332f1c02f39a6ed6b8c70b595f4dfc890daf2055e23b",
+      "sourceManifest": "production/source/BM-013/thumbnail-v3/manifest.json"
     },
     "thumbnailBundleHistory": [
       {
@@ -89,6 +104,12 @@
         "libraryId": "libfile_699c2278ee2c8191a09396b99c399fef",
         "sha256": "d62727c2bf481cd37dcb6da6008dfd4b139e688af7aad0c26d72f9b8ba7c598c",
         "sourceManifest": "production/source/BM-013/thumbnail-v1/manifest.json"
+      },
+      {
+        "filename": "BM-013-terminal-2-expansion-thumbnail-v2-source.zip",
+        "libraryId": "libfile_3cd92f8c3d8c8191b3a74de07d2240c2",
+        "sha256": "0d9fa3ad0034247c589745921540475abd1343eb358245ecf65f6d859f633d8e",
+        "sourceManifest": "production/source/BM-013/thumbnail-v2/manifest.json"
       }
     ]
   },
@@ -99,7 +120,7 @@
       "done": true
     },
     {
-      "label": "Original cover V2 rendered and checked at native and mobile preview sizes; title-only change verified",
+      "label": "Cover V3 checked at native/mobile scale and in simulated centered 3:4 and offset 4:5 crops",
       "done": true
     },
     {

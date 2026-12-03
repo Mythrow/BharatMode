@@ -1,0 +1,270 @@
+{
+  "revision": "V3",
+  "png": {
+    "filename": "BM-013-terminal-2-expansion-thumbnail-review-v3.png",
+    "bytes": 243067,
+    "sha256": "d6b91b85985dbffaf97b4064c78dbd1350e997cb2cfec9fc5746a1878ac4f044"
+  },
+  "fontEvidence": {
+    "display": {
+      "family": "Sora",
+      "weight": 800,
+      "sha256": "2b2522064ff47e780d404fdc7e83bfffca82cfdf0377d9be7eff43598026b926",
+      "glyphs": 378
+    },
+    "body": {
+      "family": "Manrope",
+      "weight": 600,
+      "sha256": "f43edb46a08e1538413ea2383ef01ed93cdab191a2c57d2489d9590985858cf7",
+      "glyphs": 678
+    },
+    "topic": {
+      "family": "Manrope",
+      "weight": 500,
+      "sha256": "502ee33a6e140ad6ef10ef8b762a8e5cf01f33316f318800795725f4cfd539d9",
+      "glyphs": 678
+    }
+  },
+  "avatarVerified": true,
+  "avatarAndPillCenterDeltaPx": 0.5,
+  "sourceAssets": "BM-013 original terminal vectors, generic takeoff vector, original brand avatar and approved fonts; no third-party imagery or generated raster artwork.",
+  "nativeDimensions": [
+    1080,
+    1920
+  ],
+  "textBounds": {
+    "topic": [
+      778,
+      383,
+      992,
+      401
+    ],
+    "kicker": [
+      339,
+      472,
+      741,
+      503
+    ],
+    "headline": [
+      100,
+      561,
+      981,
+      640
+    ],
+    "figure": [
+      154,
+      1348,
+      925,
+      1448
+    ],
+    "unit": [
+      308,
+      1508,
+      771,
+      1551
+    ]
+  },
+  "spatial": {
+    "elements": [
+      {
+        "id": "heading",
+        "band": "heading",
+        "bounds": [
+          100,
+          472,
+          981,
+          640
+        ]
+      },
+      {
+        "id": "terminal",
+        "band": "terminal",
+        "bounds": [
+          110,
+          721,
+          977,
+          1194
+        ]
+      },
+      {
+        "id": "stat",
+        "band": "stat",
+        "bounds": [
+          154,
+          1348,
+          925,
+          1551
+        ]
+      }
+    ],
+    "lane": [
+      296,
+      1616
+    ],
+    "context": "BM-013 cover V3 decoded art and actual font bounds"
+  },
+  "spatialResult": {
+    "context": "BM-013 cover V3 decoded art and actual font bounds",
+    "lane": [
+      296,
+      1616
+    ],
+    "elementGapsPx": [
+      {
+        "from": "heading",
+        "to": "terminal",
+        "px": 81,
+        "withinBand": false
+      },
+      {
+        "from": "terminal",
+        "to": "stat",
+        "px": 154,
+        "withinBand": false
+      }
+    ],
+    "bands": [
+      {
+        "id": "heading",
+        "top": 472,
+        "bottom": 640
+      },
+      {
+        "id": "terminal",
+        "top": 721,
+        "bottom": 1194
+      },
+      {
+        "id": "stat",
+        "top": 1348,
+        "bottom": 1551
+      }
+    ],
+    "bandGapsPx": [
+      {
+        "from": "heading",
+        "to": "terminal",
+        "px": 81
+      },
+      {
+        "from": "terminal",
+        "to": "stat",
+        "px": 154
+      }
+    ],
+    "outerSlackPx": {
+      "top": 176,
+      "bottom": 65
+    },
+    "reservedOutsideLaneExcluded": true,
+    "medianBandGapPx": 117.5,
+    "hardErrors": [],
+    "flags": [],
+    "exceptions": {},
+    "unresolved": [],
+    "passed": true
+  },
+  "ownerApproved": false,
+  "platformCropVerified": false,
+  "visibleCoverBounds": {
+    "avatar": [
+      72,
+      323,
+      210,
+      461
+    ],
+    "pill": [
+      761,
+      360,
+      1008,
+      425
+    ],
+    "artwork": [
+      110,
+      721,
+      977,
+      1194
+    ],
+    "topic": [
+      778,
+      383,
+      992,
+      401
+    ],
+    "kicker": [
+      339,
+      472,
+      741,
+      503
+    ],
+    "headline": [
+      100,
+      561,
+      981,
+      640
+    ],
+    "figure": [
+      154,
+      1348,
+      925,
+      1448
+    ],
+    "unit": [
+      308,
+      1508,
+      771,
+      1551
+    ]
+  },
+  "simulatedGridCrops": [
+    {
+      "label": "3:4 centered",
+      "yCrop": [
+        240,
+        1680
+      ],
+      "contentTopClearPx": 83,
+      "contentBottomClearPx": 129
+    },
+    {
+      "label": "4:5 centered",
+      "yCrop": [
+        285,
+        1635
+      ],
+      "contentTopClearPx": 38,
+      "contentBottomClearPx": 84
+    },
+    {
+      "label": "4:5 slightly higher",
+      "yCrop": [
+        261,
+        1611
+      ],
+      "contentTopClearPx": 62,
+      "contentBottomClearPx": 60
+    },
+    {
+      "label": "4:5 slightly lower",
+      "yCrop": [
+        309,
+        1659
+      ],
+      "contentTopClearPx": 14,
+      "contentBottomClearPx": 108
+    }
+  ],
+  "bottomSpaceFullCanvasPx": 369,
+  "sourceFiles": {
+    "README.md": "0ab3329d9ce2a3be59804db07341f5cf03d76fcce478dbee096ab392e6f7980d",
+    "cover-tokens.json": "acf6edd48c120ed835bee3ae69656ff7b0ce2cbc50c28467e1687ceddefd82ff",
+    "cover.py": "620743183f0905329cff31f7d64179b4a0828ad0424dd3aa225a49c26c6dcf53",
+    "takeoff.py": "b519df31e9910ceb8461b5d6a4cc6b9d27fb0cece681c97d26b7f6d0a65e77a1"
+  },
+  "baseline": {
+    "ownerReviewRevision": "V2",
+    "sha256": "e85856903f4ef0103ba273a4fc54bf372120712ce7bc5f9768cd384f0c2c7249",
+    "bottomSpaceFullCanvasPx": 501,
+    "scope": "Layout only. Original wording, artwork, brand tokens and exact video unchanged."
+  }
+}
