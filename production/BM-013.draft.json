@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-013",
   "ideaId": "ID-030",
-  "status": "narrated_preview_v3_pending_owner_review",
+  "status": "video_v3_approved_thumbnail_v1_and_upload_copy_pending_review",
   "storyTreatment": {
     "approved": true,
     "approvedOn": "2026-12-03",
@@ -23,7 +23,10 @@
   },
   "qa": {
     "pending": [
-      "Owner to review narrated preview V3. Phone/Shorts overlay review, final render/thumbnail and publication approval remain separate."
+      "Owner cover and copy approval.",
+      "Physical phone/Shorts crop and playback checks.",
+      "Verify soundtrack generation-plan rights for commercial sync before public release.",
+      "Separate publication authorization and confirmation."
     ]
   },
   "publication": {
@@ -68,7 +71,7 @@
     "revision": "V3",
     "narrationRevision": "R2",
     "storyboardRevision": "V1",
-    "approved": false,
+    "approved": true,
     "sourceManifest": "production/source/BM-013/narrated-preview-v3/manifest.json",
     "durationSeconds": 45.05,
     "frames": 2703,
@@ -80,7 +83,9 @@
     },
     "privateRecoveryFilename": "BM-013-terminal-2-expansion-review-v3-source.zip",
     "privateRecoverySha256": "953737fb37cf954cc4b1ea512c88dfe1710693635ebf955ed43e3648a4ee1e1a",
-    "scope": "Scene 2 construction proceeds immediately beside the existing terminal; Scene 3 shows passengers and the new concourse/services; scenes 5 and 6 count upward; scenes 1 and 4 and all audio unchanged."
+    "scope": "Scene 2 construction proceeds immediately beside the existing terminal; Scene 3 shows passengers and the new concourse/services; scenes 5 and 6 count upward; scenes 1 and 4 and all audio unchanged.",
+    "approvedOn": "2026-12-03",
+    "approvalEvidence": "Owner approved narrated preview V3 on 3 December 2026 IST after reviewing the revised construction, terminal and counter animations. Exact approved render bytes preserved."
   },
   "narratedPreviewHistory": [
     {
@@ -152,5 +157,35 @@
       "status": "superseded_by_visual_revision"
     }
   ],
-  "deliverableSlug": "terminal-2-expansion"
+  "deliverableSlug": "terminal-2-expansion",
+  "finalVideo": {
+    "filename": "BM-013-terminal-2-expansion.mp4",
+    "libraryId": "libfile_44eed0d3c73481918649ab3082faf355",
+    "libraryPath": "/BM-013-terminal-2-expansion.mp4",
+    "sha256": "26d4afbd2e6b879892b8967e8e05a7c60542472620e94c30b93019c90da7ef83",
+    "bytes": 19750660,
+    "ownerApproved": true,
+    "revision": "V3",
+    "approvedOn": "2026-12-03",
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "frames": 2703,
+    "durationSeconds": 45.05,
+    "audio": "AAC stereo 48 kHz",
+    "copyWithoutReencoding": true
+  },
+  "thumbnail": {
+    "filename": "BM-013-terminal-2-expansion-thumbnail.png",
+    "libraryId": "libfile_3545d3e85e1c8191a565171a06a8a78b",
+    "libraryPath": "/BM-013-terminal-2-expansion-thumbnail.png",
+    "sha256": "8cacae45036eae3c7a2692991fbffeadc79c474232bd865ae714a1436f9396ca",
+    "bytes": 238670,
+    "ownerApproved": false,
+    "revision": "V1",
+    "width": 1080,
+    "height": 1920,
+    "platformCropVerified": false
+  },
+  "publishingDraft": "publishing/BM-013-release-page.json"
 }

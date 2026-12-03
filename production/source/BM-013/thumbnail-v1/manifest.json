@@ -1,0 +1,175 @@
+{
+  "revision": "V1",
+  "png": {
+    "filename": "BM-013-terminal-2-expansion-thumbnail.png",
+    "bytes": 238670,
+    "sha256": "8cacae45036eae3c7a2692991fbffeadc79c474232bd865ae714a1436f9396ca"
+  },
+  "fontEvidence": {
+    "display": {
+      "family": "Sora",
+      "weight": 800,
+      "sha256": "2b2522064ff47e780d404fdc7e83bfffca82cfdf0377d9be7eff43598026b926",
+      "glyphs": 378
+    },
+    "body": {
+      "family": "Manrope",
+      "weight": 600,
+      "sha256": "f43edb46a08e1538413ea2383ef01ed93cdab191a2c57d2489d9590985858cf7",
+      "glyphs": 678
+    },
+    "topic": {
+      "family": "Manrope",
+      "weight": 500,
+      "sha256": "502ee33a6e140ad6ef10ef8b762a8e5cf01f33316f318800795725f4cfd539d9",
+      "glyphs": 678
+    }
+  },
+  "avatarVerified": true,
+  "avatarAndPillCenterDeltaPx": 0.5,
+  "sourceAssets": "BM-013 original terminal vectors, generic takeoff vector, original brand avatar and approved fonts; no third-party imagery or generated raster artwork.",
+  "nativeDimensions": [
+    1080,
+    1920
+  ],
+  "textBounds": {
+    "topic": [
+      778,
+      180,
+      992,
+      198
+    ],
+    "kicker": [
+      339,
+      344,
+      741,
+      375
+    ],
+    "headline": [
+      241,
+      427,
+      839,
+      514
+    ],
+    "figure": [
+      154,
+      1228,
+      925,
+      1328
+    ],
+    "unit": [
+      308,
+      1376,
+      771,
+      1419
+    ]
+  },
+  "spatial": {
+    "elements": [
+      {
+        "id": "heading",
+        "band": "heading",
+        "bounds": [
+          241,
+          344,
+          839,
+          514
+        ]
+      },
+      {
+        "id": "terminal",
+        "band": "terminal",
+        "bounds": [
+          129,
+          618,
+          958,
+          1063
+        ]
+      },
+      {
+        "id": "stat",
+        "band": "stat",
+        "bounds": [
+          154,
+          1228,
+          925,
+          1419
+        ]
+      }
+    ],
+    "lane": [
+      296,
+      1616
+    ],
+    "context": "BM-013 cover V1 decoded art and actual font bounds"
+  },
+  "spatialResult": {
+    "context": "BM-013 cover V1 decoded art and actual font bounds",
+    "lane": [
+      296,
+      1616
+    ],
+    "elementGapsPx": [
+      {
+        "from": "heading",
+        "to": "terminal",
+        "px": 104,
+        "withinBand": false
+      },
+      {
+        "from": "terminal",
+        "to": "stat",
+        "px": 165,
+        "withinBand": false
+      }
+    ],
+    "bands": [
+      {
+        "id": "heading",
+        "top": 344,
+        "bottom": 514
+      },
+      {
+        "id": "terminal",
+        "top": 618,
+        "bottom": 1063
+      },
+      {
+        "id": "stat",
+        "top": 1228,
+        "bottom": 1419
+      }
+    ],
+    "bandGapsPx": [
+      {
+        "from": "heading",
+        "to": "terminal",
+        "px": 104
+      },
+      {
+        "from": "terminal",
+        "to": "stat",
+        "px": 165
+      }
+    ],
+    "outerSlackPx": {
+      "top": 48,
+      "bottom": 197
+    },
+    "reservedOutsideLaneExcluded": true,
+    "medianBandGapPx": 134.5,
+    "hardErrors": [],
+    "flags": [],
+    "exceptions": {},
+    "unresolved": [],
+    "passed": true
+  },
+  "ownerApproved": false,
+  "platformCropVerified": false,
+  "sourceFiles": {
+    "README.md": "3b48e7339f2902fa806a1c40830ca23331fe5aec7497b6735dfc89a0d8b12d93",
+    "cover.py": "e006b97b38c5f4b5984d5c31796c59445eabcbfa98037cb3ec1d1ec873e56080",
+    "cover-tokens.json": "acf6edd48c120ed835bee3ae69656ff7b0ce2cbc50c28467e1687ceddefd82ff",
+    "takeoff.py": "b519df31e9910ceb8461b5d6a4cc6b9d27fb0cece681c97d26b7f6d0a65e77a1"
+  }
+}
