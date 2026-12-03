@@ -1,0 +1,102 @@
+{
+  "storyboardSourceCommit": "2ddd4feec7f0e74110d098ff14cd28c151f3f9a9",
+  "narrationRevision": "R2",
+  "narrationZipSha256": "641e5bb4c765d3bbffd426c20eb18e3229286ead0176ca9654a42105ed83c8ec",
+  "narrationOwnerApproved": true,
+  "approvedScriptSha256": "62172f6145bc828cc80e501a256e60366db3042cecc3a83477f06e68dec19191",
+  "fontArchiveSha256": "a550af97074a81ffb4cd16062408ddd7932ab6f44998ec106bbbf4cfa7b338b1",
+  "tokensSha256": "acb6e7d62389319cee99565997b64eb9d9ab5a541202fb373e20b09408f47b00",
+  "durationSeconds": 45.05,
+  "sceneFrameStarts": [
+    0,
+    365,
+    845,
+    1364,
+    1815,
+    2155
+  ],
+  "sceneSpeechFrameCounts": [
+    365,
+    480,
+    519,
+    451,
+    340,
+    440
+  ],
+  "acousticWordCoverage": 110,
+  "revision": "V2",
+  "status": "owner_review_pending",
+  "productionCode": "BM-013",
+  "baselinePreviewCommit": "17f2af3eeb94be5abf16779a0b6b6aaff8000385",
+  "sourceFiles": {
+    "README.md": "78f5b600c0b881580d4952042396c9266b119ba62569d06c4f5225bea21c5dca",
+    "takeoff.py": "b519df31e9910ceb8461b5d6a4cc6b9d27fb0cece681c97d26b7f6d0a65e77a1",
+    "render_preview.py": "10e62c7f50c55f92bd64c7cd49804545a554cd2cc121c53dbed5414cbe3d39d0",
+    "assemble_takeoff.py": "8c2296ce2cbd72190f2c02a7b8d09f8d2f8e4b4a388c9aa1689aef087d519bfa",
+    "verify_takeoff_geometry.py": "d83836b4320ad70154add687ea9c08b46c23e36e64b39e1b81517948e238f420"
+  },
+  "visualReview": "Representative decoded checkpoints inspected at native and mobile scale. Revised opening flight only; terminal stays fixed, jet emerges from behind roof on continuous climb, and scene title stays clear. No physical device or Shorts overlay review.",
+  "fileVerification": {
+    "BM-013-narrated-preview-v2.mp4": {
+      "sha256": "453f833dae68349735fe9b62f488e810123b28d44c803c2a8796e0b18899e215",
+      "bytes": 15680189
+    },
+    "BM-013-narrated-preview-v2-opening.jpg": {
+      "sha256": "ae77cbdcc44c6eedcda73003e75a52885c32ad4e01d60e3041808d871fa9ddf1",
+      "bytes": 417899
+    }
+  },
+  "qa": {
+    "baselineV1Sha256": "4ebcd95352cbf1f0bf1f29a11efd1ef4c6a2c9dc92c489cafa9b3c14adeec9c0",
+    "videoV2": {
+      "name": "BM-013-narrated-preview-v2.mp4",
+      "sha256": "453f833dae68349735fe9b62f488e810123b28d44c803c2a8796e0b18899e215",
+      "bytes": 15680189
+    },
+    "motionScope": "Scene 1 only: generic side-view passenger jet climbs up/right, behind unchanged terminal; nose follows climb tangent.",
+    "decode": {
+      "frames": 2703,
+      "resolution": "1080x1920",
+      "fps": 60,
+      "seconds": 45.05,
+      "fullDecode": true,
+      "exactConsecutivePts": true,
+      "unchangedVideoFramesAfterOpening": 2338,
+      "unchangedDecodedAudio": true,
+      "unchangedAACPackets": true,
+      "unchangedFinalHold": true
+    },
+    "decodedOpeningCheckpoints": [
+      0,
+      48,
+      95,
+      144,
+      175,
+      204,
+      233,
+      262,
+      291,
+      320,
+      349,
+      364
+    ],
+    "scene1Geometry": {
+      "authoredFrames": 365,
+      "sampleCount": 18,
+      "minHeadlineClearancePx": 104.5,
+      "optimizedApproach": "Only Scene 1 re-encoded. Source pixel identity outside the opening artwork lane at 16 checkpoints.",
+      "roofOcclusionVerified": true,
+      "climbPitchDegrees": [
+        15.88,
+        21.51
+      ]
+    }
+  },
+  "repositoryChecks": {
+    "docs": "passed",
+    "content": "passed",
+    "spatial": "passed",
+    "releaseManifests": "Pre-existing missing BM-006 production manifest in current main.",
+    "aggregate": "Existing aligned-caption test regex excludes the approved .75 backing value; baseline and revision both fail at that unrelated gate."
+  }
+}
