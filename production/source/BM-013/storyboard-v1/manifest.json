@@ -1,8 +1,8 @@
 {
   "productionCode": "BM-013",
   "revision": "V1",
-  "status": "storyboard_v1_pending_owner_approval",
-  "ownerApproved": false,
+  "status": "storyboard_v1_owner_approved",
+  "ownerApproved": true,
   "baselineCommit": "9d4480f944c6489eda6d41081b4b3c1f52ffa678",
   "approvedScript": "../script-v1.json",
   "approvedScriptSha256": "62172f6145bc828cc80e501a256e60366db3042cecc3a83477f06e68dec19191",
@@ -430,7 +430,7 @@
   "nativeFrameSamples": [
     {
       "frame": 0,
-      "seconds": 0.0,
+      "seconds": 0,
       "scene": 1,
       "name": "frame-0000.png",
       "sha256": "95b493dacaefe500ae37b7051eace5cd319b079897f1b1d22e4f19c4aba212ec",
@@ -560,7 +560,7 @@
     },
     {
       "frame": 300,
-      "seconds": 5.0,
+      "seconds": 5,
       "scene": 1,
       "name": "frame-0300.png",
       "sha256": "929f734c91578adfc6f17b764189cbfcfe875a8cf61a244f55cf9110dfd7ff99",
@@ -677,7 +677,7 @@
     },
     {
       "frame": 600,
-      "seconds": 10.0,
+      "seconds": 10,
       "scene": 2,
       "name": "frame-0600.png",
       "sha256": "9ad2a6dcdf37392922fe703c869870e791f36c9d6a215227a558b08bc2b761d2",
@@ -781,7 +781,7 @@
     },
     {
       "frame": 900,
-      "seconds": 15.0,
+      "seconds": 15,
       "scene": 2,
       "name": "frame-0900.png",
       "sha256": "1655ba9e9ea753387d0a2847978de6dae02eff987216f81daec110276cacaa5c",
@@ -937,7 +937,7 @@
     },
     {
       "frame": 1200,
-      "seconds": 20.0,
+      "seconds": 20,
       "scene": 3,
       "name": "frame-1200.png",
       "sha256": "70371b13dd6208eeac7d5d1b1ee5b968dbb6be00ae8fd9bb7cfeab21dcc7c69f",
@@ -1158,7 +1158,7 @@
     },
     {
       "frame": 1500,
-      "seconds": 25.0,
+      "seconds": 25,
       "scene": 4,
       "name": "frame-1500.png",
       "sha256": "44946b01d9c9781aef6b9517be9fa80de171e031e26dd7b49e7d096b85576200",
@@ -1301,7 +1301,7 @@
     },
     {
       "frame": 1800,
-      "seconds": 30.0,
+      "seconds": 30,
       "scene": 4,
       "name": "frame-1800.png",
       "sha256": "94996846f3a5fdeab4d60baabfb5fed7dce648879f3ad3f047c9ec79be6f179c",
@@ -1379,7 +1379,7 @@
     },
     {
       "frame": 1920,
-      "seconds": 32.0,
+      "seconds": 32,
       "scene": 5,
       "name": "frame-1920.png",
       "sha256": "cf3dfbec91c3bc9f489024b92435c645928d50332e2567d6889c6cb51cff0970",
@@ -1431,7 +1431,7 @@
     },
     {
       "frame": 2100,
-      "seconds": 35.0,
+      "seconds": 35,
       "scene": 5,
       "name": "frame-2100.png",
       "sha256": "1e64d70bd68e5856f677044a4c313b8ba5d497ca9ef784c8ab24d203276e4934",
@@ -1587,7 +1587,7 @@
     },
     {
       "frame": 2340,
-      "seconds": 39.0,
+      "seconds": 39,
       "scene": 6,
       "name": "frame-2340.png",
       "sha256": "b17e2d5f3ef80dbb713d94528cd4898fe06a4658375225b38dbdad0bda344da0",
@@ -1613,7 +1613,7 @@
     },
     {
       "frame": 2400,
-      "seconds": 40.0,
+      "seconds": 40,
       "scene": 6,
       "name": "frame-2400.png",
       "sha256": "5fd99800029a867fc0b6b4f71e543d85e421f7011ff2b35cf00d9fe89687286b",
@@ -1691,7 +1691,7 @@
     },
     {
       "frame": 2700,
-      "seconds": 45.0,
+      "seconds": 45,
       "scene": 6,
       "name": "frame-2700.png",
       "sha256": "74fc6b775378703c8080acd7141b4379f6c98890657ad0110fd427f548a4ed98",
@@ -1745,5 +1745,11 @@
   "limits": [
     "No MP4 or continuous motion delivered; MP4 decode/PTS/freeze checks not applicable to this artifact.",
     "No audio, acoustic timing, music, mobile hardware or Shorts platform playback approval. Expansion geometry is schematic."
-  ]
+  ],
+  "approval": {
+    "approvedOn": "2026-12-03",
+    "scope": "Exact delivered silent storyboard V1; no changes requested. Does not approve the later production render, audio or release.",
+    "evidence": "Owner: “Alright this looks really good. I think I would approve without changes”",
+    "approvedSourceCommit": "2ddd4feec7f0e74110d098ff14cd28c151f3f9a9"
+  }
 }
