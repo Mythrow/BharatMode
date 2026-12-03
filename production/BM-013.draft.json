@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-013",
   "ideaId": "ID-030",
-  "status": "narration_r2_owner_approved_narrated_preview_pending",
+  "status": "narrated_preview_v1_pending_owner_review",
   "storyTreatment": {
     "approved": true,
     "approvedOn": "2026-12-03",
@@ -23,7 +23,7 @@
   },
   "qa": {
     "pending": [
-      "Narrated video preview from approved storyboard and R2 audio. Visual, device/platform and release approvals are separate."
+      "Owner to review the narrated preview. Independent mix listening, phone/Shorts overlay review, independently verified music licence evidence, final render/thumbnail and publication approval remain separate."
     ]
   },
   "publication": {
@@ -63,5 +63,26 @@
     "durationSeconds": 43.2,
     "acousticallyAlignedWords": 110,
     "ownerScope": "Only audio. Scene 2 pronunciation corrected; other five scenes unchanged."
+  },
+  "narratedPreview": {
+    "revision": "V1",
+    "narrationRevision": "R2",
+    "storyboardRevision": "V1",
+    "approved": false,
+    "sourceManifest": "production/source/BM-013/narrated-preview-v1/manifest.json",
+    "durationSeconds": 45.05,
+    "frames": 2703,
+    "files": {
+      "BM-013-narrated-preview-v1.mp4": {
+        "sha256": "4ebcd95352cbf1f0bf1f29a11efd1ef4c6a2c9dc92c489cafa9b3c14adeec9c0",
+        "bytes": 16089715
+      },
+      "BM-013-narrated-preview-v1-overview.jpg": {
+        "sha256": "08be8228b1bf83831f5a3bbd00db5c9165c9a880ce4507f262a6ca3c1f78f90e",
+        "bytes": 220773
+      }
+    },
+    "privateRecoveryFilename": "BM-013-narrated-preview-v1-source.zip",
+    "privateRecoverySha256": "eb79559124c62a755f7124dcef13fa8251ccf62247f0be46a3afef0e447c4555"
   }
 }
