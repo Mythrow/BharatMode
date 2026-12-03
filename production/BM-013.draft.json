@@ -1,7 +1,7 @@
 {
   "productionCode": "BM-013",
   "ideaId": "ID-030",
-  "status": "script_v1_owner_approved_storyboard_pending",
+  "status": "storyboard_v1_pending_owner_approval",
   "storyTreatment": {
     "approved": true,
     "approvedOn": "2026-12-03",
@@ -23,7 +23,7 @@
   },
   "qa": {
     "pending": [
-      "Source-rendered silent storyboard and owner review; no audio, music, visual or release approval."
+      "Owner approval of the sampled silent storyboard. Audio, acoustic alignment, continuous production render, device/platform and publication gates not started."
     ]
   },
   "publication": {
@@ -34,5 +34,15 @@
     "publishedAt": null,
     "youtubeUrl": null,
     "publishApprovedByOwner": false
+  },
+  "storyboard": {
+    "revision": "V1",
+    "scriptRevision": "V1",
+    "approved": false,
+    "sourceManifest": "production/source/BM-013/storyboard-v1/manifest.json",
+    "checkpointCount": 101,
+    "provisionalDurationSeconds": 49,
+    "continuousVideoRendered": false,
+    "audioGenerated": false
   }
 }
