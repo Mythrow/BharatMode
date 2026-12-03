@@ -82,7 +82,8 @@
     "filename": "BM-014-silent-preview-v4.mp4",
     "sha256": "4990ee8bb0639099b018e184960e3e24565763a5a743c641d7d812f6c482b952",
     "archiveFilename": "BM-014-silent-preview-v4-source.zip",
-    "changes": "Opening reveals complete words in stages. The two 2010 baseline bars fill from left to right with the decorative edge tick removed. Bottom chapter progress and scenes 3–5 remain unchanged."
+    "changes": "Opening reveals complete words in stages. The two 2010 baseline bars fill from left to right with the decorative edge tick removed. Bottom chapter progress and scenes 3–5 remain unchanged.",
+    "archiveSha256": "fb6c6821c7335a0eea283b5d6e5305c2bb135e266c8846857a5fb0330a3b2ce7"
   },
   "audioHandoff": {
     "path": "production/BM-014-audio-handoff.md",
