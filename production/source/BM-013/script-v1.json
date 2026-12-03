@@ -1,0 +1,47 @@
+{
+  "productionCode": "BM-013",
+  "ideaId": "ID-030",
+  "revision": "V1",
+  "title": "Bengaluru Airport’s Terminal 2 Targets 45 Million a Year",
+  "status": "script_v1_pending_owner_approval",
+  "storyTreatmentApprovedOn": "2026-12-03",
+  "storyTreatmentApprovalEvidence": "Owner replied “Yes it does you can proceed” to the request to approve the angle and working title before narration drafting.",
+  "scriptApproved": false,
+  "wordCount": 110,
+  "estimatedDurationSeconds": [
+    44,
+    50
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "narration": "Bengaluru’s garden terminal is getting an expansion designed to handle almost twice as many passengers."
+    },
+    {
+      "scene": 2,
+      "narration": "On December second, L and T announced it had won the contract to expand Terminal Two at Kempegowda International Airport."
+    },
+    {
+      "scene": 3,
+      "narration": "The first phase was designed for twenty-five million passengers a year. Phase Two adds terminal space, building services and airport systems."
+    },
+    {
+      "scene": 4,
+      "narration": "That work extends outside to the apron: the area where aircraft park, passengers board and ground crews service planes."
+    },
+    {
+      "scene": 5,
+      "narration": "Once expanded, Terminal Two alone is designed to handle forty-five million passengers a year."
+    },
+    {
+      "scene": 6,
+      "narration": "For scale, the entire airport handled about forty-four and a half million passengers in the financial year ending March twenty twenty-six."
+    }
+  ],
+  "notes": {
+    "claimLedger": "content/research/ID-030.md",
+    "figures": "25 million original Phase I design capacity; 45 million post-expansion capacity target for Terminal 2 only. About 44.5 million is the rounded airport-wide actual of 44.47 million in FY2025–26. Keep scope, time and capacity versus actual labels distinct. No exact opening date or contract amount in narration.",
+    "pronunciation": "Verify Bengaluru and Kempegowda with accurate Indian pronunciation; read L and T as two letters, twenty twenty-six naturally. No spoken tagline.",
+    "visualEvidenceStatus": "No storyboard, imagery, audio or render produced. Exact Phase II geometry not established; use clearly schematic expansion visuals after script approval."
+  }
+}

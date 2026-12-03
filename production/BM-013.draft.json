@@ -1,0 +1,36 @@
+{
+  "productionCode": "BM-013",
+  "ideaId": "ID-030",
+  "status": "script_v1_pending_owner_approval",
+  "storyTreatment": {
+    "approved": true,
+    "approvedOn": "2026-12-03",
+    "title": "Bengaluru Airport’s Terminal 2 Targets 45 Million a Year",
+    "evidence": "Owner replied “Yes it does you can proceed” to the request to approve the angle and working title before narration drafting.",
+    "researchPath": "content/research/ID-030.md"
+  },
+  "script": {
+    "path": "production/source/BM-013/script-v1.json",
+    "revision": "V1",
+    "approved": false,
+    "wordCount": 110,
+    "estimatedDurationSeconds": [
+      44,
+      50
+    ]
+  },
+  "qa": {
+    "pending": [
+      "Owner review of V1 narration; visual, audio, rights, release and QA gates have not started."
+    ]
+  },
+  "publication": {
+    "targetDate": null,
+    "targetTimeIST": null,
+    "scheduled": false,
+    "ownerConfirmedPublic": false,
+    "publishedAt": null,
+    "youtubeUrl": null,
+    "publishApprovedByOwner": false
+  }
+}
