@@ -2,11 +2,11 @@
 
 **Canonical register:** [`registry.json`](registry.json) · **Story research:** [`research/`](research/) · **Workflow:** [`docs/CONTENT_PIPELINE.md`](../docs/CONTENT_PIPELINE.md)
 
-Updated: 2026-12-03 (IST) · Permanent IDs: 31 · **Never reassign or delete an ID.**
+Updated: 2026-12-03 (IST) · Permanent IDs: 33 · **Never reassign or delete an ID.**
 
 > This document is generated from `content/registry.json`. Use the registry command to add and move content; run `npm run content:check` before committing. An idea is not a published video.
 
-## Idea (18)
+## Idea (20)
 
 | Idea ID | Production | Title | Event / as-of | Priority | Research | Story draft | Publication |
 |---|---|---|---|---|---|---|---|
@@ -22,7 +22,9 @@ Updated: 2026-12-03 (IST) · Permanent IDs: 31 · **Never reassign or delete an 
 | **ID-010** | — | India reports 253.81 million tonnes of milk and dedicates new dairy infrastructure | 2026-11-26 | high | [Research](research/ID-010.md) | — | — |
 | **ID-007** | — | L&T wins 300 MW / 900 MWh battery storage order in Gujarat | 2026-11-25 | high | [Research](research/ID-007.md) | — | — |
 | **ID-011** | — | ACME commissions 255.12 MWh of battery discharge capacity in Rajasthan | 2026-11-25 | high | [Research](research/ID-011.md) | — | — |
+| **ID-032** | — | Coimbatore factory begins commercial production of large-engine castings in Phase II | 2026-12-03 | medium | [Research](research/ID-032.md) | — | — |
 | **ID-029** | — | Piramal Pharma announces $50 million API manufacturing expansion at Digwal | 2026-12-02 | medium | [Research](research/ID-029.md) | — | — |
+| **ID-033** | — | IndiaAI and National Cancer Grid launch second cancer-care AI validation challenge | 2026-12-01 | medium | [Research](research/ID-033.md) | — | — |
 | **ID-015** | — | CSIR-CDRI inaugurates advanced infectious disease research facility in Lucknow | 2026-11-27 | medium | [Research](research/ID-015.md) | — | — |
 | **ID-016** | — | CSIR-CRRI earns waste-to-worth award for steel slag roads and ECOFIX | 2026-11-26 | medium | [Research](research/ID-016.md) | — | — |
 | **ID-008** | — | IIT Kanpur and Rolls-Royce launch aircraft cabin noise research | 2026-11-25 | medium | [Research](research/ID-008.md) | — | — |

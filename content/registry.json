@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "updatedAt": "2026-12-03",
-  "nextSequence": 32,
+  "nextSequence": 34,
   "items": [
     {
       "id": "ID-001",
@@ -1633,6 +1633,82 @@
           "from": null,
           "to": "idea",
           "note": "2 Dec PSU Connect reports commencement ceremony at BEML Bengaluru Rail Complex, with attributed BEML and CMRL leadership statements; official CMRL contract dated 23 Dec 2024 corroborates 70 three-car driverless trains (210 cars), for corridors 3 and 5. Prototype start is the fresh event, contract award is historical. Actual trains not delivered or operational. Direct current BEML release not independently accessible; older CMRL PDF text accessible but screenshot failed. Reconfirm current milestone and exact corridor allocation before script; source distinction explicit. Score 20/25 (4,3,4,4,5). Distinct from Sikkim railway, not same rolling stock. New idea only."
+        }
+      ]
+    },
+    {
+      "id": "ID-032",
+      "productionCode": null,
+      "slug": "craftsman-kothavadi-large-engine-castings",
+      "title": "Coimbatore factory begins commercial production of large-engine castings in Phase II",
+      "stage": "idea",
+      "priority": "medium",
+      "category": "manufacturing",
+      "storyKey": "craftsman-kothavadi-phase-ii-commercial-operations-2026-12-03",
+      "topicKey": "large-engine-castings-coimbatore",
+      "aliases": [
+        "Craftsman Automation Kothavadi Phase II",
+        "Coimbatore engine castings",
+        "large engine components"
+      ],
+      "eventDate": "2026-12-03",
+      "sourceDate": "2026-12-03",
+      "discoveredAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "sourceUrls": [
+        "https://nsearchives.nseindia.com/corporate/CRAFTSMAN_03122026090933_SEIntimationCommencementofOperationsKothavadiPhase.pdf"
+      ],
+      "researchPath": "content/research/ID-032.md",
+      "storyPath": null,
+      "relatedIds": [],
+      "distinguishingUpdate": null,
+      "publishedAt": null,
+      "youtubeUrl": null,
+      "publishApprovedByOwner": false,
+      "stageHistory": [
+        {
+          "at": "2026-12-03",
+          "from": null,
+          "to": "idea",
+          "note": "Craftsman reports that Phase II at its Kothavadi facility entered commercial operation on 3 Dec. The angle: large engine blocks and cylinder heads can go into generators used for data-centre backup power; this facility makes components, not complete generators. No volume, named buyer or installed data-centre deployment disclosed."
+        }
+      ]
+    },
+    {
+      "id": "ID-033",
+      "productionCode": null,
+      "slug": "indiaai-catch-2-cancer-care",
+      "title": "IndiaAI and National Cancer Grid launch second cancer-care AI validation challenge",
+      "stage": "idea",
+      "priority": "medium",
+      "category": "healthcare",
+      "storyKey": "indiaai-ncg-catch-2-launch-2026-12-01",
+      "topicKey": "cancer-care-ai-clinical-validation",
+      "aliases": [
+        "IndiaAI CATCH 2.0",
+        "National Cancer Grid AI",
+        "clinical AI validation grant"
+      ],
+      "eventDate": "2026-12-01",
+      "sourceDate": "2026-12-02",
+      "discoveredAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "sourceUrls": [
+        "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2344747&lang=2&reg=48"
+      ],
+      "researchPath": "content/research/ID-033.md",
+      "storyPath": null,
+      "relatedIds": [],
+      "distinguishingUpdate": null,
+      "publishedAt": null,
+      "youtubeUrl": null,
+      "publishApprovedByOwner": false,
+      "stageHistory": [
+        {
+          "at": "2026-12-03",
+          "from": null,
+          "to": "idea",
+          "note": "Launched in Mumbai on 1 Dec and announced by PIB on 2 Dec. The first round selected ten teams from 299 submissions; those teams are undergoing clinical validation or piloting with hospitals. The angle is what it takes to test cancer-care AI in real hospitals. This is a new grant call, not a proven diagnostic breakthrough or nationwide deployment."
         }
       ]
     }
