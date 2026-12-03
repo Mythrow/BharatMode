@@ -1,0 +1,49 @@
+{
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "frameCount": 3300,
+  "durationSeconds": 55,
+  "silentNoAudioStream": true,
+  "sha256": "9e65cdef0e20285f8d61efcf3b79a0482beaa46e1401f916c90ff315ba348611",
+  "bytes": 9818009,
+  "filename": "BM-015-human-development-visual-preview-v1.mp4",
+  "longestIdenticalRunBeforeFinalHoldFrames": 5,
+  "fullDecode": true,
+  "consecutiveFrameTimestamps": true,
+  "finalHoldFrames": 60,
+  "baseline": "storyboard-v1",
+  "baselinePath": "production/source/BM-015/storyboard-v1/manifest.json",
+  "narrationRevision": "V2",
+  "sourceHead": "c43ff508bcf2c6dd909516b60c2beeea6ed297c9",
+  "status": "visual_preview_for_owner_review",
+  "reviewGridSeconds": [
+    0,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45,
+    50
+  ],
+  "decodedNativeFrameSamples": 35,
+  "sampledSpatialStates": 53,
+  "cutTimesSeconds": [
+    9,
+    21.5,
+    33.5,
+    44
+  ],
+  "storyboardOwnerFeedback": "Remove standalone years below life-expectancy increase, keep the rest, render a preview using approved standards.",
+  "labelChanges": [
+    "Removed standalone years; 2015 and 2025 and the 69.3 → 72.5 figures remain.",
+    "Removed redundant editorial notes in scenarios 2 and 5; explicit next-category and 2025 labels retained."
+  ],
+  "provisionalCaptionTiming": true,
+  "independentDevicePlaybackVerified": false,
+  "visualOnly": true
+}

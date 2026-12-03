@@ -1,0 +1,258 @@
+{
+  "themeStateChecks": [
+    {
+      "theme": "midnight",
+      "state": "empty",
+      "interiorRGB": [
+        [
+          59,
+          70,
+          79
+        ],
+        [
+          59,
+          70,
+          79
+        ]
+      ],
+      "expectedRGB": [
+        [
+          59,
+          70,
+          79
+        ],
+        [
+          59,
+          70,
+          79
+        ]
+      ]
+    },
+    {
+      "theme": "midnight",
+      "state": "partial",
+      "interiorRGB": [
+        [
+          232,
+          117,
+          46
+        ],
+        [
+          59,
+          70,
+          79
+        ]
+      ],
+      "expectedRGB": [
+        [
+          232,
+          117,
+          46
+        ],
+        [
+          59,
+          70,
+          79
+        ]
+      ]
+    },
+    {
+      "theme": "midnight",
+      "state": "complete",
+      "interiorRGB": [
+        [
+          232,
+          117,
+          46
+        ],
+        [
+          232,
+          117,
+          46
+        ]
+      ],
+      "expectedRGB": [
+        [
+          232,
+          117,
+          46
+        ],
+        [
+          232,
+          117,
+          46
+        ]
+      ]
+    },
+    {
+      "theme": "ivory",
+      "state": "empty",
+      "interiorRGB": [
+        [
+          217,
+          212,
+          207
+        ],
+        [
+          217,
+          212,
+          207
+        ]
+      ],
+      "expectedRGB": [
+        [
+          217,
+          212,
+          207
+        ],
+        [
+          217,
+          212,
+          207
+        ]
+      ]
+    },
+    {
+      "theme": "ivory",
+      "state": "partial",
+      "interiorRGB": [
+        [
+          232,
+          117,
+          46
+        ],
+        [
+          217,
+          212,
+          207
+        ]
+      ],
+      "expectedRGB": [
+        [
+          232,
+          117,
+          46
+        ],
+        [
+          217,
+          212,
+          207
+        ]
+      ]
+    },
+    {
+      "theme": "ivory",
+      "state": "complete",
+      "interiorRGB": [
+        [
+          232,
+          117,
+          46
+        ],
+        [
+          232,
+          117,
+          46
+        ]
+      ],
+      "expectedRGB": [
+        [
+          232,
+          117,
+          46
+        ],
+        [
+          232,
+          117,
+          46
+        ]
+      ]
+    },
+    {
+      "theme": "saffron",
+      "state": "empty",
+      "interiorRGB": [
+        [
+          179,
+          93,
+          41
+        ],
+        [
+          179,
+          93,
+          41
+        ]
+      ],
+      "expectedRGB": [
+        [
+          179,
+          93,
+          41
+        ],
+        [
+          179,
+          93,
+          41
+        ]
+      ]
+    },
+    {
+      "theme": "saffron",
+      "state": "partial",
+      "interiorRGB": [
+        [
+          255,
+          247,
+          235
+        ],
+        [
+          179,
+          93,
+          41
+        ]
+      ],
+      "expectedRGB": [
+        [
+          255,
+          247,
+          235
+        ],
+        [
+          179,
+          93,
+          41
+        ]
+      ]
+    },
+    {
+      "theme": "saffron",
+      "state": "complete",
+      "interiorRGB": [
+        [
+          255,
+          247,
+          235
+        ],
+        [
+          255,
+          247,
+          235
+        ]
+      ],
+      "expectedRGB": [
+        [
+          255,
+          247,
+          235
+        ],
+        [
+          255,
+          247,
+          235
+        ]
+      ]
+    }
+  ],
+  "alternateUnderlyingColorPassed": true,
+  "invalidInputsRejected": 2
+}
