@@ -1,0 +1,38 @@
+{
+  "productionCode": "BM-016",
+  "ideaId": "ID-031",
+  "revision": "V2",
+  "title": "Chennai’s driverless Metro prototypes",
+  "status": "script_v2_pending_owner_approval",
+  "storyTreatmentApprovedOn": "2026-12-04",
+  "storyTreatmentApprovalEvidence": "Owner accepted the treatment in Dot chat with ‘Yes sounds good. Let's proceed’.",
+  "scriptApproved": false,
+  "wordCount": 88,
+  "scenes": [
+    {
+      "scene": 1,
+      "narration": "Chennai’s next batch of driverless Metro trains is starting to take shape in Bengaluru."
+    },
+    {
+      "scene": 2,
+      "narration": "On December second, BEML began building prototypes for Chennai Metro’s Phase Two expansion, moving the trains from design into manufacturing."
+    },
+    {
+      "scene": 3,
+      "narration": "Chennai Metro ordered seventy trains in this batch. At three cars per train, that’s two hundred and ten cars in all."
+    },
+    {
+      "scene": 4,
+      "narration": "These trains are designed to run without an onboard driver during normal service."
+    },
+    {
+      "scene": 5,
+      "narration": "The order is part of a bigger plan: nearly one hundred and nineteen kilometres of new Metro lines for Chennai."
+    }
+  ],
+  "notes": {
+    "claimLedger": "content/research/ID-031.md",
+    "graphicsDirection": "Show 70 trainsets and 210 cars as order quantities. Show conceptual stock, not delivered trains. Omit corridor allocation and service dates. The closing figure describes the entire planned Phase Two network, not the routes assigned to these trainsets.",
+    "visualEvidenceStatus": "Storyboard not started; pending exact narration approval."
+  }
+}

@@ -19,7 +19,7 @@ Start at the current IST calendar date. Check actual event date separately from 
 ## Mandatory owner review sequence — 24 November 2026
 
 1. Actual verified news, primary sources, claim ledger, caveats and editorial angle → owner selection/review.
-2. Complete narration script (no spoken Bharat Mode tagline) → explicit owner approval.
+2. Complete narration script (no spoken Bharat Mode tagline; follow the [positive-only public storytelling rule](EDITORIAL.md#positive-only-public-storytelling)) → explicit owner approval.
 3. Actual native 1080×1920 source-rendered visual storyboard (clickable viewer or HTML/PNG fallback, provisional timing explicitly disclosed, missing approved fonts or fallback glyphs block delivery) → owner approval. No image-generated imitation or text-only substitute.
 4. Work generates audio only; main conversation renders approved source with actual aligned captions, cue-led story motion and approved music. Deliver actual draft MP4 for feedback. Final render and thumbnail approval, QA, rights, publishing package and explicit publication authorization remain separate.
 

@@ -1,6 +1,12 @@
 # Editorial standards — Bharat Mode
 
-**Mission:** Find compelling, under-covered Indian progress stories. Be optimistic without becoming uncritical.
+**Mission:** Find compelling, under-covered Indian progress stories. Focus on verified achievements and the benefits they bring.
+
+## Positive-only public storytelling
+
+Owner approved 4 December 2026. Applies to new Bharat Mode stories and drafts from BM-016 onward. Choose verified progress and frame it around what improved, how it works and why it matters. In narration, on-screen text and public packaging, omit negative angles, gaps, shortcomings, missing targets, and routine “what still needs to happen” commentary. End on a concrete achievement, benefit, or positively phrased next milestone already supported by evidence, not a disclaimer or generic praise.
+
+Keep caveats and counter-evidence in the internal claim ledger. Public claims must still name their actual stage in positive, accurate terms (for example, “began building prototypes” or “ordered 70 trains”). If leaving something out would materially mislead viewers, narrow the claim or choose a different angle rather than imply a stronger result. Required disclosures still apply. Do not reopen published videos.
 
 ## Canonical story identity and duplicate control
 
@@ -11,7 +17,7 @@ Follow [CONTENT_PIPELINE.md](CONTENT_PIPELINE.md) for permanent `ID-###` idea id
 2. Actual date the event took place, plus the **as-of date** for every figure.
 3. Clear claim stage: proposed / approved / funded / researched / tested / licensed / deployed / independently measured.
 4. Original source excerpt or link and a second corroborating source for contested or unusually large claims.
-5. Explicit caveat about what is **not** yet proven.
+5. Internal claim-ledger caveat about what is **not** yet proven; see the public framing rule above.
 6. Rights and licensing provenance for any third-party imagery, sounds or footage.
 7. Script, draft visuals, pronunciation notes and a human sign-off.
 
@@ -36,7 +42,7 @@ Prefer papers, university labs, ISRO, CSIR, ICMR, DST, ICAR, MoSPI, RBI, indepen
 Inform rather than advertise. Cover substantive science, technology, defence, economy, infrastructure, manufacturing, health, agriculture, energy and other verifiable Indian progress. The topic mix is flexible; do not use quotas as evidence of quality. Score potential stories 0–5 each for surprise, sourcing, significance, explanatory potential and visual evidence; aim for 18/25 or higher, with factual/rights red flags blocking regardless of score. Normally aim for 35–55 seconds when the story supports it. No filler, no forced daily volume, no generic spoken tagline or unrelated end card. The actual schedule is the [calendar](CONTENT_CALENDAR.md), not the original channel blueprint.
 
 - Rotate evidence families (data, explainer, field report, people-first, timeline); avoid the same visualFamily on consecutive uploads. Flag three identical hook or thumbnail-layout types and four same-topic items in a seven-video window. Avoid repeated thumbnail text. These are internal quality heuristics, not platform requirements. See [brand](BRAND.md) for dark-preferred, story-led theme selection and [visual template](APPROVED_SHORTS_TEMPLATE.md) for native motion.
-- Use distinct narrative angles: surprising number, mechanism, builder, before/after with matching units/periods, or substantive follow-up. Vary hook, pacing, composition and source-grounded evidence. Each Short should teach a verifiable fact, add original explanation/context, state the actual achievement stage and limitations, and differ from recent uploads.
+- Use distinct narrative angles: surprising number, mechanism, builder, before/after with matching units/periods, or substantive follow-up. Vary hook, pacing, composition and source-grounded evidence. Each Short should teach a verifiable fact, add original explanation/context, name the actual achievement stage without turning limitations into the public angle, and differ from recent uploads.
 - Shorts titles must fit on one line in the collapsed mobile Shorts player. Aim for 35–45 characters including spaces as a drafting guide, not a YouTube limit. Check the rendered width against the actual mobile preview or a recent device reference; shorten if necessary and confirm on-device before publishing. Front-load the subject and verified achievement, keep qualifiers such as “targets” when they change the meaning, and move extra detail to the description. Do not invent superlatives or equate planning/licensing/testing with delivery. Rotate title structures; follow [number standard](CURRENCY_AND_NUMBER_STANDARD.md) for amounts. No generic article reading, promotional-only disputed impacts, stock slides or vague praise. At most one subscription request, preferably none.
 - Run story and variety validation; compare last 7–10 published episodes, thumbnail grid and five videos muted and with audio where available. Redesign interchangeable content even if lint passes. Review equal-age analytics per [ANALYTICS_TRACKING.md](ANALYTICS_TRACKING.md). These heuristics are not guarantees of monetization.
 
