@@ -12,7 +12,7 @@
   "fullDecode": true,
   "consecutiveFrameTimestamps": true,
   "finalHoldFrames": 60,
-  "status": "for_owner_visual_review",
+  "status": "visual_preview_v2_owner_approved",
   "baseline": "visual-preview-v1",
   "baselineSha256": "9e65cdef0e20285f8d61efcf3b79a0482beaa46e1401f916c90ff315ba348611",
   "focusChanges": [
@@ -24,5 +24,8 @@
   "scriptRevision": "V2",
   "spatialStates": 53,
   "decodeCheckpoints": 35,
-  "separateMotionAndTransitionCheckpoints": 50
+  "separateMotionAndTransitionCheckpoints": 50,
+  "ownerApproved": true,
+  "ownerApprovedOn": "2026-12-04",
+  "ownerApprovalEvidence": "Owner explicitly approved the BM-015 V2 visual preview on 4 December 2026. Approval covers the silent visuals, not narration audio, mix, upload, schedule or publishing."
 }

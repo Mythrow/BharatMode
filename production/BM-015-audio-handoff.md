@@ -1,0 +1,5 @@
+# BM-015 audio handoff (ID-036)
+
+Use the exact [owner-approved narration V2](source/BM-015/script-v2.json), five scenes. The [silent visual baseline](source/BM-015/visual-preview-v2/video-qa.json) is owner-approved. Do not edit the wording or substitute announcers. Use the same privately verified original synthetic Qwen3-TTS 1.7B Base narrator as BM-014 with the pinned official model and reference. Generate each scene separately, preserve natural pacing, and validate WAV, spoken words and pronunciation. Keep “zero point seven zero,” “zero point eight zero,” “seventy-two point five,” and “one hundred and twenty-seventh” exact. Do not impose silent-preview timings on narration. Retain source WAV and genuine WhisperX acoustic alignment with hashes. No music or video in the audio-only checkpoint; assembly is a later step. Preserve the four approved right-to-left transitions and scene choreography when binding the final cues. No publication authorization.
+
+See [voice direction](../docs/VOICE_DIRECTION.md), [audio runbook](../docs/WORK_MODE_AUDIO_RUNBOOK.md) and [alignment](../docs/AUDIO_ALIGNMENT.md). No private voice material in Git.
