@@ -2,7 +2,7 @@
 
 **Canonical register:** [`registry.json`](registry.json) · **Story research:** [`research/`](research/) · **Workflow:** [`docs/CONTENT_PIPELINE.md`](../docs/CONTENT_PIPELINE.md)
 
-Updated: 2026-12-03 (IST) · Permanent IDs: 40 · **Never reassign or delete an ID.**
+Updated: 2026-12-04 (IST) · Permanent IDs: 40 · **Never reassign or delete an ID.**
 
 > This document is generated from `content/registry.json`. Use the registry command to add and move content; run `npm run content:check` before committing. An idea is not a published video.
 
@@ -36,20 +36,21 @@ Updated: 2026-12-03 (IST) · Permanent IDs: 40 · **Never reassign or delete an 
 | **ID-004** | — | IIT Madras inaugurates sleep and autism research facilities | 2026-11-22 | medium | [Research](research/ID-004.md) | — | — |
 | **ID-012** | — | Hindustan Zinc and IIT Madras demonstrate zinc-air range extender in electric three-wheeler | 2026-11 | medium | [Research](research/ID-012.md) | — | — |
 
-## In Progress (2)
+## In Progress (1)
 
 | Idea ID | Production | Title | Event / as-of | Priority | Research | Story draft | Publication |
 |---|---|---|---|---|---|---|---|
 | **ID-024** | BM-014 | India reports 89.1% decline in AIDS-related deaths and 60.6% decline in new HIV infections since 2010 | 2026-12-01 | high | [Research](research/ID-024.md) | — | — |
-| **ID-036** | BM-015 | India enters UNDP’s high human development category | 2026-12-01 | high | [Research](research/ID-036.md) | — | — |
 
 ## Uploaded (owner reported) (0)
 
 _No content in this stage._
 
-## Scheduled (owner reported) (0)
+## Scheduled (owner reported) (1)
 
-_No content in this stage._
+| Idea ID | Production | Title | Event / as-of | Priority | Research | Story draft | Publication |
+|---|---|---|---|---|---|---|---|
+| **ID-036** | BM-015 | India enters UNDP’s high human development category | 2026-12-01 | high | [Research](research/ID-036.md) | — | Scheduled 2026-12-04 19:00 IST (owner reported; link pending) |
 
 ## Published (owner reported) (13)
 

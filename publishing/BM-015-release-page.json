@@ -1,0 +1,85 @@
+{
+  "id": "BM-015",
+  "productionCode": "BM-015",
+  "ideaId": "ID-036",
+  "name": "India Reaches High HDI",
+  "deliverableSlug": "india-hdi",
+  "releaseReadiness": "owner_reported_scheduled",
+  "fields": {
+    "YouTube title": "India Reaches High HDI",
+    "YouTube description (includes hashtags)": "India entered the UN’s high human development category for the first time in 2025. Its Human Development Index rose from 0.632 in 2015 to 0.700 in 2025, the cutoff for the high category. Over the same decade, life expectancy at birth rose from 69.3 to 72.5 years.\n\nIndia’s global rank stayed at 127th from 2024 to 2025. The next threshold is 0.800, where the very high human development category begins.\n\nSource: UNDP Human Development Report 2026: https://hdr.undp.org/content/human-development-report-2026\n\n#BharatMode #India #HDI #HumanDevelopment #Shorts",
+    "Hashtags": "#BharatMode #India #HDI #HumanDevelopment #Shorts",
+    "Tags": "Bharat Mode, India HDI, Human Development Index, India human development, UNDP, Human Development Report 2026, India HDI 2025, life expectancy India, high human development, India development",
+    "Playlist": "Economy & Growth",
+    "Additional playlists": "None",
+    "Category": "Education",
+    "Video language": "English",
+    "Title and description language": "English",
+    "Audience": "No, it is not made for kids",
+    "Altered or synthetic content disclosure": "Yes for the AI-generated soundtrack (proposed in upload draft)",
+    "License": "Standard YouTube License",
+    "Comments": "Enabled, Basic moderation",
+    "Visibility": "Owner reported scheduled for 19:00 IST, 4 December 2026; Studio not independently checked"
+  },
+  "fieldsEvidence": "Draft delivered; exact title, thumbnail application and settings in Studio were not independently verified.",
+  "media": {
+    "video": {
+      "filename": "BM-015-india-hdi.mp4",
+      "sha256": "d443659493f209029ab56e3316cf752f7f598b212803aeacacdc42ab3ca06518",
+      "bytes": 12572299,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "frames": 2917,
+      "durationSeconds": 48.616667,
+      "ownerApproved": true,
+      "approvedOn": "2026-12-04",
+      "revision": "Narrated preview V1",
+      "copyWithoutReencoding": true
+    },
+    "thumbnail": {
+      "filename": "BM-015-india-hdi-thumbnail.png",
+      "sha256": "02fe0c44772699356686f068efdd32a2c79f4c6f0cbe5e94509ae7fdab532959",
+      "bytes": 68264,
+      "width": 1080,
+      "height": 1920,
+      "ownerApproved": true,
+      "approvedOn": "2026-12-04",
+      "platformCropVerified": false
+    }
+  },
+  "source": {
+    "research": "content/research/ID-036.md",
+    "script": "production/source/BM-015/script-v2.json",
+    "visualBaseline": "production/source/BM-015/visual-preview-v2/README.md",
+    "audioHandoff": "production/BM-015-audio-handoff.md"
+  },
+  "publication": {
+    "uploadConfirmedByOwner": true,
+    "uploadedAt": null,
+    "scheduledAt": "2026-12-04",
+    "scheduledReportedOn": "2026-12-04",
+    "scheduleTime": "19:00",
+    "scheduleTimezone": "Asia/Kolkata",
+    "ownerConfirmedPublic": false,
+    "publishApprovedByOwner": false,
+    "publishedAt": null,
+    "youtubeUrl": null,
+    "scheduleEvidence": "Owner reported uploaded and scheduled for 19:00 IST on 4 December. Upload timestamp, public visibility, and Shorts URL were not supplied.",
+    "uploadDateUnknown": true
+  },
+  "titleFitReview": {
+    "shortDraftCharacters": 22,
+    "actualCollapsedPlayerVerified": false
+  },
+  "qa": {
+    "acousticCaptionAlignment": "WhisperX",
+    "spokenWordCount": 121,
+    "videoFullDecode": true,
+    "audioFullDecode": true,
+    "rightToLeftSceneTransitions": 4,
+    "finalSilentHoldSeconds": 1,
+    "music": "MUSIC-06 Option B; paid ElevenLabs plan owner-reported, exact tier not independently verified",
+    "actualPhonePlaybackNotIndependentlyVerified": true
+  }
+}

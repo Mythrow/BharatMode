@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "nextSequence": 41,
   "items": [
     {
@@ -1812,7 +1812,7 @@
       "id": "ID-036",
       "slug": "india-undp-high-human-development-2026",
       "title": "India enters UNDP’s high human development category",
-      "stage": "in_progress",
+      "stage": "scheduled",
       "priority": "high",
       "category": "economy",
       "storyKey": "india-undp-high-human-development-2026-2026-12-01",
@@ -1823,7 +1823,7 @@
       "eventDate": "2026-12-01",
       "sourceDate": "2026-12-01",
       "discoveredAt": "2026-12-03",
-      "updatedAt": "2026-12-03",
+      "updatedAt": "2026-12-04",
       "sourceUrls": [
         "https://www.undp.org/india/news/india-enters-high-human-development-category-first-time-ranks-127-out-193-countries",
         "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf",
@@ -1849,10 +1849,23 @@
           "from": "idea",
           "to": "in_progress",
           "note": "Owner selected ID-036 for BM-015 on 3 December. Verified UNDP evidence and story treatment prepared for review; no script or release approval."
+        },
+        {
+          "at": "2026-12-04",
+          "from": "in_progress",
+          "to": "scheduled",
+          "note": "Owner reported uploaded and scheduled for 19:00 IST on 4 December. Upload timestamp, public visibility, and Shorts URL were not supplied."
         }
       ],
       "productionCode": "BM-015",
-      "productionSelectedAt": "2026-12-03"
+      "productionSelectedAt": "2026-12-03",
+      "uploadConfirmedByOwner": true,
+      "uploadedAt": null,
+      "scheduledAt": "2026-12-04",
+      "scheduledReportedOn": "2026-12-04",
+      "scheduleTime": "19:00",
+      "scheduleTimezone": "Asia/Kolkata",
+      "ownerConfirmedPublic": false
     },
     {
       "id": "ID-037",
