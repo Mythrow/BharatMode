@@ -1,0 +1,34 @@
+{
+  "status": "pending_review_of_scene_two_arc",
+  "base": "motion-preview-v1",
+  "scope": "Owner accepted the look except for the thin arc beneath NVS-03. V2 increases its width and contrast; only the scene-two artwork changed.",
+  "outsideSceneSourceParity": "Nine checked samples match exactly in uncompressed source. The compact chat copy is re-encoded for delivery.",
+  "audioStreams": 0,
+  "dimensions": [
+    1080,
+    1920
+  ],
+  "fps": 60,
+  "frames": 2940,
+  "seconds": 49,
+  "assets": [
+    {
+      "filename": "BM-017-NavIC-silent-motion-preview-V2.mp4",
+      "libraryId": "libfile_5047dc932cc48191a34ab890e6272bb3",
+      "bytes": 14976696,
+      "sha256": "f09f1a19bfcf42b9300154d3930943d93a4c5acf100aefe4b540779f6b275f1a"
+    },
+    {
+      "filename": "BM-017-motion-preview-V2-every-4-seconds.jpg",
+      "libraryId": "libfile_722dd951ded48191887e3ac95b094152",
+      "bytes": 309983,
+      "sha256": "94c3cd8df327630f4c13bf3b23d9397db40362311f45070d6ea39bae91ab5d12"
+    },
+    {
+      "filename": "BM-017-motion-preview-V2-editable-source.zip",
+      "libraryId": "libfile_65eb1a166b7481918eb19b8e4ecf361f",
+      "bytes": 104627,
+      "sha256": "915bf4f67770bfa4c3e406126e716ee05e6f81b997677a9d113a544397008fc4"
+    }
+  ]
+}

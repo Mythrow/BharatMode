@@ -1,0 +1,319 @@
+{
+  "filename": "BM-017-NavIC-silent-motion-preview-V2.mp4",
+  "sha256": "f09f1a19bfcf42b9300154d3930943d93a4c5acf100aefe4b540779f6b275f1a",
+  "bytes": 14976696,
+  "productionCode": "BM-017",
+  "approvalScope": "silent motion review only",
+  "base": "storyboard V3",
+  "dimensions": [
+    1080,
+    1920
+  ],
+  "fps": 60,
+  "videoFrameCount": 2940,
+  "durationSeconds": 49,
+  "audioStreams": 0,
+  "color": "BT.709 yuv420p",
+  "fullDecode": true,
+  "consecutivePts": true,
+  "firstFrame": "uniform background only",
+  "finalHoldFrames": 60,
+  "exactTailPixels": true,
+  "identicalFrameRunsBeforeLastFrameExcludingIntentionalHold": [],
+  "sceneStartsFrames": [
+    0,
+    408,
+    1110,
+    1920,
+    2430
+  ],
+  "sceneThemes": [
+    "midnight",
+    "ivory",
+    "midnight",
+    "midnight",
+    "ivory"
+  ],
+  "transitionModes": [
+    {
+      "boundary": 1,
+      "firstFrame": 398,
+      "durationFrames": 20,
+      "direction": "right-to-left",
+      "style": "silk sweep"
+    },
+    {
+      "boundary": 2,
+      "firstFrame": 1100,
+      "durationFrames": 20,
+      "direction": "right-to-left",
+      "style": "silk sweep"
+    },
+    {
+      "boundary": 3,
+      "firstFrame": 1920,
+      "durationFrames": 20,
+      "direction": "right-to-left",
+      "style": "diagonal reveal"
+    },
+    {
+      "boundary": 4,
+      "firstFrame": 2420,
+      "durationFrames": 20,
+      "direction": "right-to-left",
+      "style": "silk sweep"
+    }
+  ],
+  "decodingProbes": {
+    "0": {
+      "averageRgbDifference": 1.3333,
+      "scene": 1
+    },
+    "3": {
+      "averageRgbDifference": 1.3672,
+      "scene": 1
+    },
+    "6": {
+      "averageRgbDifference": 1.3653,
+      "scene": 1
+    },
+    "12": {
+      "averageRgbDifference": 1.4112,
+      "scene": 1
+    },
+    "18": {
+      "averageRgbDifference": 1.4628,
+      "scene": 1
+    },
+    "30": {
+      "averageRgbDifference": 1.5222,
+      "scene": 1
+    },
+    "45": {
+      "averageRgbDifference": 1.5608,
+      "scene": 1
+    },
+    "60": {
+      "averageRgbDifference": 1.5827,
+      "scene": 1
+    },
+    "89": {
+      "averageRgbDifference": 1.6099,
+      "scene": 1
+    },
+    "240": {
+      "averageRgbDifference": 1.5071,
+      "scene": 1
+    },
+    "368": {
+      "averageRgbDifference": 1.6572,
+      "scene": 1
+    },
+    "390": {
+      "averageRgbDifference": 1.6304,
+      "scene": 1
+    },
+    "397": {
+      "averageRgbDifference": 1.6331,
+      "scene": 1
+    },
+    "402": {
+      "averageRgbDifference": 1.6705,
+      "scene": 1
+    },
+    "408": {
+      "averageRgbDifference": 1.2214,
+      "scene": 2
+    },
+    "413": {
+      "averageRgbDifference": 1.417,
+      "scene": 2
+    },
+    "418": {
+      "averageRgbDifference": 0.5771,
+      "scene": 2
+    },
+    "480": {
+      "averageRgbDifference": 0.7425,
+      "scene": 2
+    },
+    "615": {
+      "averageRgbDifference": 0.7751,
+      "scene": 2
+    },
+    "692": {
+      "averageRgbDifference": 0.7778,
+      "scene": 2
+    },
+    "720": {
+      "averageRgbDifference": 0.7492,
+      "scene": 2
+    },
+    "827": {
+      "averageRgbDifference": 0.8168,
+      "scene": 2
+    },
+    "959": {
+      "averageRgbDifference": 0.8789,
+      "scene": 2
+    },
+    "960": {
+      "averageRgbDifference": 0.8211,
+      "scene": 2
+    },
+    "1099": {
+      "averageRgbDifference": 0.8076,
+      "scene": 2
+    },
+    "1104": {
+      "averageRgbDifference": 1.6489,
+      "scene": 2
+    },
+    "1110": {
+      "averageRgbDifference": 1.2524,
+      "scene": 3
+    },
+    "1115": {
+      "averageRgbDifference": 1.371,
+      "scene": 3
+    },
+    "1120": {
+      "averageRgbDifference": 1.4168,
+      "scene": 3
+    },
+    "1200": {
+      "averageRgbDifference": 1.5265,
+      "scene": 3
+    },
+    "1350": {
+      "averageRgbDifference": 1.5328,
+      "scene": 3
+    },
+    "1440": {
+      "averageRgbDifference": 1.5157,
+      "scene": 3
+    },
+    "1680": {
+      "averageRgbDifference": 1.5372,
+      "scene": 3
+    },
+    "1710": {
+      "averageRgbDifference": 1.588,
+      "scene": 3
+    },
+    "1830": {
+      "averageRgbDifference": 1.5623,
+      "scene": 3
+    },
+    "1919": {
+      "averageRgbDifference": 1.5726,
+      "scene": 3
+    },
+    "1920": {
+      "averageRgbDifference": 1.3967,
+      "scene": 4
+    },
+    "1924": {
+      "averageRgbDifference": 1.3926,
+      "scene": 4
+    },
+    "1930": {
+      "averageRgbDifference": 1.3995,
+      "scene": 4
+    },
+    "1935": {
+      "averageRgbDifference": 1.4229,
+      "scene": 4
+    },
+    "1940": {
+      "averageRgbDifference": 1.4578,
+      "scene": 4
+    },
+    "1980": {
+      "averageRgbDifference": 1.5839,
+      "scene": 4
+    },
+    "2135": {
+      "averageRgbDifference": 1.628,
+      "scene": 4
+    },
+    "2160": {
+      "averageRgbDifference": 1.5816,
+      "scene": 4
+    },
+    "2300": {
+      "averageRgbDifference": 1.6219,
+      "scene": 4
+    },
+    "2400": {
+      "averageRgbDifference": 1.5785,
+      "scene": 4
+    },
+    "2419": {
+      "averageRgbDifference": 1.5982,
+      "scene": 4
+    },
+    "2424": {
+      "averageRgbDifference": 1.6356,
+      "scene": 4
+    },
+    "2430": {
+      "averageRgbDifference": 1.2966,
+      "scene": 5
+    },
+    "2435": {
+      "averageRgbDifference": 1.407,
+      "scene": 5
+    },
+    "2440": {
+      "averageRgbDifference": 1.0503,
+      "scene": 5
+    },
+    "2480": {
+      "averageRgbDifference": 1.1142,
+      "scene": 5
+    },
+    "2580": {
+      "averageRgbDifference": 1.127,
+      "scene": 5
+    },
+    "2640": {
+      "averageRgbDifference": 1.0445,
+      "scene": 5
+    },
+    "2700": {
+      "averageRgbDifference": 1.0821,
+      "scene": 5
+    },
+    "2810": {
+      "averageRgbDifference": 1.1267,
+      "scene": 5
+    },
+    "2880": {
+      "averageRgbDifference": 0.9566,
+      "scene": 5
+    },
+    "2939": {
+      "averageRgbDifference": 0.9566,
+      "scene": 5
+    }
+  },
+  "proofGridFrames": [
+    0,
+    240,
+    480,
+    720,
+    960,
+    1200,
+    1440,
+    1680,
+    1920,
+    2160,
+    2400,
+    2640,
+    2880
+  ],
+  "captionTiming": "provisional; no acoustic timing, no audio mixed",
+  "earlierArt": "original NVS-03 illustration, exact bm011-earth@1 and V3 coast and workboat",
+  "devicePlayback": "not independently checked"
+}
