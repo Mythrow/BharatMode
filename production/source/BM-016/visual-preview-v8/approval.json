@@ -1,0 +1,21 @@
+{
+  "productionCode": "BM-016",
+  "ideaId": "ID-031",
+  "revision": "Silent visual preview V8",
+  "ownerApproved": true,
+  "approvedOn": "2026-12-04",
+  "approvalEvidence": "Owner said the video looks perfect now in response to the V8 silent preview.",
+  "scope": "Visuals only; no narration generation, final audio, release asset, rights or publication approval inferred.",
+  "approvedNarrationScript": "production/source/BM-016/script-v2.json",
+  "video": {
+    "filename": "BM-016-Chennai-Metro-silent-preview-V8.mp4",
+    "sha256": "bfe72a448d943de497321ab3048ca17adf9b1b83aaf67d1ea30cb6cd9b54775b",
+    "bytes": 20119836,
+    "libraryId": "libfile_ab92b5845cbc8191ba6a1f3c12600245"
+  },
+  "qa": "preview-qa.json",
+  "episodeSpecific": {
+    "captionBackingOpacity": 0.67,
+    "sharedDefaultChanged": false
+  }
+}
