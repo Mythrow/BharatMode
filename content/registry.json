@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "updatedAt": "2026-12-04",
-  "nextSequence": 45,
+  "nextSequence": 50,
   "items": [
     {
       "id": "ID-001",
@@ -2168,6 +2168,201 @@
           "from": null,
           "to": "idea",
           "note": "Added after 4 December source and overlap review; no production assignment."
+        }
+      ]
+    },
+    {
+      "id": "ID-045",
+      "productionCode": null,
+      "slug": "kuno-four-cheetah-cubs",
+      "title": "Four cheetah cubs born at Kuno National Park",
+      "stage": "idea",
+      "priority": "high",
+      "category": "conservation",
+      "storyKey": "kuno-four-cheetah-cubs-2026-12-04",
+      "topicKey": "project-cheetah-kuno",
+      "aliases": [
+        "Kuno cubs",
+        "Project Cheetah",
+        "KOMG 2"
+      ],
+      "eventDate": "2026-12-04",
+      "sourceDate": "2026-12-04",
+      "discoveredAt": "2026-12-04",
+      "updatedAt": "2026-12-04",
+      "sourceUrls": [
+        "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2345500&lang=1&reg=3",
+        "https://newsonair.gov.in/four-cheetah-cubs-born-at-kuno-national-park-on-international-cheetah-day/"
+      ],
+      "researchPath": "content/research/ID-045.md",
+      "storyPath": null,
+      "relatedIds": [],
+      "distinguishingUpdate": null,
+      "publishedAt": null,
+      "youtubeUrl": null,
+      "publishApprovedByOwner": false,
+      "stageHistory": [
+        {
+          "at": "2026-12-04",
+          "from": null,
+          "to": "idea",
+          "note": "Four cubs were born at Kuno in Madhya Pradesh on International Cheetah Day. The Environment Ministry reported 66 cheetahs nationally, including 47 born in India, as of 4 Dec. Anchor the story on the litter and four-year reintroduction; national count is not the Kuno count, a wild-only count, or a claim of long-term viability. Use original wildlife illustration or separately cleared footage. Editorial score: 22/25 (5,4,4,4,5). No production assignment."
+        }
+      ]
+    },
+    {
+      "id": "ID-046",
+      "productionCode": null,
+      "slug": "navic-nvs03-enters-service",
+      "title": "ISRO brings NVS-03 into service for NavIC",
+      "stage": "idea",
+      "priority": "high",
+      "category": "space",
+      "storyKey": "navic-nvs03-enters-service-2026-12-03",
+      "topicKey": "isro-navic-navigation",
+      "aliases": [
+        "NavIC",
+        "NVS-03",
+        "India regional satellite navigation"
+      ],
+      "eventDate": "2026-12-03",
+      "sourceDate": "2026-12-04",
+      "discoveredAt": "2026-12-04",
+      "updatedAt": "2026-12-04",
+      "sourceUrls": [
+        "https://www.isro.gov.in/Update_on_GSLV_F18_NVS_03.html",
+        "https://www.isro.gov.in/SatelliteNavigationServices.html"
+      ],
+      "researchPath": "content/research/ID-046.md",
+      "storyPath": null,
+      "relatedIds": [],
+      "distinguishingUpdate": null,
+      "publishedAt": null,
+      "youtubeUrl": null,
+      "publishApprovedByOwner": false,
+      "stageHistory": [
+        {
+          "at": "2026-12-04",
+          "from": null,
+          "to": "idea",
+          "note": "ISRO reported on 4 Dec that NVS-03 entered service on 3 Dec after in-orbit tests, restoring positioning, navigation and timing with four satellites. Explain civilian navigation using an original conceptual graphic. Do not imply a new launch, worldwide coverage or an upgrade for every phone. Editorial score: 23/25 (4,5,5,5,4). No production assignment."
+        }
+      ]
+    },
+    {
+      "id": "ID-047",
+      "productionCode": null,
+      "slug": "india-joins-unesco-henna-inscription",
+      "title": "India joins UNESCO’s shared henna heritage inscription",
+      "stage": "idea",
+      "priority": "high",
+      "category": "culture",
+      "storyKey": "india-joins-unesco-henna-inscription-2026-12-03",
+      "topicKey": "indian-henna-heritage",
+      "aliases": [
+        "Mehendi",
+        "Henna",
+        "Intangible cultural heritage"
+      ],
+      "eventDate": "2026-12-03",
+      "sourceDate": "2026-12-04",
+      "discoveredAt": "2026-12-04",
+      "updatedAt": "2026-12-04",
+      "sourceUrls": [
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345493&lang=1&reg=48",
+        "https://ich.unesco.org/en/RL/henna-rituals-aesthetic-and-social-practices-02447",
+        "https://ich.unesco.org/en/state/india-IN?info=elements-on-the-lists"
+      ],
+      "researchPath": "content/research/ID-047.md",
+      "storyPath": null,
+      "relatedIds": [],
+      "distinguishingUpdate": null,
+      "publishedAt": null,
+      "youtubeUrl": null,
+      "publishApprovedByOwner": false,
+      "stageHistory": [
+        {
+          "at": "2026-12-04",
+          "from": null,
+          "to": "idea",
+          "note": "UNESCO adopted the extension on 3 Dec and India reported it on 4 Dec. India joined a UAE-led multinational inscription, bringing India’s tally to 17 elements. It recognises shared living practices, not ownership or the origin of henna. Sketch original botanical and mehendi motifs, not official marks or nomination footage. Editorial score: 22/25 (4,5,4,4,5). No production assignment."
+        }
+      ]
+    },
+    {
+      "id": "ID-048",
+      "productionCode": null,
+      "slug": "panchayat-index-three-launch",
+      "title": "Panchayat Advancement Index 3.0 portal launches",
+      "stage": "idea",
+      "priority": "medium",
+      "category": "governance",
+      "storyKey": "panchayat-index-three-launch-2026-12-04",
+      "topicKey": "panchayat-advancement-index",
+      "aliases": [
+        "PAI 3.0",
+        "Gram Panchayat portal"
+      ],
+      "eventDate": "2026-12-04",
+      "sourceDate": "2026-12-04",
+      "discoveredAt": "2026-12-04",
+      "updatedAt": "2026-12-04",
+      "sourceUrls": [
+        "https://newsonair.gov.in/government-launches-panchayat-advancement-index-3-0-portal-to-strengthen-data-driven-grassroots-governance/",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344928&lang=2&reg=48",
+        "https://www.youtube.com/watch?v=_nF_lZ6obms"
+      ],
+      "researchPath": "content/research/ID-048.md",
+      "storyPath": null,
+      "relatedIds": [],
+      "distinguishingUpdate": null,
+      "publishedAt": null,
+      "youtubeUrl": null,
+      "publishApprovedByOwner": false,
+      "stageHistory": [
+        {
+          "at": "2026-12-04",
+          "from": null,
+          "to": "idea",
+          "note": "Akashvani reports the portal launched in New Delhi on 4 Dec, corroborating the ministry’s launch programme. The index covers nine local development themes, including services such as drinking water and sanitation. Explain measurement and planning; do not claim that new scores are publicly populated or that outcomes already improved. Editorial score: 19/25 (3,5,4,4,3). No production assignment."
+        }
+      ]
+    },
+    {
+      "id": "ID-049",
+      "productionCode": null,
+      "slug": "nba-ayush-benefit-sharing-disbursement",
+      "title": "Biodiversity Authority reports ₹9.75 crore conservation disbursement",
+      "stage": "idea",
+      "priority": "medium",
+      "category": "conservation",
+      "storyKey": "nba-ayush-benefit-sharing-disbursement-2026-12-04",
+      "topicKey": "nba-ayush-benefit-sharing",
+      "aliases": [
+        "NBA",
+        "Access and Benefit Sharing",
+        "AYUSH biodiversity funding"
+      ],
+      "eventDate": "2026-12-04",
+      "sourceDate": "2026-12-04",
+      "discoveredAt": "2026-12-04",
+      "updatedAt": "2026-12-04",
+      "sourceUrls": [
+        "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2345644&lang=1&reg=3"
+      ],
+      "researchPath": "content/research/ID-049.md",
+      "storyPath": null,
+      "relatedIds": [],
+      "distinguishingUpdate": null,
+      "publishedAt": null,
+      "youtubeUrl": null,
+      "publishApprovedByOwner": false,
+      "stageHistory": [
+        {
+          "at": "2026-12-04",
+          "from": null,
+          "to": "idea",
+          "note": "On 4 Dec the ministry reported ₹9.75 crore already disbursed to boards in 28 states and councils in four union territories. Funds came from company contributions tied to commercial use of 231 medicinal plants and other biological resources. Use the report date as the as-of anchor, not an independently verified transfer date. Explain the flow of funds without claiming measured conservation outcomes or direct individual payments. Editorial score: 20/25 (4,4,4,4,4). No production assignment."
         }
       ]
     }

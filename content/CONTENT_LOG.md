@@ -2,15 +2,18 @@
 
 **Canonical register:** [`registry.json`](registry.json) · **Story research:** [`research/`](research/) · **Workflow:** [`docs/CONTENT_PIPELINE.md`](../docs/CONTENT_PIPELINE.md)
 
-Updated: 2026-12-04 (IST) · Permanent IDs: 44 · **Never reassign or delete an ID.**
+Updated: 2026-12-04 (IST) · Permanent IDs: 49 · **Never reassign or delete an ID.**
 
 > This document is generated from `content/registry.json`. Use the registry command to add and move content; run `npm run content:check` before committing. An idea is not a published video.
 
-## Idea (28)
+## Idea (33)
 
 | Idea ID | Production | Title | Event / as-of | Priority | Research | Story draft | Publication |
 |---|---|---|---|---|---|---|---|
+| **ID-045** | — | Four cheetah cubs born at Kuno National Park | 2026-12-04 | high | [Research](research/ID-045.md) | — | — |
 | **ID-041** | — | Mohali researchers develop a paper sweat sensor for cystic fibrosis screening | 2026-12-03 | high | [Research](research/ID-041.md) | — | — |
+| **ID-046** | — | ISRO brings NVS-03 into service for NavIC | 2026-12-03 | high | [Research](research/ID-046.md) | — | — |
+| **ID-047** | — | India joins UNESCO’s shared henna heritage inscription | 2026-12-03 | high | [Research](research/ID-047.md) | — | — |
 | **ID-037** | — | First Toda embroidery cluster opens in the Nilgiris | 2026-12-02 | high | [Research](research/ID-037.md) | — | — |
 | **ID-026** | — | Dalmia Cement commences commercial production at Rewa facility | 2026-12-01 | high | [Research](research/ID-026.md) | — | — |
 | **ID-027** | — | Aerospace Services India inaugurates air defence maintenance and innovation centre | 2026-12-01 | high | [Research](research/ID-027.md) | — | — |
@@ -24,6 +27,8 @@ Updated: 2026-12-04 (IST) · Permanent IDs: 44 · **Never reassign or delete an 
 | **ID-010** | — | India reports 253.81 million tonnes of milk and dedicates new dairy infrastructure | 2026-11-26 | high | [Research](research/ID-010.md) | — | — |
 | **ID-007** | — | L&T wins 300 MW / 900 MWh battery storage order in Gujarat | 2026-11-25 | high | [Research](research/ID-007.md) | — | — |
 | **ID-011** | — | ACME commissions 255.12 MWh of battery discharge capacity in Rajasthan | 2026-11-25 | high | [Research](research/ID-011.md) | — | — |
+| **ID-048** | — | Panchayat Advancement Index 3.0 portal launches | 2026-12-04 | medium | [Research](research/ID-048.md) | — | — |
+| **ID-049** | — | Biodiversity Authority reports ₹9.75 crore conservation disbursement | 2026-12-04 | medium | [Research](research/ID-049.md) | — | — |
 | **ID-032** | — | Coimbatore factory begins commercial production of large-engine castings in Phase II | 2026-12-03 | medium | [Research](research/ID-032.md) | — | — |
 | **ID-035** | — | INOX India signs ₹500 crore Gujarat space manufacturing MoU | 2026-12-03 | medium | [Research](research/ID-035.md) | — | — |
 | **ID-042** | — | Saint-Gobain announces five-year India manufacturing investment programme | 2026-12-03 | medium | [Research](research/ID-042.md) | — | — |
