@@ -20,7 +20,7 @@
     "Altered or synthetic content disclosure": "Yes, proposed for the AI-generated soundtrack",
     "License": "Standard YouTube License",
     "Comments": "Enabled, Basic moderation",
-    "Visibility": "Private if staged; no schedule entered"
+    "Visibility": "Draft recommendation was Private if staged. Owner subsequently reported scheduled for 10:00 IST on 5 December 2026; Studio not independently checked."
   },
   "media": {
     "video": {
@@ -92,6 +92,15 @@
     "uploadConfirmedByOwner": false,
     "scheduledAt": null,
     "publishedAt": null,
-    "youtubeUrl": null
+    "youtubeUrl": null,
+    "ownerReport": {
+      "uploadConfirmedByOwner": true,
+      "reportedOn": "2026-12-04",
+      "scheduledAt": "2026-12-05",
+      "scheduleTime": "10:00",
+      "scheduleTimezone": "Asia/Kolkata",
+      "source": "Owner reported upload and scheduling on 4 December. Studio, exact upload date, public visibility, and Shorts URL not independently verified."
+    },
+    "registryStatusNote": "Owner report recorded separately. Formal registry/calendar transition remains pending the required recoverable production manifest. This report does not clear release checks."
   }
 }
