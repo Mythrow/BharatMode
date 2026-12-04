@@ -1,0 +1,38 @@
+{
+  "status": "pending_motion_approval",
+  "storyboardSource": "storyboard-v3",
+  "video": {
+    "filename": "BM-017-NavIC-silent-motion-preview-V1-review.mp4",
+    "libraryId": "libfile_4e29351a878c8191bc63d32d4b657566",
+    "version": 1,
+    "bytes": 75911757,
+    "sha256": "6536fb721d5a44e7fe275a86c3b9c8dfbb287824d56242ac6c169c214520da08"
+  },
+  "frameSheet": {
+    "filename": "BM-017-motion-preview-V1-every-4-seconds.jpg",
+    "libraryId": "libfile_4a00baf641908191b23e1c9b52f8e1a6",
+    "sha256": "fe2178a5fa1c4e364e7973fb7a0c1df94f843294a25cf220bf722fe617762594",
+    "exactSeconds": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      28,
+      32,
+      36,
+      40,
+      44,
+      48
+    ]
+  },
+  "editableSource": {
+    "filename": "BM-017-motion-preview-V1-editable-source.zip",
+    "libraryId": "libfile_abe68add030881918c5b12de8765d532",
+    "version": 1,
+    "sha256": "0cba1ae8cf1538a7e772948d296507c08a1e027395de36a93e7b9b372533a4ca"
+  },
+  "delivery": "Full-quality verified MP4 delivered to owner via Open in Library, because it exceeds the conversation attachment size. Proof sheet attached."
+}

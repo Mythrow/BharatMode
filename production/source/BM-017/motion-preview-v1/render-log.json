@@ -1,0 +1,85 @@
+{
+  "segments": [
+    {
+      "file": "part-0000.mp4",
+      "start": 0,
+      "stop": 252,
+      "count": 252
+    },
+    {
+      "file": "part-0252.mp4",
+      "start": 252,
+      "stop": 504,
+      "count": 252
+    },
+    {
+      "file": "part-0504.mp4",
+      "start": 504,
+      "stop": 756,
+      "count": 252
+    },
+    {
+      "file": "part-0756.mp4",
+      "start": 756,
+      "stop": 1008,
+      "count": 252
+    },
+    {
+      "file": "part-1008.mp4",
+      "start": 1008,
+      "stop": 1260,
+      "count": 252
+    },
+    {
+      "file": "part-1260.mp4",
+      "start": 1260,
+      "stop": 1512,
+      "count": 252
+    },
+    {
+      "file": "part-1512.mp4",
+      "start": 1512,
+      "stop": 1764,
+      "count": 252
+    },
+    {
+      "file": "part-1764.mp4",
+      "start": 1764,
+      "stop": 2016,
+      "count": 252
+    },
+    {
+      "file": "part-2016.mp4",
+      "start": 2016,
+      "stop": 2268,
+      "count": 252
+    },
+    {
+      "file": "part-2268.mp4",
+      "start": 2268,
+      "stop": 2520,
+      "count": 252
+    },
+    {
+      "file": "part-2520.mp4",
+      "start": 2520,
+      "stop": 2772,
+      "count": 252
+    },
+    {
+      "file": "part-2772.mp4",
+      "start": 2772,
+      "stop": 2880,
+      "count": 108
+    },
+    {
+      "file": "part-2880.mp4",
+      "start": 2880,
+      "stop": 2940,
+      "count": 60
+    }
+  ],
+  "sha256": "6536fb721d5a44e7fe275a86c3b9c8dfbb287824d56242ac6c169c214520da08",
+  "bytes": 75911757,
+  "plannedFrameCount": 2940
+}
