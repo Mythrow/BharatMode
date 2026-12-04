@@ -3,10 +3,10 @@
   "ideaId": "ID-046",
   "revision": "V1",
   "title": "India’s NavIC Is Back in Service",
-  "status": "script_v1_pending_owner_review",
+  "status": "script_v1_owner_approved",
   "storyTreatmentApprovedOn": "2026-12-04",
   "storyTreatmentApprovalEvidence": "Owner accepted the NavIC treatment in Dot chat.",
-  "scriptApproved": false,
+  "scriptApproved": true,
   "wordCount": 116,
   "scenes": [
     {
@@ -35,5 +35,7 @@
     "displayNames": "Show NVS-03 and NavIC in on-screen editorial text. The spoken N V S zero three is a pronunciation-friendly rendering of NVS-03.",
     "graphicsDirection": "Schematic four-signal civilian illustration only. No live telemetry, exact orbital geometry, official marks, outside footage, or implied universal device support.",
     "timing": "Approximate until approved narration is aligned."
-  }
+  },
+  "scriptApprovedOn": "2026-12-04",
+  "scriptApprovalEvidence": "Owner approved exact V1 wording in Dot chat."
 }
