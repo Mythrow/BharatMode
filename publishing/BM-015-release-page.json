@@ -52,7 +52,8 @@
     "research": "content/research/ID-036.md",
     "script": "production/source/BM-015/script-v2.json",
     "visualBaseline": "production/source/BM-015/visual-preview-v2/README.md",
-    "audioHandoff": "production/BM-015-audio-handoff.md"
+    "audioHandoff": "production/BM-015-audio-handoff.md",
+    "recoveryDraft": "production/BM-015.draft.json"
   },
   "publication": {
     "uploadConfirmedByOwner": true,

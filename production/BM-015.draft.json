@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "productionCode": "BM-015",
+  "ideaId": "ID-036",
+  "status": "partial_recovery_verified_not_release_certification",
+  "scriptRevision": "V2",
+  "scriptPath": "production/source/BM-015/script-v2.json",
+  "releaseRecord": "publishing/BM-015-release-page.json",
+  "source": {
+    "privateBundle": {
+      "filename": "BM-015-recovery-source.zip",
+      "libraryId": "libfile_2481a4b1654081919d4630442e1c1636",
+      "sha256": "7fd8709254129be12485544c1ff0e98a7832b8b7cf9ed44f0595ef0309bfd436",
+      "bytes": 1754066,
+      "contents": "Native V2 visual sources, final retiming and mix code, five approved WAVs, verified WhisperX alignments, cue timing and QA. See RECOVERY.json for file hashes."
+    },
+    "baselineMP4": {
+      "filename": "BM-015-human-development-visual-preview-v2.mp4",
+      "libraryId": "libfile_d3d3a7b65f308191a42a0d0d0fe1bf92",
+      "sha256": "853ef2a19b93992a6e8779711c00d50858859564f4f801ee726d80f25280329a"
+    },
+    "toolsObservedAtRecovery": {
+      "python": "3.12.16",
+      "ffmpeg": "ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers"
+    }
+  },
+  "scenes": [
+    {
+      "scene": 1,
+      "narration": {
+        "archivePath": "bm015-audio/scenes/BM-015-scene-01.wav",
+        "sha256": "f3ab0bf3ec36ad6e67418f3db03dc67a59153e10300d2155705ce6bdcbe03184",
+        "libraryId": "libfile_1c4bb5e22f808191953a2278c6a27af3"
+      },
+      "alignment": {
+        "archivePath": "bm015-audio/aligned/scene-01.json",
+        "sha256": "6d1c8d829ce1a3696552c9da98c3286c4b2495e7c301ecc00655f92f0362431b",
+        "words": 22
+      }
+    },
+    {
+      "scene": 2,
+      "narration": {
+        "archivePath": "bm015-audio/scenes/BM-015-scene-02.wav",
+        "sha256": "445cbc05e40b7da10ae07171c5364e158af261e2afdc1f47cec0d689b03a27e3",
+        "libraryId": "libfile_4ae29ca15d3c81918bb65d29b21d8e36"
+      },
+      "alignment": {
+        "archivePath": "bm015-audio/aligned/scene-02.json",
+        "sha256": "17ac9fc9fd1a950ab3b617e366e6d57e39e9456a3acb6273ef41e801042ac4ba",
+        "words": 23
+      }
+    },
+    {
+      "scene": 3,
+      "narration": {
+        "archivePath": "bm015-audio/scenes/BM-015-scene-03.wav",
+        "sha256": "5144c1206bd68501139d8db3c46a583befc0228b8a6f49a2e03d599c732cc715",
+        "libraryId": "libfile_af65bfc636b8819192497c6c678ffc74"
+      },
+      "alignment": {
+        "archivePath": "bm015-audio/aligned/scene-03.json",
+        "sha256": "98a5927f03f86daa1fdc6ee122c3007957ec7e3cd4b0911652fa54e13175d7ea",
+        "words": 25
+      }
+    },
+    {
+      "scene": 4,
+      "narration": {
+        "archivePath": "bm015-audio/scenes/BM-015-scene-04.wav",
+        "sha256": "4f43b01deb408a0c0f56d6d5681d3aaac6896a86eab62f2ab84ede3eef00906c",
+        "libraryId": "libfile_d7fe6bae2b988191a520f66702945a7e"
+      },
+      "alignment": {
+        "archivePath": "bm015-audio/aligned/scene-04.json",
+        "sha256": "8bc645b37f990bea7b85c37e1f5198157cd8e4275f9ae9ef232218865cffd686",
+        "words": 28
+      }
+    },
+    {
+      "scene": 5,
+      "narration": {
+        "archivePath": "bm015-audio/scenes/BM-015-scene-05.wav",
+        "sha256": "d857533f3bf3f5e6f8c39c0ad1700f7942c765f26661931987ef42657b6256a7",
+        "libraryId": "libfile_5937715d02b48191a3cca4e1e01afd9a"
+      },
+      "alignment": {
+        "archivePath": "bm015-audio/aligned/scene-05.json",
+        "sha256": "237610c9aabeba800636188064280fa28ac3eeab974fb1aca7d94f1d2b16a85d",
+        "words": 23
+      }
+    }
+  ],
+  "render": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "frameCount": 2917,
+    "silentHoldSeconds": 1,
+    "command": "python bm015-av/preview.py",
+    "verifiedApprovedOutputHash": true
+  },
+  "qa": {
+    "technicalReport": {
+      "archivePath": "bm015-av/preview-qa.json",
+      "sha256": "8cd0a391864044cb1048201cdf5e0465bb0011ca1cfa84798cccfa56108364fa"
+    },
+    "ownerApprovals": [
+      "Script V2",
+      "Narration WAVs",
+      "Narrated preview V1",
+      "Final cover"
+    ],
+    "note": "Recovery compares existing hashes, not a new final render or device QA."
+  },
+  "output": {
+    "filename": "BM-015-india-hdi.mp4",
+    "sha256": "d443659493f209029ab56e3316cf752f7f598b212803aeacacdc42ab3ca06518",
+    "bytes": 12572299,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "frames": 2917,
+    "durationSeconds": 48.616667,
+    "ownerApproved": true,
+    "approvedOn": "2026-12-04",
+    "revision": "Narrated preview V1",
+    "copyWithoutReencoding": true,
+    "libraryId": "libfile_c773a3fcda848191a51e4688c49e06ed"
+  },
+  "cover": {
+    "filename": "BM-015-india-hdi-thumbnail.png",
+    "sha256": "02fe0c44772699356686f068efdd32a2c79f4c6f0cbe5e94509ae7fdab532959",
+    "bytes": 68264,
+    "width": 1080,
+    "height": 1920,
+    "ownerApproved": true,
+    "approvedOn": "2026-12-04",
+    "platformCropVerified": false,
+    "libraryId": "libfile_c13a3d6a57948191b54824f760d783a1",
+    "editableSourceRecovered": false
+  },
+  "separatePrivateDependencies": [
+    "Approved font archive",
+    "Exact MUSIC-06 master, not bundled"
+  ],
+  "remaining": [
+    "Original editable cover source",
+    "Independent music entitlement and phone/device evidence",
+    "Final structured story and production manifest"
+  ],
+  "publicationUnchanged": true
+}

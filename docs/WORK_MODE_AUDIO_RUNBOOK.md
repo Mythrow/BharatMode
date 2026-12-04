@@ -1,4 +1,4 @@
-# Work Mode — reusable audio-only production runbook
+# Bharat Mode — offline audio-only production runbook
 
 Read latest [project handoff](PROJECT_STATUS.md), [production responsibilities](PRODUCTION.md#responsibilities), [voice direction](VOICE_DIRECTION.md), [voice config](../config/voice.json), [reference manifest](../config/narrator-reference.json), exact episode script and audio handoff. Work produces narration WAVs, real acoustic timestamps and private audio QA only. No images, video, music mixing, graphics, publishing or MP4; main conversation handles those.
 
@@ -9,3 +9,7 @@ Read latest [project handoff](PROJECT_STATUS.md), [production responsibilities](
 5. Deliver private WAVs, actual alignment JSONs, per-scene text/duration/hash/ASR and pronunciation QA, source/version metadata, manifest and usable self-contained audio-player HTML preview (or direct audio fallback). Preview audio only, no video. Verify all files before delivery; retain recoverable private references. Main conversation reviews owner audio acceptance, adjusts scene durations and cues, and mixes music. No publication authorization implied.
 
 Historical full-story example and CPU troubleshooting: [BM-0003 audio handoff](https://github.com/Mythrow/BharatMode/blob/316bb2dccf1f31e6a667efc3c21ff0a797b0cfbb/docs/WORK_MODE_BM0003_RUNBOOK.md). It contains old mix settings and an unauthorized historical video step; neither is a current instruction.
+
+## Direct Dot path and Work fallback
+
+BM-013–015 used direct Dot generation with the same pinned offline Qwen Base reference and transcript, pronunciation and WhisperX checks. Work is an optional audio-only fallback. Verify restored model and reference before generating; preserve the owner's requested batch or scene-by-scene review gate. Save verified WAVs privately as they finish. A running download or model load is not a completed render.

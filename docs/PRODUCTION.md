@@ -6,7 +6,7 @@ Follow [editorial gates](CONTENT_PIPELINE.md), [approved visual rules](APPROVED_
 
 ## Responsibilities
 
-Work Mode is audio-only: pinned Qwen3-TTS 1.7B Base, approved original reference WAV with SHA-256 validation, exact script per scene, offline ASR/pronunciation QA and real WhisperX word alignment. Never task Work with video/graphics/mix placement/encoding. Main ChatGPT conversation owns actual story-specific visuals, approved V6 compositing, music placement and mix, captions, encoding, review and direct media delivery. Do not ask the owner to run code locally.
+Narration can run directly in Dot on a verified attached renderer or in Work as an audio-only fallback. Both paths use pinned Qwen3-TTS 1.7B Base, approved original reference WAV with SHA-256 validation, exact script per scene, offline ASR/pronunciation QA and real WhisperX word alignment. Never task the fallback Work conversation with video/graphics/mix placement/encoding. Save each verified WAV promptly to private Library. Main ChatGPT conversation owns actual story-specific visuals, approved V6 compositing, music placement and mix, captions, encoding, review and direct media delivery. Do not ask the owner to run code locally.
 
 ## Audio
 

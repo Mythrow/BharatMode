@@ -1,0 +1,87 @@
+{
+  "video": "BM-016-Chennai-Metro-silent-preview-V3.mp4",
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "frameCount": 2520,
+  "durationSeconds": 42,
+  "audioStreams": 0,
+  "verifiedPTS": true,
+  "fullDecodePassed": true,
+  "firstFrameOnlyBackgroundSource": true,
+  "lastHoldFrames": 60,
+  "gridSeconds": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    28,
+    32,
+    36,
+    40
+  ],
+  "transitions": [
+    {
+      "boundary": "1 to 2",
+      "kind": "Silk Sweep",
+      "frames": 20,
+      "direction": "right to left",
+      "sampleDelta": [
+        1.444,
+        34.246,
+        111.054,
+        196.334,
+        218.969
+      ]
+    },
+    {
+      "boundary": "2 to 3",
+      "kind": "Silk Sweep",
+      "frames": 20,
+      "direction": "right to left",
+      "sampleDelta": [
+        1.189,
+        35.548,
+        114.219,
+        198.103,
+        218.974
+      ]
+    },
+    {
+      "boundary": "3 to 4",
+      "kind": "Diagonal Reveal",
+      "frames": 20,
+      "direction": "right to left",
+      "sampleDelta": [
+        0.024,
+        0.507,
+        2.059,
+        1.258,
+        0.027
+      ]
+    },
+    {
+      "boundary": "4 to 5",
+      "kind": "Silk Sweep",
+      "frames": 20,
+      "direction": "right to left",
+      "sampleDelta": [
+        1.442,
+        34.245,
+        111.077,
+        196.334,
+        218.968
+      ]
+    }
+  ],
+  "lateDriverlessTrainMovementMeanPixelChange": [
+    11.742,
+    12.442
+  ],
+  "captionTiming": "provisional",
+  "sha256": "c918532bf8826cc846ac4d77d7c61a3306a05e83ed781503f77f0615be9afdf9",
+  "bytes": 10142147
+}
