@@ -1,0 +1,31 @@
+{
+  "productionCode": "BM-016",
+  "ideaId": "ID-031",
+  "deliverableSlug": "chennai-metro",
+  "approvedOn": "2026-12-04",
+  "scope": "Owner approved the narrated review export and thumbnail V2; no upload, scheduling, publication, release-rights or independent on-device crop verification inferred.",
+  "approvalEvidence": "Owner confirmed: Yes this one is much nicer alright video and thumbnail approved.",
+  "approvalMessageId": "Sentinel_a2520b4b81b88191857d9fee2b66eb36",
+  "video": {
+    "revision": "Narrated preview V1",
+    "filename": "BM-016-Chennai-Metro-narrated-preview-V1.mp4",
+    "bytes": 4373632,
+    "libraryId": "libfile_e32db3151a908191b0f256e47a408759",
+    "sha256": "474b0e7e0b4c19553e95a619f1be415bb8b364ade2b0c78d78039acf1e685e42",
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "frameCount": 2197
+  },
+  "thumbnail": {
+    "revision": "V2",
+    "filename": "BM-016-chennai-metro-thumbnail-v2.png",
+    "bytes": 375962,
+    "libraryId": "libfile_652e391aff848191b6a2babbcf754a80",
+    "sha256": "a93fb05e5bb0379f78bb8233ba70e4a71b722cb084f0914ee25009b43c1bc85a",
+    "editableSourceLibraryId": "libfile_d08c563414e8819187008dafa84125a5",
+    "width": 1080,
+    "height": 1920
+  },
+  "nextGate": "Evaluate and store reusable widgets before preparing the upload draft. Verify the BEML mark and soundtrack release rights and actual crop separately before publication."
+}
