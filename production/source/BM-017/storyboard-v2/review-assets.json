@@ -1,0 +1,41 @@
+{
+  "status": "pending_visual_review",
+  "narration": "V1 owner-approved unchanged",
+  "nativeGrid": {
+    "seconds": 4,
+    "frames": 13
+  },
+  "earth": {
+    "widgetId": "bm011-earth",
+    "version": 1,
+    "origin": "BM-011 V9",
+    "approvalScope": "Owner directed this specific episode to reuse the exact saved Earth on 2026-12-04. No claim of library-wide production approval.",
+    "dependencySha256": "b274d8c3610cfa803958093728c849890c31ea8b111f689498961714d0158bef",
+    "changes": "No edits to the model; position, scale, and viewing longitude via documented parameters only."
+  },
+  "satellite": {
+    "provenance": "Original BM-017 illustration, revised with structured solar cells, shaped reflector and detailed foil-covered bus; not reused from an unrelated mission.",
+    "status": "illustrative"
+  },
+  "verifiedDifference": "For all 13 grid frames, any changed pixels fall inside the editorial artwork lane. No change to chrome, caption styling, headlines, scene durations or soundtrack status.",
+  "artifacts": [
+    {
+      "filename": "BM-017-storyboard-V2-every-4-seconds.jpg",
+      "libraryId": "libfile_e74eb087436c8191bf668e1df57690ae",
+      "bytes": 305146,
+      "sha256": "f2791a75701c6ad2b2c1bc7bee772e3055fae13c8cf821167c569895d129ffe3"
+    },
+    {
+      "filename": "BM-017-storyboard-V2-native-frames.zip",
+      "libraryId": "libfile_da01c51168ec8191ac9acd0a1ad5216a",
+      "bytes": 1987140,
+      "sha256": "cab37428a2774e2487066ee1a5bf395d80ebeab835a5c09661e4ce6a2bba2670"
+    },
+    {
+      "filename": "BM-017-storyboard-V2-editable-source.zip",
+      "libraryId": "libfile_1082f601a55c8191b0217eb9e95d22eb",
+      "bytes": 97318,
+      "sha256": "25a75dbf1f36b50fd6a1e4fb0bbe72f4a60d972449cafde171808cd4fd80f2cf"
+    }
+  ]
+}
