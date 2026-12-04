@@ -1,0 +1,112 @@
+{
+  "video": "BM-016-Chennai-Metro-silent-preview-V8.mp4",
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "frameCount": 2520,
+  "durationSeconds": 42,
+  "audioStreams": 0,
+  "verifiedPTS": true,
+  "fullDecodePassed": true,
+  "firstFrameOnlyBackgroundSource": true,
+  "lastHoldFrames": 60,
+  "gridSeconds": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    28,
+    32,
+    36,
+    40
+  ],
+  "transitions": [
+    {
+      "boundary": "1 to 2",
+      "kind": "Silk Sweep",
+      "frames": 20,
+      "direction": "right to left",
+      "sampleDelta": [
+        1.445,
+        34.248,
+        111.083,
+        196.333,
+        218.971
+      ]
+    },
+    {
+      "boundary": "2 to 3",
+      "kind": "Silk Sweep",
+      "frames": 20,
+      "direction": "right to left",
+      "sampleDelta": [
+        1.189,
+        35.548,
+        114.234,
+        198.104,
+        218.973
+      ]
+    },
+    {
+      "boundary": "3 to 4",
+      "kind": "Diagonal Reveal",
+      "frames": 20,
+      "direction": "right to left",
+      "sampleDelta": [
+        0.024,
+        0.507,
+        2.06,
+        1.263,
+        0.027
+      ]
+    },
+    {
+      "boundary": "4 to 5",
+      "kind": "Silk Sweep",
+      "frames": 20,
+      "direction": "right to left",
+      "sampleDelta": [
+        1.442,
+        34.243,
+        111.079,
+        196.33,
+        218.965
+      ]
+    }
+  ],
+  "lateDriverlessTrainMovementMeanPixelChange": [
+    42.025,
+    42.001
+  ],
+  "captionTiming": "provisional",
+  "sha256": "bfe72a448d943de497321ab3048ca17adf9b1b83aaf67d1ea30cb6cd9b54775b",
+  "bytes": 20119836,
+  "verifiedCoupledMotion": [
+    {
+      "scene": "opening",
+      "coaches": 3,
+      "interBodyNominalPitchPx": 388,
+      "subpixelPhases": 8,
+      "speedPxPerSecond": 321.57,
+      "priorPxPerSecond": 330.14,
+      "touchesRailByPlacement": true
+    },
+    {
+      "scene": "driverless",
+      "coaches": 2,
+      "interBodyNominalPitchPx": 398,
+      "subpixelPhases": 8,
+      "speedPxPerSecond": 235.38,
+      "priorPxPerSecond": 256.62,
+      "touchesRailByPlacement": true
+    }
+  ],
+  "captionBackingOpacity": 0.67,
+  "captionBackingPreviously": 0.75,
+  "factoryAndClosingArtLogicUnchanged": true,
+  "closingNumberFill": "#E8752E",
+  "closingSubtextTeal": "#117A7A"
+}
