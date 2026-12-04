@@ -1,0 +1,31 @@
+{
+  "status": "pending_review_of_scene_two_motion",
+  "baseline": "motion-preview-v2",
+  "sourceChanges": "Scene 2 only: a curved arrival, moving orbital scan arcs, and signal linked to Dec 3 marker.",
+  "outsideSceneSourceParity": "10 matched source probes outside Scene 2; exact source equality. Nine changed Scene 2 probes stay within artwork lane.",
+  "fps": 60,
+  "dimensions": [
+    1080,
+    1920
+  ],
+  "seconds": 49,
+  "frames": 2940,
+  "audioStreams": 0,
+  "assets": [
+    {
+      "filename": "BM-017-NavIC-silent-motion-preview-V2.mp4",
+      "libraryId": "libfile_5047dc932cc48191a34ab890e6272bb3",
+      "bytes": 14976696
+    },
+    {
+      "filename": "BM-017-motion-preview-V2-every-4-seconds.jpg",
+      "libraryId": "libfile_722dd951ded48191887e3ac95b094152",
+      "bytes": 309983
+    },
+    {
+      "filename": "BM-017-motion-preview-V2-editable-source.zip",
+      "libraryId": "libfile_65eb1a166b7481918eb19b8e4ecf361f",
+      "bytes": 104627
+    }
+  ]
+}

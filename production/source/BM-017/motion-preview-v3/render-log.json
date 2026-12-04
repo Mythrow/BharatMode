@@ -1,0 +1,20 @@
+{
+  "sha256": "22b0dd6afe8c7d09654f0d51bd312d170157ebfc84405518967bb8d7db11eb90",
+  "bytes": 14950769,
+  "plannedFrameCount": 2940,
+  "baseSha256": "6536fb721d5a44e7fe275a86c3b9c8dfbb287824d56242ac6c169c214520da08",
+  "nativeChangedSpan": [
+    408,
+    1110
+  ],
+  "segments": [
+    {
+      "file": "review-main.mp4",
+      "count": 2880
+    },
+    {
+      "file": "review-hold.mp4",
+      "count": 60
+    }
+  ]
+}
