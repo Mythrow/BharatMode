@@ -1,0 +1,867 @@
+{
+  "schemaVersion": 1,
+  "batch": 3,
+  "created": "2026-12-04",
+  "status": "candidate_library",
+  "originArchives": [
+    {
+      "episode": "BM-012",
+      "revision": "V7 visuals / narrated V1",
+      "evidence": "Approved narrated recovery ZIP matched recorded SHA-256 cbffc3fdc1584acc60b696679d4287d86174a76ad4795415b997359e1201bccd; widgets.py byte-equivalent and all extracted process functions match that archive by AST."
+    },
+    {
+      "episode": "BM-013",
+      "revision": "Narrated V3",
+      "evidence": "Pinned editable takeoff, terminal and expansion source. Capacity model factors isolated with the original count and width formulas."
+    },
+    {
+      "episode": "BM-014",
+      "revision": "Visual V5 art retained in V6 and narrated V6",
+      "evidence": "Use the exact care-art function; bars isolated from authored equations. Review timings separate from episode acoustics."
+    },
+    {
+      "episode": "BM-015",
+      "revision": "Visual V2, retained in approved narrated V1",
+      "evidence": "Copy exact artwork methods; omit embedded story text from isolated previews. Labels can be composed separately."
+    }
+  ],
+  "origins": {
+    "production/source/BM-012/review-v7/widgets.py": {
+      "sha256": "96f5575a2fc3c49b329686348b4bbe40375d4d7ec173cee60d0095a872be0bff",
+      "verifiedGitBlobSha1": "83271efd654b0e07d5672f9a985453eeacd8a315",
+      "sourceParity": "whole-file"
+    },
+    "production/source/BM-012/review-v7/process_motion.py": {
+      "sha256": "72e3ebbdce192c591c5821f2e62aabf473dfc0a48a5c1a926868bb0a7ee3eb33",
+      "verifiedGitBlobSha1": "a2c05c4af142d941ec16ba81e3c2ed756e076d8b",
+      "sourceParity": "whole-file"
+    },
+    "production/source/BM-013/storyboard-v1/airport.py": {
+      "sha256": "8f604b62d59673e9f0563f51f1cce985915d534c99a514522291bccfff10dbda",
+      "verifiedGitBlobSha1": "6d17580b10aa0627f3a728b6c9ce0a52c69507ad",
+      "sourceParity": "whole-file"
+    },
+    "production/source/BM-013/narrated-preview-v3/takeoff.py": {
+      "sha256": "b519df31e9910ceb8461b5d6a4cc6b9d27fb0cece681c97d26b7f6d0a65e77a1",
+      "verifiedGitBlobSha1": "c9c64a528d5b874cdb8d3d55f72dd8ae35b0dc4c",
+      "sourceParity": "whole-file"
+    },
+    "production/source/BM-013/narrated-preview-v3/expansion.py": {
+      "sha256": "b8e1074e039f6f45c08485d3206c95a708629914b63eea789f5c2a43eec1fac4",
+      "verifiedGitBlobSha1": "f08a2644bfa1469b336eaf278be22132f419a74b",
+      "sourceParity": "whole-file"
+    },
+    "production/source/BM-013/narrated-preview-v3/render_preview.py": {
+      "sha256": "531264b67dbaec80a0ec882c10b2826c12c52c611a476f7745cd33c5c90b714d",
+      "verifiedGitBlobSha1": "4037bb02b3245886f5c81dbeb50acdf8ecbb0cc1",
+      "sourceParity": "whole-file"
+    },
+    "production/source/BM-014/visual-preview-v5/render.py": {
+      "sha256": "393f51d8c6d69aece89d0a46ac11a895500622ead32471fc9a7a3352be484cf0",
+      "verifiedGitBlobSha1": "d3f46c3c49233bf7a4064b5cdd92081a20385aa5",
+      "sourceParity": "exact hero AST; unrelated local background patch excluded"
+    },
+    "production/source/BM-014/visual-preview-v5/art.py": {
+      "sha256": "f6819a43d36905c5146ac062a4d8b1c7266fde7ec0f21675ab3085264e9e0b35",
+      "verifiedGitBlobSha1": "1d3f4afb5e1c8d6936405c4e7bf205934544c437",
+      "sourceParity": "whole-file"
+    },
+    "production/source/BM-015/visual-preview-v2/storyboard.py": {
+      "sha256": "7dcc2b2bac114e58e9171d7380ba6f9b144c6daa4a836a17d7f11ed1f94e608d",
+      "verifiedGitBlobSha1": "886496a2082259b26b5f3706a945204fb46a48c7",
+      "sourceParity": "whole-file"
+    }
+  },
+  "items": [
+    {
+      "id": "bm012-larva",
+      "version": 1,
+      "status": "candidate",
+      "origin": {
+        "episode": "BM-012",
+        "revision": "V7 visuals / narrated V1",
+        "evidence": "Approved narrated recovery ZIP matched recorded SHA-256 cbffc3fdc1584acc60b696679d4287d86174a76ad4795415b997359e1201bccd; widgets.py byte-equivalent and all extracted process functions match that archive by AST."
+      },
+      "package": "bm_widgets_recent_v1",
+      "entry": "larva",
+      "styleNotes": "Original conceptual waste-processing vectors; illustration is not a measured process result or procedure.",
+      "approvalEvidence": null,
+      "reviewTheme": "midnight",
+      "reviewViewBox": [
+        -173,
+        -65,
+        346,
+        130
+      ],
+      "animated": true,
+      "supportedParameters": {
+        "reviewLocalTimeSeconds": {
+          "minInclusive": 0,
+          "maxExclusive": 8
+        },
+        "theme": "midnight",
+        "instanceId": "unique safe layer prefix",
+        "data": "original locked example only (new values require independent factual and fit QA)"
+      }
+    },
+    {
+      "id": "bm012-rearing-cutaway",
+      "version": 1,
+      "status": "candidate",
+      "origin": {
+        "episode": "BM-012",
+        "revision": "V7 visuals / narrated V1",
+        "evidence": "Approved narrated recovery ZIP matched recorded SHA-256 cbffc3fdc1584acc60b696679d4287d86174a76ad4795415b997359e1201bccd; widgets.py byte-equivalent and all extracted process functions match that archive by AST."
+      },
+      "package": "bm_widgets_recent_v1",
+      "entry": "rearing-cutaway",
+      "styleNotes": "Original conceptual waste-processing vectors; illustration is not a measured process result or procedure.",
+      "approvalEvidence": null,
+      "reviewTheme": "midnight",
+      "reviewViewBox": [
+        -302,
+        -92,
+        604,
+        251
+      ],
+      "animated": true,
+      "supportedParameters": {
+        "reviewLocalTimeSeconds": {
+          "minInclusive": 0,
+          "maxExclusive": 8
+        },
+        "theme": "midnight",
+        "instanceId": "unique safe layer prefix",
+        "data": "original locked example only (new values require independent factual and fit QA)"
+      }
+    },
+    {
+      "id": "bm012-material-layer",
+      "version": 1,
+      "status": "candidate",
+      "origin": {
+        "episode": "BM-012",
+        "revision": "V7 visuals / narrated V1",
+        "evidence": "Approved narrated recovery ZIP matched recorded SHA-256 cbffc3fdc1584acc60b696679d4287d86174a76ad4795415b997359e1201bccd; widgets.py byte-equivalent and all extracted process functions match that archive by AST."
+      },
+      "package": "bm_widgets_recent_v1",
+      "entry": "material-layer",
+      "styleNotes": "Original conceptual waste-processing vectors; illustration is not a measured process result or procedure.",
+      "approvalEvidence": null,
+      "reviewTheme": "midnight",
+      "reviewViewBox": [
+        -330,
+        -112,
+        660,
+        269
+      ],
+      "animated": true,
+      "supportedParameters": {
+        "reviewLocalTimeSeconds": {
+          "minInclusive": 0,
+          "maxExclusive": 8
+        },
+        "theme": "midnight",
+        "instanceId": "unique safe layer prefix",
+        "data": "original locked example only (new values require independent factual and fit QA)"
+      }
+    },
+    {
+      "id": "bm012-output-bowl",
+      "version": 1,
+      "status": "candidate",
+      "origin": {
+        "episode": "BM-012",
+        "revision": "V7 visuals / narrated V1",
+        "evidence": "Approved narrated recovery ZIP matched recorded SHA-256 cbffc3fdc1584acc60b696679d4287d86174a76ad4795415b997359e1201bccd; widgets.py byte-equivalent and all extracted process functions match that archive by AST."
+      },
+      "package": "bm_widgets_recent_v1",
+      "entry": "output-bowl",
+      "styleNotes": "Original conceptual waste-processing vectors; illustration is not a measured process result or procedure.",
+      "approvalEvidence": null,
+      "reviewTheme": "midnight",
+      "reviewViewBox": [
+        -163,
+        -66,
+        326,
+        169
+      ],
+      "animated": true,
+      "supportedParameters": {
+        "reviewLocalTimeSeconds": {
+          "minInclusive": 0,
+          "maxExclusive": 8
+        },
+        "theme": "midnight",
+        "instanceId": "unique safe layer prefix",
+        "data": "original locked example only (new values require independent factual and fit QA)"
+      }
+    },
+    {
+      "id": "bm012-material-pile",
+      "version": 1,
+      "status": "candidate",
+      "origin": {
+        "episode": "BM-012",
+        "revision": "V7 visuals / narrated V1",
+        "evidence": "Approved narrated recovery ZIP matched recorded SHA-256 cbffc3fdc1584acc60b696679d4287d86174a76ad4795415b997359e1201bccd; widgets.py byte-equivalent and all extracted process functions match that archive by AST."
+      },
+      "package": "bm_widgets_recent_v1",
+      "entry": "material-pile",
+      "styleNotes": "Original conceptual waste-processing vectors; illustration is not a measured process result or procedure.",
+      "approvalEvidence": null,
+      "reviewTheme": "midnight",
+      "reviewViewBox": [
+        -152,
+        -112,
+        304,
+        210
+      ],
+      "animated": false,
+      "supportedParameters": {
+        "reviewLocalTimeSeconds": {
+          "minInclusive": 0,
+          "maxExclusive": 8
+        },
+        "theme": "midnight",
+        "instanceId": "unique safe layer prefix",
+        "data": "original locked example only (new values require independent factual and fit QA)"
+      }
+    },
+    {
+      "id": "bm012-waste-fill",
+      "version": 1,
+      "status": "candidate",
+      "origin": {
+        "episode": "BM-012",
+        "revision": "V7 visuals / narrated V1",
+        "evidence": "Approved narrated recovery ZIP matched recorded SHA-256 cbffc3fdc1584acc60b696679d4287d86174a76ad4795415b997359e1201bccd; widgets.py byte-equivalent and all extracted process functions match that archive by AST."
+      },
+      "package": "bm_widgets_recent_v1",
+      "entry": "waste-fill",
+      "styleNotes": "Original conceptual waste-processing vectors; illustration is not a measured process result or procedure.",
+      "approvalEvidence": null,
+      "reviewTheme": "midnight",
+      "reviewViewBox": [
+        -166,
+        -180,
+        332,
+        360
+      ],
+      "animated": true,
+      "supportedParameters": {
+        "reviewLocalTimeSeconds": {
+          "minInclusive": 0,
+          "maxExclusive": 8
+        },
+        "theme": "midnight",
+        "instanceId": "unique safe layer prefix",
+        "data": "original locked example only (new values require independent factual and fit QA)"
+      }
+    },
+    {
+      "id": "bm012-process-flow",
+      "version": 1,
+      "status": "candidate",
+      "origin": {
+        "episode": "BM-012",
+        "revision": "V7 visuals / narrated V1",
+        "evidence": "Approved narrated recovery ZIP matched recorded SHA-256 cbffc3fdc1584acc60b696679d4287d86174a76ad4795415b997359e1201bccd; widgets.py byte-equivalent and all extracted process functions match that archive by AST."
+      },
+      "package": "bm_widgets_recent_v1",
+      "entry": "process-flow",
+      "styleNotes": "Original conceptual waste-processing vectors; illustration is not a measured process result or procedure.",
+      "approvalEvidence": null,
+      "reviewTheme": "midnight",
+      "reviewViewBox": [
+        -45,
+        -52,
+        432,
+        105
+      ],
+      "animated": true,
+      "supportedParameters": {
+        "reviewLocalTimeSeconds": {
+          "minInclusive": 0,
+          "maxExclusive": 8
+        },
+        "theme": "midnight",
+        "instanceId": "unique safe layer prefix",
+        "data": "original locked example only (new values require independent factual and fit QA)"
+      }
+    },
+    {
+      "id": "bm012-produce-market",
+      "version": 1,
+      "status": "candidate",
+      "origin": {
+        "episode": "BM-012",
+        "revision": "V7 visuals / narrated V1",
+        "evidence": "Approved narrated recovery ZIP matched recorded SHA-256 cbffc3fdc1584acc60b696679d4287d86174a76ad4795415b997359e1201bccd; widgets.py byte-equivalent and all extracted process functions match that archive by AST."
+      },
+      "package": "bm_widgets_recent_v1",
+      "entry": "produce-market",
+      "styleNotes": "Original conceptual waste-processing vectors; illustration is not a measured process result or procedure.",
+      "approvalEvidence": null,
+      "reviewTheme": "midnight",
+      "reviewViewBox": [
+        -179,
+        -143,
+        358,
+        282
+      ],
+      "animated": false,
+      "supportedParameters": {
+        "reviewLocalTimeSeconds": {
+          "minInclusive": 0,
+          "maxExclusive": 8
+        },
+        "theme": "midnight",
+        "instanceId": "unique safe layer prefix",
+        "data": "original locked example only (new values require independent factual and fit QA)"
+      }
+    },
+    {
+      "id": "bm012-processing-plant",
+      "version": 1,
+      "status": "candidate",
+      "origin": {
+        "episode": "BM-012",
+        "revision": "V7 visuals / narrated V1",
+        "evidence": "Approved narrated recovery ZIP matched recorded SHA-256 cbffc3fdc1584acc60b696679d4287d86174a76ad4795415b997359e1201bccd; widgets.py byte-equivalent and all extracted process functions match that archive by AST."
+      },
+      "package": "bm_widgets_recent_v1",
+      "entry": "processing-plant",
+      "styleNotes": "Original conceptual waste-processing vectors; illustration is not a measured process result or procedure.",
+      "approvalEvidence": null,
+      "reviewTheme": "midnight",
+      "reviewViewBox": [
+        -185,
+        -145,
+        370,
+        291
+      ],
+      "animated": true,
+      "supportedParameters": {
+        "reviewLocalTimeSeconds": {
+          "minInclusive": 0,
+          "maxExclusive": 8
+        },
+        "theme": "midnight",
+        "instanceId": "unique safe layer prefix",
+        "data": "original locked example only (new values require independent factual and fit QA)"
+      }
+    },
+    {
+      "id": "bm012-crop-field",
+      "version": 1,
+      "status": "candidate",
+      "origin": {
+        "episode": "BM-012",
+        "revision": "V7 visuals / narrated V1",
+        "evidence": "Approved narrated recovery ZIP matched recorded SHA-256 cbffc3fdc1584acc60b696679d4287d86174a76ad4795415b997359e1201bccd; widgets.py byte-equivalent and all extracted process functions match that archive by AST."
+      },
+      "package": "bm_widgets_recent_v1",
+      "entry": "crop-field",
+      "styleNotes": "Original conceptual waste-processing vectors; illustration is not a measured process result or procedure.",
+      "approvalEvidence": null,
+      "reviewTheme": "midnight",
+      "reviewViewBox": [
+        -190,
+        -105,
+        378,
+        246
+      ],
+      "animated": true,
+      "supportedParameters": {
+        "reviewLocalTimeSeconds": {
+          "minInclusive": 0,
+          "maxExclusive": 8
+        },
+        "theme": "midnight",
+        "instanceId": "unique safe layer prefix",
+        "data": "original locked example only (new values require independent factual and fit QA)"
+      }
+    },
+    {
+      "id": "bm012-fish-pond",
+      "version": 1,
+      "status": "candidate",
+      "origin": {
+        "episode": "BM-012",
+        "revision": "V7 visuals / narrated V1",
+        "evidence": "Approved narrated recovery ZIP matched recorded SHA-256 cbffc3fdc1584acc60b696679d4287d86174a76ad4795415b997359e1201bccd; widgets.py byte-equivalent and all extracted process functions match that archive by AST."
+      },
+      "package": "bm_widgets_recent_v1",
+      "entry": "fish-pond",
+      "styleNotes": "Original conceptual waste-processing vectors; illustration is not a measured process result or procedure.",
+      "approvalEvidence": null,
+      "reviewTheme": "midnight",
+      "reviewViewBox": [
+        -189,
+        -98,
+        377,
+        219
+      ],
+      "animated": true,
+      "supportedParameters": {
+        "reviewLocalTimeSeconds": {
+          "minInclusive": 0,
+          "maxExclusive": 8
+        },
+        "theme": "midnight",
+        "instanceId": "unique safe layer prefix",
+        "data": "original locked example only (new values require independent factual and fit QA)"
+      }
+    },
+    {
+      "id": "bm013-jet-takeoff",
+      "version": 1,
+      "status": "candidate",
+      "origin": {
+        "episode": "BM-013",
+        "revision": "Narrated V3",
+        "evidence": "Pinned editable takeoff, terminal and expansion source. Capacity model factors isolated with the original count and width formulas."
+      },
+      "package": "bm_widgets_recent_v1",
+      "entry": "jet-takeoff",
+      "styleNotes": "Specific schematic garden-terminal model; not as-built geometry. Jet is unbranded. Treat target and actual capacity as separate editorial categories.",
+      "approvalEvidence": null,
+      "reviewTheme": "midnight",
+      "reviewViewBox": [
+        213,
+        574,
+        762,
+        303
+      ],
+      "animated": true,
+      "supportedParameters": {
+        "reviewLocalTimeSeconds": {
+          "minInclusive": 0,
+          "maxExclusive": 8
+        },
+        "theme": "midnight",
+        "instanceId": "unique safe layer prefix",
+        "data": "original locked example only (new values require independent factual and fit QA)"
+      }
+    },
+    {
+      "id": "bm013-garden-terminal",
+      "version": 1,
+      "status": "candidate",
+      "origin": {
+        "episode": "BM-013",
+        "revision": "Narrated V3",
+        "evidence": "Pinned editable takeoff, terminal and expansion source. Capacity model factors isolated with the original count and width formulas."
+      },
+      "package": "bm_widgets_recent_v1",
+      "entry": "garden-terminal",
+      "styleNotes": "Specific schematic garden-terminal model; not as-built geometry. Jet is unbranded. Treat target and actual capacity as separate editorial categories.",
+      "approvalEvidence": null,
+      "reviewTheme": "midnight",
+      "reviewViewBox": [
+        -410,
+        -229,
+        832,
+        404
+      ],
+      "animated": true,
+      "supportedParameters": {
+        "reviewLocalTimeSeconds": {
+          "minInclusive": 0,
+          "maxExclusive": 8
+        },
+        "theme": "midnight",
+        "instanceId": "unique safe layer prefix",
+        "data": "original locked example only (new values require independent factual and fit QA)"
+      }
+    },
+    {
+      "id": "bm013-terminal-expansion",
+      "version": 1,
+      "status": "candidate",
+      "origin": {
+        "episode": "BM-013",
+        "revision": "Narrated V3",
+        "evidence": "Pinned editable takeoff, terminal and expansion source. Capacity model factors isolated with the original count and width formulas."
+      },
+      "package": "bm_widgets_recent_v1",
+      "entry": "terminal-expansion",
+      "styleNotes": "Specific schematic garden-terminal model; not as-built geometry. Jet is unbranded. Treat target and actual capacity as separate editorial categories.",
+      "approvalEvidence": null,
+      "reviewTheme": "midnight",
+      "reviewViewBox": [
+        94,
+        750,
+        859,
+        355
+      ],
+      "animated": true,
+      "supportedParameters": {
+        "reviewLocalTimeSeconds": {
+          "minInclusive": 0,
+          "maxExclusive": 8
+        },
+        "theme": "midnight",
+        "instanceId": "unique safe layer prefix",
+        "data": "original locked example only (new values require independent factual and fit QA)"
+      }
+    },
+    {
+      "id": "bm013-terminal-services",
+      "version": 1,
+      "status": "candidate",
+      "origin": {
+        "episode": "BM-013",
+        "revision": "Narrated V3",
+        "evidence": "Pinned editable takeoff, terminal and expansion source. Capacity model factors isolated with the original count and width formulas."
+      },
+      "package": "bm_widgets_recent_v1",
+      "entry": "terminal-services",
+      "styleNotes": "Specific schematic garden-terminal model; not as-built geometry. Jet is unbranded. Treat target and actual capacity as separate editorial categories.",
+      "approvalEvidence": null,
+      "reviewTheme": "ivory",
+      "reviewViewBox": [
+        42,
+        700,
+        955,
+        500
+      ],
+      "animated": true,
+      "supportedParameters": {
+        "reviewLocalTimeSeconds": {
+          "minInclusive": 0,
+          "maxExclusive": 8
+        },
+        "theme": "ivory",
+        "instanceId": "unique safe layer prefix",
+        "data": "original locked example only (new values require independent factual and fit QA)"
+      }
+    },
+    {
+      "id": "bm013-capacity-fill",
+      "version": 1,
+      "status": "candidate",
+      "origin": {
+        "episode": "BM-013",
+        "revision": "Narrated V3",
+        "evidence": "Pinned editable takeoff, terminal and expansion source. Capacity model factors isolated with the original count and width formulas."
+      },
+      "package": "bm_widgets_recent_v1",
+      "entry": "capacity-fill",
+      "styleNotes": "Specific schematic garden-terminal model; not as-built geometry. Jet is unbranded. Treat target and actual capacity as separate editorial categories.",
+      "approvalEvidence": null,
+      "reviewTheme": "midnight",
+      "reviewViewBox": [
+        125,
+        853,
+        830,
+        491
+      ],
+      "animated": true,
+      "supportedParameters": {
+        "reviewLocalTimeSeconds": {
+          "minInclusive": 0,
+          "maxExclusive": 8
+        },
+        "theme": "midnight",
+        "instanceId": "unique safe layer prefix",
+        "data": "original locked example only (new values require independent factual and fit QA)"
+      }
+    },
+    {
+      "id": "bm014-baseline-fill",
+      "version": 1,
+      "status": "candidate",
+      "origin": {
+        "episode": "BM-014",
+        "revision": "Visual V5 art retained in V6 and narrated V6",
+        "evidence": "Use the exact care-art function; bars isolated from authored equations. Review timings separate from episode acoustics."
+      },
+      "package": "bm_widgets_recent_v1",
+      "entry": "baseline-fill",
+      "styleNotes": "Generic editorial health graphics, no patient likeness, medical instructions, or diagnosis. Demo proportions are historical only.",
+      "approvalEvidence": null,
+      "reviewTheme": "midnight",
+      "reviewViewBox": [
+        120,
+        770,
+        840,
+        119
+      ],
+      "animated": true,
+      "supportedParameters": {
+        "reviewLocalTimeSeconds": {
+          "minInclusive": 0,
+          "maxExclusive": 8
+        },
+        "theme": "midnight",
+        "instanceId": "unique safe layer prefix",
+        "data": "original locked example only (new values require independent factual and fit QA)"
+      }
+    },
+    {
+      "id": "bm014-testing-columns",
+      "version": 1,
+      "status": "candidate",
+      "origin": {
+        "episode": "BM-014",
+        "revision": "Visual V5 art retained in V6 and narrated V6",
+        "evidence": "Use the exact care-art function; bars isolated from authored equations. Review timings separate from episode acoustics."
+      },
+      "package": "bm_widgets_recent_v1",
+      "entry": "testing-columns",
+      "styleNotes": "Generic editorial health graphics, no patient likeness, medical instructions, or diagnosis. Demo proportions are historical only.",
+      "approvalEvidence": null,
+      "reviewTheme": "midnight",
+      "reviewViewBox": [
+        140,
+        755,
+        800,
+        450
+      ],
+      "animated": true,
+      "supportedParameters": {
+        "reviewLocalTimeSeconds": {
+          "minInclusive": 0,
+          "maxExclusive": 8
+        },
+        "theme": "midnight",
+        "instanceId": "unique safe layer prefix",
+        "data": "original locked example only (new values require independent factual and fit QA)"
+      }
+    },
+    {
+      "id": "bm014-care-path",
+      "version": 1,
+      "status": "candidate",
+      "origin": {
+        "episode": "BM-014",
+        "revision": "Visual V5 art retained in V6 and narrated V6",
+        "evidence": "Use the exact care-art function; bars isolated from authored equations. Review timings separate from episode acoustics."
+      },
+      "package": "bm_widgets_recent_v1",
+      "entry": "care-path",
+      "styleNotes": "Generic editorial health graphics, no patient likeness, medical instructions, or diagnosis. Demo proportions are historical only.",
+      "approvalEvidence": null,
+      "reviewTheme": "midnight",
+      "reviewViewBox": [
+        146,
+        779,
+        822,
+        310
+      ],
+      "animated": true,
+      "supportedParameters": {
+        "reviewLocalTimeSeconds": {
+          "minInclusive": 0,
+          "maxExclusive": 8
+        },
+        "theme": "midnight",
+        "instanceId": "unique safe layer prefix",
+        "data": "original locked example only (new values require independent factual and fit QA)"
+      }
+    },
+    {
+      "id": "bm014-target-rows",
+      "version": 1,
+      "status": "candidate",
+      "origin": {
+        "episode": "BM-014",
+        "revision": "Visual V5 art retained in V6 and narrated V6",
+        "evidence": "Use the exact care-art function; bars isolated from authored equations. Review timings separate from episode acoustics."
+      },
+      "package": "bm_widgets_recent_v1",
+      "entry": "target-rows",
+      "styleNotes": "Generic editorial health graphics, no patient likeness, medical instructions, or diagnosis. Demo proportions are historical only.",
+      "approvalEvidence": null,
+      "reviewTheme": "midnight",
+      "reviewViewBox": [
+        125,
+        799,
+        830,
+        568
+      ],
+      "animated": true,
+      "supportedParameters": {
+        "reviewLocalTimeSeconds": {
+          "minInclusive": 0,
+          "maxExclusive": 8
+        },
+        "theme": "midnight",
+        "instanceId": "unique safe layer prefix",
+        "data": "original locked example only (new values require independent factual and fit QA)"
+      }
+    },
+    {
+      "id": "bm015-observed-line-chart",
+      "version": 1,
+      "status": "candidate",
+      "origin": {
+        "episode": "BM-015",
+        "revision": "Visual V2, retained in approved narrated V1",
+        "evidence": "Copy exact artwork methods; omit embedded story text from isolated previews. Labels can be composed separately."
+      },
+      "package": "bm_widgets_recent_v1",
+      "entry": "observed-line-chart",
+      "styleNotes": "Source artwork only; text/timings remain editable, historical HDI values are not forecasts and must not be reused as new-story data.",
+      "approvalEvidence": null,
+      "reviewTheme": "ivory",
+      "reviewViewBox": [
+        97,
+        710,
+        886,
+        619
+      ],
+      "animated": true,
+      "supportedParameters": {
+        "reviewLocalTimeSeconds": {
+          "minInclusive": 0,
+          "maxExclusive": 8
+        },
+        "theme": "ivory",
+        "instanceId": "unique safe layer prefix",
+        "data": "original locked example only (new values require independent factual and fit QA)"
+      }
+    },
+    {
+      "id": "bm015-opening-threshold",
+      "version": 1,
+      "status": "candidate",
+      "origin": {
+        "episode": "BM-015",
+        "revision": "Visual V2, retained in approved narrated V1",
+        "evidence": "Copy exact artwork methods; omit embedded story text from isolated previews. Labels can be composed separately."
+      },
+      "package": "bm_widgets_recent_v1",
+      "entry": "opening-threshold",
+      "styleNotes": "Source artwork only; text/timings remain editable, historical HDI values are not forecasts and must not be reused as new-story data.",
+      "approvalEvidence": null,
+      "reviewTheme": "midnight",
+      "reviewViewBox": [
+        104,
+        1079,
+        872,
+        152
+      ],
+      "animated": true,
+      "supportedParameters": {
+        "reviewLocalTimeSeconds": {
+          "minInclusive": 0,
+          "maxExclusive": 8
+        },
+        "theme": "midnight",
+        "instanceId": "unique safe layer prefix",
+        "data": "original locked example only (new values require independent factual and fit QA)"
+      }
+    },
+    {
+      "id": "bm015-component-reveals",
+      "version": 1,
+      "status": "candidate",
+      "origin": {
+        "episode": "BM-015",
+        "revision": "Visual V2, retained in approved narrated V1",
+        "evidence": "Copy exact artwork methods; omit embedded story text from isolated previews. Labels can be composed separately."
+      },
+      "package": "bm_widgets_recent_v1",
+      "entry": "component-reveals",
+      "styleNotes": "Source artwork only; text/timings remain editable, historical HDI values are not forecasts and must not be reused as new-story data.",
+      "approvalEvidence": null,
+      "reviewTheme": "midnight",
+      "reviewViewBox": [
+        137,
+        692,
+        803,
+        179
+      ],
+      "animated": true,
+      "supportedParameters": {
+        "reviewLocalTimeSeconds": {
+          "minInclusive": 0,
+          "maxExclusive": 8
+        },
+        "theme": "midnight",
+        "instanceId": "unique safe layer prefix",
+        "data": "original locked example only (new values require independent factual and fit QA)"
+      }
+    },
+    {
+      "id": "bm015-comparison-arrow",
+      "version": 1,
+      "status": "candidate",
+      "origin": {
+        "episode": "BM-015",
+        "revision": "Visual V2, retained in approved narrated V1",
+        "evidence": "Copy exact artwork methods; omit embedded story text from isolated previews. Labels can be composed separately."
+      },
+      "package": "bm_widgets_recent_v1",
+      "entry": "comparison-arrow",
+      "styleNotes": "Source artwork only; text/timings remain editable, historical HDI values are not forecasts and must not be reused as new-story data.",
+      "approvalEvidence": null,
+      "reviewTheme": "midnight",
+      "reviewViewBox": [
+        428,
+        1168,
+        224,
+        100
+      ],
+      "animated": true,
+      "supportedParameters": {
+        "reviewLocalTimeSeconds": {
+          "minInclusive": 0,
+          "maxExclusive": 8
+        },
+        "theme": "midnight",
+        "instanceId": "unique safe layer prefix",
+        "data": "original locked example only (new values require independent factual and fit QA)"
+      }
+    },
+    {
+      "id": "bm015-threshold-marker",
+      "version": 1,
+      "status": "candidate",
+      "origin": {
+        "episode": "BM-015",
+        "revision": "Visual V2, retained in approved narrated V1",
+        "evidence": "Copy exact artwork methods; omit embedded story text from isolated previews. Labels can be composed separately."
+      },
+      "package": "bm_widgets_recent_v1",
+      "entry": "threshold-marker",
+      "styleNotes": "Source artwork only; text/timings remain editable, historical HDI values are not forecasts and must not be reused as new-story data.",
+      "approvalEvidence": null,
+      "reviewTheme": "ivory",
+      "reviewViewBox": [
+        104,
+        1006,
+        872,
+        142
+      ],
+      "animated": true,
+      "supportedParameters": {
+        "reviewLocalTimeSeconds": {
+          "minInclusive": 0,
+          "maxExclusive": 8
+        },
+        "theme": "ivory",
+        "instanceId": "unique safe layer prefix",
+        "data": "original locked example only (new values require independent factual and fit QA)"
+      }
+    }
+  ],
+  "files": {
+    "bm_widgets_recent_v1/__init__.py": "9c4f8ca3babd16e4f23f0f1002a221df5bd97b81284f2d33c3082a1636c968bf",
+    "bm_widgets_recent_v1/airport_base.py": "35b4ab64bba224e051bc9dcd96817728a798c773ed91ef28e65355e0509d4d99",
+    "bm_widgets_recent_v1/brand_tokens.json": "d790b9d87c36013721beece437d2998e4de87f8b4e46aa9c12d1a26e4b908b3d",
+    "bm_widgets_recent_v1/expansion.py": "4d9bd0e5413f63326df913b565843ac9b73d41f0e99219d2a96e356c88ee684a",
+    "bm_widgets_recent_v1/health.py": "f6819a43d36905c5146ac062a4d8b1c7266fde7ec0f21675ab3085264e9e0b35",
+    "bm_widgets_recent_v1/index_graphics.py": "9521d1cd909fd40197b577540146329cf4f6bf661ca86e8b52a1001415ab4057",
+    "bm_widgets_recent_v1/metrics.py": "16b0457112a88d385bcb403aae8d95eb8ffc3f80a0c380fd2ad568b14ee24512",
+    "bm_widgets_recent_v1/organics.py": "8636ac4757ef9e48656b981c89e1adf578ad2ea29c34cbc07aab1b0cfcc86fac",
+    "bm_widgets_recent_v1/takeoff.py": "50c608df31a77d386f6fcd9ec3b284b471e816d5de27c5d3f62b1c2f4c5195a6"
+  },
+  "qualification": {
+    "productionApproved": false,
+    "scope": "Exact source or equivalent isolated mechanism reviewed at its listed palette and local range only. No finished episode media used as input."
+  }
+}

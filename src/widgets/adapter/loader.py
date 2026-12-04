@@ -100,10 +100,12 @@ class WidgetLibrary:
             raise PermissionError('withdrawn/superseded model is not reviewable via active loader')
         if not re.fullmatch(r'[A-Za-z][A-Za-z0-9_-]*',instance_id): raise ValueError('invalid instance ID')
         if not math.isfinite(time) or not 0 <= time < 8: raise ValueError('initial adapter supports tested 0–8s local time only')
-        if theme != 'midnight': raise ValueError('initial adapter supports tested midnight theme only; qualify other themes separately')
+        if theme != item.get('reviewTheme','midnight'): raise ValueError('use the exact tested review theme for this widget')
         self._verify(folder,files)
         pkg,entry = item['package'],item['entry']; th=self.tokens['themes'][theme]; brand=self.tokens['brand']
-        if pkg == 'bm_widgets_v1':
+        if pkg == 'bm_widgets_recent_v1':
+            body,view=self._module(folder,pkg).render(entry,time,self.tokens,theme)
+        elif pkg == 'bm_widgets_v1':
             body=self._module(folder,pkg).render(entry,time,instance_id=instance_id,teal=th['teal'],accent=th['accent'],ink=th['text']); view=SPACE_VIEWS[entry]
         elif pkg == 'bm_widgets_infrastructure_v1':
             args,view=INFRA[entry]; args=(time,) if entry=='city' else (875,time,7.8,True) if entry=='road' else args

@@ -82,6 +82,34 @@
         "rendererCertified": false,
         "ownerWidgetApproval": false
       }
+    },
+    {
+      "version": 3,
+      "status": "candidate_library",
+      "manifest": "src/widgets/v3/manifest.json",
+      "source": "src/widgets/v3",
+      "count": 25,
+      "archive": {
+        "filename": "BharatMode-widget-backfill-v3.zip",
+        "sha256": "ece73fb0c883710fce7e48e091e8e05950bd1bca224f84c5513230a0e31b355b",
+        "bytes": 8319907,
+        "recoveryVerified": true
+      },
+      "qualification": {
+        "approvedCount": 0,
+        "report": "src/widgets/v3/qualification.json",
+        "isolatedPanelMotionFrames": 12000,
+        "decodedSamples": 75,
+        "nativePlacementCases": 75,
+        "fullEpisodeIntegration": false,
+        "ownerWidgetApproval": false
+      },
+      "originEpisodes": [
+        "BM-012",
+        "BM-013",
+        "BM-014",
+        "BM-015"
+      ]
     }
   ],
   "backfillPending": [
@@ -144,6 +172,12 @@
       "minInclusive": 0,
       "maxExclusive": 8
     },
-    "limitations": "Not a complete production renderer; no model promoted. Owner acceptance, rights, wider parameter cases and actual episode integration are distinct gates."
+    "limitations": "Not a complete production renderer; no model promoted. Owner acceptance, rights, wider parameter cases and actual episode integration are distinct gates.",
+    "v3Regression": {
+      "models": 60,
+      "reviewStates": 300,
+      "productionMissingEvidenceRejections": 60,
+      "corruptionRejected": true
+    }
   }
 }

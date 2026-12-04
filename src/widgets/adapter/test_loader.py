@@ -14,10 +14,11 @@ for (id,version),(item,folder,files) in lib.entries.items():
     try: lib.graphic(id,version,time=1,instance_id='blocked')
     except PermissionError: pass
     else: raise AssertionError('production without exact model evidence must fail')
+    theme=item.get('reviewTheme','midnight')
     rows=[]
     for t in (0,1,3.5,7.5,479/60):
-        a=lib.graphic(id,version,time=t,instance_id='a',purpose='review')
-        b=lib.graphic(id,version,time=t,instance_id='b',purpose='review')
+        a=lib.graphic(id,version,time=t,instance_id='a',purpose='review',theme=theme)
+        b=lib.graphic(id,version,time=t,instance_id='b',purpose='review',theme=theme)
         if isinstance(a.body,str):
             assert a.viewbox and all(x>0 for x in a.viewbox[2:]);
             import xml.etree.ElementTree as ET
@@ -28,7 +29,7 @@ for (id,version),(item,folder,files) in lib.entries.items():
             digest=hashlib.sha256(a.body.tobytes()).hexdigest()
         rows.append({'time':t,'digest':digest})
     for bad in (-1,8,float('nan')):
-        try:lib.graphic(id,version,time=bad,instance_id='a',purpose='review')
+        try:lib.graphic(id,version,time=bad,instance_id='a',purpose='review',theme=theme)
         except ValueError:pass
         else:raise AssertionError('unsupported time accepted')
     results.append({'id':id,'version':version,'productionGatePassed':True,'reviewStates':rows,'duplicateInstanceIDsTested':True})

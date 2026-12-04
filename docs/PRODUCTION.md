@@ -20,6 +20,8 @@ AI image generation is prohibited by default. Use source-based renderers and app
 
 ## Rendering and QA
 
+After final video approval and before preparing the upload draft, complete the [mandatory reusable-widget checkpoint](RENDERER_CONTRACT.md#mandatory-reusable-widget-checkpoint-before-the-upload-draft). Record the candidate/reuse IDs or that no new widget is needed.
+
 Use editable story-specific native source and measured timings; approved frame/caption primitives are reusable, but generic historical renderer/sample and prototype V6 timings are not publishable. Each scene must have unique contextual background and separately animated evidence. Verify actual frame samples before/at/after cues, bounds, safe margins, fonts, captions, chart geometry, continuous motion, scene transitions, progress completion and silent hold. Decode every segment and final video; require exact frame count and consecutive PTS, A/V durations, audio payload/peak/loudness/fade and no unintentional freeze or cutoff. Verify phone/Shorts overlays and audible pronunciation. No upscaled/crop-copy bridge for new production.
 
 Final delivery: byte-identical canonical `BM-###-<slug>.mp4` and `-thumbnail.png`, direct links; no re-encode of approved media. Source, checksums and private recovery package required; published media never regenerated. Audio audition is a private self-contained HTML player with 0–100 fader meters, with usable fallback. Publishing dashboard is chat-first, not ZIP/HTML-only. Do not upload without explicit owner authorization.
