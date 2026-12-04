@@ -1,0 +1,135 @@
+{
+  "video": "BM-016-Chennai-Metro-silent-preview-V6.mp4",
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "frameCount": 2520,
+  "durationSeconds": 42,
+  "audioStreams": 0,
+  "verifiedPTS": true,
+  "fullDecodePassed": true,
+  "firstFrameOnlyBackgroundSource": true,
+  "lastHoldFrames": 60,
+  "gridSeconds": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    28,
+    32,
+    36,
+    40
+  ],
+  "transitions": [
+    {
+      "boundary": "1 to 2",
+      "kind": "Silk Sweep",
+      "frames": 20,
+      "direction": "right to left",
+      "sampleDelta": [
+        1.445,
+        34.246,
+        111.07,
+        196.338,
+        218.969
+      ]
+    },
+    {
+      "boundary": "2 to 3",
+      "kind": "Silk Sweep",
+      "frames": 20,
+      "direction": "right to left",
+      "sampleDelta": [
+        1.189,
+        35.548,
+        114.234,
+        198.104,
+        218.973
+      ]
+    },
+    {
+      "boundary": "3 to 4",
+      "kind": "Diagonal Reveal",
+      "frames": 20,
+      "direction": "right to left",
+      "sampleDelta": [
+        0.024,
+        0.507,
+        2.06,
+        1.263,
+        0.027
+      ]
+    },
+    {
+      "boundary": "4 to 5",
+      "kind": "Silk Sweep",
+      "frames": 20,
+      "direction": "right to left",
+      "sampleDelta": [
+        1.442,
+        34.243,
+        111.079,
+        196.329,
+        218.965
+      ]
+    }
+  ],
+  "lateDriverlessTrainMovementMeanPixelChange": [
+    35.097,
+    35.893
+  ],
+  "captionTiming": "provisional",
+  "sha256": "bf4b2c40addf4f03c418288bbdb817cad7a78ca7d9dae0271b3fac0e5225f9ed",
+  "bytes": 15338235,
+  "verifiedPassSchedules": [
+    {
+      "scene": "opening",
+      "durationSeconds": 7,
+      "passes": 3,
+      "startEdge": 0,
+      "endEdge": 1080,
+      "touchesRailByPlacement": true
+    },
+    {
+      "scene": "factory",
+      "durationSeconds": 9,
+      "passes": 4,
+      "startEdge": 0,
+      "endEdge": 1080,
+      "touchesRailByPlacement": true
+    },
+    {
+      "scene": "driverless",
+      "durationSeconds": 8,
+      "passes": 2,
+      "startEdge": 0,
+      "endEdge": 1080,
+      "touchesRailByPlacement": true
+    }
+  ],
+  "closingNumberFill": "#E8752E",
+  "closingSubtextTeal": "#117A7A",
+  "baselinePreviewSha256": "e006da6e587a5ccf19756e755aef1b66b32b570b64e2e04cfc320ec3b6464355",
+  "decodedFramesBeforeClosingExactlyUnchanged": 1920,
+  "firstClosingFrame": 1920,
+  "stationCount": 1,
+  "stationIsConceptOnly": true,
+  "stationPlacement": "after final bend, tangent-aligned with unchanged V4 route; projected roof and concrete faces",
+  "closingLayoutBounds": [
+    [
+      210,
+      294,
+      875,
+      542
+    ],
+    [
+      86,
+      716,
+      1019,
+      1438
+    ]
+  ]
+}
