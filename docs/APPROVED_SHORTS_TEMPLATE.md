@@ -17,6 +17,8 @@ Owner approved V6 on 23 Nov and BM-003 Revision 5 open-canvas direction on 24 No
 
 ## Fixed chrome and captions
 
+- Editorial labels must add story information. Do not show production metadata, review labels or reference labels on the canvas. Verify that wheels meet the rail wherever trains are depicted on track.
+
 - Exact approved BM avatar, unchanged SVG; upper right topic-only contrasting pill, uppercase Manrope Medium. Sora display and Manrope SemiBold reading; missing approved fonts or fallback glyphs block delivery.
 - Native 1080×1920, minimum 60fps for all new layers. Open canvas, no boxed hero panels. Scene-appropriate colors: Warm Ivory, Deep Charcoal, Classic Saffron; preserve brand palette and accessible contrast.
 - Follow the approved [scene transition rule](#scene-transitions) below. Make a clean editorial cut independently of any background animation.
