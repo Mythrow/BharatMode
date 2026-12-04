@@ -1,0 +1,15 @@
+{
+  "status": "pending_visual_approval",
+  "deliveryGridSeconds": 4,
+  "nativeFrameCount": 13,
+  "reviewSheet": {
+    "filename": "BM-017-storyboard-V1-every-4-seconds.jpg",
+    "libraryId": "libfile_d2c560886234819196d7494a012802da",
+    "sha256": "e0d7046c311d3c7c1afab7819f304b7c9ba869911930a114c00230bf61641fea"
+  },
+  "nativeFrames": {
+    "filename": "BM-017-storyboard-V1-native-frames.zip",
+    "libraryId": "libfile_111d57bc67cc8191863b701f898f4487",
+    "sha256": "c99c638d54027cea90baaf07857596ba6210bddc485a63f3639e4234ca389623"
+  }
+}
