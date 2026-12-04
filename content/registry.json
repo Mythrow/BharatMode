@@ -2212,10 +2212,10 @@
     },
     {
       "id": "ID-046",
-      "productionCode": null,
+      "productionCode": "BM-017",
       "slug": "navic-nvs03-enters-service",
       "title": "ISRO brings NVS-03 into service for NavIC",
-      "stage": "idea",
+      "stage": "in_progress",
       "priority": "high",
       "category": "space",
       "storyKey": "navic-nvs03-enters-service-2026-12-03",
@@ -2231,7 +2231,10 @@
       "updatedAt": "2026-12-04",
       "sourceUrls": [
         "https://www.isro.gov.in/Update_on_GSLV_F18_NVS_03.html",
-        "https://www.isro.gov.in/SatelliteNavigationServices.html"
+        "https://www.isro.gov.in/SatelliteNavigationServices.html",
+        "https://www.isro.gov.in/Navic.html",
+        "https://www.isro.gov.in/GSLV_Launchers.html",
+        "https://www.isro.gov.in/ISRO_EN/FAQ_Applications.html"
       ],
       "researchPath": "content/research/ID-046.md",
       "storyPath": null,
@@ -2246,8 +2249,15 @@
           "from": null,
           "to": "idea",
           "note": "ISRO reported on 4 Dec that NVS-03 entered service on 3 Dec after in-orbit tests, restoring positioning, navigation and timing with four satellites. Explain civilian navigation using an original conceptual graphic. Do not imply a new launch, worldwide coverage or an upgrade for every phone. Editorial score: 23/25 (4,5,5,5,4). No production assignment."
+        },
+        {
+          "at": "2026-12-04",
+          "from": "idea",
+          "to": "in_progress",
+          "note": "Owner selected ID-046 for BM-017 on 4 Dec. Treatment centers on NVS-03 commissioning and what four satellites let civilian receivers calculate. Narration and visuals not approved."
         }
-      ]
+      ],
+      "productionSelectedAt": "2026-12-04"
     },
     {
       "id": "ID-047",
