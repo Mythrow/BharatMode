@@ -6,12 +6,11 @@ Updated: 2026-12-04 (IST) · Permanent IDs: 44 · **Never reassign or delete an 
 
 > This document is generated from `content/registry.json`. Use the registry command to add and move content; run `npm run content:check` before committing. An idea is not a published video.
 
-## Idea (29)
+## Idea (28)
 
 | Idea ID | Production | Title | Event / as-of | Priority | Research | Story draft | Publication |
 |---|---|---|---|---|---|---|---|
 | **ID-041** | — | Mohali researchers develop a paper sweat sensor for cystic fibrosis screening | 2026-12-03 | high | [Research](research/ID-041.md) | — | — |
-| **ID-031** | — | BEML begins prototype manufacturing for Chennai Metro Phase II driverless train order | 2026-12-02 | high | [Research](research/ID-031.md) | — | — |
 | **ID-037** | — | First Toda embroidery cluster opens in the Nilgiris | 2026-12-02 | high | [Research](research/ID-037.md) | — | — |
 | **ID-026** | — | Dalmia Cement commences commercial production at Rewa facility | 2026-12-01 | high | [Research](research/ID-026.md) | — | — |
 | **ID-027** | — | Aerospace Services India inaugurates air defence maintenance and innovation centre | 2026-12-01 | high | [Research](research/ID-027.md) | — | — |
@@ -40,10 +39,11 @@ Updated: 2026-12-04 (IST) · Permanent IDs: 44 · **Never reassign or delete an 
 | **ID-004** | — | IIT Madras inaugurates sleep and autism research facilities | 2026-11-22 | medium | [Research](research/ID-004.md) | — | — |
 | **ID-012** | — | Hindustan Zinc and IIT Madras demonstrate zinc-air range extender in electric three-wheeler | 2026-11 | medium | [Research](research/ID-012.md) | — | — |
 
-## In Progress (1)
+## In Progress (2)
 
 | Idea ID | Production | Title | Event / as-of | Priority | Research | Story draft | Publication |
 |---|---|---|---|---|---|---|---|
+| **ID-031** | BM-016 | BEML begins prototype manufacturing for Chennai Metro Phase II driverless train order | 2026-12-02 | high | [Research](research/ID-031.md) | — | — |
 | **ID-024** | BM-014 | India reports 89.1% decline in AIDS-related deaths and 60.6% decline in new HIV infections since 2010 | 2026-12-01 | high | [Research](research/ID-024.md) | — | — |
 
 ## Uploaded (owner reported) (0)

@@ -1619,10 +1619,10 @@
     },
     {
       "id": "ID-031",
-      "productionCode": null,
+      "productionCode": "BM-016",
       "slug": "beml-chennai-metro-driverless-prototype",
       "title": "BEML begins prototype manufacturing for Chennai Metro Phase II driverless train order",
-      "stage": "idea",
+      "stage": "in_progress",
       "priority": "high",
       "category": "engineering",
       "storyKey": "beml-chennai-metro-are02a-prototype-start-2026-12-02",
@@ -1636,11 +1636,13 @@
       "eventDate": "2026-12-02",
       "sourceDate": "2026-12-02",
       "discoveredAt": "2026-12-03",
-      "updatedAt": "2026-12-03",
+      "updatedAt": "2026-12-04",
       "sourceUrls": [
         "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344956&lang=2&reg=48",
         "https://www.psuconnect.in/psu-news/beml-commences-prototype-train-manufacturing-for-chennai-metro-phase-ii-advancing-next-generation-urban-mobility",
-        "https://wcag.chennaimetrorail.org/wp-content/uploads/2024/12/Press-Release-23.12.2024-English.pdf"
+        "https://wcag.chennaimetrorail.org/wp-content/uploads/2024/12/Press-Release-23.12.2024-English.pdf",
+        "https://chennaimetrorail.org/wp-content/uploads/2024/11/Press-Release-28.11.2024-English.pdf",
+        "https://chennaimetrorail.org/wp-content/uploads/2026/01/CMRL-18th-Annual-Report-2024-25-English.pdf#page=35"
       ],
       "researchPath": "content/research/ID-031.md",
       "storyPath": null,
@@ -1655,8 +1657,15 @@
           "from": null,
           "to": "idea",
           "note": "2 Dec PSU Connect reports commencement ceremony at BEML Bengaluru Rail Complex, with attributed BEML and CMRL leadership statements; official CMRL contract dated 23 Dec 2024 corroborates 70 three-car driverless trains (210 cars), for corridors 3 and 5. Prototype start is the fresh event, contract award is historical. Actual trains not delivered or operational. Direct current BEML release not independently accessible; older CMRL PDF text accessible but screenshot failed. Reconfirm current milestone and exact corridor allocation before script; source distinction explicit. Score 20/25 (4,3,4,4,5). Distinct from Sikkim railway, not same rolling stock. New idea only."
+        },
+        {
+          "at": "2026-12-04",
+          "from": "idea",
+          "to": "in_progress",
+          "note": "Owner selected Chennai Metro Phase II driverless prototype manufacturing for BM-016. Story treatment, exact narration, visuals and publishing require separate review."
         }
-      ]
+      ],
+      "productionSelectedAt": "2026-12-04"
     },
     {
       "id": "ID-032",
