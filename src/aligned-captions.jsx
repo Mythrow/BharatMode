@@ -1,6 +1,6 @@
 /** Shared production caption layer; final acoustic alignment is mandatory. */
 import React from 'react';
-import {captionSurfaceStyle,captionInkStyle,CAPTION_INK,CAPTION_ACTIVE,CAPTION_FONT_WEIGHT} from './caption-style.js';
+import {captionSurfaceStyle,captionInkStyle,CAPTION_INK,captionActiveInk,CAPTION_FONT_WEIGHT} from './caption-style.js';
 import {BODY_FONT} from './fonts.js';
 import {CAPTION_LAYOUT as C} from './visual-roles.js';
 import {layoutCaption} from './caption-layout.js';
@@ -11,7 +11,7 @@ export function AlignedNarrationCaptions({alignment,timeSec,theme='ivory'}) {
   const visible=visibleAlignedCaption(groupAlignedWords(alignment),timeSec);
   if(!visible||!visible.visibleWords.length)return null;
   const ink = CAPTION_INK;
-  const highlight = CAPTION_ACTIVE;
+  const highlight = captionActiveInk(theme);
   const ctx=document.createElement('canvas').getContext('2d');
   if(!ctx)throw Error('Caption font measurement unavailable');
   const measure=(text,size)=>{

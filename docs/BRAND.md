@@ -45,7 +45,7 @@ The earlier 50/30/20 targets and saffron-feature requirement are superseded; ori
 ## Typography
 - **Sora ExtraBold (800)**: confirmed production headline and large-stat font; Sora also supports title cards and the brand wordmark. The custom italic BM icon uses vector paths, not generic typed Sora glyphs.
 - **Manrope SemiBold (600)**: confirmed reading face for explanations, graphic labels, scene kickers and captions. Starting with BM-016’s approved finish, video explanations, labels and kickers use same-ink reinforcement of 1 px per side at native size; captions remain unreinforced. Fixed topic pill uses Manrope Medium (500), also unreinforced. Lighter weights are available for sources.
-- Headline ink: Graphite Navy on ivory, Warm Ivory on charcoal, Deep Charcoal on saffron. Caption appearance is governed by [the current approved visual template](APPROVED_SHORTS_TEMPLATE.md): consistent dark translucent backing, Warm Ivory inactive text and Classic Saffron active text, independent of scene theme. Use the contrast rule above for small text on ivory.
+- Headline ink: Graphite Navy on ivory, Warm Ivory on charcoal, Deep Charcoal on saffron. Caption appearance is governed by [the current approved visual template](APPROVED_SHORTS_TEMPLATE.md): consistent 67% Deep Charcoal backing and Warm Ivory inactive text. The active word is vivid saffron `#FF7018` on the Ivory theme and Classic Saffron `#E8752E` elsewhere. Vivid saffron is a caption-only token, not a new brand primary. Use the contrast rule above for small text on ivory.
 - Both loaded via `@remotion/google-fonts`; font binaries should **never** be checked into this repo.
 - Prefer sentence case in narrative; do not use all-caps in entire scripts.
 
