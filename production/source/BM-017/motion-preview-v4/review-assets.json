@@ -1,0 +1,41 @@
+{
+  "status": "pending_narration_led_visual_review",
+  "base": "motion-preview-v3",
+  "changes": "Distinct illustrated liftoff, in-orbit checks and position/navigation/timing service reveals. The exact approved script and scene timing are unchanged.",
+  "provisionalCueTiming": true,
+  "outsideSceneSourceParity": "11 exact source matches outside scene two. Nine checked Scene 2 states clear headline and caption lanes.",
+  "fps": 60,
+  "dimensions": [
+    1080,
+    1920
+  ],
+  "fullFrames": 2940,
+  "seconds": 49,
+  "audioStreams": 0,
+  "assets": [
+    {
+      "filename": "BM-017-Scene-2-V4-only.mp4",
+      "libraryId": "libfile_f948e93153a08191ac74cdf6cf16cb30",
+      "bytes": 1761753,
+      "sha256": "fb7bbcdcf0c9a5ffe73116ed1a0ee134bb77be03983e1cd71761a49c54811024"
+    },
+    {
+      "filename": "BM-017-NavIC-silent-motion-preview-V4.mp4",
+      "libraryId": "libfile_8db3dc1e33d88191ab0ab21ecb39f6fe",
+      "bytes": 14119478,
+      "sha256": "60f52dd1f46e1042992c64d9b0e8040a6b24fdf795c1b0401f79c5bb0801293a"
+    },
+    {
+      "filename": "BM-017-motion-preview-V4-every-4-seconds.jpg",
+      "libraryId": "libfile_182d1a5c33d48191a53dfb887fc1f62a",
+      "bytes": 303529,
+      "sha256": "0c4da418f15ba257c7ee6b07c1cfb5beeb56e8101dfe0f83857bd3b06dbecaf0"
+    },
+    {
+      "filename": "BM-017-motion-preview-V4-editable-source.zip",
+      "libraryId": "libfile_328aee23cd208191889ee30604a0a037",
+      "bytes": 107352,
+      "sha256": "fa59b029d413eaeba42065f2ccc9d279d614097323c228c0555a2be7c9921801"
+    }
+  ]
+}
