@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "updatedAt": "2026-12-04",
-  "nextSequence": 41,
+  "nextSequence": 45,
   "items": [
     {
       "id": "ID-001",
@@ -2013,6 +2013,154 @@
         }
       ],
       "productionCode": null
+    },
+    {
+      "id": "ID-041",
+      "productionCode": null,
+      "slug": "inst-mohali-paper-sweat-sensor",
+      "title": "Mohali researchers develop a paper sweat sensor for cystic fibrosis screening",
+      "stage": "idea",
+      "priority": "high",
+      "category": "science",
+      "storyKey": "inst-mohali-paper-sweat-sensor-2026-12-03",
+      "topicKey": "inst-mohali-paper-sweat-sensor",
+      "aliases": [
+        "Mohali researchers develop a paper sweat sensor for cystic fibrosis screening"
+      ],
+      "eventDate": "2026-12-03",
+      "sourceDate": "2026-12-03",
+      "discoveredAt": "2026-12-04",
+      "updatedAt": "2026-12-04",
+      "sourceUrls": [
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345215&lang=1&reg=6",
+        "https://doi.org/10.1002/admt.71058"
+      ],
+      "researchPath": "content/research/ID-041.md",
+      "storyPath": null,
+      "relatedIds": [],
+      "distinguishingUpdate": null,
+      "publishedAt": null,
+      "youtubeUrl": null,
+      "publishApprovedByOwner": false,
+      "stageHistory": [
+        {
+          "at": "2026-12-04",
+          "from": null,
+          "to": "idea",
+          "note": "Added after 4 December source and overlap review; no production assignment."
+        }
+      ]
+    },
+    {
+      "id": "ID-042",
+      "productionCode": null,
+      "slug": "saint-gobain-india-materials-investment",
+      "title": "Saint-Gobain announces five-year India manufacturing investment programme",
+      "stage": "idea",
+      "priority": "medium",
+      "category": "manufacturing",
+      "storyKey": "saint-gobain-india-materials-investment-2026-12-03",
+      "topicKey": "saint-gobain-india-materials-investment",
+      "aliases": [
+        "Saint-Gobain announces five-year India manufacturing investment programme"
+      ],
+      "eventDate": "2026-12-03",
+      "sourceDate": "2026-12-03",
+      "discoveredAt": "2026-12-04",
+      "updatedAt": "2026-12-04",
+      "sourceUrls": [
+        "https://www.saint-gobain.com/sites/saint-gobain.com/files/media/document/20261203-New_Capacity_India_VA.pdf"
+      ],
+      "researchPath": "content/research/ID-042.md",
+      "storyPath": null,
+      "relatedIds": [],
+      "distinguishingUpdate": null,
+      "publishedAt": null,
+      "youtubeUrl": null,
+      "publishApprovedByOwner": false,
+      "stageHistory": [
+        {
+          "at": "2026-12-04",
+          "from": null,
+          "to": "idea",
+          "note": "Added after 4 December source and overlap review; no production assignment."
+        }
+      ]
+    },
+    {
+      "id": "ID-043",
+      "productionCode": null,
+      "slug": "cdac-ionq-qniverse-mou",
+      "title": "C-DAC and IonQ sign quantum computing collaboration MoU",
+      "stage": "idea",
+      "priority": "medium",
+      "category": "technology",
+      "storyKey": "cdac-ionq-qniverse-mou-2026-12-03",
+      "topicKey": "cdac-ionq-qniverse-mou",
+      "aliases": [
+        "C-DAC and IonQ sign quantum computing collaboration MoU"
+      ],
+      "eventDate": "2026-12-03",
+      "sourceDate": "2026-12-03",
+      "discoveredAt": "2026-12-04",
+      "updatedAt": "2026-12-04",
+      "sourceUrls": [
+        "https://investors.ionq.com/news/news-details/2026/IonQ-and-C-DAC-Sign-Memorandum-of-Understanding-to-Advance-Quantum-Technologies-in-India/default.aspx"
+      ],
+      "researchPath": "content/research/ID-043.md",
+      "storyPath": null,
+      "relatedIds": [
+        "ID-001"
+      ],
+      "distinguishingUpdate": "Exploratory trapped-ion access collaboration, not deployment of PARAM Rudra systems.",
+      "publishedAt": null,
+      "youtubeUrl": null,
+      "publishApprovedByOwner": false,
+      "stageHistory": [
+        {
+          "at": "2026-12-04",
+          "from": null,
+          "to": "idea",
+          "note": "Added after 4 December source and overlap review; no production assignment."
+        }
+      ]
+    },
+    {
+      "id": "ID-044",
+      "productionCode": null,
+      "slug": "iiit-delhi-iras-robotics-programme",
+      "title": "IIIT-Delhi-led robotics collaboration completes programme with three Indian hubs",
+      "stage": "idea",
+      "priority": "high",
+      "category": "education",
+      "storyKey": "iiit-delhi-iras-robotics-programme-2026-11-30",
+      "topicKey": "iiit-delhi-iras-robotics-programme",
+      "aliases": [
+        "IIIT-Delhi-led robotics collaboration completes programme with three Indian hubs"
+      ],
+      "eventDate": "2026-11-30",
+      "sourceDate": "2026-12-03",
+      "discoveredAt": "2026-12-04",
+      "updatedAt": "2026-12-04",
+      "sourceUrls": [
+        "https://iiitd.ac.in/iras-hub/dissemination.php",
+        "https://education21.in/project-iras-hub-concludes-creating-infrastructure-educational-resources-faculty-expertise-and-institutional-partnerships/"
+      ],
+      "researchPath": "content/research/ID-044.md",
+      "storyPath": null,
+      "relatedIds": [],
+      "distinguishingUpdate": null,
+      "publishedAt": null,
+      "youtubeUrl": null,
+      "publishApprovedByOwner": false,
+      "stageHistory": [
+        {
+          "at": "2026-12-04",
+          "from": null,
+          "to": "idea",
+          "note": "Added after 4 December source and overlap review; no production assignment."
+        }
+      ]
     }
   ]
 }
