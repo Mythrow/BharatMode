@@ -78,6 +78,8 @@ Applies to every source-rendered storyboard, video scene, silent/narrated previe
 
 Retain measured clearances, per-scene/cover layout evidence, mobile-size review evidence and any justified exceptions in the revision-specific QA record. Correct failed spacing at editable source and recheck the complete export before delivery. Missing evidence or visibly cramped composition blocks delivery. These requirements supplement, not replace, existing bounds, typography, motion and visual gates. Apply prospectively; do not reopen published or unrelated approved media.
 
+**BM-016 finish QA (owner approved 4 December 2026):** Apply the [current finish rules](APPROVED_SHORTS_TEMPLATE.md#bm-016-visual-finish-and-caption-update--owner-approved-4-december-2026) to train, factory/packing and isometric art where applicable. Check coupled spacing and wheel contact, consistent camera/deck/support orientation, continuously active machinery at process cues, smooth edges, unoutlined major figures and complete stroked supporting-text bounds in decoded frames. Caption backing 67% is a shared default, not a per-word opacity animation.
+
 ### 3. Change isolation
 
 Before editing, identify the approved baseline by revision and SHA-256, requested changes, affected scene IDs/frame ranges and permitted pixel/layer regions. Save unaffected source and encoded segments. Reuse unchanged segments without re-encoding where feasible; compare decoded frame hashes or deterministic source pixels outside authorized regions. If timing changes legitimately affect later frames, compare equivalent local timestamps and document why. Compare the whole episode for typography, palette, captions, maps, terrain, icon placements, progress and transitions. Reject unexplained differences; disclose intended differences and measured scope. No new unrelated changes under the guise of a fix.
@@ -99,7 +101,7 @@ Before sending, create a revision-specific QA record containing source/preview h
 | Mandatory check | Evidence |
 |---|---|
 | Shared tokens, actual fonts, correct text/graphic colors | Token commit/snapshot, font names/weights/hashes, decoded samples |
-| Caption natural spacing, baseline, fit, one active word, 75% backing, pop | All caption groups/animation states, native crop and bounds |
+| Caption natural spacing, baseline, fit, one active word, 67% backing, pop | All caption groups/animation states, native crop and bounds |
 | Graphic sharpness/continuous paths and object contact/occlusion | Native crops and motion interval frames |
 | Spatial composition: measured graphic-to-text gaps, balanced use of available vertical space, no avoidable crowding | Per-scene/cover clearance measurements, actual native and mobile-size review evidence, justified exceptions |
 | First-preview visual design: balanced layout, recognizable subject, meaningful representation, label placement | Per-scene plan, reference evidence, actual storyboard/native frames |

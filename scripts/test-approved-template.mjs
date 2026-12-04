@@ -11,11 +11,12 @@ import {
   SHORTS_WIDTH, SHORTS_HEIGHT, SHORTS_FPS,
   APPROVED_PROGRESS_GUTTER, APPROVED_CONTENT_OFFSET_Y, APPROVED_PROGRESS_BOTTOM, APPROVED_PROGRESS_HEIGHT, approvedProgressBounds,
 } from '../src/approved-layout.js';
+import {VISUAL_FINISH,supportingTextSvg,supportingTextCss} from '../src/visual-finish-standard.js';
 import {CAPTION_LAYOUT} from '../src/visual-roles.js';
-import {captionBacking,captionSurfaceStyle,CAPTION_INK,CAPTION_ACTIVE,CAPTION_FONT_WEIGHT,CAPTION_RADIUS} from '../src/caption-style.js';
+import {captionBacking,captionSurfaceStyle,CAPTION_INK,CAPTION_ACTIVE,CAPTION_FONT_WEIGHT,CAPTION_RADIUS,CAPTION_BACKING_OPACITY} from '../src/caption-style.js';
 import {BRAND,THEME_NAMES,getTheme} from '../src/brand.js';
 for (const theme of THEME_NAMES) {
-  assert.equal(captionBacking(theme),'rgba(11,16,24,.75)');
+  assert.equal(captionBacking(theme),'rgba(11,16,24,.67)');
   assert.equal(captionSurfaceStyle(theme).background,captionBacking(theme));
   assert.equal(captionSurfaceStyle(theme).borderRadius,24);
   assert.equal(captionSurfaceStyle(theme).boxShadow,'none');
@@ -27,6 +28,14 @@ for(const theme of THEME_NAMES)assert.deepEqual(progressColors(theme),expectedPr
 assert.throws(()=>progressColors('unknown'));
 const exported=JSON.parse(execFileSync(process.execPath,['scripts/export-visual-standard.mjs'],{encoding:'utf8'}));
 assert.deepEqual(exported.progress.colors,expectedProgress);
+assert.equal(CAPTION_BACKING_OPACITY,.67);
+assert.equal(exported.caption.backingOpacity,.67);
+assert.equal(exported.caption.background,'rgba(11,16,24,.67)');
+assert.deepEqual(exported.visualFinish,VISUAL_FINISH);
+assert.deepEqual(supportingTextSvg('#117A7A'),{stroke:'#117A7A',strokeWidth:2,paintOrder:'stroke fill'});
+assert.equal(supportingTextCss('#117A7A').WebkitTextStroke,'2px #117A7A');
+assert.equal(VISUAL_FINISH.majorFigureOutlinePx,0);
+assert.equal(VISUAL_FINISH.rasterGuideSupersampling,3);
 const motion=readFileSync('src/motion-system.jsx','utf8');
 assert.match(motion,/const \{fill:activeColor,track\}=progressColors\(themeName\)/);
 assert.doesNotMatch(motion,/#3B464F|#D9D4CF|rgba\(11,16,24,0\.24\)/);
@@ -75,5 +84,7 @@ const legacy=readFileSync('src/short.jsx','utf8');
 assert.match(legacy,/left=\{84\}\s*right=\{84\}/);
 const production=readFileSync('src/production-short.jsx','utf8');
 assert.match(production,/ApprovedShortsFrame/);assert.match(production,/AlignedNarrationCaptions/);assert.match(production,/top:230\+APPROVED_CONTENT_OFFSET_Y/);assert.match(production,/top:290\+APPROVED_CONTENT_OFFSET_Y/);assert.match(production,/translate\(0 \$\{APPROVED_CONTENT_OFFSET_Y\}\)/);
+assert.ok(production.includes("l.type==='text'?supportingTextSvg(ink):{}"));
+assert.ok(production.includes('...supportingTextCss(theme.text)'));
 console.log('APPROVED: 1080x1920 template, centered 84px / 84px chapter progress, total 912px.');
 console.log('Visual approval does not certify voice alignment or production render.');
