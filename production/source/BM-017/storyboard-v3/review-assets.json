@@ -1,5 +1,5 @@
 {
-  "status": "pending_visual_review",
+  "status": "owner_approved_for_motion_preview",
   "changes": "Scene 5 only, including its entering palette sweep",
   "unchanged": "All 11 exact storyboard grid frames from 0:00 through 0:40 decoded pixel-identical to V2; narration, all timing, Earth widget and NVS-03 design unchanged.",
   "inputEarth": "bm011-earth@1 (exact V2 dependency)",
@@ -28,5 +28,6 @@
       "bytes": 98115,
       "sha256": "24e2cac2aa298da19bb9885d49b963aa77b7070332006155d80056ed344c732c"
     }
-  ]
+  ],
+  "approvalScope": "Owner accepted the revised storyboard and asked to prepare the video. Approval covers the storyboard baseline only, not narration, full motion, thumbnail or publication."
 }
