@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "BM-016",
+  "productionCode": "BM-016",
+  "ideaId": "ID-031",
+  "name": "Chennai’s Driverless Metro",
+  "deliverableSlug": "chennai-metro",
+  "releaseReadiness": "draft_for_owner_review_not_cleared_for_public_release",
+  "fields": {
+    "YouTube title": "Chennai’s Driverless Metro",
+    "YouTube description (includes hashtags)": "BEML began building prototypes for Chennai Metro’s Phase II driverless trains at its Bengaluru Rail Complex on 2 December 2026.\n\nThe order covers 70 three-car trainsets, or 210 cars. They are designed for unattended operation in normal service. The order is part of Chennai Metro’s broader 118.9 km Phase II expansion.\n\nSources:\nPIB: prototype manufacturing announcement: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344956&lang=2&reg=48\nChennai Metro Rail: order announcement: https://chennaimetrorail.org/wp-content/uploads/2024/11/Press-Release-28.11.2024-English.pdf\nChennai Metro Rail: Phase II overview: https://chennaimetrorail.org/cmrl-profile/\n\n#BharatMode #ChennaiMetro #BEML #DriverlessMetro #Shorts",
+    "Hashtags": "#BharatMode #ChennaiMetro #BEML #DriverlessMetro #Shorts",
+    "Tags": "Bharat Mode, Chennai Metro, Chennai Metro Phase 2, BEML, driverless metro, metro train prototypes, Bengaluru Rail Complex, Indian Rail Manufacturing, Chennai infrastructure, urban mobility",
+    "Playlist": "Infrastructure & Development",
+    "Additional playlists": "None",
+    "Category": "Education",
+    "Video language": "English",
+    "Title and description language": "English",
+    "Audience": "No, it is not made for kids",
+    "Altered or synthetic content disclosure": "Yes, proposed for the AI-generated soundtrack",
+    "License": "Standard YouTube License",
+    "Comments": "Enabled, Basic moderation",
+    "Visibility": "Private if staged; no schedule entered"
+  },
+  "media": {
+    "video": {
+      "filename": "BM-016-chennai-metro.mp4",
+      "libraryId": "libfile_aef8421097408191b5d4781aa31508be",
+      "sha256": "474b0e7e0b4c19553e95a619f1be415bb8b364ade2b0c78d78039acf1e685e42",
+      "bytes": 4373632,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "frames": 2197,
+      "ownerApproved": true,
+      "copyWithoutReencoding": true
+    },
+    "thumbnail": {
+      "filename": "BM-016-chennai-metro-thumbnail.png",
+      "libraryId": "libfile_2e865d7595088191870c337e80a29a04",
+      "sha256": "a93fb05e5bb0379f78bb8233ba70e4a71b722cb084f0914ee25009b43c1bc85a",
+      "bytes": 375962,
+      "width": 1080,
+      "height": 1920,
+      "ownerApproved": true,
+      "platformCropVerified": false
+    }
+  },
+  "source": {
+    "research": "content/research/ID-031.md",
+    "script": "production/source/BM-016/script-v2.json",
+    "approval": "production/source/BM-016/narrated-preview-v1/approval.json",
+    "editableVisualBaseline": "production/source/BM-016/visual-preview-v8/README.md",
+    "approvedNarrationArchiveLibraryId": "libfile_0061b17146a08191b8125d108a25dccb",
+    "editableThumbnailSourceLibraryId": "libfile_d08c563414e8819187008dafa84125a5"
+  },
+  "sources": [
+    {
+      "name": "PIB: prototype manufacturing announcement",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344956&lang=2&reg=48"
+    },
+    {
+      "name": "Chennai Metro Rail: order announcement",
+      "url": "https://chennaimetrorail.org/wp-content/uploads/2024/11/Press-Release-28.11.2024-English.pdf"
+    },
+    {
+      "name": "Chennai Metro Rail: Phase II overview",
+      "url": "https://chennaimetrorail.org/cmrl-profile/"
+    }
+  ],
+  "widgetCheckpoint": {
+    "completed": true,
+    "commit": "6d92f52a93c71e344e7125233b847cb5aaa3cd16",
+    "newCandidateIds": [
+      "bm016-coupled-metro-pass",
+      "bm016-factory-assembly",
+      "bm016-elevated-station-guideway"
+    ],
+    "productionReuseApproved": false
+  },
+  "titleFitReview": {
+    "characters": 26,
+    "actualCollapsedPlayerVerified": false
+  },
+  "remainingReleaseChecks": [
+    "Confirm BEML logo clearance for publication or obtain owner approval for a plain-text replacement and review new export",
+    "Verify MUSIC-06 Option B publishing entitlement; approved mix is not entitlement evidence",
+    "Check actual Shorts title/thumbnail crop and phone playback",
+    "Verify complete narrated editable recovery before release certification"
+  ],
+  "publication": {
+    "uploadConfirmedByOwner": false,
+    "scheduledAt": null,
+    "publishedAt": null,
+    "youtubeUrl": null
+  }
+}
