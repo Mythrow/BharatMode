@@ -1,0 +1,32 @@
+{
+  "status": "pending_visual_review",
+  "changes": "Scene 5 only, including its entering palette sweep",
+  "unchanged": "All 11 exact storyboard grid frames from 0:00 through 0:40 decoded pixel-identical to V2; narration, all timing, Earth widget and NVS-03 design unchanged.",
+  "inputEarth": "bm011-earth@1 (exact V2 dependency)",
+  "assets": [
+    {
+      "filename": "BM-017-V3-sea-scene-at-44s.png",
+      "libraryId": "libfile_3ce0ce5490588191b9100502a7f478a7",
+      "bytes": 297061,
+      "sha256": "ee71d65ece9e9cf8e3f3bbcb5ca9e04ea0ec2191810dead2fc66953ca4713258"
+    },
+    {
+      "filename": "BM-017-storyboard-V3-every-4-seconds.jpg",
+      "libraryId": "libfile_1f0ae2830cf08191b88854d1a25a882c",
+      "bytes": 311037,
+      "sha256": "ccd0bbbc46774a6e2903fb5447019091b09939c54949af6e356fe1c38b2e6449"
+    },
+    {
+      "filename": "BM-017-storyboard-V3-native-frames.zip",
+      "libraryId": "libfile_bb9b23112d2081919f3f3c28ba267f00",
+      "bytes": 2288716,
+      "sha256": "8c51b03eaa111b21da5ae5a5b2357569d5b5632bc3929380a69eacc3024937a8"
+    },
+    {
+      "filename": "BM-017-storyboard-V3-editable-source.zip",
+      "libraryId": "libfile_31bccdc8f05c819190c9b1787f674368",
+      "bytes": 98115,
+      "sha256": "24e2cac2aa298da19bb9885d49b963aa77b7070332006155d80056ed344c732c"
+    }
+  ]
+}

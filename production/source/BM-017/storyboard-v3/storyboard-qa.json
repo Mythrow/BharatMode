@@ -1,0 +1,130 @@
+{
+  "productionCode": "BM-017",
+  "artifact": "silent storyboard, not motion export",
+  "dimensions": [
+    1080,
+    1920
+  ],
+  "fps": "60 (source clock only)",
+  "totalSourceFrames": 2940,
+  "gridFrames": [
+    0,
+    240,
+    480,
+    720,
+    960,
+    1200,
+    1440,
+    1680,
+    1920,
+    2160,
+    2400,
+    2640,
+    2880
+  ],
+  "gridSeconds": [
+    0.0,
+    4.0,
+    8.0,
+    12.0,
+    16.0,
+    20.0,
+    24.0,
+    28.0,
+    32.0,
+    36.0,
+    40.0,
+    44.0,
+    48.0
+  ],
+  "sceneStartsSeconds": [
+    0,
+    6.8,
+    18.5,
+    32,
+    40.5
+  ],
+  "sceneDurationsSeconds": [
+    6.8,
+    11.7,
+    13.5,
+    8.5,
+    7.5
+  ],
+  "sceneThemes": [
+    "midnight",
+    "ivory",
+    "midnight",
+    "midnight",
+    "ivory"
+  ],
+  "backgroundDesigns": [
+    "orbital starfield",
+    "signal-trace rails",
+    "moving wave field",
+    "timing dot matrix",
+    "full-width swell lines"
+  ],
+  "transitionProbes": [
+    {
+      "enteringScene": 2,
+      "startFrame": 398,
+      "type": "silk sweep",
+      "direction": "right-to-left",
+      "frames": 20
+    },
+    {
+      "enteringScene": 3,
+      "startFrame": 1100,
+      "type": "silk sweep",
+      "direction": "right-to-left",
+      "frames": 20
+    },
+    {
+      "enteringScene": 4,
+      "startFrame": 1920,
+      "type": "diagonal reveal",
+      "direction": "right-to-left",
+      "frames": 20
+    },
+    {
+      "enteringScene": 5,
+      "startFrame": 2420,
+      "type": "silk sweep",
+      "direction": "right-to-left",
+      "frames": 20
+    }
+  ],
+  "captionTiming": "provisional heuristic only; no approved audio or acoustic alignment",
+  "openingFrame": "uniform Deep Charcoal, verified",
+  "artSafeLaneY": [
+    615,
+    1505
+  ],
+  "chromeAndTypography": "BM V6 and current opening/67% caption tokens, verified font weight and SHA-256, runtime bounds and sampled pixels",
+  "fontHashes": {
+    "display": "2b2522064ff47e780d404fdc7e83bfffca82cfdf0377d9be7eff43598026b926",
+    "body": "f43edb46a08e1538413ea2383ef01ed93cdab191a2c57d2489d9590985858cf7",
+    "topic": "502ee33a6e140ad6ef10ef8b762a8e5cf01f33316f318800795725f4cfd539d9"
+  },
+  "sampleCount": 178,
+  "independentPhoneReview": "not performed",
+  "finalAudio": "not produced",
+  "python": "3.12.16",
+  "frames": {
+    "0:00+00f": "9ec604006e82261c98f5db1388b3b6dde20c0a1e6d60b04ec2815ac2ea53d738",
+    "0:04+00f": "e9df15e7f4ce0f45c6baaf67dd59e4f79f6cec1b660e5e9322c08e7b26233730",
+    "0:08+00f": "9000fab47c62bc222445823477d0e969d05fdcf0eb5ed5dfb91ad76415f66764",
+    "0:12+00f": "10a403c1383543256f6a8ef25f2307d0032e3411a3548883be0f1cb7319eb39b",
+    "0:16+00f": "e8b38f8e2038398ff57ecc59da5816e0ee5951a3dba190381ce40543a9d63a23",
+    "0:20+00f": "3b1560837fe37876de26f07925d7db7a7ea98300ad8233846e8bb73a0601f1ea",
+    "0:24+00f": "c06b293aa48d34c36ee75458459dc8897a7a9231f9ceffe8caa756afc4e9ef4a",
+    "0:28+00f": "2497d4a56d40577a98e4ee6f14358a981d68c39d704b3f3dbd2e20d7f9d69f47",
+    "0:32+00f": "e3a870d481ca4a8f234836c7fe9b35decf435f1b4fd71f66f5594338df4cae0b",
+    "0:36+00f": "7e970e7464dc0691ed00b90a3192ce3041f484eadb4fea39027d5b2aa10656df",
+    "0:40+00f": "e16e40d7349d9cca89a8c84b8d31da160ef89c6915dc15d205eed7d391839320",
+    "0:44+00f": "ee71d65ece9e9cf8e3f3bbcb5ca9e04ea0ec2191810dead2fc66953ca4713258",
+    "0:48+00f": "56ac4ece966c099453f1644edd34c9b2b801bc585abc3ac1ebcc7cdfa17daba5"
+  },
+  "sheetSha256": "ccd0bbbc46774a6e2903fb5447019091b09939c54949af6e356fe1c38b2e6449"
+}
