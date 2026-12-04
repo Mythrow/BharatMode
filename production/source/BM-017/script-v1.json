@@ -1,0 +1,39 @@
+{
+  "productionCode": "BM-017",
+  "ideaId": "ID-046",
+  "revision": "V1",
+  "title": "India’s NavIC Is Back in Service",
+  "status": "script_v1_pending_owner_review",
+  "storyTreatmentApprovedOn": "2026-12-04",
+  "storyTreatmentApprovalEvidence": "Owner accepted the NavIC treatment in Dot chat.",
+  "scriptApproved": false,
+  "wordCount": 116,
+  "scenes": [
+    {
+      "scene": 1,
+      "narration": "India’s satellite navigation system is back in service. And the key was a fourth satellite."
+    },
+    {
+      "scene": 2,
+      "narration": "ISRO launched N V S zero three on October thirtieth. After testing it in orbit, ISRO brought it into service on December third, restoring NavIC’s positioning, navigation and timing services."
+    },
+    {
+      "scene": 3,
+      "narration": "Here’s why four matters. A navigation receiver estimates how far away each satellite is by timing its signal. But even a tiny error in the receiver’s clock can throw off that estimate."
+    },
+    {
+      "scene": 4,
+      "narration": "With signals from four satellites, the receiver can work out both where it is and how far off its own clock is."
+    },
+    {
+      "scene": 5,
+      "narration": "That’s how compatible receivers on roads and at sea can navigate using India’s own regional satellite system."
+    }
+  ],
+  "notes": {
+    "claimLedger": "content/research/ID-046.md",
+    "displayNames": "Show NVS-03 and NavIC in on-screen editorial text. The spoken N V S zero three is a pronunciation-friendly rendering of NVS-03.",
+    "graphicsDirection": "Schematic four-signal civilian illustration only. No live telemetry, exact orbital geometry, official marks, outside footage, or implied universal device support.",
+    "timing": "Approximate until approved narration is aligned."
+  }
+}
