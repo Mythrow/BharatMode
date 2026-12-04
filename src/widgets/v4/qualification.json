@@ -1,0 +1,44 @@
+{
+  "candidateCount": 3,
+  "productionApprovedCount": 0,
+  "framesDecoded": 1440,
+  "nativePlacementCases": 9,
+  "decodedSamples": 9,
+  "sourcePixelParitySamples": 18,
+  "items": [
+    {
+      "entry": "coupled_metro_pass",
+      "theme": "midnight",
+      "sourcePixelParitySamples": 6,
+      "framesDecoded": 480,
+      "consecutivePTS": true,
+      "uniqueSourceFrames": 479,
+      "nativePlacements": 3,
+      "decodedSamples": 3,
+      "clipSha256": "09e70936f99c3f2ef7de63d66e3aa8bac781a397deaefdea84dc7b4b784b130d"
+    },
+    {
+      "entry": "factory_assembly",
+      "theme": "ivory",
+      "sourcePixelParitySamples": 6,
+      "framesDecoded": 480,
+      "consecutivePTS": true,
+      "uniqueSourceFrames": 476,
+      "nativePlacements": 3,
+      "decodedSamples": 3,
+      "clipSha256": "330d790de863e55ccebf15e1ed49337cfa76cdb99d7cf80776e33fe15bb22d07"
+    },
+    {
+      "entry": "elevated_station_guideway",
+      "theme": "ivory",
+      "sourcePixelParitySamples": 6,
+      "framesDecoded": 480,
+      "consecutivePTS": true,
+      "uniqueSourceFrames": 81,
+      "nativePlacements": 3,
+      "decodedSamples": 3,
+      "clipSha256": "16936ae13dcff27ee1e14c6b6516f0a491d4570e72b83955fe13667e03ae0231"
+    }
+  ],
+  "scope": "Exact extracted default geometry only; no production approval, new parameter certification, or episode integration."
+}

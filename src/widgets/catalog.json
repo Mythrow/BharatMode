@@ -110,6 +110,33 @@
         "BM-014",
         "BM-015"
       ]
+    },
+    {
+      "version": 4,
+      "status": "candidate_library",
+      "manifest": "src/widgets/v4/manifest.json",
+      "source": "src/widgets/v4",
+      "count": 3,
+      "originEpisodes": [
+        "BM-016"
+      ],
+      "archive": {
+        "filename": "BharatMode-widget-library-v4.zip",
+        "libraryFileId": "libfile_ddfaca1020d08191bd4431e3b04ce404",
+        "fileId": "file_00000000026881fa92906504f0395ca3",
+        "sha256": "137fb7fc117533d619cf1902667dcecba4c43b00d9fa0ff26c4de7d91c587306",
+        "bytes": 697799,
+        "recoveryVerified": true
+      },
+      "qualification": {
+        "approvedCount": 0,
+        "report": "src/widgets/v4/qualification.json",
+        "isolatedPanelMotionFrames": 1440,
+        "decodedSamples": 9,
+        "nativePlacementCases": 9,
+        "fullEpisodeIntegration": false,
+        "ownerWidgetApproval": false
+      }
     }
   ],
   "backfillPending": [
@@ -178,6 +205,11 @@
       "reviewStates": 300,
       "productionMissingEvidenceRejections": 60,
       "corruptionRejected": true
+    },
+    "v4Regression": {
+      "catalogModels": 63,
+      "newReviewStates": 15,
+      "newCandidateProductionRejections": 3
     }
   }
 }

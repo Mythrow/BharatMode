@@ -115,6 +115,8 @@ class WidgetLibrary:
             body=getattr(self._module(folder,pkg).UtilityArt(brand,th,time),entry)(*args)
         elif pkg == 'bm_widgets_chip_v1':
             body=self._module(folder,pkg).chip(0,0,300,240,time,True); view=(-195,-170,390,340)
+        elif pkg == 'bm_widgets_metro_v1':
+            body=self._module(folder,pkg).render(entry,time,self.tokens,theme); view=None
         elif pkg == 'bm_widgets_rail_v1':
             mod=self._module(folder,pkg); body=mod.train_sprite().copy() if entry=='train_sprite' else mod.cutaway(700,420,False).copy(); view=None
         elif pkg.endswith('.svg'):

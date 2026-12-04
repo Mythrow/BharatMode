@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 1,
+  "batch": 4,
+  "created": "2026-12-04",
+  "status": "candidate_library",
+  "origins": {
+    "production/source/BM-016/visual-preview-v8/storyboard.py": {
+      "sha256": "c33f15e122fed00531cb53cfe4d013f4f49e0ca02277a6c1a95856fcc3f94828",
+      "verifiedGitBlobSha1": "21c90fa323eaed1316f9053e186d9e0de8b74868",
+      "sourceParity": "whole-file"
+    },
+    "production/source/BM-016/visual-preview-v4/artwork.py": {
+      "sha256": "bb2e5cbd419430be213a153be09038d0e5e9b7c95b2b4113d7363e53a63cfbe7",
+      "verifiedGitBlobSha1": "dda6e5cd2067d8cfdec53191e28f831db6c6661b",
+      "sourceParity": "whole-file"
+    },
+    "production/source/BM-016/storyboard-v1/fastsvg.py": {
+      "sha256": "5af251f8173257164054689436508464528667b2cd48360916055ead6223777c",
+      "verifiedGitBlobSha1": "a78f43eba798b3df9eca8ccc80795739fddf2c4c",
+      "sourceParity": "whole-file"
+    },
+    "production/source/BM-016/visual-preview-v3/storyboard.py": {
+      "sha256": "6fa0fb8b385e380917f0fb751580e80f383520392d438879cacd3bdd4650f7c9",
+      "verifiedGitBlobSha1": "68d840a4ba11c1ac4b7a55f9edec8fe459d4e57b",
+      "sourceParity": "whole-file"
+    },
+    "production/source/BM-016/local-V8-base-primitives": {
+      "sha256": "a3bc05cd4fdecd08c37feceef002321ebbfc2b3d392f989b5c27b3463dca9054",
+      "verifiedGitBlobSha1": null,
+      "sourceParity": "local support primitives only; widget pixels compared to approved source"
+    }
+  },
+  "items": [
+    {
+      "id": "bm016-coupled-metro-pass",
+      "version": 1,
+      "status": "candidate",
+      "origin": {
+        "episode": "BM-016",
+        "revision": "V8 visuals retained in owner-approved narrated V1",
+        "source": "production/source/BM-016/visual-preview-v8/storyboard.py"
+      },
+      "package": "bm_widgets_metro_v1",
+      "entry": "coupled_metro_pass",
+      "styleNotes": "Coupled three-coach train with rail contact and fractional-pixel travel. Exact concept only; not another model or documentary stock.",
+      "approvalEvidence": null,
+      "reviewTheme": "midnight",
+      "reviewViewBox": [
+        0,
+        0,
+        1080,
+        213
+      ],
+      "animated": true,
+      "supportedParameters": {
+        "reviewLocalTimeSeconds": {
+          "minInclusive": 0,
+          "maxExclusive": 8
+        },
+        "originDurationSeconds": 7,
+        "theme": "midnight",
+        "placement": "centered in lower, middle or upper tested native lanes; no alternate transformed geometry certified"
+      },
+      "dependencies": [
+        "Pillow",
+        "system librsvg and Cairo"
+      ],
+      "provenance": "Original Bharat Mode concept artwork; no third-party image, logo, font, audio or story text.",
+      "qa": "qualification.json"
+    },
+    {
+      "id": "bm016-factory-assembly",
+      "version": 1,
+      "status": "candidate",
+      "origin": {
+        "episode": "BM-016",
+        "revision": "V8 visuals retained in owner-approved narrated V1",
+        "source": "production/source/BM-016/visual-preview-v8/storyboard.py"
+      },
+      "package": "bm_widgets_metro_v1",
+      "entry": "factory_assembly",
+      "styleNotes": "Conceptual assembly hall, four separately moving shells and work-arm contact. BEML identity, marks, typography and company references deliberately excluded.",
+      "approvalEvidence": null,
+      "reviewTheme": "ivory",
+      "reviewViewBox": [
+        0,
+        0,
+        1080,
+        444
+      ],
+      "animated": true,
+      "supportedParameters": {
+        "reviewLocalTimeSeconds": {
+          "minInclusive": 0,
+          "maxExclusive": 8
+        },
+        "originDurationSeconds": 9,
+        "theme": "ivory",
+        "placement": "centered in lower, middle or upper tested native lanes; no alternate transformed geometry certified"
+      },
+      "dependencies": [
+        "Pillow",
+        "system librsvg and Cairo"
+      ],
+      "provenance": "Original Bharat Mode concept artwork; no third-party image, logo, font, audio or story text.",
+      "qa": "qualification.json"
+    },
+    {
+      "id": "bm016-elevated-station-guideway",
+      "version": 1,
+      "status": "candidate",
+      "origin": {
+        "episode": "BM-016",
+        "revision": "V8 visuals retained in owner-approved narrated V1",
+        "source": "production/source/BM-016/visual-preview-v8/storyboard.py"
+      },
+      "package": "bm_widgets_metro_v1",
+      "entry": "elevated_station_guideway",
+      "styleNotes": "Antialiased isometric line reveal, dimensional supports and station roof; illustrative only, never an actual route or station.",
+      "approvalEvidence": null,
+      "reviewTheme": "ivory",
+      "reviewViewBox": [
+        0,
+        0,
+        948,
+        422
+      ],
+      "animated": true,
+      "supportedParameters": {
+        "reviewLocalTimeSeconds": {
+          "minInclusive": 0,
+          "maxExclusive": 8
+        },
+        "originDurationSeconds": 9,
+        "theme": "ivory",
+        "placement": "centered in lower, middle or upper tested native lanes; no alternate transformed geometry certified"
+      },
+      "dependencies": [
+        "Pillow",
+        "system librsvg and Cairo"
+      ],
+      "provenance": "Original Bharat Mode concept artwork; no third-party image, logo, font, audio or story text.",
+      "qa": "qualification.json"
+    }
+  ],
+  "files": {
+    "bm_widgets_metro_v1/__init__.py": "e65a5561803242dcdfe8e0163d86e33ad139885d02e8c35cc659b0c046a63486",
+    "bm_widgets_metro_v1/artwork.py": "09a89e8b9a56820c92a53f5447b8d80eb7173567121cefb20ddd58c14d78248e",
+    "bm_widgets_metro_v1/fastsvg.py": "5af251f8173257164054689436508464528667b2cd48360916055ead6223777c"
+  },
+  "qualification": {
+    "candidateCount": 3,
+    "productionApprovedCount": 0,
+    "framesDecoded": 1440,
+    "nativePlacementCases": 9,
+    "decodedSamples": 9,
+    "sourcePixelParitySamples": 18,
+    "items": [
+      {
+        "entry": "coupled_metro_pass",
+        "theme": "midnight",
+        "sourcePixelParitySamples": 6,
+        "framesDecoded": 480,
+        "consecutivePTS": true,
+        "uniqueSourceFrames": 479,
+        "nativePlacements": 3,
+        "decodedSamples": 3,
+        "clipSha256": "09e70936f99c3f2ef7de63d66e3aa8bac781a397deaefdea84dc7b4b784b130d"
+      },
+      {
+        "entry": "factory_assembly",
+        "theme": "ivory",
+        "sourcePixelParitySamples": 6,
+        "framesDecoded": 480,
+        "consecutivePTS": true,
+        "uniqueSourceFrames": 476,
+        "nativePlacements": 3,
+        "decodedSamples": 3,
+        "clipSha256": "330d790de863e55ccebf15e1ed49337cfa76cdb99d7cf80776e33fe15bb22d07"
+      },
+      {
+        "entry": "elevated_station_guideway",
+        "theme": "ivory",
+        "sourcePixelParitySamples": 6,
+        "framesDecoded": 480,
+        "consecutivePTS": true,
+        "uniqueSourceFrames": 81,
+        "nativePlacements": 3,
+        "decodedSamples": 3,
+        "clipSha256": "16936ae13dcff27ee1e14c6b6516f0a491d4570e72b83955fe13667e03ae0231"
+      }
+    ],
+    "scope": "Exact extracted default geometry only; no production approval, new parameter certification, or episode integration."
+  }
+}
