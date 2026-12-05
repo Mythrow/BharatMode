@@ -2,16 +2,19 @@
 
 **Canonical register:** [`registry.json`](registry.json) · **Story research:** [`research/`](research/) · **Workflow:** [`docs/CONTENT_PIPELINE.md`](../docs/CONTENT_PIPELINE.md)
 
-Updated: 2026-12-05 (IST) · Permanent IDs: 53 · **Never reassign or delete an ID.**
+Updated: 2026-12-05 (IST) · Permanent IDs: 61 · **Never reassign or delete an ID.**
 
 > This document is generated from `content/registry.json`. Use the registry command to add and move content; run `npm run content:check` before committing. An idea is not a published video.
 
-## Idea (35)
+## Idea (43)
 
 | Idea ID | Production | Title | Event / as-of | Priority | Research | Story draft | Publication |
 |---|---|---|---|---|---|---|---|
+| **ID-054** | — | India launches 23 additional undergraduate quantum teaching labs | 2026-12-05 | high | [Research](research/ID-054.md) | — | — |
 | **ID-045** | — | Four cheetah cubs born at Kuno National Park | 2026-12-04 | high | [Research](research/ID-045.md) | — | — |
 | **ID-053** | — | MOIL inaugurates 350-metre manganese mine shaft at Gumgaon | 2026-12-04 | high | [Research](research/ID-053.md) | — | — |
+| **ID-055** | — | Education Ministry introduces free Exam Prep Karo resources | 2026-12-04 | high | [Research](research/ID-055.md) | — | — |
+| **ID-058** | — | India notifies seven crop varieties developed by BARC and partners | 2026-12-04 | high | [Research](research/ID-058.md) | — | — |
 | **ID-041** | — | Mohali researchers develop a paper sweat sensor for cystic fibrosis screening | 2026-12-03 | high | [Research](research/ID-041.md) | — | — |
 | **ID-047** | — | India joins UNESCO’s shared henna heritage inscription | 2026-12-03 | high | [Research](research/ID-047.md) | — | — |
 | **ID-037** | — | First Toda embroidery cluster opens in the Nilgiris | 2026-12-02 | high | [Research](research/ID-037.md) | — | — |
@@ -28,8 +31,11 @@ Updated: 2026-12-05 (IST) · Permanent IDs: 53 · **Never reassign or delete an 
 | **ID-007** | — | L&T wins 300 MW / 900 MWh battery storage order in Gujarat | 2026-11-25 | high | [Research](research/ID-007.md) | — | — |
 | **ID-011** | — | ACME commissions 255.12 MWh of battery discharge capacity in Rajasthan | 2026-11-25 | high | [Research](research/ID-011.md) | — | — |
 | **ID-051** | — | Sports Authority of India inaugurates relocated Dimapur Training Centre | 2026-12-05 | medium | [Research](research/ID-051.md) | — | — |
+| **ID-059** | — | Welspun marks expansion milestone at its Kutch textile campus | 2026-12-05 | medium | [Research](research/ID-059.md) | — | — |
+| **ID-061** | — | IIT Jammu and CIPET sign research and skills MoU | 2026-12-05 | medium | [Research](research/ID-061.md) | — | — |
 | **ID-048** | — | Panchayat Advancement Index 3.0 portal launches | 2026-12-04 | medium | [Research](research/ID-048.md) | — | — |
 | **ID-049** | — | Biodiversity Authority reports ₹9.75 crore conservation disbursement | 2026-12-04 | medium | [Research](research/ID-049.md) | — | — |
+| **ID-060** | — | India launches the Skill Instructor Registry | 2026-12-04 | medium | [Research](research/ID-060.md) | — | — |
 | **ID-032** | — | Coimbatore factory begins commercial production of large-engine castings in Phase II | 2026-12-03 | medium | [Research](research/ID-032.md) | — | — |
 | **ID-035** | — | INOX India signs ₹500 crore Gujarat space manufacturing MoU | 2026-12-03 | medium | [Research](research/ID-035.md) | — | — |
 | **ID-042** | — | Saint-Gobain announces five-year India manufacturing investment programme | 2026-12-03 | medium | [Research](research/ID-042.md) | — | — |
@@ -45,6 +51,8 @@ Updated: 2026-12-05 (IST) · Permanent IDs: 53 · **Never reassign or delete an 
 | **ID-004** | — | IIT Madras inaugurates sleep and autism research facilities | 2026-11-22 | medium | [Research](research/ID-004.md) | — | — |
 | **ID-012** | — | Hindustan Zinc and IIT Madras demonstrate zinc-air range extender in electric three-wheeler | 2026-11 | medium | [Research](research/ID-012.md) | — | — |
 | **ID-052** | — | Indian Railways loads 140.63 million tonnes of freight in November 2026 | 2026-11 | medium | [Research](research/ID-052.md) | — | — |
+| **ID-057** | — | Pune researchers develop four wheat varieties for distinct growing conditions | 2026-08-18 | medium | [Research](research/ID-057.md) | — | — |
+| **ID-056** | — | ARIES-led study identifies SN 2022xus as a transitional supernova | 2026-08-03 | medium | [Research](research/ID-056.md) | — | — |
 
 ## In Progress (2)
 

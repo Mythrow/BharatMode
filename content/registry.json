@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "updatedAt": "2026-12-05",
-  "nextSequence": 54,
+  "nextSequence": 62,
   "items": [
     {
       "id": "ID-001",
@@ -2548,6 +2548,296 @@
           "from": null,
           "to": "idea",
           "note": "The Ministry of Steel reports inauguration of MOIL's 350-metre-deep shaft at Gumgaon, near Nagpur, on 4 December. A separate ore hoist is rated for four tonnes at up to six metres per second; distinguish it from the personnel cage and from measured annual production. MOIL's earlier exchange-filed investor transcript provides project context; independent coverage confirms inauguration/commissioning. No achieved production rate claimed."
+        }
+      ]
+    },
+    {
+      "id": "ID-054",
+      "productionCode": null,
+      "slug": "national-quantum-mission-ug-teaching-labs",
+      "title": "India launches 23 additional undergraduate quantum teaching labs",
+      "stage": "idea",
+      "priority": "high",
+      "category": "science",
+      "storyKey": "nqm-undergraduate-quantum-teaching-labs-2026-12-05",
+      "topicKey": "nqm-undergraduate-quantum-teaching-labs",
+      "aliases": [
+        "India launches 23 additional undergraduate quantum teaching labs"
+      ],
+      "eventDate": "2026-12-05",
+      "sourceDate": "2026-12-05",
+      "discoveredAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "sourceUrls": [
+        "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2346002&lang=1&reg=3"
+      ],
+      "researchPath": "content/research/ID-054.md",
+      "storyPath": null,
+      "relatedIds": [
+        "ID-043"
+      ],
+      "distinguishingUpdate": "This is the launch of undergraduate teaching labs under the National Quantum Mission, not the C-DAC–IonQ research collaboration.",
+      "publishedAt": null,
+      "youtubeUrl": null,
+      "publishApprovedByOwner": false,
+      "stageHistory": [
+        {
+          "at": "2026-12-05",
+          "from": null,
+          "to": "idea",
+          "note": "DST launched 23 additional undergraduate teaching labs, bringing the announced network to 46 across 17 states and two Union Territories. This is undergraduate training, not a quantum-computing deployment. Use a clearly illustrative polarized-light experiment."
+        }
+      ]
+    },
+    {
+      "id": "ID-055",
+      "productionCode": null,
+      "slug": "exam-prep-karo-free-resources",
+      "title": "Education Ministry introduces free Exam Prep Karo resources",
+      "stage": "idea",
+      "priority": "high",
+      "category": "education",
+      "storyKey": "exam-prep-karo-portal-2026-12-04",
+      "topicKey": "exam-prep-karo-portal",
+      "aliases": [
+        "Education Ministry introduces free Exam Prep Karo resources"
+      ],
+      "eventDate": "2026-12-04",
+      "sourceDate": "2026-12-04",
+      "discoveredAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "sourceUrls": [
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345580&lang=1&reg=3"
+      ],
+      "researchPath": "content/research/ID-055.md",
+      "storyPath": null,
+      "relatedIds": [],
+      "distinguishingUpdate": null,
+      "publishedAt": null,
+      "youtubeUrl": null,
+      "publishApprovedByOwner": false,
+      "stageHistory": [
+        {
+          "at": "2026-12-05",
+          "from": null,
+          "to": "idea",
+          "note": "The Education Ministry announced available resources including a JEE Main crash course and NEET mock tests. December 4 is the official announcement date; the exact first day of public use was not independently established."
+        }
+      ]
+    },
+    {
+      "id": "ID-056",
+      "productionCode": null,
+      "slug": "aries-sn2022xus-transitional-supernova",
+      "title": "ARIES-led study identifies SN 2022xus as a transitional supernova",
+      "stage": "idea",
+      "priority": "medium",
+      "category": "science",
+      "storyKey": "aries-sn2022xus-light-curve-2026-08-03",
+      "topicKey": "aries-sn2022xus-light-curve",
+      "aliases": [
+        "ARIES-led study identifies SN 2022xus as a transitional supernova"
+      ],
+      "eventDate": "2026-08-03",
+      "sourceDate": "2026-12-03",
+      "discoveredAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "sourceUrls": [
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345213&lang=1&reg=3"
+      ],
+      "researchPath": "content/research/ID-056.md",
+      "storyPath": null,
+      "relatedIds": [],
+      "distinguishingUpdate": null,
+      "publishedAt": null,
+      "youtubeUrl": null,
+      "publishApprovedByOwner": false,
+      "stageHistory": [
+        {
+          "at": "2026-12-05",
+          "from": null,
+          "to": "idea",
+          "note": "The original MNRAS paper, https://doi.org/10.1093/mnras/stag1427, was published August 3; the December 3 DST release is renewed coverage, not a new discovery. Its light curve showed aspects of both Type IIP and Type IIL. Use a schematic or separately cleared visual data."
+        }
+      ]
+    },
+    {
+      "id": "ID-057",
+      "productionCode": null,
+      "slug": "ari-pune-wheat-varieties",
+      "title": "Pune researchers develop four wheat varieties for distinct growing conditions",
+      "stage": "idea",
+      "priority": "medium",
+      "category": "agriculture",
+      "storyKey": "ari-wheat-varieties-2026-08-18",
+      "topicKey": "ari-wheat-varieties",
+      "aliases": [
+        "Pune researchers develop four wheat varieties for distinct growing conditions"
+      ],
+      "eventDate": "2026-08-18",
+      "sourceDate": "2026-12-04",
+      "discoveredAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "sourceUrls": [
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345673&lang=2&reg=48"
+      ],
+      "researchPath": "content/research/ID-057.md",
+      "storyPath": null,
+      "relatedIds": [],
+      "distinguishingUpdate": null,
+      "publishedAt": null,
+      "youtubeUrl": null,
+      "publishApprovedByOwner": false,
+      "stageHistory": [
+        {
+          "at": "2026-12-05",
+          "from": null,
+          "to": "idea",
+          "note": "DST reported four named MACS wheat cultivars with differing sowing and growing conditions. August 18 is the latest listed identification milestone for MACS Tamhini, not a common release date. Distinguish identification from release and from adoption."
+        }
+      ]
+    },
+    {
+      "id": "ID-058",
+      "productionCode": null,
+      "slug": "barc-seven-crop-varieties-notified",
+      "title": "India notifies seven crop varieties developed by BARC and partners",
+      "stage": "idea",
+      "priority": "high",
+      "category": "agriculture",
+      "storyKey": "barc-crop-variety-notifications-2026-12-04",
+      "topicKey": "barc-crop-variety-notifications",
+      "aliases": [
+        "India notifies seven crop varieties developed by BARC and partners"
+      ],
+      "eventDate": "2026-12-04",
+      "sourceDate": "2026-12-04",
+      "discoveredAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "sourceUrls": [
+        "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2345879&lang=1&reg=3"
+      ],
+      "researchPath": "content/research/ID-058.md",
+      "storyPath": null,
+      "relatedIds": [],
+      "distinguishingUpdate": null,
+      "publishedAt": null,
+      "youtubeUrl": null,
+      "publishApprovedByOwner": false,
+      "stageHistory": [
+        {
+          "at": "2026-12-05",
+          "from": null,
+          "to": "idea",
+          "note": "As of the December 4 DAE announcement, seven varieties across mungbean, sesame, wheat, sorghum and rice had been notified. Do not equate notification with farmer adoption. This is separate from the ARI MACS cultivars."
+        }
+      ]
+    },
+    {
+      "id": "ID-059",
+      "productionCode": null,
+      "slug": "welspun-kutch-textiles-expansion",
+      "title": "Welspun marks expansion milestone at its Kutch textile campus",
+      "stage": "idea",
+      "priority": "medium",
+      "category": "manufacturing",
+      "storyKey": "welspun-anjar-home-textile-expansion-2026-12-05",
+      "topicKey": "welspun-anjar-home-textile-expansion",
+      "aliases": [
+        "Welspun marks expansion milestone at its Kutch textile campus"
+      ],
+      "eventDate": "2026-12-05",
+      "sourceDate": "2026-12-05",
+      "discoveredAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "sourceUrls": [
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345962&lang=1&reg=3"
+      ],
+      "researchPath": "content/research/ID-059.md",
+      "storyPath": null,
+      "relatedIds": [],
+      "distinguishingUpdate": null,
+      "publishedAt": null,
+      "youtubeUrl": null,
+      "publishApprovedByOwner": false,
+      "stageHistory": [
+        {
+          "at": "2026-12-05",
+          "from": null,
+          "to": "idea",
+          "note": "PMO covered the textile campus event and expressly describes groundbreaking for another unit; PIB photo album 235598 calls the expansion a foundation-stone ceremony. Anchor on groundbreaking for the additional unit only. Projected jobs are not current jobs or output."
+        }
+      ]
+    },
+    {
+      "id": "ID-060",
+      "productionCode": null,
+      "slug": "skill-instructor-registry-launch",
+      "title": "India launches the Skill Instructor Registry",
+      "stage": "idea",
+      "priority": "medium",
+      "category": "education",
+      "storyKey": "india-skill-instructor-registry-2026-12-04",
+      "topicKey": "india-skill-instructor-registry",
+      "aliases": [
+        "India launches the Skill Instructor Registry"
+      ],
+      "eventDate": "2026-12-04",
+      "sourceDate": "2026-12-04",
+      "discoveredAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "sourceUrls": [
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345663&lang=1&reg=48"
+      ],
+      "researchPath": "content/research/ID-060.md",
+      "storyPath": null,
+      "relatedIds": [],
+      "distinguishingUpdate": null,
+      "publishedAt": null,
+      "youtubeUrl": null,
+      "publishApprovedByOwner": false,
+      "stageHistory": [
+        {
+          "at": "2026-12-05",
+          "from": null,
+          "to": "idea",
+          "note": "The Skills Ministry launched a digital registry for trainers, consolidating skills, qualifications, work history and verification status. Launch does not demonstrate adoption or employment outcomes."
+        }
+      ]
+    },
+    {
+      "id": "ID-061",
+      "productionCode": null,
+      "slug": "iit-jammu-cipet-research-mou",
+      "title": "IIT Jammu and CIPET sign research and skills MoU",
+      "stage": "idea",
+      "priority": "medium",
+      "category": "science",
+      "storyKey": "iit-jammu-cipet-partnership-2026-12-05",
+      "topicKey": "iit-jammu-cipet-partnership",
+      "aliases": [
+        "IIT Jammu and CIPET sign research and skills MoU"
+      ],
+      "eventDate": "2026-12-05",
+      "sourceDate": "2026-12-05",
+      "discoveredAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "sourceUrls": [
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345947&lang=1&reg=48"
+      ],
+      "researchPath": "content/research/ID-061.md",
+      "storyPath": null,
+      "relatedIds": [],
+      "distinguishingUpdate": null,
+      "publishedAt": null,
+      "youtubeUrl": null,
+      "publishApprovedByOwner": false,
+      "stageHistory": [
+        {
+          "at": "2026-12-05",
+          "from": null,
+          "to": "idea",
+          "note": "The institutions signed a collaboration agreement covering academics, research, technology and skills. This is a signed MoU, not a completed lab, research result or training outcome. December 5 is the official report date."
         }
       ]
     }

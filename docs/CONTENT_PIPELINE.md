@@ -14,7 +14,7 @@ Publishing cadence follows the [owner-approved calendar policy](CONTENT_CALENDAR
 
 ## Freshness-first research
 
-Start at the current IST calendar date. Check actual event date separately from reporting date; a republication is not a new event. If today's verified candidates are insufficiently compelling widen to yesterday, then earlier dates (seven days by default; older only with explicit justification). Prefer verified substantive achievement, measurable stakes, original primary sources, meaningful visual potential and clear planned/deployed distinctions. Register only distinct verified ideas; explain the widened search. Present the actual evidence and news hook, not a rendering plan.
+Start at the current IST calendar date. Check actual event date separately from reporting date; a republication is not a new event. If today's verified candidates are insufficiently compelling widen to yesterday, then earlier dates (seven days by default; older only with explicit justification). Prefer verified substantive achievement, measurable stakes, original primary sources, meaningful visual potential and clear planned/deployed distinctions. Register only distinct verified ideas; explain the widened search. Before presenting any idea to the owner, assign its permanent ID in the canonical registry, create its research sheet, sync the Content Log and verify the entry. Report only logged options using the ranked ten-at-a-time format in the editorial standards. Present the actual evidence and news hook, not a rendering plan.
 
 ## Mandatory owner review sequence — 24 November 2026
 
