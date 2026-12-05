@@ -93,7 +93,14 @@
     "scheduleTime": "19:00",
     "scheduleTimezone": "Asia/Kolkata",
     "uploadedAt": null,
-    "scheduledReportedOn": "2026-12-05"
+    "scheduledReportedOn": "2026-12-05",
+    "publicVisibilityObservation": {
+      "observedPublicUrl": "https://www.youtube.com/shorts/L5NjZt-zK9E",
+      "observedOn": "2026-12-05",
+      "observedAtLocal": "19:53",
+      "timezone": "Asia/Kolkata",
+      "evidence": "Exact title and @BharatMode on the canonical YouTube Shorts player opened while signed out; the same video was returned by public channel-restricted search. Exact publication time was not independently verified."
+    }
   },
   "archiveEvidence": {
     "status": "production_manifest_verified",
