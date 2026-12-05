@@ -39,7 +39,9 @@ Prefer papers, university labs, ISRO, CSIR, ICMR, DST, ICAR, MoSPI, RBI, indepen
 
 ## Story slate ranking
 
-Owner approved 5 December 2026. Whenever presenting a story slate, show all eligible choices in one best-to-cover-next order, mixing newly verified and already registered candidates. Keep permanent IDs as reference labels only. Do not sort by ID or put newer stories first automatically. Name the top recommendation and briefly explain why it wins.
+Owner approved 5 December 2026. Whenever presenting a story slate, rank all eligible choices in one best-to-cover-next order, mixing newly verified and already registered candidates. Keep permanent IDs as reference labels only. Do not sort by ID or put newer stories first automatically. Name the top recommendation and briefly explain why it wins.
+
+**Owner review format:** Show only the first 10 topics by default. Show the next 10 only when the owner asks for more, continuing the rank numbers without repeats; the last batch can be shorter. For each entry, show the rank, idea ID and title, followed on its own line by a short plain-language description of what happened and why it matters. Distinguish the rank number from the idea ID. Use permanent IDs for registered ideas; if a fresh lead has not yet been registered, use a clearly marked temporary reference, never a guessed permanent ID. Register the verified lead before any production assignment.
 
 Rank using these factors together:
 1. **Recency:** How timely is the actual development, not just its publication date?
