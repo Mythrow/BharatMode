@@ -46,24 +46,24 @@ Updated: 2026-12-05 (IST) · Permanent IDs: 53 · **Never reassign or delete an 
 | **ID-012** | — | Hindustan Zinc and IIT Madras demonstrate zinc-air range extender in electric three-wheeler | 2026-11 | medium | [Research](research/ID-012.md) | — | — |
 | **ID-052** | — | Indian Railways loads 140.63 million tonnes of freight in November 2026 | 2026-11 | medium | [Research](research/ID-052.md) | — | — |
 
-## In Progress (3)
+## In Progress (2)
 
 | Idea ID | Production | Title | Event / as-of | Priority | Research | Story draft | Publication |
 |---|---|---|---|---|---|---|---|
 | **ID-031** | BM-016 | BEML begins prototype manufacturing for Chennai Metro Phase II driverless train order | 2026-12-02 | high | [Research](research/ID-031.md) | — | — |
 | **ID-024** | BM-014 | India reports 89.1% decline in AIDS-related deaths and 60.6% decline in new HIV infections since 2010 | 2026-12-01 | high | [Research](research/ID-024.md) | — | — |
-| **ID-050** | BM-018 | AgriStack reaches 116.4 million Farmer IDs | 2026-11-30 | high | [Research](research/ID-050.md) | [Draft](../stories/agristack-farmer-ids.json) | — |
 
 ## Uploaded (owner reported) (0)
 
 _No content in this stage._
 
-## Scheduled (owner reported) (2)
+## Scheduled (owner reported) (3)
 
 | Idea ID | Production | Title | Event / as-of | Priority | Research | Story draft | Publication |
 |---|---|---|---|---|---|---|---|
 | **ID-046** | BM-017 | ISRO brings NVS-03 into service for NavIC | 2026-12-03 | high | [Research](research/ID-046.md) | [Draft](../stories/navic-nvs03-enters-service.json) | Scheduled 2026-12-05 19:00 IST (owner reported; link pending) |
 | **ID-036** | BM-015 | India enters UNDP’s high human development category | 2026-12-01 | high | [Research](research/ID-036.md) | — | Scheduled 2026-12-04 19:00 IST (owner reported; link pending) |
+| **ID-050** | BM-018 | AgriStack reaches 116.4 million Farmer IDs | 2026-11-30 | high | [Research](research/ID-050.md) | [Draft](../stories/agristack-farmer-ids.json) | Scheduled 2026-12-06 10:00 IST (owner reported; link pending) |
 
 ## Published (owner reported) (13)
 

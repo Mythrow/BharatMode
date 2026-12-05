@@ -2393,7 +2393,7 @@
       "productionCode": "BM-018",
       "slug": "agristack-farmer-ids",
       "title": "AgriStack reaches 116.4 million Farmer IDs",
-      "stage": "in_progress",
+      "stage": "scheduled",
       "priority": "high",
       "category": "agriculture",
       "storyKey": "agristack-farmer-registry-2026-11-30",
@@ -2427,9 +2427,21 @@
           "from": "idea",
           "to": "in_progress",
           "note": "Owner selected the recommended AgriStack story for BM-018. Treatment V1 pending owner approval."
+        },
+        {
+          "at": "2026-12-05",
+          "from": "in_progress",
+          "to": "scheduled",
+          "note": "Owner reported scheduled for 10:00 IST on 6 December 2026; exact upload date and public visibility not verified."
         }
       ],
-      "productionSelectedAt": "2026-12-05"
+      "productionSelectedAt": "2026-12-05",
+      "uploadConfirmedByOwner": true,
+      "uploadedAt": null,
+      "scheduledAt": "2026-12-06",
+      "scheduledReportedOn": "2026-12-05",
+      "scheduleTime": "10:00",
+      "scheduleTimezone": "Asia/Kolkata"
     },
     {
       "id": "ID-051",

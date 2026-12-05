@@ -5,7 +5,7 @@
   "ideaId": "ID-050",
   "name": "India Creates 116 Million Farmer IDs",
   "deliverableSlug": "agristack",
-  "releaseReadiness": "owner_approved_media_and_draft_not_uploaded",
+  "releaseReadiness": "owner_reported_scheduled_production_archive_verified_public_check_pending",
   "fields": {
     "YouTube title": "India Creates 116 Million Farmer IDs",
     "YouTube description (includes hashtags)": "India created 116.4 million digital Farmer IDs under AgriStack by 30 November 2026, according to the government’s 5 December update.\n\nAgriStack connects farmer identities with land records and plot-level crop information. In Chhattisgarh, Farmer IDs and digital crop surveys have been used to help verify sellers and crops for paddy purchases at the minimum support price.\n\nSources:\nPIB AgriStack factsheet: https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=160995&lang=1&reg=3\nAgriculture Ministry’s Lok Sabha reply: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2225978&lang=1&reg=3\n\n#BharatMode #AgriStack #FarmerID #IndianAgriculture #Shorts",
@@ -19,7 +19,7 @@
     "Audience": "No, it is not made for kids",
     "Altered or synthetic content disclosure": "Yes (recommended for synthetic narration and AI-generated background music; verify Studio wording)",
     "License": "Standard YouTube License",
-    "Visibility": "Private initially; owner controls scheduling/publication",
+    "Visibility": "Owner reports scheduled for 10:00 IST on 6 December 2026; public check pending.",
     "Comments": "Enabled, Basic moderation",
     "Show likes": "Yes",
     "Allow embedding": "Yes"
@@ -79,11 +79,22 @@
     "No authorization to publish; owner controls upload/schedule."
   ],
   "publication": {
-    "uploadConfirmedByOwner": false,
+    "uploadConfirmedByOwner": true,
     "uploadedAt": null,
-    "scheduledAt": null,
+    "scheduledAt": "2026-12-06",
     "publishedAt": null,
-    "youtubeUrl": null
+    "youtubeUrl": null,
+    "scheduledReportedOn": "2026-12-05",
+    "scheduleTime": "10:00",
+    "scheduleTimezone": "Asia/Kolkata",
+    "ownerReport": {
+      "uploadConfirmedByOwner": true,
+      "reportedOn": "2026-12-05",
+      "scheduledAt": "2026-12-06",
+      "scheduleTime": "10:00",
+      "scheduleTimezone": "Asia/Kolkata",
+      "source": "Owner reported scheduled. Actual upload date, public visibility and actual release time were not supplied."
+    }
   },
   "archiveEvidence": {
     "status": "production_manifest_verified",
