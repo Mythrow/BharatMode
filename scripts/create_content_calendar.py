@@ -50,7 +50,8 @@ def load(root):
                 or ('scheduled' if schedule_overlay else None)
                 or {'published_owner_reported':'reported','scheduled':'scheduled','uploaded':'uploaded','in_progress':'active','idea':'idea'}[x['stage']])
         archive=(release.get('archiveEvidence') or {}).get('status')
-        archive_label={'source_and_timing_verified_manifest_pending':'Editable source and timing verified; full manifest pending',
+        archive_label={'production_manifest_verified':'Production archive verified; manifest saved',
+                       'source_and_timing_verified_manifest_pending':'Editable source and timing verified; full manifest pending',
                        'exact_final_source_pending':'Editable source for exact final export not recovered'}.get(archive,'Production archive not certified')
         if status=='observed' and (root/'production'/f'{code}.json').is_file() and not archive:
             archive_label='Production manifest exists; release date not independently verified'

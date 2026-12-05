@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-05",
   "nextSequence": 50,
   "items": [
     {
@@ -2215,7 +2215,7 @@
       "productionCode": "BM-017",
       "slug": "navic-nvs03-enters-service",
       "title": "ISRO brings NVS-03 into service for NavIC",
-      "stage": "in_progress",
+      "stage": "scheduled",
       "priority": "high",
       "category": "space",
       "storyKey": "navic-nvs03-enters-service-2026-12-03",
@@ -2228,7 +2228,7 @@
       "eventDate": "2026-12-03",
       "sourceDate": "2026-12-04",
       "discoveredAt": "2026-12-04",
-      "updatedAt": "2026-12-04",
+      "updatedAt": "2026-12-05",
       "sourceUrls": [
         "https://www.isro.gov.in/Update_on_GSLV_F18_NVS_03.html",
         "https://www.isro.gov.in/SatelliteNavigationServices.html",
@@ -2237,7 +2237,7 @@
         "https://www.isro.gov.in/ISRO_EN/FAQ_Applications.html"
       ],
       "researchPath": "content/research/ID-046.md",
-      "storyPath": null,
+      "storyPath": "stories/navic-nvs03-enters-service.json",
       "relatedIds": [],
       "distinguishingUpdate": null,
       "publishedAt": null,
@@ -2255,9 +2255,21 @@
           "from": "idea",
           "to": "in_progress",
           "note": "Owner selected ID-046 for BM-017 on 4 Dec. Treatment centers on NVS-03 commissioning and what four satellites let civilian receivers calculate. Narration and visuals not approved."
+        },
+        {
+          "at": "2026-12-05",
+          "from": "in_progress",
+          "to": "scheduled",
+          "note": "Owner reported BM-017 scheduled for 7 p.m. IST on 5 December; actual upload date and public visibility unverified. Exact narrated archive and production manifest retained."
         }
       ],
-      "productionSelectedAt": "2026-12-04"
+      "productionSelectedAt": "2026-12-04",
+      "uploadConfirmedByOwner": true,
+      "uploadedAt": null,
+      "scheduledAt": "2026-12-05",
+      "scheduledReportedOn": "2026-12-05",
+      "scheduleTime": "19:00",
+      "scheduleTimezone": "Asia/Kolkata"
     },
     {
       "id": "ID-047",

@@ -1,0 +1,69 @@
+{
+  "story": {
+    "contentId": "ID-046",
+    "productionCode": "BM-017",
+    "slug": "navic-nvs03-enters-service",
+    "title": "India’s NavIC Is Back in Service",
+    "category": "space",
+    "sourceShort": "ISRO",
+    "sourceContext": "NVS-03 in service 3 December 2026 following in-orbit checks",
+    "sourceUrl": "https://www.isro.gov.in/Update_on_GSLV_F18_NVS_03.html",
+    "sourcePublished": "2026-12-04",
+    "claimStage": "commissioned / ISRO-reported",
+    "topic": "space",
+    "visualTheme": "midnight",
+    "visualFamily": "explainer",
+    "hookType": "explainer",
+    "thumbnailStyle": "diagram",
+    "thumbnailText": "NavIC Back in Service",
+    "youtubeTitle": "NavIC Is Back in Service",
+    "narrativeAngle": "Why four satellite signals can restore regional positioning and time",
+    "hasVoice": true,
+    "scenes": [
+      {
+        "kind": "hook",
+        "kicker": "INDIA’S SATELLITE NAVIGATION",
+        "headline": "NavIC back in service",
+        "narration": "India’s satellite navigation system is back in service. And the key was a fourth satellite.",
+        "duration": 6.8
+      },
+      {
+        "kind": "impact",
+        "kicker": "NVS-03",
+        "headline": "From launch to service",
+        "narration": "ISRO launched N V S zero three on October thirtieth. After testing it in orbit, ISRO brought it into service on December third, restoring NavIC’s positioning, navigation and timing services.",
+        "duration": 13.4,
+        "number": 4
+      },
+      {
+        "kind": "uses",
+        "kicker": "SIGNAL TRAVEL TIME",
+        "headline": "The receiver has a clock",
+        "narration": "Here’s why four matters. A navigation receiver estimates how far away each satellite is by timing its signal. But even a tiny error in the receiver’s clock can throw off that estimate.",
+        "duration": 11.6,
+        "items": [
+          "Signal travel time",
+          "Receiver clock offset"
+        ]
+      },
+      {
+        "kind": "uses",
+        "kicker": "FOUR SATELLITES",
+        "headline": "One position, one clock offset",
+        "narration": "With signals from four satellites, the receiver can work out both where it is and how far off its own clock is.",
+        "duration": 7.5,
+        "items": [
+          "Position",
+          "Receiver clock offset"
+        ]
+      },
+      {
+        "kind": "close",
+        "kicker": "CIVILIAN NAVIGATION",
+        "headline": "From orbit to sea",
+        "narration": "That’s how compatible receivers on roads and at sea can navigate using India’s own regional satellite system.",
+        "duration": 7.7
+      }
+    ]
+  }
+}

@@ -1,0 +1,288 @@
+{
+  "schemaVersion": 1,
+  "ideaId": "ID-046",
+  "productionCode": "BM-017",
+  "storyPath": "stories/navic-nvs03-enters-service.json",
+  "scriptRevision": "BM-017 narration V1 (exact approved text)",
+  "source": {
+    "privateBundle": {
+      "filename": "BM-017-narrated-preview-V1-editable-source.zip",
+      "libraryId": "libfile_ad6783dae08881918d1503d954ecb83a",
+      "sha256": "1d40a085ff8dddb1221c21f383993d2c027a40d2deb5413d7960ecbb5cbf31e8"
+    },
+    "recoveryIndex": "production/source/BM-017/narrated-preview-v1/recovery-index.json",
+    "repositoryPaths": [
+      "production/source/BM-017/script-v1.json",
+      "production/source/BM-017/motion-preview-v6",
+      "src/widgets/v5/manifest.json"
+    ]
+  },
+  "scenes": [
+    {
+      "scene": 1,
+      "narration": {
+        "filename": "scenes/BM-017-scene-01.wav",
+        "libraryId": "libfile_e9d1b8fc9c208191876161ea44154b49",
+        "sha256": "10a8d43081aee864f55438da79d666dbaa977c4d8be4032ca41361b68727f288",
+        "archiveFilename": "BM-017-narration-scenes.zip",
+        "archiveSha256": "0a2519850cbb0dd0380687b27b025a602a356b38b65c18cc8a4842bf472082c8",
+        "memberPath": "scenes/BM-017-scene-01.wav"
+      },
+      "alignment": {
+        "filename": "aligned/scene-01.json",
+        "libraryId": "libfile_e9d1b8fc9c208191876161ea44154b49",
+        "sha256": "260934d1313d3a4a9c0b053389c000215bb7a9df46eddc1ea4b92fce51a5be31",
+        "archiveFilename": "BM-017-narration-scenes.zip",
+        "archiveSha256": "0a2519850cbb0dd0380687b27b025a602a356b38b65c18cc8a4842bf472082c8",
+        "memberPath": "aligned/scene-01.json"
+      },
+      "cueMap": {
+        "filename": "av-timeline.json",
+        "libraryId": "libfile_ad6783dae08881918d1503d954ecb83a",
+        "sha256": "be9b7c570746076184fa08fe3e8951164346dc22ebb26da6af41121d08201500",
+        "archiveFilename": "BM-017-narrated-preview-V1-editable-source.zip",
+        "archiveSha256": "1d40a085ff8dddb1221c21f383993d2c027a40d2deb5413d7960ecbb5cbf31e8",
+        "memberPath": "av-timeline.json"
+      }
+    },
+    {
+      "scene": 2,
+      "narration": {
+        "filename": "scenes/BM-017-scene-02.wav",
+        "libraryId": "libfile_e9d1b8fc9c208191876161ea44154b49",
+        "sha256": "3dd4b7fb8738168acdc3f35895cbfe85eff8e8fa9e7a778b8f6f4abfc61e28d3",
+        "archiveFilename": "BM-017-narration-scenes.zip",
+        "archiveSha256": "0a2519850cbb0dd0380687b27b025a602a356b38b65c18cc8a4842bf472082c8",
+        "memberPath": "scenes/BM-017-scene-02.wav"
+      },
+      "alignment": {
+        "filename": "aligned/scene-02.json",
+        "libraryId": "libfile_e9d1b8fc9c208191876161ea44154b49",
+        "sha256": "6478309fcac2a6ea40ca518e167c0aa814276a4ec1af5023488ccaac310b4abf",
+        "archiveFilename": "BM-017-narration-scenes.zip",
+        "archiveSha256": "0a2519850cbb0dd0380687b27b025a602a356b38b65c18cc8a4842bf472082c8",
+        "memberPath": "aligned/scene-02.json"
+      },
+      "cueMap": {
+        "filename": "av-timeline.json",
+        "libraryId": "libfile_ad6783dae08881918d1503d954ecb83a",
+        "sha256": "be9b7c570746076184fa08fe3e8951164346dc22ebb26da6af41121d08201500",
+        "archiveFilename": "BM-017-narrated-preview-V1-editable-source.zip",
+        "archiveSha256": "1d40a085ff8dddb1221c21f383993d2c027a40d2deb5413d7960ecbb5cbf31e8",
+        "memberPath": "av-timeline.json"
+      }
+    },
+    {
+      "scene": 3,
+      "narration": {
+        "filename": "scenes/BM-017-scene-03.wav",
+        "libraryId": "libfile_e9d1b8fc9c208191876161ea44154b49",
+        "sha256": "45a6b491c8998bb2cfd25dd3d7044658078c31c1fb9d5181fe997a187504f429",
+        "archiveFilename": "BM-017-narration-scenes.zip",
+        "archiveSha256": "0a2519850cbb0dd0380687b27b025a602a356b38b65c18cc8a4842bf472082c8",
+        "memberPath": "scenes/BM-017-scene-03.wav"
+      },
+      "alignment": {
+        "filename": "aligned/scene-03.json",
+        "libraryId": "libfile_e9d1b8fc9c208191876161ea44154b49",
+        "sha256": "417a35ca7ecb03d6effd5f60edbf909eb183c613af122d2c341a93a901358ea1",
+        "archiveFilename": "BM-017-narration-scenes.zip",
+        "archiveSha256": "0a2519850cbb0dd0380687b27b025a602a356b38b65c18cc8a4842bf472082c8",
+        "memberPath": "aligned/scene-03.json"
+      },
+      "cueMap": {
+        "filename": "av-timeline.json",
+        "libraryId": "libfile_ad6783dae08881918d1503d954ecb83a",
+        "sha256": "be9b7c570746076184fa08fe3e8951164346dc22ebb26da6af41121d08201500",
+        "archiveFilename": "BM-017-narrated-preview-V1-editable-source.zip",
+        "archiveSha256": "1d40a085ff8dddb1221c21f383993d2c027a40d2deb5413d7960ecbb5cbf31e8",
+        "memberPath": "av-timeline.json"
+      }
+    },
+    {
+      "scene": 4,
+      "narration": {
+        "filename": "scenes/BM-017-scene-04.wav",
+        "libraryId": "libfile_e9d1b8fc9c208191876161ea44154b49",
+        "sha256": "a6c8b4a5ee3230eb7ca7c57fbdc909a8086382eb2eeb8ca5e56e93e0a5625772",
+        "archiveFilename": "BM-017-narration-scenes.zip",
+        "archiveSha256": "0a2519850cbb0dd0380687b27b025a602a356b38b65c18cc8a4842bf472082c8",
+        "memberPath": "scenes/BM-017-scene-04.wav"
+      },
+      "alignment": {
+        "filename": "aligned/scene-04.json",
+        "libraryId": "libfile_e9d1b8fc9c208191876161ea44154b49",
+        "sha256": "92bd1f278c3fb773dec64883ffb36e662b2d54e14c644ff0d3354c066d6cc45c",
+        "archiveFilename": "BM-017-narration-scenes.zip",
+        "archiveSha256": "0a2519850cbb0dd0380687b27b025a602a356b38b65c18cc8a4842bf472082c8",
+        "memberPath": "aligned/scene-04.json"
+      },
+      "cueMap": {
+        "filename": "av-timeline.json",
+        "libraryId": "libfile_ad6783dae08881918d1503d954ecb83a",
+        "sha256": "be9b7c570746076184fa08fe3e8951164346dc22ebb26da6af41121d08201500",
+        "archiveFilename": "BM-017-narrated-preview-V1-editable-source.zip",
+        "archiveSha256": "1d40a085ff8dddb1221c21f383993d2c027a40d2deb5413d7960ecbb5cbf31e8",
+        "memberPath": "av-timeline.json"
+      }
+    },
+    {
+      "scene": 5,
+      "narration": {
+        "filename": "scenes/BM-017-scene-05.wav",
+        "libraryId": "libfile_e9d1b8fc9c208191876161ea44154b49",
+        "sha256": "613e5b821e98360035a25d20b054b073f551751ac2e73ea2c7e4a1a83fd64681",
+        "archiveFilename": "BM-017-narration-scenes.zip",
+        "archiveSha256": "0a2519850cbb0dd0380687b27b025a602a356b38b65c18cc8a4842bf472082c8",
+        "memberPath": "scenes/BM-017-scene-05.wav"
+      },
+      "alignment": {
+        "filename": "aligned/scene-05.json",
+        "libraryId": "libfile_e9d1b8fc9c208191876161ea44154b49",
+        "sha256": "e7e30faad55b31d0727b8594f6ce7f00183d10dc24dbff9241dcee6bda441879",
+        "archiveFilename": "BM-017-narration-scenes.zip",
+        "archiveSha256": "0a2519850cbb0dd0380687b27b025a602a356b38b65c18cc8a4842bf472082c8",
+        "memberPath": "aligned/scene-05.json"
+      },
+      "cueMap": {
+        "filename": "av-timeline.json",
+        "libraryId": "libfile_ad6783dae08881918d1503d954ecb83a",
+        "sha256": "be9b7c570746076184fa08fe3e8951164346dc22ebb26da6af41121d08201500",
+        "archiveFilename": "BM-017-narrated-preview-V1-editable-source.zip",
+        "archiveSha256": "1d40a085ff8dddb1221c21f383993d2c027a40d2deb5413d7960ecbb5cbf31e8",
+        "memberPath": "av-timeline.json"
+      }
+    }
+  ],
+  "assets": [
+    {
+      "filename": "BM-017-narrated-preview-V1-editable-source.zip",
+      "libraryId": "libfile_ad6783dae08881918d1503d954ecb83a",
+      "sha256": "1d40a085ff8dddb1221c21f383993d2c027a40d2deb5413d7960ecbb5cbf31e8",
+      "provenance": "Original Bharat Mode native illustrations and authorized BM-011 Earth widget, included with exact editable renderer.",
+      "rightsEvidence": "Original editorial artwork; reused exact project-owned illustration. No third-party documentary imagery."
+    },
+    {
+      "filename": "BM-017-narration-scenes.zip",
+      "libraryId": "libfile_e9d1b8fc9c208191876161ea44154b49",
+      "sha256": "0a2519850cbb0dd0380687b27b025a602a356b38b65c18cc8a4842bf472082c8",
+      "provenance": "Approved synthetic Bharat Mode Qwen3 Base voice, per-scene recordings and acoustic timing.",
+      "rightsEvidence": "Original synthetic voice used for Bharat Mode; private archive, no standalone license claim."
+    },
+    {
+      "filename": "BM-017-navic-thumbnail-v1-editable-source.zip",
+      "libraryId": "libfile_79b9e83e2f2c81918c8e7099be951aae",
+      "sha256": "e22dd6306ca20a05ba37490aebf4f0a6ceeb7a2d24336fca60248f865eb98bc2",
+      "provenance": "Original BM-017 editable cover built from project artwork and brand avatar.",
+      "rightsEvidence": "Owner-approved exact cover; no externally sourced illustration."
+    },
+    {
+      "filename": "approved-fonts-private.zip",
+      "libraryId": "libfile_9096cbadb02c81918ce406bb0759d1ca",
+      "sha256": "a550af97074a81ffb4cd16062408ddd7932ab6f44998ec106bbbf4cfa7b338b1",
+      "provenance": "Exact owner-supplied approved static Sora and Manrope fonts.",
+      "rightsEvidence": "Private copies and checksums per approved font recovery guide; no font binaries committed."
+    },
+    {
+      "filename": "techno-thriller-final.mp3",
+      "libraryId": "libfile_2cdbefdff7a48191a8f54029dc063232",
+      "sha256": "adb6260d0dd451add9148e0d3ca1d225ab268c2f8fbe3e2010f10337a92755f9",
+      "provenance": "Owner-selected MUSIC-06 Option B, exact private master.",
+      "rightsEvidence": "Owner-reported paid plan and authorized soundtrack use, no standalone redistribution; exact plan receipt not independently verified."
+    }
+  ],
+  "render": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "frameCount": 2880,
+    "musicResolveSeconds": 0.92,
+    "silentHoldSeconds": 1,
+    "command": "python narrated.py && python pack.py && python deliver.py",
+    "inputs": "Set BM_FONT_DIR, BM_NARRATION_DIR and BM_MUSIC_FILE from verified assets.",
+    "toolVersions": {
+      "scope": "verified identical sample recovery environment",
+      "Python": "3.12.16",
+      "FFmpeg": "ffmpeg version 7.1.5-0+deb13u1",
+      "Pillow": "13.0.0",
+      "NumPy": "2.3.5",
+      "FontTools": "4.61.1",
+      "SciPy": "1.17.0"
+    },
+    "fonts": [
+      {
+        "name": "Sora-ExtraBold.ttf",
+        "sha256": "2b2522064ff47e780d404fdc7e83bfffca82cfdf0377d9be7eff43598026b926"
+      },
+      {
+        "name": "manrope-medium.ttf",
+        "sha256": "502ee33a6e140ad6ef10ef8b762a8e5cf01f33316f318800795725f4cfd539d9"
+      },
+      {
+        "name": "manrope-semibold.ttf",
+        "sha256": "f43edb46a08e1538413ea2383ef01ed93cdab191a2c57d2489d9590985858cf7"
+      }
+    ]
+  },
+  "qa": {
+    "technicalReport": {
+      "filename": "preview-qa.json",
+      "libraryId": "libfile_ad6783dae08881918d1503d954ecb83a",
+      "sha256": "e6e813ba18601bf059b25f1ecc441d3bccbf8f205e1d6b679a878c16ec217ca1",
+      "archiveFilename": "BM-017-narrated-preview-V1-editable-source.zip",
+      "archiveSha256": "1d40a085ff8dddb1221c21f383993d2c027a40d2deb5413d7960ecbb5cbf31e8",
+      "memberPath": "preview-qa.json"
+    },
+    "ownerApprovals": [
+      {
+        "scope": "Silent visuals V6",
+        "date": "2026-12-05",
+        "summary": "Owner approved visual preview and requested voice."
+      },
+      {
+        "scope": "Exact five scene narration",
+        "date": "2026-12-05",
+        "summary": "Owner approved narration and requested mix."
+      },
+      {
+        "scope": "Thumbnail V1 and upload draft preparation",
+        "date": "2026-12-05",
+        "summary": "Owner approved thumbnail and requested final draft."
+      },
+      {
+        "scope": "Owner-reported scheduled upload",
+        "date": "2026-12-05",
+        "summary": "Owner reported scheduled for 19:00 IST. Publication, exact upload date and final-mix review were not separately inferred."
+      }
+    ],
+    "rightsEvidence": [
+      "Original editorial artwork; reused exact project-owned illustration. No third-party documentary imagery.",
+      "Original synthetic voice used for Bharat Mode; private archive, no standalone license claim.",
+      "Owner-approved exact cover; no externally sourced illustration.",
+      "Private copies and checksums per approved font recovery guide; no font binaries committed.",
+      "Owner-reported paid plan and authorized soundtrack use, no standalone redistribution; exact plan receipt not independently verified."
+    ],
+    "archiveReplay": {
+      "mixedWavByteIdentical": true,
+      "sourceSampleJpegsByteIdentical": 9,
+      "fullEpisodeRerendered": false
+    },
+    "remainingChecks": [
+      "Independent phone/Shorts crop/playback not performed",
+      "Exact music-plan receipt not independently examined",
+      "Public observation and exact publication date separate from archive",
+      "No separate explicit narrated V1 listening sign-off recorded after the mix"
+    ]
+  },
+  "output": {
+    "filename": "BM-017-navic.mp4",
+    "libraryId": "libfile_bf901a9118308191a3f3d4ef66f654b3",
+    "sha256": "f41b42f11c7db8d9dbe98f6661dbf32204e3db25b75d5c1e0655038236e9c801",
+    "bytes": 17397236
+  },
+  "thumbnail": {
+    "filename": "BM-017-navic-thumbnail.png",
+    "libraryId": "libfile_f0f7bd9a6a488191a1500a37ae43bdc2",
+    "sha256": "776ec3098b53177f38d03bc3e8d3d46bf37c7ad50cafeff1398fd556f5ba49eb"
+  }
+}

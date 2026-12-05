@@ -5,7 +5,7 @@
   "ideaId": "ID-046",
   "name": "NavIC Is Back in Service",
   "deliverableSlug": "navic",
-  "releaseReadiness": "upload_draft_not_published_final_platform_qa_pending",
+  "releaseReadiness": "owner_reported_scheduled_production_archive_verified_public_check_pending",
   "fields": {
     "YouTube title": "NavIC Is Back in Service",
     "YouTube description (includes hashtags)": "ISRO brought the NVS-03 satellite into service on 3 December 2026 after testing it in orbit. With four satellites, India’s NavIC regional navigation system restored its positioning, navigation and timing services.\n\nSignals from four satellites let a typical standalone receiver calculate its position and correct for its own clock offset. Compatible receivers can use NavIC for regional applications including road and maritime navigation.\n\nSources:\nISRO mission update: https://www.isro.gov.in/Update_on_GSLV_F18_NVS_03.html\nISRO NavIC explainer: https://www.isro.gov.in/Navic.html\n\n#BharatMode #NavIC #ISRO #NVS03 #Shorts",
@@ -54,7 +54,8 @@
     "script": "production/source/BM-017/script-v1.json",
     "narratedEditableSourceLibraryId": "libfile_ad6783dae08881918d1503d954ecb83a",
     "thumbnailEditableSourceLibraryId": "libfile_79b9e83e2f2c81918c8e7099be951aae",
-    "narrationSourceLibraryId": "libfile_e9d1b8fc9c208191876161ea44154b49"
+    "narrationSourceLibraryId": "libfile_e9d1b8fc9c208191876161ea44154b49",
+    "productionManifest": "production/BM-017.json"
   },
   "widgetCheckpoint": {
     "completed": true,
@@ -74,12 +75,11 @@
     "actualCollapsedPlayerVerified": false
   },
   "remainingReleaseChecks": [
-    "Confirm narrated V1 final-mix acceptance if needed, phone playback, collapsed Shorts title, cover crop and disclosure in Studio",
-    "Complete canonical production manifest before formal registry transition"
+    "Confirm narrated V1 final-mix acceptance if needed, phone playback, collapsed Shorts title, cover crop and disclosure in Studio"
   ],
   "publication": {
-    "uploadConfirmedByOwner": false,
-    "scheduledAt": null,
+    "uploadConfirmedByOwner": true,
+    "scheduledAt": "2026-12-05",
     "publishedAt": null,
     "youtubeUrl": null,
     "ownerReport": {
@@ -89,10 +89,16 @@
       "scheduleTime": "19:00",
       "scheduleTimezone": "Asia/Kolkata",
       "source": "Owner reported scheduling for 7 p.m. IST today. This does not establish public visibility or exact publication time."
-    }
+    },
+    "scheduleTime": "19:00",
+    "scheduleTimezone": "Asia/Kolkata",
+    "uploadedAt": null,
+    "scheduledReportedOn": "2026-12-05"
   },
   "archiveEvidence": {
-    "status": "source_and_timing_verified_manifest_pending",
-    "recoveryIndex": "production/source/BM-017/narrated-preview-v1/recovery-index.json"
+    "status": "production_manifest_verified",
+    "recoveryIndex": "production/source/BM-017/narrated-preview-v1/recovery-index.json",
+    "manifest": "production/BM-017.json",
+    "note": "Manifest and exact source references validated; audio mix and nine native frames replayed. Separate device/rights/publication checks not inferred."
   }
 }
