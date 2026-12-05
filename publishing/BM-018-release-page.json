@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "id": "BM-018",
+  "productionCode": "BM-018",
+  "ideaId": "ID-050",
+  "name": "India Creates 116 Million Farmer IDs",
+  "deliverableSlug": "agristack",
+  "releaseReadiness": "owner_approved_media_and_draft_not_uploaded",
+  "fields": {
+    "YouTube title": "India Creates 116 Million Farmer IDs",
+    "YouTube description (includes hashtags)": "India created 116.4 million digital Farmer IDs under AgriStack by 30 November 2026, according to the government’s 5 December update.\n\nAgriStack connects farmer identities with land records and plot-level crop information. In Chhattisgarh, Farmer IDs and digital crop surveys have been used to help verify sellers and crops for paddy purchases at the minimum support price.\n\nSources:\nPIB AgriStack factsheet: https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=160995&lang=1&reg=3\nAgriculture Ministry’s Lok Sabha reply: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2225978&lang=1&reg=3\n\n#BharatMode #AgriStack #FarmerID #IndianAgriculture #Shorts",
+    "Hashtags": "#BharatMode #AgriStack #FarmerID #IndianAgriculture #Shorts",
+    "Tags": "Bharat Mode, AgriStack, Farmer ID, Farmer Registry, Indian agriculture, digital agriculture, digital crop survey, paddy procurement, minimum support price, Chhattisgarh, India progress",
+    "Playlist": "Agriculture & Food Technology",
+    "Additional playlists": "None",
+    "Category": "Science & Technology",
+    "Video language": "English",
+    "Title and description language": "English",
+    "Audience": "No, it is not made for kids",
+    "Altered or synthetic content disclosure": "Yes (recommended for synthetic narration and AI-generated background music; verify Studio wording)",
+    "License": "Standard YouTube License",
+    "Visibility": "Private initially; owner controls scheduling/publication",
+    "Comments": "Enabled, Basic moderation",
+    "Show likes": "Yes",
+    "Allow embedding": "Yes"
+  },
+  "media": {
+    "video": {
+      "filename": "BM-018-agristack.mp4",
+      "libraryId": "libfile_712cd6111ab881918e775558c498bd00",
+      "sha256": "93abb4169d40a01cd85b1d2a5a38f2081dafe2e970dc8d407324e21a79629fcc",
+      "bytes": 9308244,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "frameCount": 2184,
+      "ownerApproved": true,
+      "copyWithoutReencoding": true
+    },
+    "thumbnail": {
+      "filename": "BM-018-agristack-thumbnail.png",
+      "libraryId": "libfile_a385f879e4bc819182279f889da8f312",
+      "sha256": "28c92d7c187e5d6cc8652b20ccb1e8ba93a9ee6be9676f3456d4a8248e13daec",
+      "bytes": 284894,
+      "width": 1080,
+      "height": 1920,
+      "ownerApproved": true,
+      "platformCropVerified": false
+    }
+  },
+  "source": {
+    "research": "content/research/ID-050.md",
+    "script": "production/source/BM-018/script-v1.json",
+    "narratedEditableSourceLibraryId": "libfile_2b5ed6d056b081919a682df846ee52e7",
+    "thumbnailEditableSourceLibraryId": "libfile_28fa93198f508191a00faadcae80956d",
+    "narrationSourceLibraryId": "libfile_2b5ed6d056b081919a682df846ee52e7",
+    "productionManifest": "production/BM-018.json"
+  },
+  "widgetCheckpoint": {
+    "completed": true,
+    "commit": "5efcf7c68e2dde90973070d1f4842e841563ab25",
+    "newCandidateIds": [
+      "bm018-isometric-paddy-plot",
+      "bm018-generic-farmer-id",
+      "bm018-paddy-purchase-centre",
+      "bm018-crop-platform-scale"
+    ],
+    "reusedUnchanged": [],
+    "productionReuseApproved": false
+  },
+  "titleFitReview": {
+    "characters": 36,
+    "offlineNarrowCandidate": true,
+    "actualCollapsedPlayerVerified": false
+  },
+  "remainingReleaseChecks": [
+    "Check actual collapsed Shorts title and channel crop on the upload device; offline review does not verify platform UI.",
+    "Music-06 exact account tier/receipt was not independently verified; owner-reported paid plan/use retained. Confirm relevant terms before release.",
+    "No authorization to publish; owner controls upload/schedule."
+  ],
+  "publication": {
+    "uploadConfirmedByOwner": false,
+    "uploadedAt": null,
+    "scheduledAt": null,
+    "publishedAt": null,
+    "youtubeUrl": null
+  },
+  "archiveEvidence": {
+    "status": "production_manifest_verified",
+    "recoveryIndex": "production/source/BM-018/narrated-preview-v2/recovery-index.json",
+    "manifest": "production/BM-018.json",
+    "note": "Reopened approved Library sources and canonical copies in a fresh directory, matched all hashes, and replayed exact audio mix, exact cover and five native source frames. Full rerender, rights and device approval not inferred."
+  }
+}

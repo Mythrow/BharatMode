@@ -1,0 +1,23 @@
+{
+  "episode": "BM-018",
+  "revision": "V1",
+  "scriptApproved": true,
+  "scenes": [
+    {
+      "scene": 1,
+      "narration": "India had created one hundred and sixteen point four million digital Farmer IDs by the end of November. What does one of those IDs actually do?"
+    },
+    {
+      "scene": 2,
+      "narration": "Through AgriStack, a Farmer ID connects a farmer to land records. A digital crop survey then records what’s growing on each plot."
+    },
+    {
+      "scene": 3,
+      "narration": "Chhattisgarh uses both when it buys paddy at the government’s minimum support price. The ID helps verify who’s selling, and the crop survey helps confirm what they grew."
+    },
+    {
+      "scene": 4,
+      "narration": "So when a farmer brings in a rice harvest, the state can use records from the field to verify the crop at the purchase centre."
+    }
+  ]
+}

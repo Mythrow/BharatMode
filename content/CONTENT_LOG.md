@@ -52,7 +52,7 @@ Updated: 2026-12-05 (IST) · Permanent IDs: 53 · **Never reassign or delete an 
 |---|---|---|---|---|---|---|---|
 | **ID-031** | BM-016 | BEML begins prototype manufacturing for Chennai Metro Phase II driverless train order | 2026-12-02 | high | [Research](research/ID-031.md) | — | — |
 | **ID-024** | BM-014 | India reports 89.1% decline in AIDS-related deaths and 60.6% decline in new HIV infections since 2010 | 2026-12-01 | high | [Research](research/ID-024.md) | — | — |
-| **ID-050** | BM-018 | AgriStack reaches 116.4 million Farmer IDs | 2026-11-30 | high | [Research](research/ID-050.md) | — | — |
+| **ID-050** | BM-018 | AgriStack reaches 116.4 million Farmer IDs | 2026-11-30 | high | [Research](research/ID-050.md) | [Draft](../stories/agristack-farmer-ids.json) | — |
 
 ## Uploaded (owner reported) (0)
 

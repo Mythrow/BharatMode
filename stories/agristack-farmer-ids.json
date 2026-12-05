@@ -1,0 +1,61 @@
+{
+  "story": {
+    "contentId": "ID-050",
+    "productionCode": "BM-018",
+    "slug": "agristack-farmer-ids",
+    "title": "India Creates 116 Million Farmer IDs",
+    "category": "agriculture",
+    "sourceShort": "PIB",
+    "sourceContext": "116.4 million government-reported Farmer IDs as of 30 November; Chhattisgarh paddy procurement use was previously documented.",
+    "sourceUrl": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=160995&lang=1&reg=3",
+    "sourcePublished": "2026-12-05",
+    "claimStage": "government-reported registrations and documented procurement use",
+    "topic": "economy",
+    "visualTheme": "midnight",
+    "visualFamily": "explainer",
+    "hookType": "unexpected-number",
+    "thumbnailStyle": "stat",
+    "thumbnailText": "Farmer IDs Go Digital",
+    "youtubeTitle": "India Creates 116 Million Farmer IDs",
+    "narrativeAngle": "How a Farmer ID and a field survey help verify paddy for procurement.",
+    "hasVoice": true,
+    "scenes": [
+      {
+        "kind": "hook",
+        "kicker": "AGRISTACK",
+        "headline": "Farmer IDs go digital",
+        "duration": 9.25,
+        "narration": "India had created one hundred and sixteen point four million digital Farmer IDs by the end of November. What does one of those IDs actually do?"
+      },
+      {
+        "kind": "uses",
+        "kicker": "FROM ID TO FIELD",
+        "headline": "Linking a farmer to their land",
+        "duration": 8.333333333,
+        "items": [
+          "Farmer identity",
+          "Plot-level crop survey"
+        ],
+        "narration": "Through AgriStack, a Farmer ID connects a farmer to land records. A digital crop survey then records what’s growing on each plot."
+      },
+      {
+        "kind": "uses",
+        "kicker": "CHHATTISGARH",
+        "headline": "Buying paddy at a support price",
+        "duration": 10.033333333,
+        "items": [
+          "Seller verification",
+          "Crop record"
+        ],
+        "narration": "Chhattisgarh uses both when it buys paddy at the government’s minimum support price. The ID helps verify who’s selling, and the crop survey helps confirm what they grew."
+      },
+      {
+        "kind": "close",
+        "kicker": "AT THE PURCHASE CENTRE",
+        "headline": "From the field to verification",
+        "duration": 7.133333333,
+        "narration": "So when a farmer brings in a rice harvest, the state can use records from the field to verify the crop at the purchase centre."
+      }
+    ]
+  }
+}

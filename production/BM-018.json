@@ -1,0 +1,238 @@
+{
+  "schemaVersion": 1,
+  "ideaId": "ID-050",
+  "productionCode": "BM-018",
+  "storyPath": "stories/agristack-farmer-ids.json",
+  "scriptRevision": "V1",
+  "scenes": [
+    {
+      "scene": 1,
+      "narration": {
+        "filename": "record/BM-018-scene-01.wav",
+        "libraryId": "libfile_2b5ed6d056b081919a682df846ee52e7",
+        "sha256": "474c4640ffb3e21bdd06f89b4fb2998489c6f1dd1d945709787097ae37d87c3e",
+        "archiveFilename": "BM-018-full-preview-V2-editable.zip",
+        "archiveSha256": "13e017909b0fa203bfd2c68d6249dc6b82a0af599d3ef1fed473f650e20b58b9",
+        "memberPath": "record/BM-018-scene-01.wav"
+      },
+      "alignment": {
+        "filename": "record/scene-01-alignment.json",
+        "libraryId": "libfile_2b5ed6d056b081919a682df846ee52e7",
+        "sha256": "2afc09f28aac34d1b7521dcb362e092cb3e984dec1bb56dbe5d37cc9907681dd",
+        "archiveFilename": "BM-018-full-preview-V2-editable.zip",
+        "archiveSha256": "13e017909b0fa203bfd2c68d6249dc6b82a0af599d3ef1fed473f650e20b58b9",
+        "memberPath": "record/scene-01-alignment.json"
+      },
+      "cueMap": {
+        "filename": "story-timeline.json",
+        "libraryId": "libfile_2b5ed6d056b081919a682df846ee52e7",
+        "sha256": "8d3599be80b8f9bcd28608213784e353a74f313974596b9c7e99dd28ef56cd95",
+        "archiveFilename": "BM-018-full-preview-V2-editable.zip",
+        "archiveSha256": "13e017909b0fa203bfd2c68d6249dc6b82a0af599d3ef1fed473f650e20b58b9",
+        "memberPath": "story-timeline.json"
+      }
+    },
+    {
+      "scene": 2,
+      "narration": {
+        "filename": "record/BM-018-scene-02.wav",
+        "libraryId": "libfile_2b5ed6d056b081919a682df846ee52e7",
+        "sha256": "70e6f7e3450faaab332f4c5dd0a0bd87dd453d7dde39e2e50f05cc589c84b77e",
+        "archiveFilename": "BM-018-full-preview-V2-editable.zip",
+        "archiveSha256": "13e017909b0fa203bfd2c68d6249dc6b82a0af599d3ef1fed473f650e20b58b9",
+        "memberPath": "record/BM-018-scene-02.wav"
+      },
+      "alignment": {
+        "filename": "record/scene-02-alignment.json",
+        "libraryId": "libfile_2b5ed6d056b081919a682df846ee52e7",
+        "sha256": "89e83825886d4fe2ccee29f39b6aa3e2af030239b76bb021b48095d7226e9774",
+        "archiveFilename": "BM-018-full-preview-V2-editable.zip",
+        "archiveSha256": "13e017909b0fa203bfd2c68d6249dc6b82a0af599d3ef1fed473f650e20b58b9",
+        "memberPath": "record/scene-02-alignment.json"
+      },
+      "cueMap": {
+        "filename": "story-timeline.json",
+        "libraryId": "libfile_2b5ed6d056b081919a682df846ee52e7",
+        "sha256": "8d3599be80b8f9bcd28608213784e353a74f313974596b9c7e99dd28ef56cd95",
+        "archiveFilename": "BM-018-full-preview-V2-editable.zip",
+        "archiveSha256": "13e017909b0fa203bfd2c68d6249dc6b82a0af599d3ef1fed473f650e20b58b9",
+        "memberPath": "story-timeline.json"
+      }
+    },
+    {
+      "scene": 3,
+      "narration": {
+        "filename": "record/BM-018-scene-03.wav",
+        "libraryId": "libfile_2b5ed6d056b081919a682df846ee52e7",
+        "sha256": "ac2ac69e7b0aeefa54d4bab2ecb9e9609a956031dac1eabd38e067725c7821dc",
+        "archiveFilename": "BM-018-full-preview-V2-editable.zip",
+        "archiveSha256": "13e017909b0fa203bfd2c68d6249dc6b82a0af599d3ef1fed473f650e20b58b9",
+        "memberPath": "record/BM-018-scene-03.wav"
+      },
+      "alignment": {
+        "filename": "record/scene-03-alignment.json",
+        "libraryId": "libfile_2b5ed6d056b081919a682df846ee52e7",
+        "sha256": "1e718f2954239622ef244fc1c7625eb1644b5c3e2f1008c3b3eabf239869363b",
+        "archiveFilename": "BM-018-full-preview-V2-editable.zip",
+        "archiveSha256": "13e017909b0fa203bfd2c68d6249dc6b82a0af599d3ef1fed473f650e20b58b9",
+        "memberPath": "record/scene-03-alignment.json"
+      },
+      "cueMap": {
+        "filename": "story-timeline.json",
+        "libraryId": "libfile_2b5ed6d056b081919a682df846ee52e7",
+        "sha256": "8d3599be80b8f9bcd28608213784e353a74f313974596b9c7e99dd28ef56cd95",
+        "archiveFilename": "BM-018-full-preview-V2-editable.zip",
+        "archiveSha256": "13e017909b0fa203bfd2c68d6249dc6b82a0af599d3ef1fed473f650e20b58b9",
+        "memberPath": "story-timeline.json"
+      }
+    },
+    {
+      "scene": 4,
+      "narration": {
+        "filename": "record/BM-018-scene-04.wav",
+        "libraryId": "libfile_2b5ed6d056b081919a682df846ee52e7",
+        "sha256": "7da96c7d5cfc3844bb14dd33e5a7ac1ccd2124b6199d58d2adba099bfb1bb0d2",
+        "archiveFilename": "BM-018-full-preview-V2-editable.zip",
+        "archiveSha256": "13e017909b0fa203bfd2c68d6249dc6b82a0af599d3ef1fed473f650e20b58b9",
+        "memberPath": "record/BM-018-scene-04.wav"
+      },
+      "alignment": {
+        "filename": "record/scene-04-alignment.json",
+        "libraryId": "libfile_2b5ed6d056b081919a682df846ee52e7",
+        "sha256": "d1e3708f14c791af6adb7d9238f944215ddc0e30db4a32869a58876dcbb5dd0c",
+        "archiveFilename": "BM-018-full-preview-V2-editable.zip",
+        "archiveSha256": "13e017909b0fa203bfd2c68d6249dc6b82a0af599d3ef1fed473f650e20b58b9",
+        "memberPath": "record/scene-04-alignment.json"
+      },
+      "cueMap": {
+        "filename": "story-timeline.json",
+        "libraryId": "libfile_2b5ed6d056b081919a682df846ee52e7",
+        "sha256": "8d3599be80b8f9bcd28608213784e353a74f313974596b9c7e99dd28ef56cd95",
+        "archiveFilename": "BM-018-full-preview-V2-editable.zip",
+        "archiveSha256": "13e017909b0fa203bfd2c68d6249dc6b82a0af599d3ef1fed473f650e20b58b9",
+        "memberPath": "story-timeline.json"
+      }
+    }
+  ],
+  "assets": [
+    {
+      "filename": "BM-018-full-preview-V2-editable.zip",
+      "libraryId": "libfile_2b5ed6d056b081919a682df846ee52e7",
+      "sha256": "13e017909b0fa203bfd2c68d6249dc6b82a0af599d3ef1fed473f650e20b58b9",
+      "provenance": "Exact editable BM-018 original artwork and owner-approved synthetic narration with acoustic timings.",
+      "rightsEvidence": "Original editorial illustrations and synthetic project voice; no standalone release or third-party imagery."
+    },
+    {
+      "filename": "BM-018-agristack-thumbnail-v1-editable.zip",
+      "libraryId": "libfile_28fa93198f508191a00faadcae80956d",
+      "sha256": "2a65a1a1b3006ff01adcc60dd9e45590ab5a9b1e9161100b92c7076104d0bd45",
+      "provenance": "Owner-reviewed BM-018 standalone cover source.",
+      "rightsEvidence": "Original Bharat Mode art and verified brand asset."
+    },
+    {
+      "filename": "approved-fonts-private.zip",
+      "libraryId": "libfile_9096cbadb02c81918ce406bb0759d1ca",
+      "sha256": "a550af97074a81ffb4cd16062408ddd7932ab6f44998ec106bbbf4cfa7b338b1",
+      "provenance": "Exact approved owner-supplied Sora/Manrope fonts.",
+      "rightsEvidence": "Verified private source fonts; embedded SIL OFL metadata."
+    },
+    {
+      "filename": "techno-thriller-final.mp3",
+      "libraryId": "libfile_2cdbefdff7a48191a8f54029dc063232",
+      "sha256": "adb6260d0dd451add9148e0d3ca1d225ab268c2f8fbe3e2010f10337a92755f9",
+      "provenance": "Exact private owner-selected MUSIC-06 Option B master.",
+      "rightsEvidence": "Owner-reported paid ElevenLabs plan; exact tier/receipt not independently verified; no standalone redistribution."
+    }
+  ],
+  "render": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "frameCount": 2184,
+    "musicResolveSeconds": 0.9,
+    "silentHoldSeconds": 1,
+    "command": "full.py audio; full.py <start-frame> <end-frame> for each segment; full.py assemble; verify_full.py",
+    "toolVersions": {
+      "Python": "3.12",
+      "FFmpeg": "7.1.5",
+      "rasterizer": "librsvg2 and Cairo",
+      "encoder": "libx264 1080x1920 60fps and AAC"
+    },
+    "fonts": [
+      {
+        "name": "Sora-ExtraBold.ttf",
+        "sha256": "2b2522064ff47e780d404fdc7e83bfffca82cfdf0377d9be7eff43598026b926"
+      },
+      {
+        "name": "manrope-medium.ttf",
+        "sha256": "502ee33a6e140ad6ef10ef8b762a8e5cf01f33316f318800795725f4cfd539d9"
+      },
+      {
+        "name": "manrope-semibold.ttf",
+        "sha256": "f43edb46a08e1538413ea2383ef01ed93cdab191a2c57d2489d9590985858cf7"
+      }
+    ]
+  },
+  "qa": {
+    "technicalReport": {
+      "filename": "preview-qa.json",
+      "libraryId": "libfile_2b5ed6d056b081919a682df846ee52e7",
+      "sha256": "a9346356e2ef646432b3635eb228e233791ac5489dec5f99ef33d74c88365d1c",
+      "archiveFilename": "BM-018-full-preview-V2-editable.zip",
+      "archiveSha256": "13e017909b0fa203bfd2c68d6249dc6b82a0af599d3ef1fed473f650e20b58b9",
+      "memberPath": "preview-qa.json"
+    },
+    "ownerApprovals": [
+      {
+        "scope": "Exact Scene 3 narration splice",
+        "date": "2026-12-05",
+        "summary": "Owner chose the manually joined Chhattisgarh take."
+      },
+      {
+        "scope": "Full preview V2",
+        "date": "2026-12-05",
+        "summary": "Approved full V2 after free-arm correction."
+      },
+      {
+        "scope": "Thumbnail V1",
+        "date": "2026-12-05",
+        "summary": "Owner approved exact PNG and requested upload draft."
+      }
+    ],
+    "rightsEvidence": [
+      "Check actual collapsed Shorts title and channel crop on the upload device; offline review does not verify platform UI.",
+      "Music-06 exact account tier/receipt was not independently verified; owner-reported paid plan/use retained. Confirm relevant terms before release.",
+      "No authorization to publish; owner controls upload/schedule."
+    ]
+  },
+  "source": {
+    "privateBundle": {
+      "filename": "BM-018-full-preview-V2-editable.zip",
+      "libraryId": "libfile_2b5ed6d056b081919a682df846ee52e7",
+      "sha256": "13e017909b0fa203bfd2c68d6249dc6b82a0af599d3ef1fed473f650e20b58b9"
+    },
+    "recoveryIndex": "production/source/BM-018/narrated-preview-v2/recovery-index.json"
+  },
+  "output": {
+    "filename": "BM-018-agristack.mp4",
+    "libraryId": "libfile_712cd6111ab881918e775558c498bd00",
+    "sha256": "93abb4169d40a01cd85b1d2a5a38f2081dafe2e970dc8d407324e21a79629fcc",
+    "bytes": 9308244,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "frameCount": 2184,
+    "ownerApproved": true,
+    "copyWithoutReencoding": true,
+    "thumbnail": {
+      "filename": "BM-018-agristack-thumbnail.png",
+      "libraryId": "libfile_a385f879e4bc819182279f889da8f312",
+      "sha256": "28c92d7c187e5d6cc8652b20ccb1e8ba93a9ee6be9676f3456d4a8248e13daec",
+      "bytes": 284894,
+      "width": 1080,
+      "height": 1920,
+      "ownerApproved": true,
+      "platformCropVerified": false
+    }
+  }
+}
