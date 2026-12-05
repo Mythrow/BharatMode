@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "id": "BM-017",
+  "productionCode": "BM-017",
+  "ideaId": "ID-046",
+  "name": "NavIC Is Back in Service",
+  "deliverableSlug": "navic",
+  "releaseReadiness": "upload_draft_not_published_final_platform_qa_pending",
+  "fields": {
+    "YouTube title": "NavIC Is Back in Service",
+    "YouTube description (includes hashtags)": "ISRO brought the NVS-03 satellite into service on 3 December 2026 after testing it in orbit. With four satellites, India’s NavIC regional navigation system restored its positioning, navigation and timing services.\n\nSignals from four satellites let a typical standalone receiver calculate its position and correct for its own clock offset. Compatible receivers can use NavIC for regional applications including road and maritime navigation.\n\nSources:\nISRO mission update: https://www.isro.gov.in/Update_on_GSLV_F18_NVS_03.html\nISRO NavIC explainer: https://www.isro.gov.in/Navic.html\n\n#BharatMode #NavIC #ISRO #NVS03 #Shorts",
+    "Hashtags": "#BharatMode #NavIC #ISRO #NVS03 #Shorts",
+    "Tags": "Bharat Mode, NavIC, ISRO, NVS-03, Indian satellite navigation, NavIC navigation, regional navigation, GNSS, satellite technology, Indian space",
+    "Playlist": "Space & Exploration",
+    "Additional playlists": "None",
+    "Category": "Science & Technology",
+    "Video language": "English",
+    "Title and description language": "English",
+    "Audience": "No, it is not made for kids",
+    "Altered or synthetic content disclosure": "Yes (proposed for AI-generated MUSIC-06 soundtrack)",
+    "License": "Standard YouTube License",
+    "Visibility": "Private for the upload check; owner controls scheduling and publication.",
+    "Comments": "Enabled, Basic moderation",
+    "Show likes": "Yes",
+    "Allow embedding": "Yes"
+  },
+  "media": {
+    "video": {
+      "filename": "BM-017-navic.mp4",
+      "libraryId": "libfile_bf901a9118308191a3f3d4ef66f654b3",
+      "sha256": "f41b42f11c7db8d9dbe98f6661dbf32204e3db25b75d5c1e0655038236e9c801",
+      "bytes": 17397236,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "frameCount": 2880,
+      "ownerApproved": false,
+      "approvalScope": "Visual V6 and exact narration separately owner approved; narrated V1 used unchanged for requested upload draft. No separate explicit final-mix approval recorded.",
+      "copyWithoutReencoding": true
+    },
+    "thumbnail": {
+      "filename": "BM-017-navic-thumbnail.png",
+      "libraryId": "libfile_f0f7bd9a6a488191a1500a37ae43bdc2",
+      "sha256": "776ec3098b53177f38d03bc3e8d3d46bf37c7ad50cafeff1398fd556f5ba49eb",
+      "bytes": 361315,
+      "width": 1080,
+      "height": 1920,
+      "ownerApproved": true,
+      "platformCropVerified": false
+    }
+  },
+  "source": {
+    "research": "content/research/ID-046.md",
+    "script": "production/source/BM-017/script-v1.json",
+    "narratedEditableSourceLibraryId": "libfile_ad6783dae08881918d1503d954ecb83a",
+    "thumbnailEditableSourceLibraryId": "libfile_79b9e83e2f2c81918c8e7099be951aae",
+    "narrationSourceLibraryId": "libfile_e9d1b8fc9c208191876161ea44154b49"
+  },
+  "widgetCheckpoint": {
+    "completed": true,
+    "commit": "6f6bca40cf1f3a908c9f7365373878f2e4ba1a16",
+    "newCandidateIds": [
+      "bm017-nvs03-satellite",
+      "bm017-ground-tracking-dish",
+      "bm017-coastal-workboat"
+    ],
+    "reusedUnchanged": [
+      "bm011-earth@1"
+    ],
+    "productionReuseApproved": false
+  },
+  "titleFitReview": {
+    "characters": 24,
+    "actualCollapsedPlayerVerified": false
+  },
+  "remainingReleaseChecks": [
+    "Confirm narrated V1 final-mix acceptance if needed, phone playback, collapsed Shorts title, cover crop and disclosure in Studio",
+    "Complete canonical production manifest before formal registry transition"
+  ],
+  "publication": {
+    "uploadConfirmedByOwner": false,
+    "scheduledAt": null,
+    "publishedAt": null,
+    "youtubeUrl": null
+  }
+}
