@@ -165,6 +165,31 @@
         "fullEpisodeIntegration": false,
         "ownerWidgetApproval": false
       }
+    },
+    {
+      "version": 6,
+      "status": "candidate_library",
+      "manifest": "src/widgets/v6/manifest.json",
+      "source": "src/widgets/v6",
+      "count": 4,
+      "originEpisodes": [
+        "BM-018"
+      ],
+      "archive": {
+        "filename": "BharatMode-widget-library-v6.zip",
+        "libraryFileId": "libfile_7334d9bb399481919e830d7e09f30e5c",
+        "fileId": "file_00000000475c8211b7f8d4a25dcc5158",
+        "sha256": "c57d27e0b94d446c348274a9ccf36d76ea20496c85f82b4eedcb233d7e60e28b",
+        "bytes": 13567
+      },
+      "qualification": {
+        "approvedCount": 0,
+        "report": "src/widgets/v6/qualification.json",
+        "staticPrimitives": 4,
+        "nativePlacementCases": 12,
+        "pixelExact": true,
+        "ownerWidgetApproval": false
+      }
     }
   ],
   "backfillPending": [

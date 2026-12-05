@@ -1,0 +1,182 @@
+{
+  "batch": 6,
+  "method": "Verified source SVG then reopened; RGB+A exact against original inline source for three native placements each.",
+  "standaloneModels": 4,
+  "nativePlacementCases": 12,
+  "comparisons": {
+    "bm018-isometric-paddy-plot": {
+      "nativePlacementComparisons": [
+        {
+          "x": 540,
+          "y": 960,
+          "scale": 1,
+          "angle": 0,
+          "rgbaSha256": "d28b82057bdf669d5390f858029d3901612d6f817c92d26609a1b5c811721fbe",
+          "nativeBounds": [
+            215,
+            772,
+            865,
+            1168
+          ]
+        },
+        {
+          "x": 505,
+          "y": 915,
+          "scale": 0.76,
+          "angle": -6,
+          "rgbaSha256": "7e9b15fe204871c3c067ed555a699023e9b6b0ce5315ab64d2b98d94c8af6d96",
+          "nativeBounds": [
+            254,
+            781,
+            757,
+            1064
+          ]
+        },
+        {
+          "x": 589,
+          "y": 997,
+          "scale": 0.92,
+          "angle": 7,
+          "rgbaSha256": "de0b4e527c0a3c79bb2b83171d078c2da727ef834e3ca650a38767d4ff26f5c0",
+          "nativeBounds": [
+            297,
+            813,
+            879,
+            1199
+          ]
+        }
+      ]
+    },
+    "bm018-generic-farmer-id": {
+      "nativePlacementComparisons": [
+        {
+          "x": 540,
+          "y": 960,
+          "scale": 1,
+          "angle": 0,
+          "rgbaSha256": "a53a6c90d2d611d24d8b820c40316dcf0245cab2177a6026bb4b2ca26d53c703",
+          "nativeBounds": [
+            415,
+            876,
+            665,
+            1044
+          ]
+        },
+        {
+          "x": 505,
+          "y": 915,
+          "scale": 0.76,
+          "angle": -6,
+          "rgbaSha256": "60a3fe0377d4079b25bffc1b6de28425203cd80d2b07feb411826c6b80a344cf",
+          "nativeBounds": [
+            405,
+            843,
+            605,
+            987
+          ]
+        },
+        {
+          "x": 589,
+          "y": 997,
+          "scale": 0.92,
+          "angle": 7,
+          "rgbaSha256": "fbcde9319fe1a71812f063940b015bf70d9c49459acb79970aad73d03ee6ddde",
+          "nativeBounds": [
+            467,
+            908,
+            711,
+            1086
+          ]
+        }
+      ]
+    },
+    "bm018-paddy-purchase-centre": {
+      "nativePlacementComparisons": [
+        {
+          "x": 540,
+          "y": 960,
+          "scale": 1,
+          "angle": 0,
+          "rgbaSha256": "4d6517fa161aa13d1dd714be3539128da9605fc8d575887471bc7fc997615b33",
+          "nativeBounds": [
+            216,
+            694,
+            855,
+            1222
+          ]
+        },
+        {
+          "x": 505,
+          "y": 915,
+          "scale": 0.76,
+          "angle": -6,
+          "rgbaSha256": "1e1ffde1a5d45d180191864fa2232b02a4ff7de3da2fdd362c0a50e2d5db7bde",
+          "nativeBounds": [
+            256,
+            730,
+            752,
+            1106
+          ]
+        },
+        {
+          "x": 589,
+          "y": 997,
+          "scale": 0.92,
+          "angle": 7,
+          "rgbaSha256": "a72a9a5a5f06a837b42afc816faa854adb3a6cd41cc8562e4c34926410c804c5",
+          "nativeBounds": [
+            291,
+            730,
+            878,
+            1247
+          ]
+        }
+      ]
+    },
+    "bm018-crop-platform-scale": {
+      "nativePlacementComparisons": [
+        {
+          "x": 540,
+          "y": 960,
+          "scale": 1,
+          "angle": 0,
+          "rgbaSha256": "d4293f1ce09c94a1461702914434b72a487f6007a389cb371203ad4ab085064b",
+          "nativeBounds": [
+            421,
+            875,
+            658,
+            1047
+          ]
+        },
+        {
+          "x": 505,
+          "y": 915,
+          "scale": 0.76,
+          "angle": -6,
+          "rgbaSha256": "d42a46e1b593eac39f11219c766bf656caedeadf895f1d9b527a3f4913466c6e",
+          "nativeBounds": [
+            417,
+            842,
+            600,
+            987
+          ]
+        },
+        {
+          "x": 589,
+          "y": 997,
+          "scale": 0.92,
+          "angle": 7,
+          "rgbaSha256": "d9c6eafc3d59073664e19b067e6cf8c800658500c8fc313485f34083b4cb5476",
+          "nativeBounds": [
+            474,
+            925,
+            700,
+            1070
+          ]
+        }
+      ]
+    }
+  },
+  "fullEpisodeReuseCertified": false,
+  "ownerWidgetApproval": false
+}

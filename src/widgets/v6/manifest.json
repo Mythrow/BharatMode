@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "batch": 6,
+  "originEpisode": "BM-018",
+  "originApprovedVideoSha256": "93abb4169d40a01cd85b1d2a5a38f2081dafe2e970dc8d407324e21a79629fcc",
+  "status": "candidate_library",
+  "reusedUnchanged": [],
+  "items": [
+    {
+      "id": "bm018-isometric-paddy-plot",
+      "version": 1,
+      "status": "candidate",
+      "file": "bm018-isometric-paddy-plot.svg",
+      "sha256": "e5c2632d02167905bfa2c87b1931963c4bfc71cde0fac2a5547fb0d06e31f61b",
+      "kind": "static_svg",
+      "originEpisode": "BM-018",
+      "originVisual": "owner-approved narrated preview V2",
+      "originSource": "artwork.field / iso_geometry.field_iso(t=0.85, scan=False)",
+      "anchor": [
+        370,
+        250
+      ],
+      "viewport": [
+        740,
+        500
+      ],
+      "standaloneBounds": [
+        43,
+        59,
+        697,
+        460
+      ],
+      "factualLimits": "Static snapshot of one exact schematic paddy plot. Not a real land boundary. Wind movement and scan choreography not exported.",
+      "dependencies": [
+        "SVG renderer; no external assets or fonts"
+      ],
+      "supportedOperations": [
+        "translate",
+        "scale",
+        "rotate"
+      ],
+      "provenance": "Exact locked BM-018 V2 original source output, no third-party footage or marks.",
+      "package": "bm018-isometric-paddy-plot.svg",
+      "entry": "svg",
+      "reviewTheme": "midnight",
+      "reviewViewBox": [
+        -370,
+        -250,
+        740,
+        500
+      ],
+      "approvalEvidence": null,
+      "origin": {
+        "episode": "BM-018",
+        "revision": "owner-approved narrated V2",
+        "source": "artwork.field / iso_geometry.field_iso(t=0.85, scan=False)"
+      }
+    },
+    {
+      "id": "bm018-generic-farmer-id",
+      "version": 1,
+      "status": "candidate",
+      "file": "bm018-generic-farmer-id.svg",
+      "sha256": "6dd815e0c278773aa7018c7bedb99c6cc828ce676421b29380137a12bdaefa3a",
+      "kind": "static_svg",
+      "originEpisode": "BM-018",
+      "originVisual": "owner-approved narrated preview V2",
+      "originSource": "artwork.card()",
+      "anchor": [
+        170,
+        130
+      ],
+      "viewport": [
+        340,
+        260
+      ],
+      "standaloneBounds": [
+        42,
+        43,
+        298,
+        217
+      ],
+      "factualLimits": "Generic editorial ID card, not an official credential or private record.",
+      "dependencies": [
+        "SVG renderer; no external assets or fonts"
+      ],
+      "supportedOperations": [
+        "translate",
+        "scale",
+        "rotate"
+      ],
+      "provenance": "Exact locked BM-018 V2 original source output, no third-party footage or marks.",
+      "package": "bm018-generic-farmer-id.svg",
+      "entry": "svg",
+      "reviewTheme": "midnight",
+      "reviewViewBox": [
+        -170,
+        -130,
+        340,
+        260
+      ],
+      "approvalEvidence": null,
+      "origin": {
+        "episode": "BM-018",
+        "revision": "owner-approved narrated V2",
+        "source": "artwork.card()"
+      }
+    },
+    {
+      "id": "bm018-paddy-purchase-centre",
+      "version": 1,
+      "status": "candidate",
+      "file": "bm018-paddy-purchase-centre.svg",
+      "sha256": "d4d04688adf80678c3c917db98fb21e2c690a3bb4c386ca0a9462f8366864779",
+      "kind": "static_svg",
+      "originEpisode": "BM-018",
+      "originVisual": "owner-approved narrated preview V2",
+      "originSource": "artwork.centre / iso_geometry.centre_iso()",
+      "anchor": [
+        395,
+        360
+      ],
+      "viewport": [
+        790,
+        720
+      ],
+      "standaloneBounds": [
+        71,
+        91,
+        712,
+        624
+      ],
+      "factualLimits": "Conceptual purchasing centre; no claim of a real floor plan or specific location.",
+      "dependencies": [
+        "SVG renderer; no external assets or fonts"
+      ],
+      "supportedOperations": [
+        "translate",
+        "scale",
+        "rotate"
+      ],
+      "provenance": "Exact locked BM-018 V2 original source output, no third-party footage or marks.",
+      "package": "bm018-paddy-purchase-centre.svg",
+      "entry": "svg",
+      "reviewTheme": "ivory",
+      "reviewViewBox": [
+        -395,
+        -360,
+        790,
+        720
+      ],
+      "approvalEvidence": null,
+      "origin": {
+        "episode": "BM-018",
+        "revision": "owner-approved narrated V2",
+        "source": "artwork.centre / iso_geometry.centre_iso()"
+      }
+    },
+    {
+      "id": "bm018-crop-platform-scale",
+      "version": 1,
+      "status": "candidate",
+      "file": "bm018-crop-platform-scale.svg",
+      "sha256": "45993838e414e15aa66d296c60abf07cd6ad259aee541544813739aa94f44be7",
+      "kind": "static_svg",
+      "originEpisode": "BM-018",
+      "originVisual": "owner-approved narrated preview V2",
+      "originSource": "artwork.scale(indicator=False)",
+      "anchor": [
+        165,
+        140
+      ],
+      "viewport": [
+        330,
+        280
+      ],
+      "standaloneBounds": [
+        43,
+        52,
+        286,
+        230
+      ],
+      "factualLimits": "Generic platform scale; unlit baseline. Does not certify a numeric measurement or load capacity.",
+      "dependencies": [
+        "SVG renderer; no external assets or fonts"
+      ],
+      "supportedOperations": [
+        "translate",
+        "scale",
+        "rotate"
+      ],
+      "provenance": "Exact locked BM-018 V2 original source output, no third-party footage or marks.",
+      "package": "bm018-crop-platform-scale.svg",
+      "entry": "svg",
+      "reviewTheme": "midnight",
+      "reviewViewBox": [
+        -165,
+        -140,
+        330,
+        280
+      ],
+      "approvalEvidence": null,
+      "origin": {
+        "episode": "BM-018",
+        "revision": "owner-approved narrated V2",
+        "source": "artwork.scale(indicator=False)"
+      }
+    }
+  ],
+  "files": {
+    "bm018-isometric-paddy-plot.svg": "e5c2632d02167905bfa2c87b1931963c4bfc71cde0fac2a5547fb0d06e31f61b",
+    "bm018-generic-farmer-id.svg": "6dd815e0c278773aa7018c7bedb99c6cc828ce676421b29380137a12bdaefa3a",
+    "bm018-paddy-purchase-centre.svg": "d4d04688adf80678c3c917db98fb21e2c690a3bb4c386ca0a9462f8366864779",
+    "bm018-crop-platform-scale.svg": "45993838e414e15aa66d296c60abf07cd6ad259aee541544813739aa94f44be7",
+    "qualification.json": "7d7e3a4e1baaac267726f442efb45b8508da4b386bff3e472c3519231d6e9b06"
+  }
+}
