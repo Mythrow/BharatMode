@@ -2390,10 +2390,10 @@
     },
     {
       "id": "ID-050",
-      "productionCode": null,
+      "productionCode": "BM-018",
       "slug": "agristack-farmer-ids",
       "title": "AgriStack reaches 116.4 million Farmer IDs",
-      "stage": "idea",
+      "stage": "in_progress",
       "priority": "high",
       "category": "agriculture",
       "storyKey": "agristack-farmer-registry-2026-11-30",
@@ -2421,8 +2421,15 @@
           "from": null,
           "to": "idea",
           "note": "A 5 December PIB factsheet reports 116.4 million Farmer IDs as of 30 November. It also describes Chhattisgarh's use of Farmer IDs and crop surveys for minimum-support-price paddy procurement, covering more than 3.2 million farmers in one season. Claim registration and this documented use, not universal coverage, enrollment in other services, or measured income gains. Avoid the factsheet's internally inconsistent months-ahead calculation."
+        },
+        {
+          "at": "2026-12-05",
+          "from": "idea",
+          "to": "in_progress",
+          "note": "Owner selected the recommended AgriStack story for BM-018. Treatment V1 pending owner approval."
         }
-      ]
+      ],
+      "productionSelectedAt": "2026-12-05"
     },
     {
       "id": "ID-051",
