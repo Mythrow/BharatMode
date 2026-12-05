@@ -1,0 +1,16 @@
+{
+  "episode": "BM-017",
+  "ideaId": "ID-046",
+  "revision": "silent-motion-v6",
+  "scope": "visual cut approved; narration, music and release not approved",
+  "ownerApprovalDate": "2026-12-05",
+  "durationSeconds": 49,
+  "videoShape": [
+    1080,
+    1920,
+    60
+  ],
+  "previewSha256": "3fd6dab69ffd47ba6432b65888e4634bd5e59f77234b489d7c39117f7b8c078b",
+  "editableSourceArchiveSha256": "3df4b61e3fd957903854aef0c200193ea5bf3a34fb7e695ca487f1b45a5b695a",
+  "verifiedFullDecode": true
+}
