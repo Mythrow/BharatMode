@@ -6,11 +6,10 @@ Updated: 2026-12-05 (IST) · Permanent IDs: 61 · **Never reassign or delete an 
 
 > This document is generated from `content/registry.json`. Use the registry command to add and move content; run `npm run content:check` before committing. An idea is not a published video.
 
-## Idea (43)
+## Idea (42)
 
 | Idea ID | Production | Title | Event / as-of | Priority | Research | Story draft | Publication |
 |---|---|---|---|---|---|---|---|
-| **ID-054** | — | India launches 23 additional undergraduate quantum teaching labs | 2026-12-05 | high | [Research](research/ID-054.md) | — | — |
 | **ID-045** | — | Four cheetah cubs born at Kuno National Park | 2026-12-04 | high | [Research](research/ID-045.md) | — | — |
 | **ID-053** | — | MOIL inaugurates 350-metre manganese mine shaft at Gumgaon | 2026-12-04 | high | [Research](research/ID-053.md) | — | — |
 | **ID-055** | — | Education Ministry introduces free Exam Prep Karo resources | 2026-12-04 | high | [Research](research/ID-055.md) | — | — |
@@ -54,10 +53,11 @@ Updated: 2026-12-05 (IST) · Permanent IDs: 61 · **Never reassign or delete an 
 | **ID-057** | — | Pune researchers develop four wheat varieties for distinct growing conditions | 2026-08-18 | medium | [Research](research/ID-057.md) | — | — |
 | **ID-056** | — | ARIES-led study identifies SN 2022xus as a transitional supernova | 2026-08-03 | medium | [Research](research/ID-056.md) | — | — |
 
-## In Progress (2)
+## In Progress (3)
 
 | Idea ID | Production | Title | Event / as-of | Priority | Research | Story draft | Publication |
 |---|---|---|---|---|---|---|---|
+| **ID-054** | BM-019 | India launches 23 additional undergraduate quantum teaching labs | 2026-12-05 | high | [Research](research/ID-054.md) | — | — |
 | **ID-031** | BM-016 | BEML begins prototype manufacturing for Chennai Metro Phase II driverless train order | 2026-12-02 | high | [Research](research/ID-031.md) | — | — |
 | **ID-024** | BM-014 | India reports 89.1% decline in AIDS-related deaths and 60.6% decline in new HIV infections since 2010 | 2026-12-01 | high | [Research](research/ID-024.md) | — | — |
 

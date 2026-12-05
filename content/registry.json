@@ -2553,10 +2553,10 @@
     },
     {
       "id": "ID-054",
-      "productionCode": null,
+      "productionCode": "BM-019",
       "slug": "national-quantum-mission-ug-teaching-labs",
       "title": "India launches 23 additional undergraduate quantum teaching labs",
-      "stage": "idea",
+      "stage": "in_progress",
       "priority": "high",
       "category": "science",
       "storyKey": "nqm-undergraduate-quantum-teaching-labs-2026-12-05",
@@ -2586,8 +2586,15 @@
           "from": null,
           "to": "idea",
           "note": "DST launched 23 additional undergraduate teaching labs, bringing the announced network to 46 across 17 states and two Union Territories. This is undergraduate training, not a quantum-computing deployment. Use a clearly illustrative polarized-light experiment."
+        },
+        {
+          "at": "2026-12-05",
+          "from": "idea",
+          "to": "in_progress",
+          "note": "Owner selected ID-054 for BM-019 in Dot chat on 5 December 2026."
         }
-      ]
+      ],
+      "productionSelectedAt": "2026-12-05"
     },
     {
       "id": "ID-055",
