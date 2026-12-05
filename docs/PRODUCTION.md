@@ -6,6 +6,8 @@ Follow [editorial gates](CONTENT_PIPELINE.md), [approved visual rules](APPROVED_
 
 ## Responsibilities
 
+**Voice-first review (owner approved 5 December 2026; BM-018 onward):** After script approval, produce and verify the narration, then send a music-free listening preview. Wait for the owner to approve the voice before preparing or rendering the visual storyboard. Use the approved takes and verified speech timings to plan the storyboard and cue the visuals. This changes the sequence, not the existing audio, visual, or release approval standards. See the [canonical review gates](CONTENT_PIPELINE.md#mandatory-owner-review-sequence--24-november-2026).
+
 Narration can run directly in Dot on a verified attached renderer or in Work as an audio-only fallback. Both paths use pinned Qwen3-TTS 1.7B Base, approved original reference WAV with SHA-256 validation, exact script per scene, offline ASR/pronunciation QA and real WhisperX word alignment. Never task the fallback Work conversation with video/graphics/mix placement/encoding. Save each verified WAV promptly to private Library. Main ChatGPT conversation owns actual story-specific visuals, approved V6 compositing, music placement and mix, captions, encoding, review and direct media delivery. Do not ask the owner to run code locally.
 
 ## Audio
