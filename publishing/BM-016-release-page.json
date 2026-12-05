@@ -5,7 +5,7 @@
   "ideaId": "ID-031",
   "name": "Chennai’s Driverless Metro",
   "deliverableSlug": "chennai-metro",
-  "releaseReadiness": "owner_reported_scheduled_pending_recovery_and_platform_qa",
+  "releaseReadiness": "public_visibility_observed_pending_recovery_and_platform_qa",
   "fields": {
     "YouTube title": "Chennai’s Driverless Metro",
     "YouTube description (includes hashtags)": "BEML began building prototypes for Chennai Metro’s Phase II driverless trains at its Bengaluru Rail Complex on 2 December 2026.\n\nThe order covers 70 three-car trainsets, or 210 cars. They are designed for unattended operation in normal service. The order is part of Chennai Metro’s broader 118.9 km Phase II expansion.\n\nSources:\nPIB: prototype manufacturing announcement: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344956&lang=2&reg=48\nChennai Metro Rail: order announcement: https://chennaimetrorail.org/wp-content/uploads/2024/11/Press-Release-28.11.2024-English.pdf\nChennai Metro Rail: Phase II overview: https://chennaimetrorail.org/cmrl-profile/\n\n#BharatMode #ChennaiMetro #BEML #DriverlessMetro #Shorts",
@@ -20,7 +20,7 @@
     "Altered or synthetic content disclosure": "Yes, proposed for the AI-generated soundtrack",
     "License": "Standard YouTube License",
     "Comments": "Enabled, Basic moderation",
-    "Visibility": "Draft recommendation was Private if staged. Owner subsequently reported scheduled for 10:00 IST on 5 December 2026; Studio not independently checked."
+    "Visibility": "Public on the Bharat Mode Shorts tab when checked signed out on 5 December 2026 at 11:06 IST. Exact publication time not verified."
   },
   "media": {
     "video": {
@@ -97,9 +97,16 @@
       "scheduledAt": "2026-12-05",
       "scheduleTime": "10:00",
       "scheduleTimezone": "Asia/Kolkata",
-      "source": "Owner reported upload and scheduling on 4 December. Studio, exact upload date, public visibility, and Shorts URL not independently verified."
+      "source": "Owner reported upload and scheduling on 4 December. Studio and exact upload date not independently verified."
     },
-    "registryStatusNote": "Owner report recorded separately. Formal registry/calendar transition remains pending the required recoverable production manifest. This report does not clear release checks."
+    "registryStatusNote": "Owner schedule report and independent public observation retained. Formal registry/calendar transition remains pending the required recoverable production manifest. Public visibility does not clear remaining release checks.",
+    "publicVisibilityObservation": {
+      "observedPublicUrl": "https://www.youtube.com/shorts/lZL-rr5kbQw",
+      "observedOn": "2026-12-05",
+      "observedAtLocal": "11:06",
+      "timezone": "Asia/Kolkata",
+      "evidence": "Listed on the public @BharatMode Shorts tab and opened on its matching video page while signed out. Exact publication time was not verified."
+    }
   },
   "assetUseApproval": {
     "reportedOn": "2026-12-04",
