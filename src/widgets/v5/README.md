@@ -1,0 +1,2 @@
+# BM-017 candidate primitives
+Three standalone exact-source SVG assets: NVS-03, civilian ground dish, and civilian workboat. These are illustrations, not engineering drawings; the illustrated NVS-03 is not a generic substitute for another satellite. The existing BM-011 Earth is not duplicated. Position the SVG using its center anchor; test a new placement, current brand, rights and fit before use. Origin approval and standalone tests do not approve production reuse. See manifest and qualification report.

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="460" viewBox="-290 -230 580 460"><defs><linearGradient id="boat-side" x1="0" y1="0" x2=".31" y2="1">
+ <stop offset="0" stop-color="#38676F" />
+ <stop offset=".49" stop-color="#204957" />
+ <stop offset=".95" stop-color="#0F2535" />
+</linearGradient>
+<linearGradient id="boat-deck" x1="0" y1="0" x2=".5" y2="1">
+ <stop offset="0" stop-color="#C5D9D2" /><stop offset="1" stop-color="#72928F" />
+</linearGradient>
+<linearGradient id="boat-bridge" x1="0" y1="0" x2="1" y2=".7">
+ <stop offset="0" stop-color="#FFF7EB" /><stop offset=".7" stop-color="#CFDFD8" /><stop offset="1" stop-color="#7A999A" />
+</linearGradient>
+<linearGradient id="boat-glass" x1="0" y1="0" x2=".2" y2="1">
+ <stop offset="0" stop-color="#527C85" /><stop offset=".45" stop-color="#254550" /><stop offset="1" stop-color="#123039" />
+</linearGradient>
+</defs>
+     <path d="M-239-7L-187-44 122-67 245-34 203 19-197 47Z" fill="url(#boat-deck)" stroke="#506B6E" stroke-width="2.6" stroke-linejoin="round"/>
+     <path d="M-240-3L-197 47 203 19 245-34 231 13Q214 55 139 75L-193 93Q-220 79-229 50Z" fill="url(#boat-side)" stroke="#183844" stroke-width="4" stroke-linejoin="round"/>
+     <path d="M203 19L245-34 231 13Q214 55 145 73L164 58Z" fill="#416D73" opacity=".72"/>
+     <path d="M-215 67L163 41 219 19 229 3" fill="none" stroke="#D6E3D8" stroke-width="3" opacity=".58"/>
+     <path d="M-207 78L159 53Q194 47 217 28" fill="none" stroke="#E8752E" stroke-width="6" stroke-linecap="round"/>
+     <path d="M-237-6L-197 47 203 18 243-32" fill="none" stroke="#D2E3D6" stroke-width="4" stroke-linejoin="round"/>
+     <path d="M-216-9L-186-32 119-55 219-35 192 7-193 35Z" fill="none" stroke="#486D71" stroke-width="2"/>
+     <path d="M-204 4L-174-18-120-23-135 17-182 24Z" fill="#698782" stroke="#BDCAC1" stroke-width="2"/>
+     <path d="M-197 5L-153-1M-190 12L-156 7M-186 18L-158 15" stroke="#D3E1D7" stroke-width="1.5"/>
+     <path d="M-129 17L-117-97-75-131 51-144 105-120 114-24 73-3Z" fill="url(#boat-bridge)" stroke="#4B6F74" stroke-width="2.6" stroke-linejoin="round"/>
+     <path d="M73-94L105-120 114-24 73-3Z" fill="#769293" stroke="#507174" stroke-width="2.2"/>
+     <path d="M-117-97L-75-131 51-144 105-120 73-94Z" fill="#FFF7EB" stroke="#658586" stroke-width="2.4"/>
+     <path d="M-109-88L68-85 70-48-112-39Z" fill="url(#boat-glass)" stroke="#527479" stroke-width="2.6"/>
+     <path d="M76-86L101-107 104-66 77-48Z" fill="url(#boat-glass)" stroke="#527479" stroke-width="2"/>
+     <path d="M-109-81L68-79M82-83L100-96" stroke="#A0C4C5" stroke-width="2.4" opacity=".7"/>
+     <path d="M-116-34L74-42 106-61" stroke="#E8752E" stroke-width="4" fill="none"/>
+     <path d="M-105-32L-105-2-82-5-82-33ZM-74-28L-74-13-48-16-48-30Z" fill="#648787" stroke="#DEE8D9" stroke-width="1.8"/>
+     <path d="M-85-118L-61-127 45-137 82-122" fill="none" stroke="#9DB8AF" stroke-width="1.9"/>
+     <path d="M-38-126L-25-147 13-149 31-135" fill="#648488" stroke="#48696B" stroke-width="2.3"/>
+     <path d="M-14-144L-7-188M-22-174L22-178M-9-182L11-190" fill="none" stroke="#355A64" stroke-width="4" stroke-linecap="round"/>
+     <path d="M-25-177L18-182" stroke="#F4EEE2" stroke-width="5" stroke-linecap="round"/>
+     <circle cx="12" cy="-190" r="4.5" fill="#E8752E"/>
+     <path d="M39-133Q50-153 63-141L65-133Z" fill="#F1F5E9" stroke="#5F8085" stroke-width="2"/>
+     <path d="M129-23L173-30 195-20 183-6 134 0Z" fill="#557675" stroke="#A9C3B7" stroke-width="2"/>
+     <path d="M137-17L177-23M140-10L181-16" stroke="#D9E8DB" stroke-width="1.25"/>
+     <path d="M-225-31L-201-57-131-62M-224-30L-219-12M-203-55L-196-37M-176-57L-170-39M-152-59L-146-41M-213-39L-197-49-132-54" fill="none" stroke="#D4E7DC" stroke-width="2.15" stroke-linecap="round"/>
+     <path d="M118-78L171-82 219-62 238-46M118-78L123-67M146-80L150-63M171-82L178-65M201-70L207-54M221-59L226-43M122-71L171-76 220-54 235-41" fill="none" stroke="#D4E7DC" stroke-width="2.15" stroke-linejoin="round"/>
+     <path d="M-175 30L-149 27-146 38-172 42Z M108 13L131 10 132 20 108 22Z" fill="#456B70" stroke="#DAE7DB" stroke-width="1.5"/>
+     <circle cx="118" cy="21" r="4" fill="#E8752E"/><circle cx="-184" cy="39" r="3.2" fill="#70D3CC"/>
+     <path d="M-86-86L-88-43" stroke="#C5D9D1" stroke-width="2"/><path d="M-59-86L-61-43" stroke="#C5D9D1" stroke-width="2"/><path d="M-32-86L-34-43" stroke="#C5D9D1" stroke-width="2"/><path d="M-5-86L-7-43" stroke="#C5D9D1" stroke-width="2"/><path d="M22-86L20-43" stroke="#C5D9D1" stroke-width="2"/><path d="M49-86L47-43" stroke="#C5D9D1" stroke-width="2"/><circle cx="-147" cy="58" r="2.8" fill="#B4CAC3" opacity=".85"/><circle cx="-119" cy="56" r="2.8" fill="#B4CAC3" opacity=".85"/><circle cx="-90" cy="54" r="2.8" fill="#B4CAC3" opacity=".85"/><circle cx="116" cy="38" r="2.8" fill="#B4CAC3" opacity=".85"/><circle cx="142" cy="35" r="2.8" fill="#B4CAC3" opacity=".85"/><circle cx="-160" cy="29" r="2.8" fill="#B4CAC3" opacity=".85"/><circle cx="154" cy="-14" r="2.8" fill="#B4CAC3" opacity=".85"/><ellipse cx="-142" cy="36" rx="8" ry="4.7" fill="#213E44" stroke="#6B9696" stroke-width="1.7"/><ellipse cx="-178" cy="23" rx="8" ry="4.7" fill="#213E44" stroke="#6B9696" stroke-width="1.7"/><ellipse cx="181" cy="-2" rx="8" ry="4.7" fill="#213E44" stroke="#6B9696" stroke-width="1.7"/></svg>

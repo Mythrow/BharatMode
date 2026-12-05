@@ -1,0 +1,149 @@
+{
+  "staticPrimitives": 3,
+  "nativePlacementCases": 9,
+  "allPixelExact": true,
+  "checks": {
+    "bm017-nvs03-satellite": [
+      {
+        "center": [
+          540,
+          900
+        ],
+        "scale": 1,
+        "angleDeg": 0,
+        "visibleBounds": [
+          298,
+          765,
+          782,
+          970
+        ],
+        "pixelExact": true
+      },
+      {
+        "center": [
+          440,
+          730
+        ],
+        "scale": 1.25,
+        "angleDeg": 9,
+        "visibleBounds": [
+          135,
+          562,
+          734,
+          825
+        ],
+        "pixelExact": true
+      },
+      {
+        "center": [
+          590,
+          1050
+        ],
+        "scale": 0.85,
+        "angleDeg": -15,
+        "visibleBounds": [
+          391,
+          941,
+          795,
+          1128
+        ],
+        "pixelExact": true
+      }
+    ],
+    "bm017-ground-tracking-dish": [
+      {
+        "center": [
+          540,
+          900
+        ],
+        "scale": 1,
+        "angleDeg": 0,
+        "visibleBounds": [
+          387,
+          803,
+          675,
+          999
+        ],
+        "pixelExact": true
+      },
+      {
+        "center": [
+          440,
+          730
+        ],
+        "scale": 1.25,
+        "angleDeg": 9,
+        "visibleBounds": [
+          235,
+          613,
+          591,
+          865
+        ],
+        "pixelExact": true
+      },
+      {
+        "center": [
+          590,
+          1050
+        ],
+        "scale": 0.85,
+        "angleDeg": -15,
+        "visibleBounds": [
+          481,
+          960,
+          719,
+          1153
+        ],
+        "pixelExact": true
+      }
+    ],
+    "bm017-coastal-workboat": [
+      {
+        "center": [
+          540,
+          900
+        ],
+        "scale": 1,
+        "angleDeg": 0,
+        "visibleBounds": [
+          298,
+          705,
+          787,
+          995
+        ],
+        "pixelExact": true
+      },
+      {
+        "center": [
+          440,
+          730
+        ],
+        "scale": 1.25,
+        "angleDeg": 9,
+        "visibleBounds": [
+          141,
+          492,
+          752,
+          853
+        ],
+        "pixelExact": true
+      },
+      {
+        "center": [
+          590,
+          1050
+        ],
+        "scale": 0.85,
+        "angleDeg": -15,
+        "visibleBounds": [
+          390,
+          887,
+          786,
+          1171
+        ],
+        "pixelExact": true
+      }
+    ]
+  },
+  "motionScope": "Static SVG primitives only. Scene choreography, mission hardware shorthands, map, wake and transient overlays not additional candidates. Standalone owner reuse approval pending."
+}

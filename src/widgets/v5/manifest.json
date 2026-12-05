@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "batch": 5,
+  "originEpisode": "BM-017",
+  "originArchiveSha256": "3df4b61e3fd957903854aef0c200193ea5bf3a34fb7e695ca487f1b45a5b695a",
+  "reusedUnchanged": [
+    "bm011-earth@1"
+  ],
+  "status": "candidate_library",
+  "items": [
+    {
+      "id": "bm017-nvs03-satellite",
+      "version": 1,
+      "status": "candidate",
+      "file": "bm017-nvs03-satellite.svg",
+      "sha256": "4682cea1169d8e5ff3e003b41ee6190433bf58abff7f779dc0733f1f22061cb5",
+      "originEpisode": "BM-017",
+      "originVisual": "V6",
+      "originSource": "storyboard.py:SAT",
+      "anchor": [
+        290,
+        230
+      ],
+      "viewport": [
+        580,
+        460
+      ],
+      "kind": "static_svg",
+      "standaloneBounds": [
+        48,
+        95,
+        532,
+        300
+      ],
+      "factualLimits": "Illustration of the NVS-03 satellite; not to scale. Do not relabel for other satellites.",
+      "dependencies": [
+        "SVG renderer; no external assets or fonts"
+      ],
+      "supportedOperations": [
+        "translate",
+        "scale",
+        "rotate"
+      ],
+      "provenance": "Original Bharat Mode editorial illustration extracted without redrawing from exact BM-017 V6; no third-party footage or marks.",
+      "package": "bm017-nvs03-satellite.svg",
+      "entry": "svg",
+      "reviewTheme": "midnight",
+      "reviewViewBox": [
+        -290,
+        -230,
+        580,
+        460
+      ],
+      "approvalEvidence": null,
+      "origin": {
+        "episode": "BM-017",
+        "revision": "approved silent V6",
+        "source": "storyboard.py:SAT"
+      }
+    },
+    {
+      "id": "bm017-ground-tracking-dish",
+      "version": 1,
+      "status": "candidate",
+      "file": "bm017-ground-tracking-dish.svg",
+      "sha256": "e1ace94404400c516581f820d8da7cb616a14166ecd6bff15b02b5a286bb4dee",
+      "originEpisode": "BM-017",
+      "originVisual": "V6",
+      "originSource": "mission_scene.py:DISH",
+      "anchor": [
+        290,
+        230
+      ],
+      "viewport": [
+        580,
+        460
+      ],
+      "kind": "static_svg",
+      "standaloneBounds": [
+        137,
+        133,
+        425,
+        329
+      ],
+      "factualLimits": "Conceptual civilian satellite-tracking dish; not a surveyed or engineering model.",
+      "dependencies": [
+        "SVG renderer; no external assets or fonts"
+      ],
+      "supportedOperations": [
+        "translate",
+        "scale",
+        "rotate"
+      ],
+      "provenance": "Original Bharat Mode editorial illustration extracted without redrawing from exact BM-017 V6; no third-party footage or marks.",
+      "package": "bm017-ground-tracking-dish.svg",
+      "entry": "svg",
+      "reviewTheme": "midnight",
+      "reviewViewBox": [
+        -290,
+        -230,
+        580,
+        460
+      ],
+      "approvalEvidence": null,
+      "origin": {
+        "episode": "BM-017",
+        "revision": "approved silent V6",
+        "source": "mission_scene.py:DISH"
+      }
+    },
+    {
+      "id": "bm017-coastal-workboat",
+      "version": 1,
+      "status": "candidate",
+      "file": "bm017-coastal-workboat.svg",
+      "sha256": "0c24b0893737ab57ffbf4ac102b100eeb2ecd8432dea34119661a5e9dd4f88c9",
+      "originEpisode": "BM-017",
+      "originVisual": "V6",
+      "originSource": "marine.py:BOAT",
+      "anchor": [
+        290,
+        230
+      ],
+      "viewport": [
+        580,
+        460
+      ],
+      "kind": "static_svg",
+      "standaloneBounds": [
+        48,
+        35,
+        537,
+        325
+      ],
+      "factualLimits": "Civilian workboat illustration. Hull only; wake and scene backdrop are intentionally separate.",
+      "dependencies": [
+        "SVG renderer; no external assets or fonts"
+      ],
+      "supportedOperations": [
+        "translate",
+        "scale",
+        "rotate"
+      ],
+      "provenance": "Original Bharat Mode editorial illustration extracted without redrawing from exact BM-017 V6; no third-party footage or marks.",
+      "package": "bm017-coastal-workboat.svg",
+      "entry": "svg",
+      "reviewTheme": "midnight",
+      "reviewViewBox": [
+        -290,
+        -230,
+        580,
+        460
+      ],
+      "approvalEvidence": null,
+      "origin": {
+        "episode": "BM-017",
+        "revision": "approved silent V6",
+        "source": "marine.py:BOAT"
+      }
+    }
+  ],
+  "files": {
+    "qualification.json": "26526f3cdfbb3c11277986ac35c175145c5a354b020f9ae3ff78245aa1426889",
+    "bm017-coastal-workboat.svg": "0c24b0893737ab57ffbf4ac102b100eeb2ecd8432dea34119661a5e9dd4f88c9",
+    "bm017-nvs03-satellite.svg": "4682cea1169d8e5ff3e003b41ee6190433bf58abff7f779dc0733f1f22061cb5",
+    "bm017-ground-tracking-dish.svg": "e1ace94404400c516581f820d8da7cb616a14166ecd6bff15b02b5a286bb4dee"
+  }
+}
