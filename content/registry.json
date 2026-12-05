@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "updatedAt": "2026-12-05",
-  "nextSequence": 50,
+  "nextSequence": 54,
   "items": [
     {
       "id": "ID-001",
@@ -2385,6 +2385,150 @@
           "from": null,
           "to": "idea",
           "note": "On 4 Dec the ministry reported ₹9.75 crore already disbursed to boards in 28 states and councils in four union territories. Funds came from company contributions tied to commercial use of 231 medicinal plants and other biological resources. Use the report date as the as-of anchor, not an independently verified transfer date. Explain the flow of funds without claiming measured conservation outcomes or direct individual payments. Editorial score: 20/25 (4,4,4,4,4). No production assignment."
+        }
+      ]
+    },
+    {
+      "id": "ID-050",
+      "productionCode": null,
+      "slug": "agristack-farmer-ids",
+      "title": "AgriStack reaches 116.4 million Farmer IDs",
+      "stage": "idea",
+      "priority": "high",
+      "category": "agriculture",
+      "storyKey": "agristack-farmer-registry-2026-11-30",
+      "topicKey": "india-agristack-farmer-registry",
+      "aliases": [
+        "AgriStack reaches 116.4 million Farmer IDs"
+      ],
+      "eventDate": "2026-11-30",
+      "sourceDate": "2026-12-05",
+      "discoveredAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "sourceUrls": [
+        "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=160995&lang=2&reg=48"
+      ],
+      "researchPath": "content/research/ID-050.md",
+      "storyPath": null,
+      "relatedIds": [],
+      "distinguishingUpdate": null,
+      "publishedAt": null,
+      "youtubeUrl": null,
+      "publishApprovedByOwner": false,
+      "stageHistory": [
+        {
+          "at": "2026-12-05",
+          "from": null,
+          "to": "idea",
+          "note": "A 5 December PIB factsheet reports 116.4 million Farmer IDs as of 30 November. It also describes Chhattisgarh's use of Farmer IDs and crop surveys for minimum-support-price paddy procurement, covering more than 3.2 million farmers in one season. Claim registration and this documented use, not universal coverage, enrollment in other services, or measured income gains. Avoid the factsheet's internally inconsistent months-ahead calculation."
+        }
+      ]
+    },
+    {
+      "id": "ID-051",
+      "productionCode": null,
+      "slug": "dimapur-sai-training-centre",
+      "title": "Sports Authority of India inaugurates relocated Dimapur Training Centre",
+      "stage": "idea",
+      "priority": "medium",
+      "category": "sports",
+      "storyKey": "sai-dimapur-training-centre-relocation-2026-12-05",
+      "topicKey": "dimapur-sai-athlete-training",
+      "aliases": [
+        "Sports Authority of India inaugurates relocated Dimapur Training Centre"
+      ],
+      "eventDate": "2026-12-05",
+      "sourceDate": "2026-12-05",
+      "discoveredAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "sourceUrls": [
+        "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2345935&lang=1&reg=3"
+      ],
+      "researchPath": "content/research/ID-051.md",
+      "storyPath": null,
+      "relatedIds": [],
+      "distinguishingUpdate": null,
+      "publishedAt": null,
+      "youtubeUrl": null,
+      "publishApprovedByOwner": false,
+      "stageHistory": [
+        {
+          "at": "2026-12-05",
+          "from": null,
+          "to": "idea",
+          "note": "SAI inaugurated its relocated Dimapur training centre on the 64-acre Multi-Disciplinary Sports Complex campus. The ministry reported 62 residential trainees in sepaktakraw, football and boxing at the July transition. A separate proposed 100-bed athlete support facility received a foundation stone, not an opening."
+        }
+      ]
+    },
+    {
+      "id": "ID-052",
+      "productionCode": null,
+      "slug": "railways-november-freight",
+      "title": "Indian Railways loads 140.63 million tonnes of freight in November 2026",
+      "stage": "idea",
+      "priority": "medium",
+      "category": "infrastructure",
+      "storyKey": "indian-railways-freight-loading-2026-11",
+      "topicKey": "india-railways-freight",
+      "aliases": [
+        "Indian Railways loads 140.63 million tonnes of freight in November 2026"
+      ],
+      "eventDate": "2026-11",
+      "sourceDate": "2026-12-05",
+      "discoveredAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "sourceUrls": [
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345945&lang=1&reg=48"
+      ],
+      "researchPath": "content/research/ID-052.md",
+      "storyPath": null,
+      "relatedIds": [],
+      "distinguishingUpdate": null,
+      "publishedAt": null,
+      "youtubeUrl": null,
+      "publishApprovedByOwner": false,
+      "stageHistory": [
+        {
+          "at": "2026-12-05",
+          "from": null,
+          "to": "idea",
+          "note": "The Ministry of Railways reports 140.63 million tonnes loaded in November 2026 versus 135.70 million in November 2025, up 3.63% year over year. Raw materials for steel plants rose 11.5%. This is an official loading statistic, not a record claim, revenue measure or tonne-kilometre figure."
+        }
+      ]
+    },
+    {
+      "id": "ID-053",
+      "productionCode": null,
+      "slug": "moil-gumgaon-shaft",
+      "title": "MOIL inaugurates 350-metre manganese mine shaft at Gumgaon",
+      "stage": "idea",
+      "priority": "high",
+      "category": "manufacturing",
+      "storyKey": "moil-gumgaon-shaft-inauguration-2026-12-04",
+      "topicKey": "moil-gumgaon-manganese-mining",
+      "aliases": [
+        "MOIL inaugurates 350-metre manganese mine shaft at Gumgaon"
+      ],
+      "eventDate": "2026-12-04",
+      "sourceDate": "2026-12-04",
+      "discoveredAt": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "sourceUrls": [
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345755&lang=1&reg=3"
+      ],
+      "researchPath": "content/research/ID-053.md",
+      "storyPath": null,
+      "relatedIds": [],
+      "distinguishingUpdate": null,
+      "publishedAt": null,
+      "youtubeUrl": null,
+      "publishApprovedByOwner": false,
+      "stageHistory": [
+        {
+          "at": "2026-12-05",
+          "from": null,
+          "to": "idea",
+          "note": "The Ministry of Steel reports inauguration of MOIL's 350-metre-deep shaft at Gumgaon, near Nagpur, on 4 December. A separate ore hoist is rated for four tonnes at up to six metres per second; distinguish it from the personnel cage and from measured annual production. MOIL's earlier exchange-filed investor transcript provides project context; independent coverage confirms inauguration/commissioning. No achieved production rate claimed."
         }
       ]
     }

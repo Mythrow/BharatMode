@@ -2,15 +2,16 @@
 
 **Canonical register:** [`registry.json`](registry.json) · **Story research:** [`research/`](research/) · **Workflow:** [`docs/CONTENT_PIPELINE.md`](../docs/CONTENT_PIPELINE.md)
 
-Updated: 2026-12-05 (IST) · Permanent IDs: 49 · **Never reassign or delete an ID.**
+Updated: 2026-12-05 (IST) · Permanent IDs: 53 · **Never reassign or delete an ID.**
 
 > This document is generated from `content/registry.json`. Use the registry command to add and move content; run `npm run content:check` before committing. An idea is not a published video.
 
-## Idea (32)
+## Idea (36)
 
 | Idea ID | Production | Title | Event / as-of | Priority | Research | Story draft | Publication |
 |---|---|---|---|---|---|---|---|
 | **ID-045** | — | Four cheetah cubs born at Kuno National Park | 2026-12-04 | high | [Research](research/ID-045.md) | — | — |
+| **ID-053** | — | MOIL inaugurates 350-metre manganese mine shaft at Gumgaon | 2026-12-04 | high | [Research](research/ID-053.md) | — | — |
 | **ID-041** | — | Mohali researchers develop a paper sweat sensor for cystic fibrosis screening | 2026-12-03 | high | [Research](research/ID-041.md) | — | — |
 | **ID-047** | — | India joins UNESCO’s shared henna heritage inscription | 2026-12-03 | high | [Research](research/ID-047.md) | — | — |
 | **ID-037** | — | First Toda embroidery cluster opens in the Nilgiris | 2026-12-02 | high | [Research](research/ID-037.md) | — | — |
@@ -20,12 +21,14 @@ Updated: 2026-12-05 (IST) · Permanent IDs: 49 · **Never reassign or delete an 
 | **ID-020** | — | India's industrial production rises 13.2% in October 2026 | 2026-11-30 | high | [Research](research/ID-020.md) | — | — |
 | **ID-023** | — | IIT Gandhinagar awards order for 200 kW methanol-to-power fuel cell research plant | 2026-11-30 | high | [Research](research/ID-023.md) | — | — |
 | **ID-044** | — | IIIT-Delhi-led robotics collaboration completes programme with three Indian hubs | 2026-11-30 | high | [Research](research/ID-044.md) | — | — |
+| **ID-050** | — | AgriStack reaches 116.4 million Farmer IDs | 2026-11-30 | high | [Research](research/ID-050.md) | — | — |
 | **ID-018** | — | Alpex Solar begins commercial production at 2.2 GW TOPCon solar-cell factory | 2026-11-28 | high | [Research](research/ID-018.md) | — | — |
 | **ID-019** | — | BPCL board approves major Ramayapatnam refinery and petrochemical project | 2026-11-28 | high | [Research](research/ID-019.md) | — | — |
 | **ID-014** | — | Goa Shipyard launches hybrid dredger Jeanne Baret for Jan De Nul | 2026-11-27 | high | [Research](research/ID-014.md) | — | — |
 | **ID-010** | — | India reports 253.81 million tonnes of milk and dedicates new dairy infrastructure | 2026-11-26 | high | [Research](research/ID-010.md) | — | — |
 | **ID-007** | — | L&T wins 300 MW / 900 MWh battery storage order in Gujarat | 2026-11-25 | high | [Research](research/ID-007.md) | — | — |
 | **ID-011** | — | ACME commissions 255.12 MWh of battery discharge capacity in Rajasthan | 2026-11-25 | high | [Research](research/ID-011.md) | — | — |
+| **ID-051** | — | Sports Authority of India inaugurates relocated Dimapur Training Centre | 2026-12-05 | medium | [Research](research/ID-051.md) | — | — |
 | **ID-048** | — | Panchayat Advancement Index 3.0 portal launches | 2026-12-04 | medium | [Research](research/ID-048.md) | — | — |
 | **ID-049** | — | Biodiversity Authority reports ₹9.75 crore conservation disbursement | 2026-12-04 | medium | [Research](research/ID-049.md) | — | — |
 | **ID-032** | — | Coimbatore factory begins commercial production of large-engine castings in Phase II | 2026-12-03 | medium | [Research](research/ID-032.md) | — | — |
@@ -42,6 +45,7 @@ Updated: 2026-12-05 (IST) · Permanent IDs: 49 · **Never reassign or delete an 
 | **ID-008** | — | IIT Kanpur and Rolls-Royce launch aircraft cabin noise research | 2026-11-25 | medium | [Research](research/ID-008.md) | — | — |
 | **ID-004** | — | IIT Madras inaugurates sleep and autism research facilities | 2026-11-22 | medium | [Research](research/ID-004.md) | — | — |
 | **ID-012** | — | Hindustan Zinc and IIT Madras demonstrate zinc-air range extender in electric three-wheeler | 2026-11 | medium | [Research](research/ID-012.md) | — | — |
+| **ID-052** | — | Indian Railways loads 140.63 million tonnes of freight in November 2026 | 2026-11 | medium | [Research](research/ID-052.md) | — | — |
 
 ## In Progress (2)
 
