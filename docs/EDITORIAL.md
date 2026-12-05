@@ -8,6 +8,14 @@ Owner approved 4 December 2026. Applies to new Bharat Mode stories and drafts fr
 
 Keep caveats and counter-evidence in the internal claim ledger. Public claims must still name their actual stage in positive, accurate terms (for example, “began building prototypes” or “ordered 70 trains”). If leaving something out would materially mislead viewers, narrow the claim or choose a different angle rather than imply a stronger result. Required disclosures still apply. Do not reopen published videos.
 
+## Narration draft structure
+
+Owner approved 5 December 2026, starting with BM-019. Use **what happened → why it matters → what it makes possible**.
+
+- **Lead with the verified development.** Put the main announcement or achievement in the opening line or beat. A question, analogy, or demonstration can support the hook, but don't make the viewer sit through a lesson before learning the news.
+- **Make the significance concrete.** Explain who benefits, what changes, and why it matters in plain language. Don't stop at the announcement or its numbers. Use a specific example only when a source connects it to the actual story. If it can't be supported, omit it and explain the broader, well-supported significance instead. This applies to narration and visuals.
+- **Close on a concrete, evidenced benefit, achievement, or positive next milestone.** Describe what the development enables without passing off expected benefits as measured results. Follow the positive-only and no-tagline rules.
+
 ## Canonical story identity and duplicate control
 
 Follow [CONTENT_PIPELINE.md](CONTENT_PIPELINE.md) for permanent `ID-###` idea identity, `BM-###` production assignment, freshness, dedupe and owner gates. Search every registry stage, including published; a new article about the same event is not a new story. Legacy `BM-####` aliases are read-only.
