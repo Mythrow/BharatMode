@@ -1,0 +1,100 @@
+{
+  "episode": "BM-017",
+  "revision": "narrated V1",
+  "verifiedOn": "2026-12-05",
+  "status": "source_and_timing_verified_manifest_pending",
+  "assets": [
+    {
+      "role": "editable narrated render",
+      "filename": "BM-017-narrated-preview-V1-editable-source.zip",
+      "libraryId": "libfile_ad6783dae08881918d1503d954ecb83a",
+      "sha256": "1d40a085ff8dddb1221c21f383993d2c027a40d2deb5413d7960ecbb5cbf31e8"
+    },
+    {
+      "role": "approved scene WAVs and acoustic alignment",
+      "filename": "BM-017-narration-scenes.zip",
+      "libraryId": "libfile_e9d1b8fc9c208191876161ea44154b49",
+      "sha256": "0a2519850cbb0dd0380687b27b025a602a356b38b65c18cc8a4842bf472082c8"
+    },
+    {
+      "role": "exact delivered video",
+      "filename": "BM-017-navic.mp4",
+      "libraryId": "libfile_bf901a9118308191a3f3d4ef66f654b3",
+      "sha256": "f41b42f11c7db8d9dbe98f6661dbf32204e3db25b75d5c1e0655038236e9c801"
+    },
+    {
+      "role": "editable thumbnail",
+      "filename": "BM-017-navic-thumbnail-v1-editable-source.zip",
+      "libraryId": "libfile_79b9e83e2f2c81918c8e7099be951aae",
+      "sha256": "e22dd6306ca20a05ba37490aebf4f0a6ceeb7a2d24336fca60248f865eb98bc2"
+    },
+    {
+      "role": "exact delivered PNG",
+      "filename": "BM-017-navic-thumbnail.png",
+      "libraryId": "libfile_f0f7bd9a6a488191a1500a37ae43bdc2",
+      "sha256": "776ec3098b53177f38d03bc3e8d3d46bf37c7ad50cafeff1398fd556f5ba49eb"
+    },
+    {
+      "role": "approved fonts",
+      "filename": "approved-fonts-private.zip",
+      "libraryId": "libfile_9096cbadb02c81918ce406bb0759d1ca",
+      "sha256": "a550af97074a81ffb4cd16062408ddd7932ab6f44998ec106bbbf4cfa7b338b1"
+    },
+    {
+      "role": "private MUSIC-06 master",
+      "filename": "techno-thriller-final.mp3",
+      "libraryId": "libfile_2cdbefdff7a48191a8f54029dc063232",
+      "sha256": "adb6260d0dd451add9148e0d3ca1d225ab268c2f8fbe3e2010f10337a92755f9"
+    }
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "audio": "scenes/BM-017-scene-01.wav",
+      "audioSha256": "10a8d43081aee864f55438da79d666dbaa977c4d8be4032ca41361b68727f288",
+      "alignment": "aligned/scene-01.json",
+      "alignmentSha256": "260934d1313d3a4a9c0b053389c000215bb7a9df46eddc1ea4b92fce51a5be31",
+      "assembledCueMap": "av-timeline.json"
+    },
+    {
+      "scene": 2,
+      "audio": "scenes/BM-017-scene-02.wav",
+      "audioSha256": "3dd4b7fb8738168acdc3f35895cbfe85eff8e8fa9e7a778b8f6f4abfc61e28d3",
+      "alignment": "aligned/scene-02.json",
+      "alignmentSha256": "6478309fcac2a6ea40ca518e167c0aa814276a4ec1af5023488ccaac310b4abf",
+      "assembledCueMap": "av-timeline.json"
+    },
+    {
+      "scene": 3,
+      "audio": "scenes/BM-017-scene-03.wav",
+      "audioSha256": "45a6b491c8998bb2cfd25dd3d7044658078c31c1fb9d5181fe997a187504f429",
+      "alignment": "aligned/scene-03.json",
+      "alignmentSha256": "417a35ca7ecb03d6effd5f60edbf909eb183c613af122d2c341a93a901358ea1",
+      "assembledCueMap": "av-timeline.json"
+    },
+    {
+      "scene": 4,
+      "audio": "scenes/BM-017-scene-04.wav",
+      "audioSha256": "a6c8b4a5ee3230eb7ca7c57fbdc909a8086382eb2eeb8ca5e56e93e0a5625772",
+      "alignment": "aligned/scene-04.json",
+      "alignmentSha256": "92bd1f278c3fb773dec64883ffb36e662b2d54e14c644ff0d3354c066d6cc45c",
+      "assembledCueMap": "av-timeline.json"
+    },
+    {
+      "scene": 5,
+      "audio": "scenes/BM-017-scene-05.wav",
+      "audioSha256": "613e5b821e98360035a25d20b054b073f551751ac2e73ea2c7e4a1a83fd64681",
+      "alignment": "aligned/scene-05.json",
+      "alignmentSha256": "e7e30faad55b31d0727b8594f6ce7f00183d10dc24dbff9241dcee6bda441879",
+      "assembledCueMap": "av-timeline.json"
+    }
+  ],
+  "cueMapSha256": "be9b7c570746076184fa08fe3e8951164346dc22ebb26da6af41121d08201500",
+  "outputQaSha256": "e6e813ba18601bf059b25f1ecc441d3bccbf8f205e1d6b679a878c16ec217ca1",
+  "scope": "Recovery index; not the formal production manifest. No release date, publication, full reproducibility, final device check or independent rights certification inferred.",
+  "sampleReplay": {
+    "mixedWavByteIdentical": true,
+    "sourceSampleJpegsByteIdentical": 9,
+    "fullEpisodeRerendered": false
+  }
+}

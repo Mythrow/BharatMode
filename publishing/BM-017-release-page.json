@@ -19,7 +19,7 @@
     "Audience": "No, it is not made for kids",
     "Altered or synthetic content disclosure": "Yes (proposed for AI-generated MUSIC-06 soundtrack)",
     "License": "Standard YouTube License",
-    "Visibility": "Private for the upload check; owner controls scheduling and publication.",
+    "Visibility": "Owner reports scheduled for 7 p.m. IST on 5 December 2026; public check pending.",
     "Comments": "Enabled, Basic moderation",
     "Show likes": "Yes",
     "Allow embedding": "Yes"
@@ -81,6 +81,18 @@
     "uploadConfirmedByOwner": false,
     "scheduledAt": null,
     "publishedAt": null,
-    "youtubeUrl": null
+    "youtubeUrl": null,
+    "ownerReport": {
+      "uploadConfirmedByOwner": true,
+      "reportedOn": "2026-12-05",
+      "scheduledAt": "2026-12-05",
+      "scheduleTime": "19:00",
+      "scheduleTimezone": "Asia/Kolkata",
+      "source": "Owner reported scheduling for 7 p.m. IST today. This does not establish public visibility or exact publication time."
+    }
+  },
+  "archiveEvidence": {
+    "status": "source_and_timing_verified_manifest_pending",
+    "recoveryIndex": "production/source/BM-017/narrated-preview-v1/recovery-index.json"
   }
 }

@@ -99,7 +99,7 @@
       "scheduleTimezone": "Asia/Kolkata",
       "source": "Owner reported upload and scheduling on 4 December. Studio and exact upload date not independently verified."
     },
-    "registryStatusNote": "Owner schedule report and independent public observation retained. Formal registry/calendar transition remains pending the required recoverable production manifest. Public visibility does not clear remaining release checks.",
+    "registryStatusNote": "Public observation feeds the calendar independently. Formal registry promotion and exact publication date remain pending; this does not certify the archive.",
     "publicVisibilityObservation": {
       "observedPublicUrl": "https://www.youtube.com/shorts/lZL-rr5kbQw",
       "observedOn": "2026-12-05",
@@ -123,5 +123,9 @@
       }
     ],
     "repeatConfirmation": "Do not ask again for these same uses unless the asset or use changes, or new conflicting rights information appears."
+  },
+  "archiveEvidence": {
+    "status": "exact_final_source_pending",
+    "note": "Approved MP4, thumbnail, editable silent V8 and final narration were retained. Final narrated render setup and assembled cue/timing evidence have not been recovered and verified."
   }
 }

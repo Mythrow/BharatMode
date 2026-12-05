@@ -4,6 +4,8 @@ Owner approved the chat-first publishing dashboard on 24 November 2026. Release 
 
 Before preparing upload copy or the release package, complete the [mandatory reusable-widget checkpoint](RENDERER_CONTRACT.md#mandatory-reusable-widget-checkpoint-before-the-upload-draft) after final video approval. Record the widget IDs or explicit no-new-widget decision in the release checklist.
 
+Before the final upload handoff, pass the [exact narrated-export recovery checkpoint](PRODUCTION_REPRODUCIBILITY.md#exact-narrated-export-handoff-checkpoint-5-december-2026). Calendar observations do not certify this gate.
+
 ## Delivery and fields
 
 Deliver in chat: actual approved thumbnail preview, plain direct canonical MP4 and PNG links, exact title, full description including hashtags, separate hashtags, tags, playlist(s), category, language, audience, altered/synthetic content disclosure, license, visibility, comment settings, sources and factual caveats, and completion checklist. Provide individual copy controls where supported with plain-text fallback; checklist interaction is local UI state, not evidence of registry or platform change. Use actual playlist names from [channel setup](CHANNEL_SETUP.md). Do not depend on embedded HTML playback/download support. Optional self-contained HTML/ZIP is private offline backup, not the primary workflow.
