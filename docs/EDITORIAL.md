@@ -37,6 +37,20 @@ Prefer papers, university labs, ISRO, CSIR, ICMR, DST, ICAR, MoSPI, RBI, indepen
 - Disclose meaningful AI-generated or altered media, as YouTube requires.
 - Attribute primary evidence in the description; attribution is **not** permission to reuse footage.
 
+## Story slate ranking
+
+Owner approved 5 December 2026. Whenever presenting a story slate, show all eligible choices in one best-to-cover-next order, mixing newly verified and already registered candidates. Keep permanent IDs as reference labels only. Do not sort by ID or put newer stories first automatically. Name the top recommendation and briefly explain why it wins.
+
+Rank using these factors together:
+1. **Recency:** How timely is the actual development, not just its publication date?
+2. **Strength:** Is the milestone substantive, clearly verified and supported by strong primary evidence?
+3. **Channel fit:** Does it tell a positive, distinctive Bharat Mode story about progress in India?
+4. **Audience interest:** Does it have a strong hook and something worth explaining?
+5. **Significance:** Who benefits, what changes and how much does it matter? Distinguish measured impact from expected benefits.
+6. **Visual fit:** Can we show the actual mechanism, change or human outcome through original visuals, meaningful motion and the approved Bharat Mode style?
+
+Use editorial judgment rather than a fixed formula: a slightly older, stronger story can outrank a fresh announcement. Research today’s developments first, then rank the eligible field together. This changes presentation order, not permanent IDs, eligibility, or the owner's selection gate.
+
 ## Editorial variety and originality
 
 Inform rather than advertise. Cover substantive science, technology, defence, economy, infrastructure, manufacturing, health, agriculture, energy and other verifiable Indian progress. The topic mix is flexible; do not use quotas as evidence of quality. Score potential stories 0–5 each for surprise, sourcing, significance, explanatory potential and visual evidence; aim for 18/25 or higher, with factual/rights red flags blocking regardless of score. Normally aim for 35–55 seconds when the story supports it. No filler, no forced daily volume, no generic spoken tagline or unrelated end card. The actual schedule is the [calendar](CONTENT_CALENDAR.md), not the original channel blueprint.
